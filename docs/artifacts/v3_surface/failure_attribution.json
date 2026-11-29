@@ -1,0 +1,2618 @@
+[
+  {
+    "method": "refine_common",
+    "sample": "scene_000065",
+    "face_metrics": {
+      "sample": "scene_000065",
+      "method": "surface_refine",
+      "gt": 46,
+      "type": "cylinder",
+      "gt_points": 75990,
+      "pred": -1,
+      "pred_points": 0,
+      "iou": 0.0,
+      "coverage": 0.0,
+      "purity": 0.0,
+      "correct_type": false,
+      "typed_detected_iou_0_5": false,
+      "complete": false,
+      "substantial_prediction_fragments": 0
+    },
+    "target_primitive": {
+      "instance_id": 46,
+      "object_id": 2,
+      "cad_face_id": 4,
+      "type": "cylinder",
+      "has_params": true,
+      "source_model_id": "00000490_a7d0c851b5f24a97a7cac950_step_007",
+      "axis_point": [
+        -0.06447971581545964,
+        0.020870431704213863,
+        0.05637145509211662
+      ],
+      "axis_direction": [
+        0.8173259216654492,
+        -0.5153214143941084,
+        0.25772500391033015
+      ],
+      "radius": 0.0165
+    },
+    "point_owners": [
+      {
+        "prediction": -1,
+        "points": 75990
+      }
+    ],
+    "inspected_prediction": -1,
+    "model": null,
+    "prediction_contributors": []
+  },
+  {
+    "method": "refine_common",
+    "sample": "scene_000065",
+    "face_metrics": {
+      "sample": "scene_000065",
+      "method": "surface_refine",
+      "gt": 48,
+      "type": "cylinder",
+      "gt_points": 66538,
+      "pred": 1,
+      "pred_points": 93148,
+      "iou": 0.7143255893846352,
+      "coverage": 1.0,
+      "purity": 0.7143255893846352,
+      "correct_type": true,
+      "typed_detected_iou_0_5": true,
+      "complete": false,
+      "substantial_prediction_fragments": 1
+    },
+    "target_primitive": {
+      "instance_id": 48,
+      "object_id": 2,
+      "cad_face_id": 6,
+      "type": "cylinder",
+      "has_params": true,
+      "source_model_id": "00000490_a7d0c851b5f24a97a7cac950_step_007",
+      "axis_point": [
+        -0.06447971581545964,
+        0.020870431704213863,
+        0.05637145509211662
+      ],
+      "axis_direction": [
+        0.8173259216654492,
+        -0.5153214143941084,
+        0.25772500391033015
+      ],
+      "radius": 0.0145
+    },
+    "point_owners": [
+      {
+        "prediction": 1,
+        "points": 66538
+      }
+    ],
+    "inspected_prediction": 1,
+    "model": {
+      "coefficients": [
+        -0.025099698483459616,
+        -0.003923292931503406,
+        0.0685943391688512,
+        0.8138853230350951,
+        -0.5153502502359851,
+        0.268337102409947,
+        0.014576709153751182
+      ],
+      "fit_threshold": 9.016958906701908e-05,
+      "id": 1,
+      "parent_model": -1,
+      "points": 93148,
+      "proposal_source": "surface_robust_refit",
+      "regions": 1,
+      "rmse": 3.16606733297641e-05,
+      "score": 93148.0,
+      "type": "cylinder"
+    },
+    "prediction_contributors": [
+      {
+        "gt": 48,
+        "points": 66538,
+        "prediction_share": 0.7143255893846352,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 48,
+          "object_id": 2,
+          "cad_face_id": 6,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000490_a7d0c851b5f24a97a7cac950_step_007",
+          "axis_point": [
+            -0.06447971581545964,
+            0.020870431704213863,
+            0.05637145509211662
+          ],
+          "axis_direction": [
+            0.8173259216654492,
+            -0.5153214143941084,
+            0.25772500391033015
+          ],
+          "radius": 0.0145
+        }
+      },
+      {
+        "gt": 44,
+        "points": 14605,
+        "prediction_share": 0.15679348993000386,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 44,
+          "object_id": 2,
+          "cad_face_id": 2,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000490_a7d0c851b5f24a97a7cac950_step_007",
+          "axis_point": [
+            -0.06447971581545964,
+            0.020870431704213863,
+            0.05637145509211662
+          ],
+          "axis_direction": [
+            0.8173259216654492,
+            -0.5153214143941084,
+            0.25772500391033015
+          ],
+          "radius": 0.0145
+        }
+      },
+      {
+        "gt": 49,
+        "points": 8265,
+        "prediction_share": 0.08872976338729763,
+        "same_analytic_surface_as_target": false,
+        "primitive": {
+          "instance_id": 49,
+          "object_id": 2,
+          "cad_face_id": 7,
+          "type": "other",
+          "has_params": false,
+          "source_model_id": "00000490_a7d0c851b5f24a97a7cac950_step_007"
+        }
+      },
+      {
+        "gt": 50,
+        "points": 3587,
+        "prediction_share": 0.038508609954051615,
+        "same_analytic_surface_as_target": false,
+        "primitive": {
+          "instance_id": 50,
+          "object_id": 2,
+          "cad_face_id": 8,
+          "type": "other",
+          "has_params": false,
+          "source_model_id": "00000490_a7d0c851b5f24a97a7cac950_step_007"
+        }
+      }
+    ]
+  },
+  {
+    "method": "refine_common",
+    "sample": "scene_000071",
+    "face_metrics": {
+      "sample": "scene_000071",
+      "method": "surface_refine",
+      "gt": 54,
+      "type": "plane",
+      "gt_points": 57432,
+      "pred": 6,
+      "pred_points": 61741,
+      "iou": 0.9286153547384774,
+      "coverage": 0.999111993313832,
+      "purity": 0.9293824201098135,
+      "correct_type": true,
+      "typed_detected_iou_0_5": true,
+      "complete": false,
+      "substantial_prediction_fragments": 1
+    },
+    "target_primitive": {
+      "instance_id": 54,
+      "object_id": 2,
+      "cad_face_id": 20,
+      "type": "plane",
+      "has_params": true,
+      "source_model_id": "00000701_bbd2e5124b8c41e68c17af42_step_000",
+      "normal": [
+        6.230482349965824e-18,
+        -0.17364817766693044,
+        -0.9848077530122081
+      ],
+      "point": [
+        0.022032525683236288,
+        -0.0013127258585352132,
+        0.07865855606734998
+      ]
+    },
+    "point_owners": [
+      {
+        "prediction": 6,
+        "points": 57381
+      },
+      {
+        "prediction": 5,
+        "points": 51
+      }
+    ],
+    "inspected_prediction": 6,
+    "model": {
+      "coefficients": [
+        0.00404208452048036,
+        -0.1740386198552707,
+        -0.9847305318469627,
+        0.0771872160297958
+      ],
+      "fit_threshold": 0.00016575533800272863,
+      "id": 6,
+      "parent_model": -1,
+      "points": 61741,
+      "proposal_source": "surface_robust_refit",
+      "regions": 1,
+      "rmse": 4.411519686968204e-05,
+      "score": 61741.0,
+      "type": "plane"
+    },
+    "prediction_contributors": [
+      {
+        "gt": 54,
+        "points": 57381,
+        "prediction_share": 0.9293824201098135,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 54,
+          "object_id": 2,
+          "cad_face_id": 20,
+          "type": "plane",
+          "has_params": true,
+          "source_model_id": "00000701_bbd2e5124b8c41e68c17af42_step_000",
+          "normal": [
+            6.230482349965824e-18,
+            -0.17364817766693044,
+            -0.9848077530122081
+          ],
+          "point": [
+            0.022032525683236288,
+            -0.0013127258585352132,
+            0.07865855606734998
+          ]
+        }
+      },
+      {
+        "gt": 47,
+        "points": 2968,
+        "prediction_share": 0.04807178374175993,
+        "same_analytic_surface_as_target": false,
+        "primitive": {
+          "instance_id": 47,
+          "object_id": 2,
+          "cad_face_id": 13,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000701_bbd2e5124b8c41e68c17af42_step_000",
+          "axis_point": [
+            0.026284234389683202,
+            0.005079721695493233,
+            0.09042731306175988
+          ],
+          "axis_direction": [
+            0.7071067811865476,
+            -0.6963642403200189,
+            0.12278780396897289
+          ],
+          "radius": 0.0127
+        }
+      },
+      {
+        "gt": 48,
+        "points": 1392,
+        "prediction_share": 0.02254579614842649,
+        "same_analytic_surface_as_target": false,
+        "primitive": {
+          "instance_id": 48,
+          "object_id": 2,
+          "cad_face_id": 14,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000701_bbd2e5124b8c41e68c17af42_step_000",
+          "axis_point": [
+            -0.009636790094593416,
+            -0.030295581712763725,
+            0.09666493350338372
+          ],
+          "axis_direction": [
+            0.7071067811865476,
+            -0.6963642403200189,
+            0.12278780396897289
+          ],
+          "radius": 0.0127
+        }
+      }
+    ]
+  },
+  {
+    "method": "refine_common",
+    "sample": "scene_000090",
+    "face_metrics": {
+      "sample": "scene_000090",
+      "method": "surface_refine",
+      "gt": 19,
+      "type": "cylinder",
+      "gt_points": 68652,
+      "pred": 2,
+      "pred_points": 80571,
+      "iou": 0.8508049512564185,
+      "coverage": 0.9991988580085067,
+      "purity": 0.8513857343212818,
+      "correct_type": true,
+      "typed_detected_iou_0_5": true,
+      "complete": false,
+      "substantial_prediction_fragments": 1
+    },
+    "target_primitive": {
+      "instance_id": 19,
+      "object_id": 1,
+      "cad_face_id": 19,
+      "type": "cylinder",
+      "has_params": true,
+      "source_model_id": "00000456_516b1784884d4facbc4c0d74_step_004",
+      "axis_point": [
+        -0.018448686017547213,
+        0.01427837505293779,
+        0.08164498982988168
+      ],
+      "axis_direction": [
+        -2.276700510684164e-17,
+        0.927111090933209,
+        0.3747866393945163
+      ],
+      "radius": 0.006
+    },
+    "point_owners": [
+      {
+        "prediction": 2,
+        "points": 68597
+      },
+      {
+        "prediction": -1,
+        "points": 55
+      }
+    ],
+    "inspected_prediction": 2,
+    "model": {
+      "coefficients": [
+        -0.018417604722931656,
+        -0.02637615528853391,
+        0.06521604249690381,
+        0.0018471174925956831,
+        -0.9272293055336265,
+        -0.37448952337361524,
+        0.005998880051213659
+      ],
+      "fit_threshold": 3.458058562937766e-05,
+      "id": 2,
+      "parent_model": -1,
+      "points": 80571,
+      "proposal_source": "surface_robust_refit",
+      "regions": 1,
+      "rmse": 9.024784325633927e-06,
+      "score": 80571.0,
+      "type": "cylinder"
+    },
+    "prediction_contributors": [
+      {
+        "gt": 19,
+        "points": 68597,
+        "prediction_share": 0.8513857343212818,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 19,
+          "object_id": 1,
+          "cad_face_id": 19,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000456_516b1784884d4facbc4c0d74_step_004",
+          "axis_point": [
+            -0.018448686017547213,
+            0.01427837505293779,
+            0.08164498982988168
+          ],
+          "axis_direction": [
+            -2.276700510684164e-17,
+            0.927111090933209,
+            0.3747866393945163
+          ],
+          "radius": 0.006
+        }
+      },
+      {
+        "gt": 20,
+        "points": 1935,
+        "prediction_share": 0.02401608519194251,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 20,
+          "object_id": 1,
+          "cad_face_id": 20,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000456_516b1784884d4facbc4c0d74_step_004",
+          "axis_point": [
+            -0.018448686017547213,
+            0.01427837505293779,
+            0.08164498982988168
+          ],
+          "axis_direction": [
+            -2.276700510684164e-17,
+            0.927111090933209,
+            0.3747866393945163
+          ],
+          "radius": 0.006
+        }
+      },
+      {
+        "gt": 21,
+        "points": 1863,
+        "prediction_share": 0.023122463417358602,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 21,
+          "object_id": 1,
+          "cad_face_id": 21,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000456_516b1784884d4facbc4c0d74_step_004",
+          "axis_point": [
+            -0.018448686017547213,
+            0.01427837505293779,
+            0.08164498982988168
+          ],
+          "axis_direction": [
+            -2.276700510684164e-17,
+            0.927111090933209,
+            0.3747866393945163
+          ],
+          "radius": 0.006
+        }
+      },
+      {
+        "gt": 22,
+        "points": 1806,
+        "prediction_share": 0.022415012845813008,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 22,
+          "object_id": 1,
+          "cad_face_id": 22,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000456_516b1784884d4facbc4c0d74_step_004",
+          "axis_point": [
+            -0.018448686017547213,
+            0.01427837505293779,
+            0.08164498982988168
+          ],
+          "axis_direction": [
+            -2.276700510684164e-17,
+            0.927111090933209,
+            0.3747866393945163
+          ],
+          "radius": 0.006
+        }
+      },
+      {
+        "gt": 23,
+        "points": 1748,
+        "prediction_share": 0.021695150860731528,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 23,
+          "object_id": 1,
+          "cad_face_id": 23,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000456_516b1784884d4facbc4c0d74_step_004",
+          "axis_point": [
+            -0.018448686017547213,
+            0.01427837505293779,
+            0.08164498982988168
+          ],
+          "axis_direction": [
+            -2.276700510684164e-17,
+            0.927111090933209,
+            0.3747866393945163
+          ],
+          "radius": 0.006
+        }
+      },
+      {
+        "gt": 24,
+        "points": 1633,
+        "prediction_share": 0.020267838304104453,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 24,
+          "object_id": 1,
+          "cad_face_id": 24,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000456_516b1784884d4facbc4c0d74_step_004",
+          "axis_point": [
+            -0.018448686017547213,
+            0.01427837505293779,
+            0.08164498982988168
+          ],
+          "axis_direction": [
+            -2.276700510684164e-17,
+            0.927111090933209,
+            0.3747866393945163
+          ],
+          "radius": 0.006
+        }
+      },
+      {
+        "gt": 25,
+        "points": 1476,
+        "prediction_share": 0.0183192463789701,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 25,
+          "object_id": 1,
+          "cad_face_id": 25,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000456_516b1784884d4facbc4c0d74_step_004",
+          "axis_point": [
+            -0.018448686017547213,
+            0.01427837505293779,
+            0.08164498982988168
+          ],
+          "axis_direction": [
+            -2.276700510684164e-17,
+            0.927111090933209,
+            0.3747866393945163
+          ],
+          "radius": 0.006
+        }
+      }
+    ]
+  },
+  {
+    "method": "cgal_tuned",
+    "sample": "scene_000013",
+    "face_metrics": {
+      "sample": "scene_000013",
+      "method": "cgal",
+      "gt": 12,
+      "type": "plane",
+      "gt_points": 251184,
+      "pred": 0,
+      "pred_points": 252497,
+      "iou": 0.9899530642561396,
+      "coverage": 0.9975515956430346,
+      "purity": 0.9923642657140481,
+      "correct_type": false,
+      "typed_detected_iou_0_5": false,
+      "complete": false,
+      "substantial_prediction_fragments": 1
+    },
+    "target_primitive": {
+      "instance_id": 12,
+      "object_id": 1,
+      "cad_face_id": 12,
+      "type": "plane",
+      "has_params": true,
+      "source_model_id": "00000457_516b1784884d4facbc4c0d74_step_005",
+      "normal": [
+        1.0693663861520231e-17,
+        -0.42392167676015974,
+        -0.90569885280531
+      ],
+      "point": [
+        2.4128074978021187e-17,
+        -0.010598041733970774,
+        0.042106497870488445
+      ]
+    },
+    "point_owners": [
+      {
+        "prediction": 0,
+        "points": 250569
+      },
+      {
+        "prediction": -1,
+        "points": 295
+      },
+      {
+        "prediction": 3,
+        "points": 129
+      },
+      {
+        "prediction": 6,
+        "points": 57
+      },
+      {
+        "prediction": 8,
+        "points": 47
+      }
+    ],
+    "inspected_prediction": 0,
+    "model": {
+      "coefficients": [
+        0.003096688448317189,
+        5.696399220612339,
+        12.24333708597538,
+        0.13525333979188492,
+        -0.8973735714769927,
+        0.42003238838185764,
+        13.469960397366664
+      ],
+      "fit_threshold": 1.3527454344172561e-05,
+      "id": 0,
+      "parent_model": -1,
+      "points": 252497,
+      "proposal_source": "CGAL Efficient_RANSAC",
+      "regions": 1,
+      "rmse": 2.9870331771450145e-06,
+      "score": 0.0,
+      "type": "cylinder"
+    },
+    "prediction_contributors": [
+      {
+        "gt": 12,
+        "points": 250569,
+        "prediction_share": 0.9923642657140481,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 12,
+          "object_id": 1,
+          "cad_face_id": 12,
+          "type": "plane",
+          "has_params": true,
+          "source_model_id": "00000457_516b1784884d4facbc4c0d74_step_005",
+          "normal": [
+            1.0693663861520231e-17,
+            -0.42392167676015974,
+            -0.90569885280531
+          ],
+          "point": [
+            2.4128074978021187e-17,
+            -0.010598041733970774,
+            0.042106497870488445
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "method": "cgal_tuned",
+    "sample": "scene_000033",
+    "face_metrics": {
+      "sample": "scene_000033",
+      "method": "cgal",
+      "gt": 4,
+      "type": "plane",
+      "gt_points": 79832,
+      "pred": 0,
+      "pred_points": 75128,
+      "iou": 0.9410519459371438,
+      "coverage": 0.9410637338410662,
+      "purity": 0.9999866893834523,
+      "correct_type": true,
+      "typed_detected_iou_0_5": true,
+      "complete": false,
+      "substantial_prediction_fragments": 1
+    },
+    "target_primitive": {
+      "instance_id": 4,
+      "object_id": 1,
+      "cad_face_id": 4,
+      "type": "plane",
+      "has_params": true,
+      "source_model_id": "00000661_6fae5591b3034f949b7e8eae_step_002",
+      "normal": [
+        -0.44942254803810794,
+        0.34861601750062193,
+        -0.8224878392152315
+      ],
+      "point": [
+        -0.011219212410664876,
+        0.0033324531700606643,
+        0.12371263285395448
+      ]
+    },
+    "point_owners": [
+      {
+        "prediction": 0,
+        "points": 75127
+      },
+      {
+        "prediction": -1,
+        "points": 4506
+      },
+      {
+        "prediction": 7,
+        "points": 199
+      }
+    ],
+    "inspected_prediction": 0,
+    "model": {
+      "coefficients": [
+        -0.4494222422716191,
+        0.3486153555618604,
+        -0.8224882868576474,
+        0.09554828779426854
+      ],
+      "fit_threshold": 2.6643607682122164e-05,
+      "id": 0,
+      "parent_model": -1,
+      "points": 75128,
+      "proposal_source": "CGAL Efficient_RANSAC",
+      "regions": 1,
+      "rmse": 1.5599937348815125e-07,
+      "score": 0.0,
+      "type": "plane"
+    },
+    "prediction_contributors": [
+      {
+        "gt": 4,
+        "points": 75127,
+        "prediction_share": 0.9999866893834523,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 4,
+          "object_id": 1,
+          "cad_face_id": 4,
+          "type": "plane",
+          "has_params": true,
+          "source_model_id": "00000661_6fae5591b3034f949b7e8eae_step_002",
+          "normal": [
+            -0.44942254803810794,
+            0.34861601750062193,
+            -0.8224878392152315
+          ],
+          "point": [
+            -0.011219212410664876,
+            0.0033324531700606643,
+            0.12371263285395448
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "method": "cgal_tuned",
+    "sample": "scene_000040",
+    "face_metrics": {
+      "sample": "scene_000040",
+      "method": "cgal",
+      "gt": 4,
+      "type": "plane",
+      "gt_points": 82251,
+      "pred": 1,
+      "pred_points": 91469,
+      "iou": 0.8992226874678853,
+      "coverage": 1.0,
+      "purity": 0.8992226874678853,
+      "correct_type": true,
+      "typed_detected_iou_0_5": true,
+      "complete": false,
+      "substantial_prediction_fragments": 1
+    },
+    "target_primitive": {
+      "instance_id": 4,
+      "object_id": 1,
+      "cad_face_id": 4,
+      "type": "plane",
+      "has_params": true,
+      "source_model_id": "00000774_17a6e57d8b9b406da9b6441a_step_000",
+      "normal": [
+        0.4999999999999998,
+        -0.15038373318043533,
+        -0.8528685319524433
+      ],
+      "point": [
+        0.04377539519654026,
+        0.050804413629850054,
+        0.17175242847414365
+      ]
+    },
+    "point_owners": [
+      {
+        "prediction": 1,
+        "points": 82251
+      }
+    ],
+    "inspected_prediction": 1,
+    "model": {
+      "coefficients": [
+        -0.49912031233467585,
+        0.15024165858640026,
+        0.8534086698880808,
+        -0.1323484426128772
+      ],
+      "fit_threshold": 4.708035068799411e-05,
+      "id": 1,
+      "parent_model": -1,
+      "points": 91469,
+      "proposal_source": "CGAL Efficient_RANSAC",
+      "regions": 1,
+      "rmse": 2.632321558662257e-05,
+      "score": 0.0,
+      "type": "plane"
+    },
+    "prediction_contributors": [
+      {
+        "gt": 4,
+        "points": 82251,
+        "prediction_share": 0.8992226874678853,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 4,
+          "object_id": 1,
+          "cad_face_id": 4,
+          "type": "plane",
+          "has_params": true,
+          "source_model_id": "00000774_17a6e57d8b9b406da9b6441a_step_000",
+          "normal": [
+            0.4999999999999998,
+            -0.15038373318043533,
+            -0.8528685319524433
+          ],
+          "point": [
+            0.04377539519654026,
+            0.050804413629850054,
+            0.17175242847414365
+          ]
+        }
+      },
+      {
+        "gt": 18,
+        "points": 3513,
+        "prediction_share": 0.038406454645836294,
+        "same_analytic_surface_as_target": false,
+        "primitive": {
+          "instance_id": 18,
+          "object_id": 1,
+          "cad_face_id": 18,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000774_17a6e57d8b9b406da9b6441a_step_000",
+          "axis_point": [
+            0.0016407137355157542,
+            0.04759876565294066,
+            0.15357229538260306
+          ],
+          "axis_direction": [
+            -6.123233995736765e-17,
+            0.984807753012208,
+            -0.17364817766693044
+          ],
+          "radius": 0.00508
+        }
+      },
+      {
+        "gt": 11,
+        "points": 2088,
+        "prediction_share": 0.022827406006406543,
+        "same_analytic_surface_as_target": false,
+        "primitive": {
+          "instance_id": 11,
+          "object_id": 1,
+          "cad_face_id": 11,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000774_17a6e57d8b9b406da9b6441a_step_000",
+          "axis_point": [
+            0.04123539519654026,
+            0.06701692806538137,
+            0.17336100178121894
+          ],
+          "axis_direction": [
+            0.8660254037844388,
+            0.08682408883346523,
+            0.49240387650610395
+          ],
+          "radius": 0.00508
+        }
+      },
+      {
+        "gt": 10,
+        "points": 1718,
+        "prediction_share": 0.018782319693010748,
+        "same_analytic_surface_as_target": false,
+        "primitive": {
+          "instance_id": 10,
+          "object_id": 1,
+          "cad_face_id": 10,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000774_17a6e57d8b9b406da9b6441a_step_000",
+          "axis_point": [
+            0.04123539519654025,
+            0.01523327108374769,
+            0.18249185766683323
+          ],
+          "axis_direction": [
+            0.8660254037844388,
+            0.08682408883346523,
+            0.49240387650610395
+          ],
+          "radius": 0.00508
+        }
+      },
+      {
+        "gt": 6,
+        "points": 1708,
+        "prediction_share": 0.01867299303589194,
+        "same_analytic_surface_as_target": false,
+        "primitive": {
+          "instance_id": 6,
+          "object_id": 1,
+          "cad_face_id": 6,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000774_17a6e57d8b9b406da9b6441a_step_000",
+          "axis_point": [
+            0.036835986145315254,
+            0.05112729662313267,
+            0.17358358892381112
+          ],
+          "axis_direction": [
+            -6.123233995736765e-17,
+            0.984807753012208,
+            -0.17364817766693044
+          ],
+          "radius": 0.00508
+        }
+      }
+    ]
+  },
+  {
+    "method": "cgal_tuned",
+    "sample": "scene_000040",
+    "face_metrics": {
+      "sample": "scene_000040",
+      "method": "cgal",
+      "gt": 27,
+      "type": "plane",
+      "gt_points": 331488,
+      "pred": 0,
+      "pred_points": 352020,
+      "iou": 0.9416737685358787,
+      "coverage": 1.0,
+      "purity": 0.9416737685358787,
+      "correct_type": true,
+      "typed_detected_iou_0_5": true,
+      "complete": false,
+      "substantial_prediction_fragments": 1
+    },
+    "target_primitive": {
+      "instance_id": 27,
+      "object_id": 2,
+      "cad_face_id": 3,
+      "type": "plane",
+      "has_params": true,
+      "source_model_id": "00000499_5499914343bd4f549b38046d_step_000",
+      "normal": [
+        1.22464679914735e-16,
+        -0.17364817766693041,
+        -0.9848077530122081
+      ],
+      "point": [
+        0.003963183611631599,
+        -0.08101514890793811,
+        0.17935061629522264
+      ]
+    },
+    "point_owners": [
+      {
+        "prediction": 0,
+        "points": 331488
+      }
+    ],
+    "inspected_prediction": 0,
+    "model": {
+      "coefficients": [
+        9.546414646170436e-07,
+        -0.17364680141959804,
+        -0.9848079956802905,
+        0.16255790159870678
+      ],
+      "fit_threshold": 4.708035068799411e-05,
+      "id": 0,
+      "parent_model": -1,
+      "points": 352020,
+      "proposal_source": "CGAL Efficient_RANSAC",
+      "regions": 1,
+      "rmse": 1.4906876851885298e-05,
+      "score": 0.0,
+      "type": "plane"
+    },
+    "prediction_contributors": [
+      {
+        "gt": 27,
+        "points": 331488,
+        "prediction_share": 0.9416737685358787,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 27,
+          "object_id": 2,
+          "cad_face_id": 3,
+          "type": "plane",
+          "has_params": true,
+          "source_model_id": "00000499_5499914343bd4f549b38046d_step_000",
+          "normal": [
+            1.22464679914735e-16,
+            -0.17364817766693041,
+            -0.9848077530122081
+          ],
+          "point": [
+            0.003963183611631599,
+            -0.08101514890793811,
+            0.17935061629522264
+          ]
+        }
+      },
+      {
+        "gt": 33,
+        "points": 8172,
+        "prediction_share": 0.023214590080109086,
+        "same_analytic_surface_as_target": false,
+        "primitive": {
+          "instance_id": 33,
+          "object_id": 2,
+          "cad_face_id": 9,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000499_5499914343bd4f549b38046d_step_000",
+          "axis_point": [
+            0.003963183611631601,
+            -0.011329695963988067,
+            0.17376906812320758
+          ],
+          "axis_direction": [
+            1.0,
+            -3.903631462933721e-17,
+            1.3123705049806834e-16
+          ],
+          "radius": 0.006604
+        }
+      },
+      {
+        "gt": 34,
+        "points": 5956,
+        "prediction_share": 0.016919493210613035,
+        "same_analytic_surface_as_target": false,
+        "primitive": {
+          "instance_id": 34,
+          "object_id": 2,
+          "cad_face_id": 10,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000499_5499914343bd4f549b38046d_step_000",
+          "axis_point": [
+            1.996741842809771e-16,
+            -0.07336470594173307,
+            0.18470751413080286
+          ],
+          "axis_direction": [
+            1.0,
+            -3.903631462933721e-17,
+            1.3123705049806834e-16
+          ],
+          "radius": 0.006604
+        }
+      }
+    ]
+  },
+  {
+    "method": "cgal_tuned",
+    "sample": "scene_000046",
+    "face_metrics": {
+      "sample": "scene_000046",
+      "method": "cgal",
+      "gt": 3,
+      "type": "cylinder",
+      "gt_points": 83057,
+      "pred": 1,
+      "pred_points": 76494,
+      "iou": 0.9207738424866974,
+      "coverage": 0.9208736169136857,
+      "purity": 0.9998823437132324,
+      "correct_type": true,
+      "typed_detected_iou_0_5": true,
+      "complete": false,
+      "substantial_prediction_fragments": 2
+    },
+    "target_primitive": {
+      "instance_id": 3,
+      "object_id": 1,
+      "cad_face_id": 3,
+      "type": "cylinder",
+      "has_params": true,
+      "source_model_id": "00000281_5a6ef3285b89452ea6b390e7_step_002",
+      "axis_point": [
+        353.5448485071943,
+        -348.1718662882263,
+        61.46372524767176
+      ],
+      "axis_direction": [
+        0.7071067811865475,
+        -0.6963642403200191,
+        0.12278780396897293
+      ],
+      "radius": 0.005
+    },
+    "point_owners": [
+      {
+        "prediction": 1,
+        "points": 76485
+      },
+      {
+        "prediction": 4,
+        "points": 6363
+      },
+      {
+        "prediction": 10,
+        "points": 136
+      },
+      {
+        "prediction": 11,
+        "points": 73
+      }
+    ],
+    "inspected_prediction": 1,
+    "model": {
+      "coefficients": [
+        0.00039783707920556377,
+        0.0014905813869343775,
+        0.07130886426132775,
+        -0.707119116807977,
+        0.6963508510261834,
+        -0.12279269896788128,
+        0.004943080623678385
+      ],
+      "fit_threshold": 1.4652113375809464e-05,
+      "id": 1,
+      "parent_model": -1,
+      "points": 76494,
+      "proposal_source": "CGAL Efficient_RANSAC",
+      "regions": 1,
+      "rmse": 1.514528699571376e-05,
+      "score": 0.0,
+      "type": "cylinder"
+    },
+    "prediction_contributors": [
+      {
+        "gt": 3,
+        "points": 76485,
+        "prediction_share": 0.9998823437132324,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 3,
+          "object_id": 1,
+          "cad_face_id": 3,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000281_5a6ef3285b89452ea6b390e7_step_002",
+          "axis_point": [
+            353.5448485071943,
+            -348.1718662882263,
+            61.46372524767176
+          ],
+          "axis_direction": [
+            0.7071067811865475,
+            -0.6963642403200191,
+            0.12278780396897293
+          ],
+          "radius": 0.005
+        }
+      }
+    ]
+  },
+  {
+    "method": "cgal_tuned",
+    "sample": "scene_000065",
+    "face_metrics": {
+      "sample": "scene_000065",
+      "method": "cgal",
+      "gt": 46,
+      "type": "cylinder",
+      "gt_points": 75990,
+      "pred": 1,
+      "pred_points": 83812,
+      "iou": 0.9066720755977664,
+      "coverage": 1.0,
+      "purity": 0.9066720755977664,
+      "correct_type": true,
+      "typed_detected_iou_0_5": true,
+      "complete": false,
+      "substantial_prediction_fragments": 1
+    },
+    "target_primitive": {
+      "instance_id": 46,
+      "object_id": 2,
+      "cad_face_id": 4,
+      "type": "cylinder",
+      "has_params": true,
+      "source_model_id": "00000490_a7d0c851b5f24a97a7cac950_step_007",
+      "axis_point": [
+        -0.06447971581545964,
+        0.020870431704213863,
+        0.05637145509211662
+      ],
+      "axis_direction": [
+        0.8173259216654492,
+        -0.5153214143941084,
+        0.25772500391033015
+      ],
+      "radius": 0.0165
+    },
+    "point_owners": [
+      {
+        "prediction": 1,
+        "points": 75990
+      }
+    ],
+    "inspected_prediction": 1,
+    "model": {
+      "coefficients": [
+        -0.015143102831595985,
+        -0.010240071411141225,
+        0.07193566265468776,
+        0.8173866703323974,
+        -0.5152230149394597,
+        0.25772907488215235,
+        0.016501395630796223
+      ],
+      "fit_threshold": 1.8033917813403815e-05,
+      "id": 1,
+      "parent_model": -1,
+      "points": 83812,
+      "proposal_source": "CGAL Efficient_RANSAC",
+      "regions": 1,
+      "rmse": 7.589087581961857e-06,
+      "score": 0.0,
+      "type": "cylinder"
+    },
+    "prediction_contributors": [
+      {
+        "gt": 46,
+        "points": 75990,
+        "prediction_share": 0.9066720755977664,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 46,
+          "object_id": 2,
+          "cad_face_id": 4,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000490_a7d0c851b5f24a97a7cac950_step_007",
+          "axis_point": [
+            -0.06447971581545964,
+            0.020870431704213863,
+            0.05637145509211662
+          ],
+          "axis_direction": [
+            0.8173259216654492,
+            -0.5153214143941084,
+            0.25772500391033015
+          ],
+          "radius": 0.0165
+        }
+      },
+      {
+        "gt": 52,
+        "points": 4288,
+        "prediction_share": 0.05116212475540496,
+        "same_analytic_surface_as_target": false,
+        "primitive": {
+          "instance_id": 52,
+          "object_id": 2,
+          "cad_face_id": 10,
+          "type": "other",
+          "has_params": false,
+          "source_model_id": "00000490_a7d0c851b5f24a97a7cac950_step_007"
+        }
+      },
+      {
+        "gt": 51,
+        "points": 3534,
+        "prediction_share": 0.042165799646828615,
+        "same_analytic_surface_as_target": false,
+        "primitive": {
+          "instance_id": 51,
+          "object_id": 2,
+          "cad_face_id": 9,
+          "type": "other",
+          "has_params": false,
+          "source_model_id": "00000490_a7d0c851b5f24a97a7cac950_step_007"
+        }
+      }
+    ]
+  },
+  {
+    "method": "cgal_tuned",
+    "sample": "scene_000065",
+    "face_metrics": {
+      "sample": "scene_000065",
+      "method": "cgal",
+      "gt": 48,
+      "type": "cylinder",
+      "gt_points": 66538,
+      "pred": 2,
+      "pred_points": 74156,
+      "iou": 0.8972706186957226,
+      "coverage": 1.0,
+      "purity": 0.8972706186957226,
+      "correct_type": true,
+      "typed_detected_iou_0_5": true,
+      "complete": false,
+      "substantial_prediction_fragments": 1
+    },
+    "target_primitive": {
+      "instance_id": 48,
+      "object_id": 2,
+      "cad_face_id": 6,
+      "type": "cylinder",
+      "has_params": true,
+      "source_model_id": "00000490_a7d0c851b5f24a97a7cac950_step_007",
+      "axis_point": [
+        -0.06447971581545964,
+        0.020870431704213863,
+        0.05637145509211662
+      ],
+      "axis_direction": [
+        0.8173259216654492,
+        -0.5153214143941084,
+        0.25772500391033015
+      ],
+      "radius": 0.0145
+    },
+    "point_owners": [
+      {
+        "prediction": 2,
+        "points": 66538
+      }
+    ],
+    "inspected_prediction": 2,
+    "model": {
+      "coefficients": [
+        -0.004595990281932015,
+        -0.016859741999761948,
+        0.07524091495346902,
+        0.817791108352762,
+        -0.5145795980145458,
+        0.2577315277694012,
+        0.014491300763390202
+      ],
+      "fit_threshold": 1.8033917813403815e-05,
+      "id": 2,
+      "parent_model": -1,
+      "points": 74156,
+      "proposal_source": "CGAL Efficient_RANSAC",
+      "regions": 1,
+      "rmse": 1.3491965979019152e-05,
+      "score": 0.0,
+      "type": "cylinder"
+    },
+    "prediction_contributors": [
+      {
+        "gt": 48,
+        "points": 66538,
+        "prediction_share": 0.8972706186957226,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 48,
+          "object_id": 2,
+          "cad_face_id": 6,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000490_a7d0c851b5f24a97a7cac950_step_007",
+          "axis_point": [
+            -0.06447971581545964,
+            0.020870431704213863,
+            0.05637145509211662
+          ],
+          "axis_direction": [
+            0.8173259216654492,
+            -0.5153214143941084,
+            0.25772500391033015
+          ],
+          "radius": 0.0145
+        }
+      },
+      {
+        "gt": 49,
+        "points": 5398,
+        "prediction_share": 0.07279249150439614,
+        "same_analytic_surface_as_target": false,
+        "primitive": {
+          "instance_id": 49,
+          "object_id": 2,
+          "cad_face_id": 7,
+          "type": "other",
+          "has_params": false,
+          "source_model_id": "00000490_a7d0c851b5f24a97a7cac950_step_007"
+        }
+      },
+      {
+        "gt": 50,
+        "points": 2220,
+        "prediction_share": 0.029936889799881333,
+        "same_analytic_surface_as_target": false,
+        "primitive": {
+          "instance_id": 50,
+          "object_id": 2,
+          "cad_face_id": 8,
+          "type": "other",
+          "has_params": false,
+          "source_model_id": "00000490_a7d0c851b5f24a97a7cac950_step_007"
+        }
+      }
+    ]
+  },
+  {
+    "method": "cgal_tuned",
+    "sample": "scene_000071",
+    "face_metrics": {
+      "sample": "scene_000071",
+      "method": "cgal",
+      "gt": 54,
+      "type": "plane",
+      "gt_points": 57432,
+      "pred": 2,
+      "pred_points": 55963,
+      "iou": 0.8671068447137471,
+      "coverage": 0.9169452569995821,
+      "purity": 0.9410145989314368,
+      "correct_type": false,
+      "typed_detected_iou_0_5": false,
+      "complete": false,
+      "substantial_prediction_fragments": 1
+    },
+    "target_primitive": {
+      "instance_id": 54,
+      "object_id": 2,
+      "cad_face_id": 20,
+      "type": "plane",
+      "has_params": true,
+      "source_model_id": "00000701_bbd2e5124b8c41e68c17af42_step_000",
+      "normal": [
+        6.230482349965824e-18,
+        -0.17364817766693044,
+        -0.9848077530122081
+      ],
+      "point": [
+        0.022032525683236288,
+        -0.0013127258585352132,
+        0.07865855606734998
+      ]
+    },
+    "point_owners": [
+      {
+        "prediction": 2,
+        "points": 52662
+      },
+      {
+        "prediction": -1,
+        "points": 4146
+      },
+      {
+        "prediction": 1,
+        "points": 624
+      }
+    ],
+    "inspected_prediction": 2,
+    "model": {
+      "coefficients": [
+        0.004218970032272487,
+        0.002673348111840961,
+        0.17231029456549762,
+        -0.7126742432615066,
+        -0.690837734473239,
+        0.12181398778269019,
+        0.09294468795832607
+      ],
+      "fit_threshold": 3.315106760054573e-05,
+      "id": 2,
+      "parent_model": -1,
+      "points": 55963,
+      "proposal_source": "CGAL Efficient_RANSAC",
+      "regions": 1,
+      "rmse": 2.210359153689945e-05,
+      "score": 0.0,
+      "type": "cylinder"
+    },
+    "prediction_contributors": [
+      {
+        "gt": 54,
+        "points": 52662,
+        "prediction_share": 0.9410145989314368,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 54,
+          "object_id": 2,
+          "cad_face_id": 20,
+          "type": "plane",
+          "has_params": true,
+          "source_model_id": "00000701_bbd2e5124b8c41e68c17af42_step_000",
+          "normal": [
+            6.230482349965824e-18,
+            -0.17364817766693044,
+            -0.9848077530122081
+          ],
+          "point": [
+            0.022032525683236288,
+            -0.0013127258585352132,
+            0.07865855606734998
+          ]
+        }
+      },
+      {
+        "gt": 47,
+        "points": 1860,
+        "prediction_share": 0.033236245376409415,
+        "same_analytic_surface_as_target": false,
+        "primitive": {
+          "instance_id": 47,
+          "object_id": 2,
+          "cad_face_id": 13,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000701_bbd2e5124b8c41e68c17af42_step_000",
+          "axis_point": [
+            0.026284234389683202,
+            0.005079721695493233,
+            0.09042731306175988
+          ],
+          "axis_direction": [
+            0.7071067811865476,
+            -0.6963642403200189,
+            0.12278780396897289
+          ],
+          "radius": 0.0127
+        }
+      },
+      {
+        "gt": 48,
+        "points": 1441,
+        "prediction_share": 0.025749155692153743,
+        "same_analytic_surface_as_target": false,
+        "primitive": {
+          "instance_id": 48,
+          "object_id": 2,
+          "cad_face_id": 14,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000701_bbd2e5124b8c41e68c17af42_step_000",
+          "axis_point": [
+            -0.009636790094593416,
+            -0.030295581712763725,
+            0.09666493350338372
+          ],
+          "axis_direction": [
+            0.7071067811865476,
+            -0.6963642403200189,
+            0.12278780396897289
+          ],
+          "radius": 0.0127
+        }
+      }
+    ]
+  },
+  {
+    "method": "cgal_tuned",
+    "sample": "scene_000090",
+    "face_metrics": {
+      "sample": "scene_000090",
+      "method": "cgal",
+      "gt": 19,
+      "type": "cylinder",
+      "gt_points": 68652,
+      "pred": 0,
+      "pred_points": 85405,
+      "iou": 0.7696107148190267,
+      "coverage": 0.9759366078191458,
+      "purity": 0.7844973947661144,
+      "correct_type": true,
+      "typed_detected_iou_0_5": true,
+      "complete": false,
+      "substantial_prediction_fragments": 1
+    },
+    "target_primitive": {
+      "instance_id": 19,
+      "object_id": 1,
+      "cad_face_id": 19,
+      "type": "cylinder",
+      "has_params": true,
+      "source_model_id": "00000456_516b1784884d4facbc4c0d74_step_004",
+      "axis_point": [
+        -0.018448686017547213,
+        0.01427837505293779,
+        0.08164498982988168
+      ],
+      "axis_direction": [
+        -2.276700510684164e-17,
+        0.927111090933209,
+        0.3747866393945163
+      ],
+      "radius": 0.006
+    },
+    "point_owners": [
+      {
+        "prediction": 0,
+        "points": 67000
+      },
+      {
+        "prediction": -1,
+        "points": 1652
+      }
+    ],
+    "inspected_prediction": 0,
+    "model": {
+      "coefficients": [
+        -0.01843029062593916,
+        -0.015578225173874687,
+        0.0695961432775755,
+        0.00025934432911421256,
+        -0.9271670088044732,
+        -0.37464819567840546,
+        0.006008325585893267
+      ],
+      "fit_threshold": 1.926192630060892e-05,
+      "id": 0,
+      "parent_model": -1,
+      "points": 85405,
+      "proposal_source": "CGAL Efficient_RANSAC",
+      "regions": 1,
+      "rmse": 1.1809787298071993e-05,
+      "score": 0.0,
+      "type": "cylinder"
+    },
+    "prediction_contributors": [
+      {
+        "gt": 19,
+        "points": 67000,
+        "prediction_share": 0.7844973947661144,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 19,
+          "object_id": 1,
+          "cad_face_id": 19,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000456_516b1784884d4facbc4c0d74_step_004",
+          "axis_point": [
+            -0.018448686017547213,
+            0.01427837505293779,
+            0.08164498982988168
+          ],
+          "axis_direction": [
+            -2.276700510684164e-17,
+            0.927111090933209,
+            0.3747866393945163
+          ],
+          "radius": 0.006
+        }
+      },
+      {
+        "gt": 20,
+        "points": 1219,
+        "prediction_share": 0.014273169018207365,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 20,
+          "object_id": 1,
+          "cad_face_id": 20,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000456_516b1784884d4facbc4c0d74_step_004",
+          "axis_point": [
+            -0.018448686017547213,
+            0.01427837505293779,
+            0.08164498982988168
+          ],
+          "axis_direction": [
+            -2.276700510684164e-17,
+            0.927111090933209,
+            0.3747866393945163
+          ],
+          "radius": 0.006
+        }
+      },
+      {
+        "gt": 21,
+        "points": 1162,
+        "prediction_share": 0.013605760786839179,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 21,
+          "object_id": 1,
+          "cad_face_id": 21,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000456_516b1784884d4facbc4c0d74_step_004",
+          "axis_point": [
+            -0.018448686017547213,
+            0.01427837505293779,
+            0.08164498982988168
+          ],
+          "axis_direction": [
+            -2.276700510684164e-17,
+            0.927111090933209,
+            0.3747866393945163
+          ],
+          "radius": 0.006
+        }
+      },
+      {
+        "gt": 22,
+        "points": 1106,
+        "prediction_share": 0.012950061471810784,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 22,
+          "object_id": 1,
+          "cad_face_id": 22,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000456_516b1784884d4facbc4c0d74_step_004",
+          "axis_point": [
+            -0.018448686017547213,
+            0.01427837505293779,
+            0.08164498982988168
+          ],
+          "axis_direction": [
+            -2.276700510684164e-17,
+            0.927111090933209,
+            0.3747866393945163
+          ],
+          "radius": 0.006
+        }
+      },
+      {
+        "gt": 23,
+        "points": 1070,
+        "prediction_share": 0.012528540483578245,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 23,
+          "object_id": 1,
+          "cad_face_id": 23,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000456_516b1784884d4facbc4c0d74_step_004",
+          "axis_point": [
+            -0.018448686017547213,
+            0.01427837505293779,
+            0.08164498982988168
+          ],
+          "axis_direction": [
+            -2.276700510684164e-17,
+            0.927111090933209,
+            0.3747866393945163
+          ],
+          "radius": 0.006
+        }
+      },
+      {
+        "gt": 24,
+        "points": 1039,
+        "prediction_share": 0.01216556407704467,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 24,
+          "object_id": 1,
+          "cad_face_id": 24,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000456_516b1784884d4facbc4c0d74_step_004",
+          "axis_point": [
+            -0.018448686017547213,
+            0.01427837505293779,
+            0.08164498982988168
+          ],
+          "axis_direction": [
+            -2.276700510684164e-17,
+            0.927111090933209,
+            0.3747866393945163
+          ],
+          "radius": 0.006
+        }
+      },
+      {
+        "gt": 25,
+        "points": 1010,
+        "prediction_share": 0.011826005503190679,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 25,
+          "object_id": 1,
+          "cad_face_id": 25,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000456_516b1784884d4facbc4c0d74_step_004",
+          "axis_point": [
+            -0.018448686017547213,
+            0.01427837505293779,
+            0.08164498982988168
+          ],
+          "axis_direction": [
+            -2.276700510684164e-17,
+            0.927111090933209,
+            0.3747866393945163
+          ],
+          "radius": 0.006
+        }
+      },
+      {
+        "gt": 26,
+        "points": 1006,
+        "prediction_share": 0.011779169837831508,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 26,
+          "object_id": 1,
+          "cad_face_id": 26,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000456_516b1784884d4facbc4c0d74_step_004",
+          "axis_point": [
+            -0.018448686017547213,
+            0.01427837505293779,
+            0.08164498982988168
+          ],
+          "axis_direction": [
+            -2.276700510684164e-17,
+            0.927111090933209,
+            0.3747866393945163
+          ],
+          "radius": 0.006
+        }
+      },
+      {
+        "gt": 28,
+        "points": 992,
+        "prediction_share": 0.01161524500907441,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 28,
+          "object_id": 1,
+          "cad_face_id": 28,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000456_516b1784884d4facbc4c0d74_step_004",
+          "axis_point": [
+            -0.018448686017547213,
+            0.01427837505293779,
+            0.08164498982988168
+          ],
+          "axis_direction": [
+            -2.276700510684164e-17,
+            0.927111090933209,
+            0.3747866393945163
+          ],
+          "radius": 0.006
+        }
+      },
+      {
+        "gt": 27,
+        "points": 987,
+        "prediction_share": 0.011556700427375447,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 27,
+          "object_id": 1,
+          "cad_face_id": 27,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000456_516b1784884d4facbc4c0d74_step_004",
+          "axis_point": [
+            -0.018448686017547213,
+            0.01427837505293779,
+            0.08164498982988168
+          ],
+          "axis_direction": [
+            -2.276700510684164e-17,
+            0.927111090933209,
+            0.3747866393945163
+          ],
+          "radius": 0.006
+        }
+      },
+      {
+        "gt": 29,
+        "points": 973,
+        "prediction_share": 0.011392775598618348,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 29,
+          "object_id": 1,
+          "cad_face_id": 29,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000456_516b1784884d4facbc4c0d74_step_004",
+          "axis_point": [
+            -0.018448686017547213,
+            0.01427837505293779,
+            0.08164498982988168
+          ],
+          "axis_direction": [
+            -2.276700510684164e-17,
+            0.927111090933209,
+            0.3747866393945163
+          ],
+          "radius": 0.006
+        }
+      },
+      {
+        "gt": 33,
+        "points": 970,
+        "prediction_share": 0.011357648849598969,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 33,
+          "object_id": 1,
+          "cad_face_id": 33,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000456_516b1784884d4facbc4c0d74_step_004",
+          "axis_point": [
+            -0.018448686017547213,
+            0.01427837505293779,
+            0.08164498982988168
+          ],
+          "axis_direction": [
+            -2.276700510684164e-17,
+            0.927111090933209,
+            0.3747866393945163
+          ],
+          "radius": 0.006
+        }
+      },
+      {
+        "gt": 34,
+        "points": 966,
+        "prediction_share": 0.011310813184239798,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 34,
+          "object_id": 1,
+          "cad_face_id": 34,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000456_516b1784884d4facbc4c0d74_step_004",
+          "axis_point": [
+            -0.018448686017547213,
+            0.01427837505293779,
+            0.08164498982988168
+          ],
+          "axis_direction": [
+            -2.276700510684164e-17,
+            0.927111090933209,
+            0.3747866393945163
+          ],
+          "radius": 0.006
+        }
+      },
+      {
+        "gt": 32,
+        "points": 965,
+        "prediction_share": 0.011299104267900005,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 32,
+          "object_id": 1,
+          "cad_face_id": 32,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000456_516b1784884d4facbc4c0d74_step_004",
+          "axis_point": [
+            -0.018448686017547213,
+            0.01427837505293779,
+            0.08164498982988168
+          ],
+          "axis_direction": [
+            -2.276700510684164e-17,
+            0.927111090933209,
+            0.3747866393945163
+          ],
+          "radius": 0.006
+        }
+      },
+      {
+        "gt": 30,
+        "points": 964,
+        "prediction_share": 0.011287395351560214,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 30,
+          "object_id": 1,
+          "cad_face_id": 30,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000456_516b1784884d4facbc4c0d74_step_004",
+          "axis_point": [
+            -0.018448686017547213,
+            0.01427837505293779,
+            0.08164498982988168
+          ],
+          "axis_direction": [
+            -2.276700510684164e-17,
+            0.927111090933209,
+            0.3747866393945163
+          ],
+          "radius": 0.006
+        }
+      },
+      {
+        "gt": 35,
+        "points": 964,
+        "prediction_share": 0.011287395351560214,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 35,
+          "object_id": 1,
+          "cad_face_id": 35,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000456_516b1784884d4facbc4c0d74_step_004",
+          "axis_point": [
+            -0.018448686017547213,
+            0.01427837505293779,
+            0.08164498982988168
+          ],
+          "axis_direction": [
+            -2.276700510684164e-17,
+            0.927111090933209,
+            0.3747866393945163
+          ],
+          "radius": 0.006
+        }
+      },
+      {
+        "gt": 31,
+        "points": 959,
+        "prediction_share": 0.01122885076986125,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 31,
+          "object_id": 1,
+          "cad_face_id": 31,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000456_516b1784884d4facbc4c0d74_step_004",
+          "axis_point": [
+            -0.018448686017547213,
+            0.01427837505293779,
+            0.08164498982988168
+          ],
+          "axis_direction": [
+            -2.276700510684164e-17,
+            0.927111090933209,
+            0.3747866393945163
+          ],
+          "radius": 0.006
+        }
+      },
+      {
+        "gt": 36,
+        "points": 922,
+        "prediction_share": 0.010795620865288917,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 36,
+          "object_id": 1,
+          "cad_face_id": 36,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000456_516b1784884d4facbc4c0d74_step_004",
+          "axis_point": [
+            -0.018448686017547213,
+            0.01427837505293779,
+            0.08164498982988168
+          ],
+          "axis_direction": [
+            -2.276700510684164e-17,
+            0.927111090933209,
+            0.3747866393945163
+          ],
+          "radius": 0.006
+        }
+      }
+    ]
+  },
+  {
+    "method": "cgal_tuned",
+    "sample": "scene_000090",
+    "face_metrics": {
+      "sample": "scene_000090",
+      "method": "cgal",
+      "gt": 55,
+      "type": "plane",
+      "gt_points": 65795,
+      "pred": 1,
+      "pred_points": 60629,
+      "iou": 0.921395787105991,
+      "coverage": 0.9214377992248651,
+      "purity": 0.9999505187286613,
+      "correct_type": true,
+      "typed_detected_iou_0_5": true,
+      "complete": false,
+      "substantial_prediction_fragments": 1
+    },
+    "target_primitive": {
+      "instance_id": 55,
+      "object_id": 2,
+      "cad_face_id": 10,
+      "type": "plane",
+      "has_params": true,
+      "source_model_id": "00000210_33bd159d563f438fbbebd9fa_step_002",
+      "normal": [
+        0.2715452498991138,
+        0.3607042838857075,
+        -0.8922755162189125
+      ],
+      "point": [
+        0.01825194441468457,
+        0.013548523691361215,
+        0.07828573745092904
+      ]
+    },
+    "point_owners": [
+      {
+        "prediction": 1,
+        "points": 60626
+      },
+      {
+        "prediction": -1,
+        "points": 4907
+      },
+      {
+        "prediction": 5,
+        "points": 142
+      },
+      {
+        "prediction": 14,
+        "points": 39
+      },
+      {
+        "prediction": 22,
+        "points": 22
+      }
+    ],
+    "inspected_prediction": 1,
+    "model": {
+      "coefficients": [
+        0.2715451322886821,
+        0.3607038962769512,
+        -0.892275708702724,
+        0.06000923563953477
+      ],
+      "fit_threshold": 1.926192630060892e-05,
+      "id": 1,
+      "parent_model": -1,
+      "points": 60629,
+      "proposal_source": "CGAL Efficient_RANSAC",
+      "regions": 1,
+      "rmse": 2.2707353967744018e-07,
+      "score": 0.0,
+      "type": "plane"
+    },
+    "prediction_contributors": [
+      {
+        "gt": 55,
+        "points": 60626,
+        "prediction_share": 0.9999505187286613,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 55,
+          "object_id": 2,
+          "cad_face_id": 10,
+          "type": "plane",
+          "has_params": true,
+          "source_model_id": "00000210_33bd159d563f438fbbebd9fa_step_002",
+          "normal": [
+            0.2715452498991138,
+            0.3607042838857075,
+            -0.8922755162189125
+          ],
+          "point": [
+            0.01825194441468457,
+            0.013548523691361215,
+            0.07828573745092904
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "method": "cgal_tuned",
+    "sample": "scene_000100",
+    "face_metrics": {
+      "sample": "scene_000100",
+      "method": "cgal",
+      "gt": 10,
+      "type": "plane",
+      "gt_points": 75061,
+      "pred": 0,
+      "pred_points": 81311,
+      "iou": 0.9231346312307068,
+      "coverage": 1.0,
+      "purity": 0.9231346312307068,
+      "correct_type": false,
+      "typed_detected_iou_0_5": false,
+      "complete": false,
+      "substantial_prediction_fragments": 1
+    },
+    "target_primitive": {
+      "instance_id": 10,
+      "object_id": 2,
+      "cad_face_id": 3,
+      "type": "plane",
+      "has_params": true,
+      "source_model_id": "00000499_5499914343bd4f549b38046d_step_000",
+      "normal": [
+        1.223969784333263e-16,
+        -0.4441271807508541,
+        -0.8959637533507135
+      ],
+      "point": [
+        -0.016835440191671557,
+        -0.13930476620858695,
+        0.3406026944095223
+      ]
+    },
+    "point_owners": [
+      {
+        "prediction": 0,
+        "points": 75061
+      }
+    ],
+    "inspected_prediction": 0,
+    "model": {
+      "coefficients": [
+        -0.012542961165308952,
+        48.410520720059445,
+        98.12566584937179,
+        -0.9999298080900078,
+        -0.01061553091589722,
+        0.005262071498372488,
+        109.17416931383579
+      ],
+      "fit_threshold": 8.091038026433701e-05,
+      "id": 0,
+      "parent_model": -1,
+      "points": 81311,
+      "proposal_source": "CGAL Efficient_RANSAC",
+      "regions": 1,
+      "rmse": 3.068364291766791e-05,
+      "score": 0.0,
+      "type": "cylinder"
+    },
+    "prediction_contributors": [
+      {
+        "gt": 10,
+        "points": 75061,
+        "prediction_share": 0.9231346312307068,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 10,
+          "object_id": 2,
+          "cad_face_id": 3,
+          "type": "plane",
+          "has_params": true,
+          "source_model_id": "00000499_5499914343bd4f549b38046d_step_000",
+          "normal": [
+            1.223969784333263e-16,
+            -0.4441271807508541,
+            -0.8959637533507135
+          ],
+          "point": [
+            -0.016835440191671557,
+            -0.13930476620858695,
+            0.3406026944095223
+          ]
+        }
+      },
+      {
+        "gt": 16,
+        "points": 2659,
+        "prediction_share": 0.0327016024892081,
+        "same_analytic_surface_as_target": false,
+        "primitive": {
+          "instance_id": 16,
+          "object_id": 2,
+          "cad_face_id": 9,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000499_5499914343bd4f549b38046d_step_000",
+          "axis_point": [
+            -0.032236479302452686,
+            -0.07556219987727884,
+            0.3163764841444607
+          ],
+          "axis_direction": [
+            0.9752075901446181,
+            0.19826962479447957,
+            -0.09828179896696441
+          ],
+          "radius": 0.006604
+        }
+      },
+      {
+        "gt": 17,
+        "points": 1630,
+        "prediction_share": 0.020046488175031667,
+        "same_analytic_surface_as_target": false,
+        "primitive": {
+          "instance_id": 17,
+          "object_id": 2,
+          "cad_face_id": 10,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000499_5499914343bd4f549b38046d_step_000",
+          "axis_point": [
+            -0.02216177940123736,
+            -0.13138727992373736,
+            0.3440488484823061
+          ],
+          "axis_direction": [
+            0.9752075901446181,
+            0.19826962479447957,
+            -0.09828179896696441
+          ],
+          "radius": 0.006604
+        }
+      },
+      {
+        "gt": 26,
+        "points": 1034,
+        "prediction_share": 0.012716606609191869,
+        "same_analytic_surface_as_target": false,
+        "primitive": {
+          "instance_id": 26,
+          "object_id": 2,
+          "cad_face_id": 19,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000499_5499914343bd4f549b38046d_step_000",
+          "axis_point": [
+            0.046681444081652895,
+            -0.12345812151622299,
+            0.3401183828177226
+          ],
+          "axis_direction": [
+            0.22129201550061967,
+            -0.8737506527620764,
+            0.43311619765776366
+          ],
+          "radius": 0.006604
+        }
+      },
+      {
+        "gt": 12,
+        "points": 838,
+        "prediction_share": 0.010306108644586833,
+        "same_analytic_surface_as_target": false,
+        "primitive": {
+          "instance_id": 12,
+          "object_id": 2,
+          "cad_face_id": 5,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000499_5499914343bd4f549b38046d_step_000",
+          "axis_point": [
+            -0.0880821779433958,
+            -0.15085693695293334,
+            0.3536999128855533
+          ],
+          "axis_direction": [
+            0.22129201550061967,
+            -0.8737506527620764,
+            0.43311619765776366
+          ],
+          "radius": 0.006604
+        }
+      }
+    ]
+  },
+  {
+    "method": "cgal_tuned",
+    "sample": "scene_000100",
+    "face_metrics": {
+      "sample": "scene_000100",
+      "method": "cgal",
+      "gt": 32,
+      "type": "plane",
+      "gt_points": 52506,
+      "pred": 2,
+      "pred_points": 57054,
+      "iou": 0.9202860447996635,
+      "coverage": 1.0,
+      "purity": 0.9202860447996635,
+      "correct_type": false,
+      "typed_detected_iou_0_5": false,
+      "complete": false,
+      "substantial_prediction_fragments": 1
+    },
+    "target_primitive": {
+      "instance_id": 32,
+      "object_id": 2,
+      "cad_face_id": 25,
+      "type": "plane",
+      "has_params": true,
+      "source_model_id": "00000499_5499914343bd4f549b38046d_step_000",
+      "normal": [
+        -0.22129201550061967,
+        0.8737506527620764,
+        -0.43311619765776366
+      ],
+      "point": [
+        -0.03756281851201848,
+        -0.0558030019711406,
+        0.3437116160824798
+      ]
+    },
+    "point_owners": [
+      {
+        "prediction": 2,
+        "points": 52506
+      }
+    ],
+    "inspected_prediction": 2,
+    "model": {
+      "coefficients": [
+        11.18073367991164,
+        -44.16924148854538,
+        22.22798269706228,
+        0.9144297827249375,
+        0.03157531011906704,
+        -0.4035110559284692,
+        50.505097391686974
+      ],
+      "fit_threshold": 8.091038026433701e-05,
+      "id": 2,
+      "parent_model": -1,
+      "points": 57054,
+      "proposal_source": "CGAL Efficient_RANSAC",
+      "regions": 1,
+      "rmse": 3.5672456212393e-05,
+      "score": 0.0,
+      "type": "cylinder"
+    },
+    "prediction_contributors": [
+      {
+        "gt": 32,
+        "points": 52506,
+        "prediction_share": 0.9202860447996635,
+        "same_analytic_surface_as_target": true,
+        "primitive": {
+          "instance_id": 32,
+          "object_id": 2,
+          "cad_face_id": 25,
+          "type": "plane",
+          "has_params": true,
+          "source_model_id": "00000499_5499914343bd4f549b38046d_step_000",
+          "normal": [
+            -0.22129201550061967,
+            0.8737506527620764,
+            -0.43311619765776366
+          ],
+          "point": [
+            -0.03756281851201848,
+            -0.0558030019711406,
+            0.3437116160824798
+          ]
+        }
+      },
+      {
+        "gt": 16,
+        "points": 2345,
+        "prediction_share": 0.04110141269674344,
+        "same_analytic_surface_as_target": false,
+        "primitive": {
+          "instance_id": 16,
+          "object_id": 2,
+          "cad_face_id": 9,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000499_5499914343bd4f549b38046d_step_000",
+          "axis_point": [
+            -0.032236479302452686,
+            -0.07556219987727884,
+            0.3163764841444607
+          ],
+          "axis_direction": [
+            0.9752075901446181,
+            0.19826962479447957,
+            -0.09828179896696441
+          ],
+          "radius": 0.006604
+        }
+      },
+      {
+        "gt": 24,
+        "points": 821,
+        "prediction_share": 0.014389876257580538,
+        "same_analytic_surface_as_target": false,
+        "primitive": {
+          "instance_id": 24,
+          "object_id": 2,
+          "cad_face_id": 17,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000499_5499914343bd4f549b38046d_step_000",
+          "axis_point": [
+            -0.03610140604165239,
+            -0.04679852375901408,
+            0.3763778379441752
+          ],
+          "axis_direction": [
+            0.9752075901446181,
+            0.19826962479447952,
+            -0.09828179896696453
+          ],
+          "radius": 0.006604
+        }
+      },
+      {
+        "gt": 25,
+        "points": 724,
+        "prediction_share": 0.01268973253409051,
+        "same_analytic_surface_as_target": false,
+        "primitive": {
+          "instance_id": 25,
+          "object_id": 2,
+          "cad_face_id": 18,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000499_5499914343bd4f549b38046d_step_000",
+          "axis_point": [
+            0.03128040497087177,
+            -0.047873843563626214,
+            0.33978115041789636
+          ],
+          "axis_direction": [
+            -2.9684930558455774e-18,
+            0.4441271807508541,
+            0.8959637533507135
+          ],
+          "radius": 0.006604
+        }
+      },
+      {
+        "gt": 15,
+        "points": 597,
+        "prediction_share": 0.010463771164160269,
+        "same_analytic_surface_as_target": false,
+        "primitive": {
+          "instance_id": 15,
+          "object_id": 2,
+          "cad_face_id": 8,
+          "type": "cylinder",
+          "has_params": true,
+          "source_model_id": "00000499_5499914343bd4f549b38046d_step_000",
+          "axis_point": [
+            -0.10348321705417693,
+            -0.07865236249610194,
+            0.3465446068335829
+          ],
+          "axis_direction": [
+            -1.8211122112206714e-16,
+            0.44412718075085406,
+            0.8959637533507135
+          ],
+          "radius": 0.006604
+        }
+      }
+    ]
+  }
+]

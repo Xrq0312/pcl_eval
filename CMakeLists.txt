@@ -27,6 +27,17 @@ endif()
 add_executable(native_primitive_fit src/main.cpp)
 target_link_libraries(native_primitive_fit PRIVATE primitive_core)
 
+option(PCL_EVAL_WITH_CGAL "Build independent CGAL Efficient RANSAC comparison" OFF)
+if(PCL_EVAL_WITH_CGAL)
+    find_package(CGAL CONFIG REQUIRED)
+    add_executable(cgal_primitive_fit src/cgal_main.cpp)
+    target_include_directories(cgal_primitive_fit BEFORE PRIVATE third_party/cgal_compat)
+    target_link_libraries(cgal_primitive_fit PRIVATE primitive_core CGAL::CGAL)
+    if(MSVC)
+        target_compile_options(cgal_primitive_fit PRIVATE /bigobj /permissive- /EHsc)
+    endif()
+endif()
+
 # Independent feature laboratory. It deliberately does not link primitive_core
 # so experiments cannot silently change the production detector.
 add_library(geometric_features src/geometric_features.cpp)

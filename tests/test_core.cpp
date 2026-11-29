@@ -124,12 +124,89 @@ void test_adaptive_candidate_lifecycle() {
             "adaptive stage labels must be deterministic for a fixed seed");
 }
 
+void test_local_validation_stages() {
+    std::vector<Eigen::Vector3d> points, normals;
+    add_plane(points, normals, -2.0);
+    add_sphere(points, normals);
+    add_cylinder(points, normals);
+    for (const auto stage : {pcl_eval::PipelineStage::LocalPilot,
+                            pcl_eval::PipelineStage::LocalQuota}) {
+        pcl_eval::Config config;
+        config.stage = stage;
+        config.distance_threshold = 0.008;
+        config.min_points = 40;
+        config.global_iterations = 0;
+        config.local_iterations = 600;
+        config.seed = 19;
+        const auto result = pcl_eval::fit_primitives(points, config, &normals);
+        std::uint64_t attempts = 0, outcomes = 0, retained = 0;
+        for (const auto& entry : result.proposal_counts) {
+            if (entry.first.find(":attempted") != std::string::npos) attempts += entry.second;
+            else if (entry.first.find(":pool_retained") != std::string::npos) retained += entry.second;
+            else outcomes += entry.second;
+        }
+        require(attempts == 600 && outcomes == attempts, "all sampling outcomes must be accounted for");
+        require(retained > 0 && retained <= 3 * config.proposal_pool_size,
+                "local pools must retain candidates within the baseline budget");
+        require(!result.proposals.empty(), "locally verified proposals must survive full-cloud validation");
+        for (const auto& model : result.models)
+            require(model.points.size() >= static_cast<std::size_t>(config.min_points),
+                    "local validation must not relax final support");
+        const auto repeated = pcl_eval::fit_primitives(points, config, &normals);
+        require(result.labels == repeated.labels && result.proposal_counts == repeated.proposal_counts,
+                "local stages must be deterministic");
+        require(pcl_eval::parse_stage(pcl_eval::to_string(stage)) == stage,
+                "experimental stages must round trip through CLI names");
+    }
+}
+
+void test_large_surface_stages() {
+    std::vector<Eigen::Vector3d> points, normals;
+    add_plane(points, normals, -2.0);
+    add_plane(points, normals, 0.8);
+    add_sphere(points, normals);
+    add_cylinder(points, normals);
+    const int ends[] = {0, 324, 648, 1192, 1832};
+    const pcl_eval::PrimitiveType kinds[] = {pcl_eval::PrimitiveType::Plane,
+        pcl_eval::PrimitiveType::Plane, pcl_eval::PrimitiveType::Sphere, pcl_eval::PrimitiveType::Cylinder};
+    for (auto stage : {pcl_eval::PipelineStage::SurfaceSplit, pcl_eval::PipelineStage::SurfaceRefine,
+                       pcl_eval::PipelineStage::SurfaceRegions}) {
+        pcl_eval::Config config;
+        config.stage = stage; config.distance_threshold = 0.008; config.min_points = 70;
+        config.global_iterations = 1500; config.local_iterations = 1500;
+        config.proposal_pool_size = 64; config.seed = 41;
+        const auto result = pcl_eval::fit_primitives(points, config, &normals);
+        for (int g = 0; g < 4; ++g) {
+            bool complete = false;
+            for (std::size_t m = 0; m < result.models.size(); ++m) {
+                if (result.models[m].type != kinds[g]) continue;
+                int intersection = 0;
+                for (int i = ends[g]; i < ends[g+1]; ++i) intersection += result.labels[i] == static_cast<int>(m);
+                if (intersection >= .95 * (ends[g+1]-ends[g]) &&
+                    intersection >= .95 * result.models[m].points.size()) complete = true;
+            }
+            require(complete, "large surface must have >=95% coverage and purity, including disconnected coplanar planes");
+        }
+        for (std::size_t m = 0; m < result.models.size(); ++m) {
+            std::vector<int> support;
+            for (std::size_t i = 0; i < result.labels.size(); ++i)
+                if (result.labels[i] == static_cast<int>(m)) support.push_back(static_cast<int>(i));
+            require(support == result.models[m].points, "surface model support must equal final label ownership");
+        }
+        const auto repeated = pcl_eval::fit_primitives(points, config, &normals);
+        require(result.labels == repeated.labels, "surface stages must remain deterministic");
+        require(pcl_eval::parse_stage(pcl_eval::to_string(stage)) == stage, "surface stage must round-trip");
+    }
+}
+
 }  // namespace
 
 int main() {
     try {
         test_global_local_pipeline();
         test_adaptive_candidate_lifecycle();
+        test_local_validation_stages();
+        test_large_surface_stages();
         std::cout << "ALL CORE TESTS PASSED\n";
         return 0;
     } catch (const std::exception& error) {

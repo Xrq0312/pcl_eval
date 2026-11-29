@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "audit_date": "2026-11-19",
+  "audit_date": "2026-11-21",
   "datasets": [
     {
       "id": "spfn_traceparts_8k",
@@ -126,6 +126,58 @@
       "download_policy": "opt-in from OSF; start with the 200 real PCD files",
       "license_note": "The data note states a CC0 waiver applies to the released data unless otherwise stated.",
       "evaluation_note": "Scenes include table/background and provide no point mask. Parameter recovery can be scored only after a declared color/depth mask policy; do not report point IoU as official GT."
+    },
+    {
+      "id": "abc_geometry_v1",
+      "name": "ABC STEP Multi-resolution Geometry v1",
+      "source": "https://deep-geometry.github.io/abc-dataset/",
+      "local_source": "998 STEP files from the labeled abc-step-1000 bootstrap mirror; per-file gzip CRC and compressed/uncompressed sizes verified; official whole-archive MD5 not verified",
+      "format": "ordered camera-Z NPY, binary XYZ PLY, point/image labels, camera transforms, and CAD-native analytic parameters",
+      "sample_protocol": "100 source-disjoint scenes split 70 train / 15 validation / 15 test; all at 1024x1024, 50 additionally at 2048x2048, 20 additionally at 4000x5000",
+      "point_instance_gt": true,
+      "primitive_type_gt": true,
+      "primitive_parameter_gt": true,
+      "normal_gt": false,
+      "best_for": ["multi_resolution_runtime", "instance_segmentation", "parameter_fitting", "occlusion", "small_primitives"],
+      "integration_priority": 1,
+      "integration": "python -m abc_dataset_builder",
+      "download_policy": "explicit opt-in only; official downloader verifies archive size and MD5; bootstrap mirror mode records that official whole-archive MD5 was not verified",
+      "annotation_status": "analytic CAD ground truth extracted directly from STEP B-Rep Faces; rendered triangle approximation is residual-validated",
+      "license_note": "CAD copyrights remain with their creators under the terms linked by the ABC project; raw and generated binary data are not committed or redistributed.",
+      "evaluation_note": "Generated local build: 100 scenes, 170 renders, 73,768,883 valid points (maximum 12,982,461 in one sample), 170/170 validations passed. Source model IDs are partitioned before planning, with zero train/validation/test leakage. Existing fitting algorithms are unchanged."
+    },
+    {
+      "id": "abc_geometry_v2",
+      "name": "ABC STEP Multi-resolution Geometry v2 visibility-qualified review candidate",
+      "source": "same verified local STEP catalog and provenance as abc_geometry_v1",
+      "format": "v1-compatible ordered depth, binary XYZ PLY, point/image labels, camera transforms, analytic parameters, and visibility-quality metadata",
+      "sample_protocol": "100 source-disjoint scenes split 70 train / 15 validation / 15 test; resolution counts 100/50/20",
+      "point_instance_gt": true,
+      "primitive_type_gt": true,
+      "primitive_parameter_gt": true,
+      "normal_gt": false,
+      "best_for": ["algorithm_debugging", "multi_resolution_runtime", "instance_segmentation", "parameter_fitting", "controlled_occlusion"],
+      "integration_priority": 1,
+      "integration": "python -m abc_dataset_builder --config configs/abc_dataset_v2.yaml",
+      "annotation_status": "v1 CAD-native GT plus difficulty-specific visibility gates and per-instance visibility tiers",
+      "merge_status": "review candidate; v1 is preserved pending user approval",
+      "evaluation_note": "Generated local build: 181,654,419 points, maximum 17,940,371 points, 170/170 validations passed. Minimum/median base occupancy improved from 0.87%/6.21% to 8.47%/22.22%; no scene is below 5% occupancy and no object is below 750 visible points. Existing fitting algorithms are unchanged."
+    },
+    {
+      "id": "abc_geometry_v3",
+      "name": "ABC STEP Large Visible Surfaces v3",
+      "source": "same verified local STEP catalog and provenance as abc_geometry_v1/v2",
+      "format": "ordered camera-Z depth, binary XYZ PLY, row-aligned image/point labels, camera transforms and CAD-native analytic parameters",
+      "sample_protocol": "100 scenes: 30 single-object, 60 with 2-3 objects and 10 with 4-6 objects; source-disjoint 70/15/15 split; 100 at 1024x1024, 50 additionally at 2048x2048, 20 additionally at 4000x5000",
+      "point_instance_gt": true,
+      "primitive_type_gt": true,
+      "primitive_parameter_gt": true,
+      "normal_gt": false,
+      "best_for": ["large_visible_surface_completeness", "fragmentation", "parameter_fitting", "multi_resolution_runtime"],
+      "integration_priority": 1,
+      "integration": "tools/build_abc_geometry.py --config configs/abc_dataset_v3.yaml --log results/abc_geometry_v3_build/build.log",
+      "annotation_status": "CAD-Face GT; each object has a >=10000-point target Face at base resolution; large target Faces retain >=95% of their isolated-view pixels in the combined base-resolution view",
+      "evaluation_note": "Verified build: 100 scenes, 170 renders, 265597321 valid points, 170/170 validations passed; minimum base-resolution object support 30232 points and minimum per-object largest target Face 10363 points. No global image-occupancy gate or occupancy camera score. Complete detection requires one typed prediction with >=95% GT coverage and >=95% prediction purity. Statistics and checks are stored in data/abc_geometry_v3/report and docs/ABC_GEOMETRY_V3_LARGE_SURFACES.md. Existing fitting algorithms are unchanged."
     }
   ]
 }

@@ -34,7 +34,10 @@ bool uses_joint_assignment(PipelineStage stage) {
     return stage == PipelineStage::JointOptimization ||
            stage == PipelineStage::BoundaryAware ||
            stage == PipelineStage::AdaptiveLocal ||
-           stage == PipelineStage::BalancedSelection;
+           stage == PipelineStage::BalancedSelection ||
+           stage == PipelineStage::LocalPilot || stage == PipelineStage::LocalQuota ||
+           stage == PipelineStage::SurfaceSplit || stage == PipelineStage::SurfaceRefine ||
+           stage == PipelineStage::SurfaceRegions;
 }
 
 bool uses_adaptive_local(PipelineStage stage) {
@@ -490,6 +493,30 @@ Observations prepare_observations(const std::vector<Eigen::Vector3d>& points,
             }
         }
     }
+    if (config.repair_invalid_normals) {
+        auto invalid = pcl::make_shared<pcl::Indices>();
+        for (std::size_t i = 0; i < points.size(); ++i)
+            if (!obs.normal_valid[i]) invalid->push_back(static_cast<int>(i));
+        if (!invalid->empty()) {
+            pcl::NormalEstimationOMP<pcl::PointXYZ, pcl::Normal> estimator;
+            if (config.threads > 0) estimator.setNumberOfThreads(static_cast<unsigned int>(config.threads));
+            estimator.setInputCloud(obs.cloud);
+            estimator.setIndices(invalid);
+            estimator.setKSearch(std::max(6, config.normal_k));
+            pcl::PointCloud<pcl::Normal> values;
+            estimator.compute(values);
+            for (std::size_t j = 0; j < invalid->size(); ++j) {
+                const auto& value = values[j];
+                Eigen::Vector3d normal(value.normal_x, value.normal_y, value.normal_z);
+                if (normal.allFinite() && normal.norm() > kEps) {
+                    const int i = (*invalid)[j];
+                    obs.normals[i] = normal.normalized();
+                    obs.normal_valid[i] = 1;
+                    obs.curvature[i] = std::isfinite(value.curvature) ? value.curvature : 0.0;
+                }
+            }
+        }
+    }
     return obs;
 }
 
@@ -719,7 +746,8 @@ std::vector<Candidate> generate_proposals(
     Observations& obs, const Config& config, double threshold, double spacing,
     std::vector<PrimitiveModel>* screened,
     std::vector<PrimitiveModel>* refit_failed,
-    std::vector<PrimitiveModel>* filtered) {
+    std::vector<PrimitiveModel>* filtered,
+    std::map<std::string, std::uint64_t>* counts) {
     const int n = static_cast<int>(obs.points.size());
     std::vector<int> all(n);
     std::iota(all.begin(), all.end(), 0);
@@ -734,26 +762,64 @@ std::vector<Candidate> generate_proposals(
     const double minimum_alignment = std::cos(config.normal_angle_deg * kPi / 180.0);
     const int pilot_min = std::max(6, static_cast<int>(std::floor(
         config.min_points * static_cast<double>(pilot.size()) / n * 0.55)));
-    std::vector<Candidate> pools[3];
+    std::vector<Candidate> pools[18];
+    const bool local_pilot = config.stage == PipelineStage::LocalPilot ||
+                             config.stage == PipelineStage::LocalQuota;
+    const bool quota = config.stage == PipelineStage::LocalQuota;
+    auto pool_limit = [&](int slot) {
+        if (!quota) return config.proposal_pool_size;
+        return std::max(1, slot < 3 ? config.proposal_pool_size / 2
+                                   : config.proposal_pool_size / 10);
+    };
     std::vector<Candidate> region_candidates;
 
     auto propose = [&](PrimitiveType type, const std::vector<int>& source,
-                       const std::string& origin) {
+                       const std::string& origin, int local_scale = -1) {
+        auto count = [&](const char* event) { ++(*counts)[origin + ":" + event]; };
+        count("attempted");
         int sample_count = type == PrimitiveType::Plane ? 1
                          : type == PrimitiveType::Sphere ? 4 : 3;
         auto sample = sample_distinct(source, sample_count, rng);
-        if (sample.empty()) return;
+        if (sample.empty()) { count("invalid_sample"); return; }
         PrimitiveModel model;
-        if (!model_from_sample(type, obs, sample, max_radius, model)) return;
+        if (!model_from_sample(type, obs, sample, max_radius, model)) {
+            count("invalid_model"); return;
+        }
         model.proposal_source = origin;
-        evaluate_model(model, obs, pilot, threshold, minimum_alignment);
-        if (static_cast<int>(model.points.size()) < pilot_min) return;
+        std::vector<int> validation;
+        const bool verify_local = local_pilot && local_scale >= 0;
+        if (verify_local) {
+            // Deterministic, bounded neighborhood validation; sampled points
+            // cannot validate their own minimal hypothesis. No extra RNG draws.
+            const int stride = std::max(1, static_cast<int>(source.size()) / config.pilot_size);
+            for (int i = 0; i < static_cast<int>(source.size()); i += stride) {
+                if (std::find(sample.begin(), sample.end(), source[i]) == sample.end())
+                    validation.push_back(source[i]);
+                if (static_cast<int>(validation.size()) >= config.pilot_size) break;
+            }
+        }
+        const auto& check_points = verify_local ? validation : pilot;
+        evaluate_model(model, obs, check_points, threshold, minimum_alignment);
+        const int required = verify_local ? std::max(6, static_cast<int>(
+            0.55 * std::min(config.min_points, static_cast<int>(source.size()) / 4) *
+            validation.size() / source.size())) : pilot_min;
+        if (static_cast<int>(model.points.size()) < required) {
+            count("pilot_rejected"); return;
+        }
         if (model.points.size() >= 12 &&
-            !geometry_is_observable(model, obs, model.points, threshold)) return;
-        const int slot = type == PrimitiveType::Plane ? 0 : type == PrimitiveType::Sphere ? 1 : 2;
+            !geometry_is_observable(model, obs, model.points, threshold)) {
+            count("observability_rejected"); return;
+        }
+        count("pilot_passed");
+        if (verify_local) {
+            // Rank by estimated support in the global pilot, not local purity.
+            model.score *= static_cast<double>(source.size()) / validation.size() * pilot.size() / n;
+        }
+        int slot = type == PrimitiveType::Plane ? 0 : type == PrimitiveType::Sphere ? 1 : 2;
+        if (quota && local_scale >= 0) slot += 3 * (local_scale + 1);
         pools[slot].push_back({std::move(model)});
-        if (static_cast<int>(pools[slot].size()) > 2 * config.proposal_pool_size)
-            trim_pool(pools[slot], config.proposal_pool_size);
+        if (static_cast<int>(pools[slot].size()) > 2 * pool_limit(slot))
+            trim_pool(pools[slot], pool_limit(slot));
     };
 
     for (int iteration = 0; iteration < config.global_iterations; ++iteration) {
@@ -781,7 +847,7 @@ std::vector<Candidate> generate_proposals(
                 const PrimitiveType type = iteration % 3 == 0 ? PrimitiveType::Plane
                                           : iteration % 3 == 1 ? PrimitiveType::Sphere
                                                                : PrimitiveType::Cylinder;
-                propose(type, neighbors, "local_k" + std::to_string(k));
+                propose(type, neighbors, "local_k" + std::to_string(k), iteration % 5);
             }
         }
 
@@ -806,8 +872,11 @@ std::vector<Candidate> generate_proposals(
     }
 
     std::vector<Candidate> result;
-    for (auto& pool : pools) {
-        trim_pool(pool, config.proposal_pool_size);
+    for (int slot = 0; slot < 18; ++slot) {
+        auto& pool = pools[slot];
+        trim_pool(pool, pool_limit(slot));
+        for (const auto& candidate : pool)
+            ++(*counts)[candidate.model.proposal_source + ":pool_retained"];
         region_candidates.insert(region_candidates.end(),
                                  std::make_move_iterator(pool.begin()),
                                  std::make_move_iterator(pool.end()));
@@ -1115,6 +1184,8 @@ void split_disconnected(Observations& obs, const Config& config, double threshol
     }
 }
 
+#include "surface_refinement.inc"
+
 }  // namespace
 
 std::string to_string(PrimitiveType type) {
@@ -1124,22 +1195,46 @@ std::string to_string(PrimitiveType type) {
 }
 
 std::string to_string(PipelineStage stage) {
+    if (stage == PipelineStage::SurfaceSplit) return "surface_split";
+    if (stage == PipelineStage::SurfaceRefine) return "surface_refine";
+    if (stage == PipelineStage::SurfaceRegions) return "surface_regions";
     if (stage == PipelineStage::GlobalRansac) return "global_ransac";
     if (stage == PipelineStage::GlobalLocal) return "global_local";
     if (stage == PipelineStage::JointOptimization) return "joint_opt";
     if (stage == PipelineStage::BoundaryAware) return "boundary_aware";
     if (stage == PipelineStage::AdaptiveLocal) return "adaptive_local";
+    if (stage == PipelineStage::LocalPilot) return "local_pilot";
+    if (stage == PipelineStage::LocalQuota) return "local_quota";
     return "balanced_select";
 }
 
 PipelineStage parse_stage(const std::string& value) {
+    if (value == "surface_split") return PipelineStage::SurfaceSplit;
+    if (value == "surface_refine") return PipelineStage::SurfaceRefine;
+    if (value == "surface_regions") return PipelineStage::SurfaceRegions;
     if (value == "global_ransac") return PipelineStage::GlobalRansac;
     if (value == "global_local") return PipelineStage::GlobalLocal;
     if (value == "joint_opt") return PipelineStage::JointOptimization;
     if (value == "boundary_aware") return PipelineStage::BoundaryAware;
     if (value == "adaptive_local") return PipelineStage::AdaptiveLocal;
     if (value == "balanced_select") return PipelineStage::BalancedSelection;
+    if (value == "local_pilot") return PipelineStage::LocalPilot;
+    if (value == "local_quota") return PipelineStage::LocalQuota;
     throw std::runtime_error("unknown stage: " + value);
+}
+
+PreparedNormals prepare_input_normals(const std::vector<Eigen::Vector3d>& points,
+                                     const Config& config,
+                                     const std::vector<Eigen::Vector3d>* supplied_normals,
+                                     const OrganizedGrid* organized_grid) {
+    if (points.size() < 4) throw std::runtime_error("at least four points are required");
+    auto obs = prepare_observations(points, config, supplied_normals, organized_grid);
+    PreparedNormals result;
+    result.normals = std::move(obs.normals);
+    result.spacing = estimate_spacing(obs, config.seed);
+    result.distance_threshold = config.distance_threshold > 0.0
+        ? config.distance_threshold : config.distance_spacing_factor * result.spacing;
+    return result;
 }
 
 FitResult fit_primitives(const std::vector<Eigen::Vector3d>& points,
@@ -1149,7 +1244,8 @@ FitResult fit_primitives(const std::vector<Eigen::Vector3d>& points,
     if (points.size() < 4) throw std::runtime_error("at least four points are required");
     if (config.min_points < 3 || config.small_min_points < 3 ||
         config.global_iterations < 0 || config.local_iterations < 0 ||
-        config.adaptive_local_anchors < 0)
+        config.adaptive_local_anchors < 0 || config.pilot_size < 1 ||
+        config.proposal_pool_size < 1)
         throw std::runtime_error("invalid primitive fitting configuration");
     const auto total_begin = Clock::now();
     FitResult result;
@@ -1169,7 +1265,7 @@ FitResult fit_primitives(const std::vector<Eigen::Vector3d>& points,
     auto candidates = generate_proposals(
         obs, config, result.distance_threshold, result.spacing,
         &result.screened_proposals, &result.refit_failed_proposals,
-        &result.filtered_proposals);
+        &result.filtered_proposals, &result.proposal_counts);
     result.proposals.reserve(candidates.size());
     for (const auto& candidate : candidates) result.proposals.push_back(candidate.model);
     result.timing.proposals = seconds(proposal_begin, Clock::now());
@@ -1201,6 +1297,13 @@ FitResult fit_primitives(const std::vector<Eigen::Vector3d>& points,
         config.stage == PipelineStage::BoundaryAware) {
         split_disconnected(obs, config, result.distance_threshold, result.spacing,
                            models, labels, result.models, result.labels);
+    } else if (config.stage == PipelineStage::SurfaceSplit ||
+               config.stage == PipelineStage::SurfaceRefine ||
+               config.stage == PipelineStage::SurfaceRegions) {
+        refine_surface_instances(obs, config, result.distance_threshold, result.spacing,
+                                 models, labels, result.proposal_counts);
+        result.models = std::move(models);
+        result.labels = std::move(labels);
     } else {
         result.models = std::move(models);
         result.labels = std::move(labels);

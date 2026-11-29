@@ -1,5 +1,15 @@
 # pcl_eval
 
+当前仿真数据集方向为**大可见面完整检出**：ABC Geometry v3 以 1–3 个大物体为主，
+保留少量 4–6 物体场景，沿用 1024×1024 / 2048×2048 / 4000×5000 分辨率。
+配置、完整性指标与重建命令见 [`docs/ABC_GEOMETRY_V3_LARGE_SURFACES.md`](docs/ABC_GEOMETRY_V3_LARGE_SURFACES.md)。
+
+**项目算法流程、效果与问题总览**见
+[`docs/PROJECT_ALGORITHM_SUMMARY.md`](docs/PROJECT_ALGORITHM_SUMMARY.md)，包含流程图、
+v3 与 CGAL 的同输入比较、已解决问题和剩余失败案例。
+当前是无需模型训练的传统几何算法；`train` 分组用于开发集选参，不涉及学习权重。
+优化取舍以大面完整性、误合并和碎片表现为依据，耗时只作为记录。
+
 独立传统几何特征实验（ASO、法向补偿低秩、点对不变量及真实数据反例）见
 [`docs/GEOMETRIC_FEATURE_LAB.md`](docs/GEOMETRIC_FEATURE_LAB.md)。该实验模块不链接
 生产检测核心，现有算法仍作为基线保留。
@@ -16,6 +26,19 @@ The reproducible ParSeNet-train-derived ABCParts-Mini100 protocol and results
 are in [`docs/ABCPARTS_MINI_REPORT.md`](docs/ABCPARTS_MINI_REPORT.md).
 The staged proposal-loss attribution, adaptive local candidate and selection
 study is in [`docs/LOCAL_CANDIDATE_LAB.md`](docs/LOCAL_CANDIDATE_LAB.md).
+The subsequent local-pilot validation and scale-quota ablation is documented in
+[`docs/LOCAL_PILOT_LAB.md`](docs/LOCAL_PILOT_LAB.md). Its `local_pilot` and
+`local_quota` stages are experimental and do not replace the existing defaults.
+The historical v1/v2 local-pilot regression is described in
+[`docs/ABC_GEOMETRY_LOCAL_PILOT.md`](docs/ABC_GEOMETRY_LOCAL_PILOT.md).
+
+The independent ABC STEP dataset builder for ordered multi-resolution depth,
+row-aligned point clouds, CAD-Face labels, and analytic plane/sphere/cylinder
+ground truth is documented in
+[`docs/ABC_GEOMETRY_DATASET.md`](docs/ABC_GEOMETRY_DATASET.md). It does not
+modify or call the existing fitting algorithm.
+The visibility-qualified, non-destructive v2 review result is summarized in
+[`docs/ABC_GEOMETRY_V2_REPORT.md`](docs/ABC_GEOMETRY_V2_REPORT.md).
 
 ## Important source audit result
 
@@ -71,12 +94,23 @@ read by the fitter. Available baseline stages are `global_ransac`,
 [`docs/LOCAL_CANDIDATE_LAB.md`](docs/LOCAL_CANDIDATE_LAB.md); neither changes
 the baseline stage paths.
 
+For v3 large visible surfaces, `--stage surface_refine` adds physical component
+separation, robust type refitting, geometry-guided support growth and guarded
+fragment merging. `--repair-invalid-normals` optionally fills missing normals.
+The frozen v3 protocol, development-set ablation and optional CGAL Efficient RANSAC
+comparison are documented in
+[`docs/V3_LARGE_SURFACE_ALGORITHM.md`](docs/V3_LARGE_SURFACE_ALGORITHM.md).
+Build the comparison with `-DPCL_EVAL_WITH_CGAL=ON`, then run
+`./tools/run_python.ps1 tools/run_v3_surface_comparison.py`.
+
 ## Development policy
 
 Each algorithmic idea is introduced as a separately selectable stage and is
-accepted only after a fixed-seed ablation.  The primary metrics are target
-instance detection at IoU 0.5, typed detection, target mIoU, cylinder axis and
-radius error, and wall-clock time.  Dataset-specific limitations are recorded
+accepted only after a fixed-seed ablation. The current v3 priority is complete
+typed recovery of large visible faces, with both coverage and purity >=95%,
+plus fragmentation and contamination. Target detection at IoU 0.5, target
+mIoU and cylinder parameter errors remain supporting diagnostics; runtime is
+recorded and is not a method-selection objective. Dataset-specific limitations are recorded
 in [`datasets/registry.json`](datasets/registry.json); missing point-level GT
 must not be silently synthesized or reported as official GT.
 The current measured results and their limitations are in

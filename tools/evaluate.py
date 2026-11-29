@@ -226,6 +226,29 @@ def best_label_iou(gt_mask, gt_type, labels, models, typed=True):
     return best
 
 
+def proposal_best_ious(gt_inst, gt_by_id, models, points, normals, config):
+    """Stream each support once; keep background in the union denominator.
+
+    Temporary storage is O(N + G), rather than an N-by-candidate mask cache.
+    The result retains the original diagnostic's independent best-match semantics.
+    """
+    ids, inverse, sizes = np.unique(gt_inst, return_inverse=True, return_counts=True)
+    types = np.asarray([gt_by_id[int(g)]["type"] if g != -1 else ""
+                        for g in ids])
+    best = np.zeros(len(ids))
+    for model in models:
+        eligible = (types == model["type"]) & np.isin(types, TARGET_TYPES)
+        if not np.any(eligible):
+            continue
+        mask = proposal_support(model, points, normals, config)
+        intersections = np.bincount(inverse[mask], minlength=len(ids))
+        unions = sizes + np.count_nonzero(mask) - intersections
+        values = np.divide(intersections, unions, out=np.zeros(len(ids)),
+                           where=unions > 0)
+        best[eligible] = np.maximum(best[eligible], values[eligible])
+    return dict(zip(ids.tolist(), best.tolist()))
+
+
 def attribute_failures(gt_inst, gt_by_id, premerge, final, meta, prefix,
                        proposal_iou=0.30, detection_iou=0.50):
     diagnostics = meta.get("diagnostics")
@@ -238,6 +261,9 @@ def attribute_failures(gt_inst, gt_by_id, premerge, final, meta, prefix,
     stage_keys = ("screened_proposals", "refit_failed_proposals",
                   "filtered_proposals", "proposals", "selected_models")
     stages = {key: diagnostics.get(key, []) for key in stage_keys}
+    stage_ious = {key: proposal_best_ious(gt_inst, gt_by_id, models,
+                                        points, normals, config)
+                  for key, models in stages.items()}
     premerge_models = meta.get("premerge_models", [])
     final_models = meta.get("models", [])
     records = []
@@ -248,9 +274,7 @@ def attribute_failures(gt_inst, gt_by_id, premerge, final, meta, prefix,
             continue
         gt_mask = gt_inst == instance_id
         best = {
-            key: best_typed_model_iou(gt_mask, primitive["type"], models,
-                                      points, normals, config)
-            for key, models in stages.items()
+            key: values[instance_id] for key, values in stage_ious.items()
         }
         best["premerge"] = best_label_iou(
             gt_mask, primitive["type"], premerge, premerge_models)
@@ -344,22 +368,20 @@ def parameter_errors(gt, ptype, coeff):
 
 
 # ------------------------------------------------------------------- matching
-def iou_matrix(gt_inst, pred_labels):
-    g_ids = sorted(set(gt_inst.tolist()) - {-1})
-    p_ids = sorted(set(pred_labels.tolist()) - {-1})
-    iou = np.zeros((len(g_ids), len(p_ids)))
-    g_index = {g: i for i, g in enumerate(g_ids)}
-    p_index = {p: i for i, p in enumerate(p_ids)}
-    g_sets = {g: (gt_inst == g) for g in g_ids}
-    p_sets = {p: (pred_labels == p) for p in p_ids}
-    for g in g_ids:
-        gs = g_sets[g]
-        for p in p_ids:
-            ps = p_sets[p]
-            inter = np.count_nonzero(gs & ps)
-            union = np.count_nonzero(gs | ps)
-            if union:
-                iou[g_index[g], p_index[p]] = inter / union
+def iou_matrix(gt_inst, pred_labels, include_masks=True):
+    if len(gt_inst) != len(pred_labels):
+        raise ValueError("GT and prediction label lengths differ")
+    gs, gi, gc = np.unique(gt_inst, return_inverse=True, return_counts=True)
+    ps, pi, pc = np.unique(pred_labels, return_inverse=True, return_counts=True)
+    intersections = np.bincount(gi * len(ps) + pi,
+                                minlength=len(gs) * len(ps)).reshape(len(gs), len(ps))
+    unions = gc[:, None] + pc[None, :] - intersections
+    full = np.divide(intersections, unions, out=np.zeros(intersections.shape),
+                     where=unions > 0)
+    iou = full[np.ix_(gs != -1, ps != -1)]
+    g_ids, p_ids = gs[gs != -1].tolist(), ps[ps != -1].tolist()
+    g_sets = {g: (gt_inst == g) for g in g_ids} if include_masks else {}
+    p_sets = {p: (pred_labels == p) for p in p_ids} if include_masks else {}
     return g_ids, p_ids, iou, g_sets, p_sets
 
 
@@ -404,7 +426,7 @@ def evaluate_sample(sample_dir, pred_prefix, iou_detect=IOU_DETECT,
     # ------- stage-wise instance metrics (premerge = B, final = D)
     for stage, labels in (("premerge", premerge), ("final", final)):
         types = pred_type_of(meta, stage)
-        g_ids, p_ids, iou, g_sets, p_sets = iou_matrix(gt_inst, labels)
+        g_ids, p_ids, iou, _, _ = iou_matrix(gt_inst, labels, include_masks=False)
         pairs = hungarian_match(iou)
         matched = [(g_ids[gi], p_ids[pi], iou[gi, pi]) for gi, pi in pairs
                    if iou[gi, pi] > 0]
@@ -465,10 +487,10 @@ def evaluate_sample(sample_dir, pred_prefix, iou_detect=IOU_DETECT,
         }
 
     # ------- merge analysis: how initial regions map onto GT instances
-    g_ids, _, _, g_sets, _ = iou_matrix(gt_inst, region)
+    g_ids = sorted(set(gt_inst.tolist()) - {-1})
     gt_region_count = {}
     for g in g_ids:
-        gt_region_count[g] = int(len(set(region[g_sets[g]].tolist()) - {-1}))
+        gt_region_count[g] = int(len(set(region[gt_inst == g].tolist()) - {-1}))
     overseg = {g: c for g, c in gt_region_count.items() if c > 1}
     res["merge"] = {
         "gt_regions_count": gt_region_count,
@@ -483,7 +505,7 @@ def evaluate_sample(sample_dir, pred_prefix, iou_detect=IOU_DETECT,
     # GT instances whose best final match is shared with another GT instance
     # (multiple GT merged into one prediction) - detect via many-to-one
     final_types = pred_type_of(meta, "final")
-    g_ids2, p_ids2, iou2, _, _ = iou_matrix(gt_inst, final)
+    g_ids2, p_ids2, iou2 = g_ids, p_ids, iou  # final-stage table already computed
     multi = {}
     for gj, g in enumerate(g_ids2):
         strong = [p_ids2[pj] for pj in range(len(p_ids2))

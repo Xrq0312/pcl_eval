@@ -1,0 +1,18 @@
+name: pcl-eval-abc
+channels:
+  - conda-forge
+dependencies:
+  # Matches the Windows environment used by the native end-to-end smoke test.
+  - python=3.9
+  - pythonocc-core=7.7
+  - numpy=1.21
+  - scipy
+  - pyyaml
+  - matplotlib
+  - pillow
+  - psutil
+  - py7zr
+  - pytest
+  - pip
+  - pip:
+      - open3d==0.19.0

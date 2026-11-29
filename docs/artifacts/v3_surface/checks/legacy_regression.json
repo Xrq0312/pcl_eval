@@ -1,0 +1,30 @@
+[
+  {
+    "sample": "scene_000006",
+    "file": "out_labels.csv",
+    "identical": true,
+    "old": "ed2ccd22e470ce27c404760ea5435889b09ad5774de17b4cdc29388a1e60a416",
+    "current": "ed2ccd22e470ce27c404760ea5435889b09ad5774de17b4cdc29388a1e60a416"
+  },
+  {
+    "sample": "scene_000006",
+    "file": "out_models.csv",
+    "identical": true,
+    "old": "4ccbed533b118900294ea07521f9e36caa8a10f6e1058214a9df36a702bad733",
+    "current": "4ccbed533b118900294ea07521f9e36caa8a10f6e1058214a9df36a702bad733"
+  },
+  {
+    "sample": "scene_000040",
+    "file": "out_labels.csv",
+    "identical": true,
+    "old": "79cf08c120f212bfbede5c5b4e027dfc77825eebf3f87e02c6bcaf6fe482540c",
+    "current": "79cf08c120f212bfbede5c5b4e027dfc77825eebf3f87e02c6bcaf6fe482540c"
+  },
+  {
+    "sample": "scene_000040",
+    "file": "out_models.csv",
+    "identical": true,
+    "old": "132f41421ec0aae3006e6d68c3a5a3e7708306315865cc16f03c583a34d62229",
+    "current": "132f41421ec0aae3006e6d68c3a5a3e7708306315865cc16f03c583a34d62229"
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "sample": "scene_000040",
+    "method": "Previous native",
+    "faces": [
+      {
+        "gt": 4,
+        "prediction": 5,
+        "coverage": 0.7661791346001873,
+        "purity": 0.8757139085363311
+      },
+      {
+        "gt": 27,
+        "prediction": 0,
+        "coverage": 1.0,
+        "purity": 0.8896093091658571
+      }
+    ]
+  },
+  {
+    "sample": "scene_000040",
+    "method": "Refined native",
+    "faces": [
+      {
+        "gt": 4,
+        "prediction": 2,
+        "coverage": 0.9999756841862105,
+        "purity": 0.955750258549566
+      },
+      {
+        "gt": 27,
+        "prediction": 0,
+        "coverage": 0.9999879331981851,
+        "purity": 0.9761645336270312
+      }
+    ]
+  },
+  {
+    "sample": "scene_000040",
+    "method": "CGAL / train tuned",
+    "faces": [
+      {
+        "gt": 4,
+        "prediction": 1,
+        "coverage": 1.0,
+        "purity": 0.8992226874678853
+      },
+      {
+        "gt": 27,
+        "prediction": 0,
+        "coverage": 1.0,
+        "purity": 0.9416737685358787
+      }
+    ]
+  },
+  {
+    "sample": "scene_000033",
+    "method": "Previous native",
+    "faces": [
+      {
+        "gt": 4,
+        "prediction": 2,
+        "coverage": 0.9411263653672712,
+        "purity": 0.9997338726846924
+      },
+      {
+        "gt": 54,
+        "prediction": 6,
+        "coverage": 0.9830709165386585,
+        "purity": 0.9957213704580078
+      },
+      {
+        "gt": 74,
+        "prediction": 5,
+        "coverage": 0.9877221078319225,
+        "purity": 0.9982273603082852
+      }
+    ]
+  },
+  {
+    "sample": "scene_000033",
+    "method": "Refined native",
+    "faces": [
+      {
+        "gt": 4,
+        "prediction": 1,
+        "coverage": 0.999987473694759,
+        "purity": 0.9994116026941086
+      },
+      {
+        "gt": 54,
+        "prediction": 2,
+        "coverage": 0.9999839989759345,
+        "purity": 0.9993124180498257
+      },
+      {
+        "gt": 74,
+        "prediction": 0,
+        "coverage": 0.999511934721269,
+        "purity": 0.999511934721269
+      }
+    ]
+  },
+  {
+    "sample": "scene_000033",
+    "method": "CGAL / train tuned",
+    "faces": [
+      {
+        "gt": 4,
+        "prediction": 0,
+        "coverage": 0.9410637338410662,
+        "purity": 0.9999866893834523
+      },
+      {
+        "gt": 54,
+        "prediction": 1,
+        "coverage": 0.982910906298003,
+        "purity": 0.9999837210438066
+      },
+      {
+        "gt": 74,
+        "prediction": 2,
+        "coverage": 0.9877221078319225,
+        "purity": 0.9997992990906704
+      }
+    ]
+  }
+]

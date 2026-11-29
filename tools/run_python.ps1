@@ -29,6 +29,11 @@ if (-not $python) {
 }
 
 $pythonRoot = Split-Path -Parent $python
+# Conda's Python 3.8+ runtime must explicitly add its native DLL directories.
+# PATH alone is insufficient for NumPy, OpenCascade and Open3D on Windows.
+if (Test-Path -LiteralPath (Join-Path $pythonRoot 'conda-meta') -PathType Container) {
+    $env:CONDA_DLL_SEARCH_MODIFICATION_ENABLE = '1'
+}
 $dllDirs = @(
     $pythonRoot,
     (Join-Path $pythonRoot 'Library\mingw-w64\bin'),

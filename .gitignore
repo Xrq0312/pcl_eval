@@ -6,5 +6,6 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 .venv/
+.serena/
 /samples/abcparts_mini100/
 

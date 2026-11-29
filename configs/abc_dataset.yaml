@@ -1,0 +1,57 @@
+schema_version: 1
+seed: 20261121
+
+paths:
+  upstream: data/upstream/abc
+  catalog: data/abc_geometry_v1/catalog.jsonl
+  manifest: datasets/abc_geometry_v1_manifest.json
+  output: data/abc_geometry_v1/scenes
+  report: data/abc_geometry_v1/report
+
+download:
+  chunk: 0
+  version: v00
+
+catalog:
+  # Very large ABC assemblies can take unbounded time in B-Rep property
+  # evaluation and are outside this protocol's <=100-face target.
+  max_source_bytes: 4000000
+  min_faces: 5
+  preferred_max_faces: 40
+  complex_max_faces: 100
+  min_regular_area_fraction: 0.60
+  min_dimension_m: 0.0001
+  max_dimension_m: 10.0
+
+dataset:
+  id: abc_geometry_v1
+  num_scenes: 100
+  max_source_uses: 3
+  scene_max_size_ratio: 10.0
+  split_ratios:
+    train: 0.70
+    validation: 0.15
+    test: 0.15
+  minimum_visible_scenes_per_type: 30
+  minimum_visible_instances_per_type: 100
+  resolutions:
+    base: [1024, 1024]
+    medium: [2048, 2048]
+    high: [4000, 5000]
+
+camera:
+  vertical_fov_degrees: 50.0
+  candidate_views: 24
+  pilot_width: 256
+  pilot_height: 320
+  frame_margin: 1.20
+
+render:
+  tile_width: 512
+  tile_height: 512
+  linear_deflection_relative: 0.0001
+  linear_deflection_min_m: 0.000001
+  linear_deflection_max_m: 0.0001
+  angular_deflection_rad: 0.10
+  max_remesh_attempts: 3
+  export_pcd: false

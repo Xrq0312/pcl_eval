@@ -1,0 +1,91 @@
+schema_version: 1
+# Keep the v2 source partition, so a source never changes split across versions.
+seed: 20261122
+
+paths:
+  upstream: data/upstream/abc
+  catalog: data/abc_geometry_v1/catalog.jsonl
+  manifest: datasets/abc_geometry_v3_manifest.json
+  output: data/abc_geometry_v3/scenes
+  report: data/abc_geometry_v3/report
+
+dataset:
+  id: abc_geometry_v3
+  num_scenes: 100
+  max_source_uses: 3
+  scene_max_size_ratio: 2.5
+  multi_part_count_ranges:
+    medium: [2, 3]
+    complex: [2, 3]
+    hard: [4, 6]
+  minimum_visible_scenes_per_type: 15
+  minimum_visible_instances_per_type: 30
+  resolutions:
+    base: [1024, 1024]
+    medium: [2048, 2048]
+    high: [4000, 5000]
+
+camera:
+  objective: large_surfaces
+  vertical_fov_degrees: 50.0
+  pilot_width: 320
+  pilot_height: 320
+  candidate_views: 96
+  multi_object_elevations_degrees: [70, 80]
+  frame_margin: 1.025
+
+quality:
+  focus: large_surfaces
+  enabled: true
+  enforce_occupancy: false
+  candidate_attempts: 80
+  object_count_retry_interval: 4
+  resume_planning: true
+  compact_layout: true
+  grid_yaw_quarter_turns: true
+  multi_object_min_compactness: 0.40
+  usable_instance_points: 1000
+  minimum_usable_instances_per_object: 1
+  large_instance_points: 10000
+  minimum_large_face_visibility: 0.95
+  occlusion_candidate_views: 12
+  profiles:
+    simple:
+      max_aspect_ratio: 12.0
+      min_compactness: 0.45
+      max_scene_size_ratio: 1.0
+      min_occupancy: 0.0
+      min_object_points: 150000
+      min_usable_target_instances: 1
+    medium:
+      max_aspect_ratio: 15.0
+      min_compactness: 0.40
+      max_scene_size_ratio: 2.0
+      min_occupancy: 0.0
+      min_object_points: 80000
+      min_usable_target_instances: 2
+    complex:
+      max_aspect_ratio: 20.0
+      min_compactness: 0.35
+      max_scene_size_ratio: 2.0
+      min_occupancy: 0.0
+      min_object_points: 65000
+      min_usable_target_instances: 2
+    hard:
+      max_aspect_ratio: 25.0
+      min_compactness: 0.30
+      max_scene_size_ratio: 2.5
+      min_occupancy: 0.0
+      min_object_points: 30000
+      min_usable_target_instances: 4
+
+render:
+  max_mesh_triangles: 200000
+  max_mesh_vertices: 400000
+
+evaluation:
+  focus: large_surfaces
+  # Base-resolution visible CAD Faces; scale proportionally at other resolutions.
+  large_instance_points: 10000
+  minimum_surface_coverage: 0.95
+  minimum_surface_purity: 0.95

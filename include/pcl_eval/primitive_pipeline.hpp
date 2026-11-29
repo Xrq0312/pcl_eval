@@ -3,6 +3,7 @@
 #include <Eigen/Core>
 
 #include <cstdint>
+#include <map>
 #include <string>
 #include <vector>
 
@@ -11,7 +12,8 @@ namespace pcl_eval {
 enum class PrimitiveType { Plane, Sphere, Cylinder };
 enum class PipelineStage {
     GlobalRansac, GlobalLocal, JointOptimization, BoundaryAware,
-    AdaptiveLocal, BalancedSelection
+    AdaptiveLocal, BalancedSelection, LocalPilot, LocalQuota,
+    SurfaceSplit, SurfaceRefine, SurfaceRegions
 };
 
 struct Config {
@@ -36,6 +38,7 @@ struct Config {
     double connectivity_spacing_factor = 12.0;
     std::uint64_t seed = 1337;
     int threads = 0;
+    bool repair_invalid_normals = false;
 };
 
 struct OrganizedGrid {
@@ -74,6 +77,7 @@ struct Timing {
 };
 
 struct FitResult {
+    std::map<std::string, std::uint64_t> proposal_counts;
     // Proposal lifecycle snapshots for offline failure attribution. These are
     // detector outputs only: no ground truth is consumed by the fitter.
     std::vector<PrimitiveModel> screened_proposals;
@@ -90,6 +94,18 @@ struct FitResult {
     double distance_threshold = 0.0;
     Timing timing;
 };
+
+struct PreparedNormals {
+    std::vector<Eigen::Vector3d> normals;
+    double spacing = 0.0;
+    double distance_threshold = 0.0;
+};
+
+// Shared input-only frontend for independent detector comparisons. No GT is read.
+PreparedNormals prepare_input_normals(
+    const std::vector<Eigen::Vector3d>& points, const Config& config,
+    const std::vector<Eigen::Vector3d>* supplied_normals = nullptr,
+    const OrganizedGrid* organized_grid = nullptr);
 
 FitResult fit_primitives(
     const std::vector<Eigen::Vector3d>& points,

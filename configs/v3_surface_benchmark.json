@@ -1,0 +1,23 @@
+{
+  "dataset_manifest": "datasets/abc_geometry_v3_manifest.json",
+  "development_scenes": ["scene_000004", "scene_000011", "scene_000031", "scene_000039", "scene_000063", "scene_000091"],
+  "evaluation_split": "validation",
+  "native_stage": "surface_refine",
+  "native_distance_ratio": 0.005,
+  "common_min_points": 1000,
+  "common_repair_invalid_normals": true,
+  "legacy_min_points": 80,
+  "legacy_repair_invalid_normals": false,
+  "cgal_matched_distance_ratio": 0.005,
+  "cgal_tuned_distance_ratio": 0.0002,
+  "cgal_cluster_ratio": 0.01,
+  "cgal_probability": 0.01,
+  "seed": 1337,
+  "threads": 4,
+  "primary_visible_face_points_at_1024": 50000,
+  "secondary_visible_face_points_at_1024": 100000,
+  "minimum_coverage": 0.95,
+  "minimum_purity": 0.95,
+  "test_split_policy": "Do not run test15 in this experiment. It remains unconsumed.",
+  "selection_rule": "Native stage and CGAL parameters selected on the six training scenes before validation. Validation is a fixed regression set already observed in earlier work."
+}

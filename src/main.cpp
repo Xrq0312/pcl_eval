@@ -1,4 +1,5 @@
 #include "pcl_eval/primitive_pipeline.hpp"
+#include "pcl_eval/cloud_io.hpp"
 
 #include <nlohmann/json.hpp>
 #include <pcl/io/pcd_io.h>
@@ -22,6 +23,9 @@ namespace fs = std::filesystem;
 using json = nlohmann::json;
 
 namespace {
+using pcl_eval::io::load_cloud;
+using pcl_eval::io::load_pixel_map;
+using pcl_eval::io::write_outputs;
 
 struct Arguments {
     fs::path input;
@@ -30,21 +34,15 @@ struct Arguments {
     pcl_eval::Config config;
 };
 
-struct LoadedCloud {
-    std::vector<Eigen::Vector3d> points;
-    std::vector<Eigen::Vector3d> normals;
-    bool has_normals = false;
-};
-
 void usage() {
     std::cout
         << "native_primitive_fit --input points.txt|cloud.pcd --output-prefix PATH\n"
-        << "  [--stage global_ransac|global_local|joint_opt|boundary_aware|adaptive_local|balanced_select] [--distance VALUE]\n"
+        << "  [--stage global_ransac|global_local|joint_opt|boundary_aware|adaptive_local|balanced_select|local_pilot|local_quota|surface_split|surface_refine|surface_regions] [--distance VALUE]\n"
         << "  [--pixel-map pixel_map.txt]\n"
         << "  [--min-points N] [--small-min-points N] [--global-iterations N]\n"
         << "  [--local-iterations N] [--adaptive-local-anchors N]\n"
         << "  [--max-refit-rmse-factor VALUE] (0 disables the post-refit gate)\n"
-        << "  [--normal-k N] [--seed N] [--threads N]\n";
+        << "  [--normal-k N] [--seed N] [--threads N] [--repair-invalid-normals]\n";
 }
 
 template <typename T>
@@ -78,6 +76,7 @@ Arguments parse_args(int argc, char** argv) {
         else if (key == "--local-iterations") args.config.local_iterations = parse_number<int>(value(), "--local-iterations");
         else if (key == "--adaptive-local-anchors")
             args.config.adaptive_local_anchors = parse_number<int>(value(), "--adaptive-local-anchors");
+        else if (key == "--repair-invalid-normals") args.config.repair_invalid_normals = true;
         else if (key == "--normal-k") args.config.normal_k = parse_number<int>(value(), "--normal-k");
         else if (key == "--max-refit-rmse-factor")
             args.config.max_refit_rmse_factor = parse_number<double>(
@@ -94,191 +93,6 @@ Arguments parse_args(int argc, char** argv) {
     return args;
 }
 
-pcl_eval::OrganizedGrid load_pixel_map(const fs::path& path, std::size_t point_count) {
-    std::ifstream stream(path);
-    if (!stream) throw std::runtime_error("cannot open pixel map: " + path.string());
-    pcl_eval::OrganizedGrid grid;
-    if (!(stream >> grid.width >> grid.height) || grid.width <= 0 || grid.height <= 0)
-        throw std::runtime_error("invalid pixel map header: " + path.string());
-    grid.pixel_to_point.resize(static_cast<std::size_t>(grid.width) * grid.height);
-    std::vector<unsigned char> seen(point_count, 0);
-    for (int& index : grid.pixel_to_point) {
-        if (!(stream >> index)) throw std::runtime_error("truncated pixel map: " + path.string());
-        if (index < -1 || index >= static_cast<int>(point_count))
-            throw std::runtime_error("pixel map index out of range");
-        if (index >= 0) {
-            if (seen[index]) throw std::runtime_error("duplicate point in pixel map");
-            seen[index] = 1;
-        }
-    }
-    if (std::find(seen.begin(), seen.end(), 0) != seen.end())
-        throw std::runtime_error("pixel map does not reference every input point");
-    return grid;
-}
-
-LoadedCloud load_cloud(const fs::path& path) {
-    std::string extension = path.extension().string();
-    std::transform(extension.begin(), extension.end(), extension.begin(),
-                   [](unsigned char c) { return static_cast<char>(std::tolower(c)); });
-    LoadedCloud result;
-    if (extension == ".ply") {
-        pcl::PointCloud<pcl::PointNormal> cloud;
-        if (pcl::io::loadPLYFile(path.string(), cloud) < 0) {
-            throw std::runtime_error("cannot load PLY: " + path.string());
-        }
-        result.points.reserve(cloud.size());
-        result.normals.reserve(cloud.size());
-        bool all_normals_valid = true;
-        for (const auto& point : cloud) {
-            const Eigen::Vector3d p(point.x, point.y, point.z);
-            if (!p.allFinite()) continue;
-            const Eigen::Vector3d n(point.normal_x, point.normal_y, point.normal_z);
-            result.points.push_back(p);
-            result.normals.push_back(n);
-            all_normals_valid = all_normals_valid && n.allFinite() && n.norm() > 1e-12;
-        }
-        result.has_normals = all_normals_valid &&
-            result.normals.size() == result.points.size();
-    } else if (extension == ".pcd") {
-        pcl::PointCloud<pcl::PointXYZ> cloud;
-        if (pcl::io::loadPCDFile(path.string(), cloud) < 0) {
-            throw std::runtime_error("cannot load PCD: " + path.string());
-        }
-        result.points.reserve(cloud.size());
-        for (const auto& point : cloud) {
-            const Eigen::Vector3d p(point.x, point.y, point.z);
-            if (p.allFinite()) result.points.push_back(p);
-        }
-    } else {
-        std::ifstream stream(path);
-        if (!stream) throw std::runtime_error("cannot open input: " + path.string());
-        std::string line;
-        while (std::getline(stream, line)) {
-            std::replace(line.begin(), line.end(), ',', ' ');
-            std::istringstream row(line);
-            Eigen::Vector3d p;
-            if (row >> p.x() >> p.y() >> p.z()) {
-                if (p.allFinite()) result.points.push_back(p);
-            }
-        }
-    }
-    if (result.points.size() < 4)
-        throw std::runtime_error("input has fewer than four finite points");
-    return result;
-}
-
-json model_json(const pcl_eval::PrimitiveModel& model, int id) {
-    json output = {
-        {"id", id}, {"type", pcl_eval::to_string(model.type)},
-        {"points", model.points.size()}, {"regions", 1}, {"rmse", model.rmse},
-        {"score", model.score}, {"fit_threshold", model.fit_threshold},
-        {"coefficients", model.coefficients},
-        {"proposal_source", model.proposal_source}, {"parent_model", model.parent_model}
-    };
-    if (model.local_scope) {
-        output["local_scope_center"] = {
-            model.scope_center.x(), model.scope_center.y(), model.scope_center.z()};
-        output["local_scope_radius"] = model.scope_radius;
-    }
-    return output;
-}
-
-json model_array_json(const std::vector<pcl_eval::PrimitiveModel>& models) {
-    json output = json::array();
-    for (std::size_t i = 0; i < models.size(); ++i)
-        output.push_back(model_json(models[i], static_cast<int>(i)));
-    return output;
-}
-
-void write_outputs(const fs::path& prefix,
-                   const std::vector<Eigen::Vector3d>& points,
-                   const pcl_eval::Config& config,
-                   const pcl_eval::FitResult& result) {
-    if (!prefix.parent_path().empty()) fs::create_directories(prefix.parent_path());
-    std::vector<int> region(points.size(), -1);
-
-    std::ofstream labels(prefix.string() + "_labels.csv");
-    labels << "point_index,x,y,z,normal_x,normal_y,normal_z,region_id,premerge_primitive_id,primitive_id\n";
-    labels << std::setprecision(12);
-    for (std::size_t i = 0; i < points.size(); ++i) {
-        labels << i << ',' << points[i].x() << ',' << points[i].y() << ','
-               << points[i].z() << ',' << result.normals[i].x() << ','
-               << result.normals[i].y() << ',' << result.normals[i].z() << ','
-               << region[i] << ','
-               << result.premerge_labels[i] << ',' << result.labels[i] << '\n';
-    }
-
-    std::ofstream models(prefix.string() + "_models.csv");
-    models << "primitive_id,type,points,merged_regions,rmse,coefficients\n";
-    models << std::setprecision(12);
-    for (std::size_t i = 0; i < result.models.size(); ++i) {
-        const auto& model = result.models[i];
-        models << i << ',' << pcl_eval::to_string(model.type) << ','
-               << model.points.size() << ",1," << model.rmse << ",\"";
-        for (std::size_t j = 0; j < model.coefficients.size(); ++j) {
-            if (j) models << ' ';
-            models << model.coefficients[j];
-        }
-        models << "\"\n";
-    }
-
-    const json premerge = model_array_json(result.premerge_models);
-    const json final = model_array_json(result.models);
-    const json metadata = {
-        {"implementation", "independent-stage1-global-local"},
-        {"config", {
-            {"stage", pcl_eval::to_string(config.stage)},
-            {"distance", result.distance_threshold}, {"spacing", result.spacing},
-            {"min_points", config.min_points}, {"normal_k", config.normal_k},
-            {"small_min_points", config.small_min_points},
-            {"adaptive_local_anchors", config.adaptive_local_anchors},
-            {"normal_angle_deg", config.normal_angle_deg},
-            {"global_iterations", config.global_iterations},
-            {"local_iterations", config.local_iterations}, {"seed", config.seed},
-            {"max_refit_rmse_factor", config.max_refit_rmse_factor}
-        }},
-        {"num_points", points.size()},
-        {"diagnostics", {
-            {"screened_proposals", model_array_json(result.screened_proposals)},
-            {"refit_failed_proposals", model_array_json(result.refit_failed_proposals)},
-            {"filtered_proposals", model_array_json(result.filtered_proposals)},
-            {"proposals", model_array_json(result.proposals)},
-            {"selected_models", model_array_json(result.selected_models)}
-        }},
-        {"premerge_models", premerge}, {"models", final},
-        {"failed_regions", json::array()},
-        {"timing_seconds", {
-            {"normals", result.timing.normals}, {"proposals", result.timing.proposals},
-            {"selection", result.timing.selection}, {"refinement", result.timing.refinement},
-            {"connectivity", result.timing.connectivity}, {"total", result.timing.total}
-        }}
-    };
-    std::ofstream primitives(prefix.string() + "_primitives.json");
-    primitives << std::setw(2) << metadata << '\n';
-
-    pcl::PointCloud<pcl::PointXYZRGB> segmented;
-    segmented.reserve(points.size());
-    for (std::size_t i = 0; i < points.size(); ++i) {
-        pcl::PointXYZRGB point;
-        point.x = static_cast<float>(points[i].x());
-        point.y = static_cast<float>(points[i].y());
-        point.z = static_cast<float>(points[i].z());
-        const int label = result.labels[i];
-        if (label < 0) {
-            point.r = 70; point.g = 70; point.b = 70;
-        } else {
-            const std::uint32_t hash = 0x9e3779b9u * static_cast<std::uint32_t>(label + 1);
-            point.r = static_cast<std::uint8_t>(55 + (hash & 0x9f));
-            point.g = static_cast<std::uint8_t>(55 + ((hash >> 8) & 0x9f));
-            point.b = static_cast<std::uint8_t>(55 + ((hash >> 16) & 0x9f));
-        }
-        segmented.push_back(point);
-    }
-    segmented.width = static_cast<std::uint32_t>(segmented.size());
-    segmented.height = 1;
-    if (pcl::io::savePLYFileBinary(prefix.string() + "_segmented.ply", segmented) < 0)
-        throw std::runtime_error("cannot write segmented PLY");
-}
 
 }  // namespace
 

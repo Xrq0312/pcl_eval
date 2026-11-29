@@ -1,0 +1,110 @@
+[
+  {
+    "sample": "scene_000065",
+    "gt": 46,
+    "type": "cylinder",
+    "metrics": {
+      "gt": 46,
+      "type": "cylinder",
+      "gt_points": 75990,
+      "pred": 1,
+      "pred_points": 51998,
+      "iou": 0.5282331729334082,
+      "coverage": 0.582168706408738,
+      "purity": 0.8507827224124005,
+      "correct_type": true,
+      "typed_detected_iou_0_5": true,
+      "complete": false,
+      "substantial_prediction_fragments": 1,
+      "sample": "scene_000065",
+      "variant": "guard_prior_connected",
+      "seed": 1337,
+      "missed_iou_0_5": false,
+      "no_support": false,
+      "low_purity": true,
+      "contaminants": [
+        {
+          "gt": 51,
+          "points": 3445,
+          "prediction_fraction": 0.0662525481749298
+        },
+        {
+          "gt": 52,
+          "points": 4297,
+          "prediction_fraction": 0.08263779376129851
+        }
+      ],
+      "merged_with_other_gt": true
+    },
+    "contributors": [
+      {
+        "gt": 51,
+        "points": 3445,
+        "prediction_fraction": 0.0662525481749298,
+        "same_analytic_surface": false,
+        "classification": "geometric_contamination"
+      },
+      {
+        "gt": 52,
+        "points": 4297,
+        "prediction_fraction": 0.08263779376129851,
+        "same_analytic_surface": false,
+        "classification": "geometric_contamination"
+      }
+    ]
+  },
+  {
+    "sample": "scene_000065",
+    "gt": 48,
+    "type": "cylinder",
+    "metrics": {
+      "gt": 48,
+      "type": "cylinder",
+      "gt_points": 66538,
+      "pred": 3,
+      "pred_points": 65176,
+      "iou": 0.6890091430183501,
+      "coverage": 0.8075235203943611,
+      "purity": 0.824398551614091,
+      "correct_type": true,
+      "typed_detected_iou_0_5": true,
+      "complete": false,
+      "substantial_prediction_fragments": 1,
+      "sample": "scene_000065",
+      "variant": "guard_prior_connected",
+      "seed": 1337,
+      "missed_iou_0_5": false,
+      "no_support": false,
+      "low_purity": true,
+      "contaminants": [
+        {
+          "gt": 49,
+          "points": 9163,
+          "prediction_fraction": 0.14058856020621088
+        },
+        {
+          "gt": 50,
+          "points": 2282,
+          "prediction_fraction": 0.03501288817969805
+        }
+      ],
+      "merged_with_other_gt": true
+    },
+    "contributors": [
+      {
+        "gt": 49,
+        "points": 9163,
+        "prediction_fraction": 0.14058856020621088,
+        "same_analytic_surface": false,
+        "classification": "geometric_contamination"
+      },
+      {
+        "gt": 50,
+        "points": 2282,
+        "prediction_fraction": 0.03501288817969805,
+        "same_analytic_surface": false,
+        "classification": "geometric_contamination"
+      }
+    ]
+  }
+]

@@ -103,10 +103,10 @@ inline LoadedCloud load_cloud(const fs::path& path) {
 inline json model_json(const pcl_eval::PrimitiveModel& model, int id) {
     json output = {
         {"id", id}, {"type", pcl_eval::to_string(model.type)},
-        {"points", model.points.size()}, {"regions", 1}, {"rmse", model.rmse},
+        {"points", model.points.empty()?model.diagnostic_support_points:model.points.size()}, {"regions", 1}, {"rmse", model.rmse},
         {"score", model.score}, {"fit_threshold", model.fit_threshold},
         {"coefficients", model.coefficients},
-        {"proposal_source", model.proposal_source}, {"parent_model", model.parent_model}
+        {"proposal_source", model.proposal_source}, {"parent_model", model.parent_model}, {"audit_id",model.audit_id}
     };
     if (model.local_scope) {
         output["local_scope_center"] = {
@@ -191,6 +191,18 @@ inline void write_outputs(const fs::path& prefix,
     };
     metadata["config"]["repair_invalid_normals"] = config.repair_invalid_normals;
     metadata["config"]["threads"] = config.threads;
+    metadata["config"]["joint_support_prior"] = config.joint_support_prior;
+    metadata["config"]["surface_experiments"]={
+        {"legal_support",config.surface_legal_support},{"redistribute",config.surface_redistribute},
+        {"knn_union",config.surface_knn_union},{"transactional",config.transactional_refit},{"refit_drift_guard",config.refit_drift_guard},
+        {"dedup_pool",config.deduplicate_pool},{"joint_threshold",config.joint_threshold_policy},
+        {"soft_boundary",config.surface_soft_boundary},{"rescue",config.surface_rescue},
+        {"surface_connectivity",config.surface_connectivity},{"compact_memory",config.compact_memory}};
+    auto events=json::array();
+    for(const auto& event:result.candidate_audit)
+        events.push_back({{"id",event.id},{"event",event.event},{"model",model_json(event.model,event.id)},{"sample",event.sample},
+                          {"winning_support",event.winning_support}});
+    metadata["diagnostics"]["candidate_audit"]=std::move(events);
     metadata["config"].update(extra_config);
     std::ofstream primitives(prefix.string() + "_primitives.json");
     primitives << std::setw(2) << metadata << '\n';

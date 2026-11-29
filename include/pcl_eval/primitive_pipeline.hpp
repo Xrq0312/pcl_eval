@@ -39,6 +39,19 @@ struct Config {
     std::uint64_t seed = 1337;
     int threads = 0;
     bool repair_invalid_normals = false;
+    // Independent switches for controlled surface_refine ablations. No GT input.
+    bool surface_legal_support = false;
+    bool surface_redistribute = false;
+    bool surface_knn_union = false;
+    bool transactional_refit = false;
+    bool deduplicate_pool = false;
+    std::string joint_threshold_policy = "legacy";
+    bool surface_soft_boundary = false;
+    bool surface_rescue = false;
+    bool surface_connectivity = false;
+    bool compact_memory = false;
+    bool audit_candidates = false;
+    bool refit_drift_guard = false;
 };
 
 struct OrganizedGrid {
@@ -65,6 +78,16 @@ struct PrimitiveModel {
     bool local_scope = false;
     Eigen::Vector3d scope_center = Eigen::Vector3d::Zero();
     double scope_radius = 0.0;
+    std::size_t diagnostic_support_points = 0;
+    int audit_id = -1;
+};
+
+struct CandidateAuditEntry {
+    int id = -1;
+    std::string event;
+    PrimitiveModel model;
+    std::vector<int> sample;
+    std::int64_t winning_support = -1;
 };
 
 struct Timing {
@@ -78,6 +101,7 @@ struct Timing {
 
 struct FitResult {
     std::map<std::string, std::uint64_t> proposal_counts;
+    std::vector<CandidateAuditEntry> candidate_audit;
     // Proposal lifecycle snapshots for offline failure attribution. These are
     // detector outputs only: no ground truth is consumed by the fitter.
     std::vector<PrimitiveModel> screened_proposals;
@@ -116,6 +140,7 @@ FitResult fit_primitives(
 std::string to_string(PrimitiveType type);
 std::string to_string(PipelineStage stage);
 PipelineStage parse_stage(const std::string& value);
+void enable_surface_experiment(Config& config, const std::string& name);
 
 }  // namespace pcl_eval
 

@@ -1,0 +1,2232 @@
+{
+  "gt": 46,
+  "type": "cylinder",
+  "gt_points": 75990,
+  "scope": "Offline only. Exact GT coverage; full-cloud IoU evaluated whenever coverage >=0.30.",
+  "qualifying_iou": 0.3,
+  "stages": {
+    "sampled": {
+      "events": 1049,
+      "best_coverage": 1.0,
+      "best_iou": 0.8655390398086451,
+      "qualified_ids": [
+        71,
+        257,
+        281,
+        512,
+        560,
+        635,
+        677,
+        710,
+        752,
+        788,
+        800,
+        845,
+        959,
+        1076,
+        1085,
+        1109,
+        1193,
+        1238,
+        1274,
+        1502,
+        1532,
+        1559,
+        1658,
+        1664,
+        1733,
+        1829,
+        1832,
+        1859,
+        1898,
+        1913,
+        1955,
+        1964,
+        2003,
+        2039,
+        2057,
+        2117,
+        2129,
+        2147,
+        2174,
+        2177,
+        2183,
+        2234,
+        2258,
+        2309,
+        2333,
+        2339,
+        2384,
+        2399,
+        2423,
+        2447,
+        2483,
+        2573,
+        2609,
+        2624,
+        2633,
+        2642,
+        2687,
+        2702,
+        2723,
+        2729,
+        2753,
+        2774,
+        2792,
+        2798,
+        2879,
+        2912,
+        2954,
+        2969,
+        2972,
+        2975,
+        3014,
+        3017,
+        3083,
+        3098,
+        3113,
+        3119,
+        3134,
+        3143,
+        3167,
+        3209,
+        3212,
+        3218,
+        3233,
+        3263,
+        3269,
+        3344,
+        3398,
+        3431,
+        3452,
+        3509,
+        3527,
+        3533,
+        3599
+      ],
+      "best_coverage_id": 257,
+      "best_id": 2573,
+      "best": {
+        "coverage": 1.0,
+        "purity": 0.8655390398086451,
+        "iou": 0.8655390398086451,
+        "pred_points": 87795
+      },
+      "model": {
+        "audit_id": 2573,
+        "coefficients": [
+          -0.0245280711468668,
+          -0.004272230355738416,
+          0.06906193226741195,
+          0.8165801606189705,
+          -0.5163267411304779,
+          0.25807661203037496,
+          0.016599568083355262
+        ],
+        "fit_threshold": 0.000450847945335095,
+        "id": 2573,
+        "parent_model": -1,
+        "points": 0,
+        "proposal_source": "local_k4096",
+        "regions": 1,
+        "rmse": 0.0,
+        "score": 0.0,
+        "type": "cylinder"
+      }
+    },
+    "pool_seen": {
+      "events": 876,
+      "best_coverage": 1.0,
+      "best_iou": 0.8655390398086451,
+      "qualified_ids": [
+        71,
+        257,
+        281,
+        512,
+        560,
+        635,
+        677,
+        710,
+        752,
+        788,
+        800,
+        845,
+        959,
+        1076,
+        1109,
+        1193,
+        1238,
+        1274,
+        1502,
+        1532,
+        1559,
+        1658,
+        1664,
+        1733,
+        1829,
+        1832,
+        1859,
+        1898,
+        1913,
+        1955,
+        1964,
+        2003,
+        2039,
+        2057,
+        2117,
+        2129,
+        2147,
+        2174,
+        2177,
+        2183,
+        2234,
+        2258,
+        2309,
+        2333,
+        2339,
+        2384,
+        2399,
+        2423,
+        2447,
+        2483,
+        2573,
+        2609,
+        2624,
+        2633,
+        2642,
+        2687,
+        2702,
+        2723,
+        2729,
+        2753,
+        2774,
+        2792,
+        2798,
+        2879,
+        2912,
+        2954,
+        2969,
+        2972,
+        2975,
+        3014,
+        3017,
+        3083,
+        3098,
+        3113,
+        3119,
+        3134,
+        3143,
+        3167,
+        3209,
+        3212,
+        3218,
+        3233,
+        3263,
+        3269,
+        3344,
+        3398,
+        3431,
+        3452,
+        3509,
+        3527,
+        3533,
+        3599
+      ],
+      "best_coverage_id": 257,
+      "best_id": 2573,
+      "best": {
+        "coverage": 1.0,
+        "purity": 0.8655390398086451,
+        "iou": 0.8655390398086451,
+        "pred_points": 87795
+      },
+      "model": {
+        "audit_id": 2573,
+        "coefficients": [
+          -0.0245280711468668,
+          -0.004272230355738416,
+          0.06906193226741195,
+          0.8165801606189705,
+          -0.5163267411304779,
+          0.25807661203037496,
+          0.016599568083355262
+        ],
+        "fit_threshold": 0.000450847945335095,
+        "id": 2573,
+        "parent_model": -1,
+        "points": 1005,
+        "proposal_source": "local_k4096",
+        "regions": 1,
+        "rmse": 4.5152122969907136e-05,
+        "score": 992.8541260305584,
+        "type": "cylinder"
+      }
+    },
+    "pilot_observability_rejected": {
+      "events": 66,
+      "best_coverage": 0.3457297012764837,
+      "best_iou": 0.32968163736525746,
+      "qualified_ids": [
+        1085
+      ],
+      "best_coverage_id": 1085,
+      "best_id": 1085,
+      "best": {
+        "coverage": 0.3457297012764837,
+        "purity": 0.8765806946715158,
+        "iou": 0.32968163736525746,
+        "pred_points": 29971
+      },
+      "model": {
+        "audit_id": 1085,
+        "coefficients": [
+          0.00207480410372075,
+          -0.05686514112106535,
+          -0.10376768543653392,
+          0.9048107322105433,
+          -0.36553545409976207,
+          0.21840643459546072,
+          0.16636780354230443
+        ],
+        "fit_threshold": 0.000450847945335095,
+        "id": 1085,
+        "parent_model": -1,
+        "points": 315,
+        "proposal_source": "global",
+        "regions": 1,
+        "rmse": 0.0002518360394639625,
+        "score": 214.3494821038765,
+        "type": "cylinder"
+      }
+    },
+    "pilot_rejected": {
+      "events": 107,
+      "best_coverage": 0.0015265166469272272,
+      "best_iou": 0.0,
+      "qualified_ids": [],
+      "best_coverage_id": 1409
+    },
+    "region_accepted": {
+      "events": 2,
+      "best_coverage": 0.0,
+      "best_iou": 0.0,
+      "qualified_ids": []
+    },
+    "pool_kept": {
+      "events": 96,
+      "best_coverage": 1.0,
+      "best_iou": 0.8655390398086451,
+      "qualified_ids": [
+        71,
+        257,
+        281,
+        635,
+        788,
+        800,
+        845,
+        1193,
+        1238,
+        1502,
+        1532,
+        1658,
+        1664,
+        1829,
+        1898,
+        1913,
+        1964,
+        2003,
+        2039,
+        2057,
+        2147,
+        2174,
+        2183,
+        2234,
+        2258,
+        2339,
+        2384,
+        2399,
+        2483,
+        2573,
+        2609,
+        2624,
+        2633,
+        2687,
+        2723,
+        2729,
+        2774,
+        2879,
+        3014,
+        3119,
+        3143,
+        3218,
+        3263,
+        3269,
+        3344,
+        3509,
+        3527,
+        3533
+      ],
+      "best_coverage_id": 257,
+      "best_id": 2573,
+      "best": {
+        "coverage": 1.0,
+        "purity": 0.8655390398086451,
+        "iou": 0.8655390398086451,
+        "pred_points": 87795
+      },
+      "model": {
+        "audit_id": 2573,
+        "coefficients": [
+          -0.0245280711468668,
+          -0.004272230355738416,
+          0.06906193226741195,
+          0.8165801606189705,
+          -0.5163267411304779,
+          0.25807661203037496,
+          0.016599568083355262
+        ],
+        "fit_threshold": 0.000450847945335095,
+        "id": 2573,
+        "parent_model": -1,
+        "points": 1005,
+        "proposal_source": "local_k4096",
+        "regions": 1,
+        "rmse": 4.5152122969907136e-05,
+        "score": 992.8541260305584,
+        "type": "cylinder"
+      }
+    },
+    "screened": {
+      "events": 98,
+      "best_coverage": 1.0,
+      "best_iou": 0.8655390398086451,
+      "qualified_ids": [
+        71,
+        257,
+        281,
+        635,
+        788,
+        800,
+        845,
+        1193,
+        1238,
+        1502,
+        1532,
+        1658,
+        1664,
+        1829,
+        1898,
+        1913,
+        1964,
+        2003,
+        2039,
+        2057,
+        2147,
+        2174,
+        2183,
+        2234,
+        2258,
+        2339,
+        2384,
+        2399,
+        2483,
+        2573,
+        2609,
+        2624,
+        2633,
+        2687,
+        2723,
+        2729,
+        2774,
+        2879,
+        3014,
+        3119,
+        3143,
+        3218,
+        3263,
+        3269,
+        3344,
+        3509,
+        3527,
+        3533
+      ],
+      "best_coverage_id": 257,
+      "best_id": 2573,
+      "best": {
+        "coverage": 1.0,
+        "purity": 0.8655390398086451,
+        "iou": 0.8655390398086451,
+        "pred_points": 87795
+      },
+      "model": {
+        "audit_id": 2573,
+        "coefficients": [
+          -0.0245280711468668,
+          -0.004272230355738416,
+          0.06906193226741195,
+          0.8165801606189705,
+          -0.5163267411304779,
+          0.25807661203037496,
+          0.016599568083355262
+        ],
+        "fit_threshold": 0.000450847945335095,
+        "id": 2573,
+        "parent_model": -1,
+        "points": 87795,
+        "proposal_source": "local_k4096",
+        "regions": 1,
+        "rmse": 4.320791865996852e-05,
+        "score": 86820.34482939751,
+        "type": "cylinder"
+      }
+    },
+    "refit_updated": {
+      "events": 196,
+      "best_coverage": 1.0,
+      "best_iou": 0.8654010408955802,
+      "qualified_ids": [
+        71,
+        257,
+        281,
+        635,
+        788,
+        800,
+        845,
+        1193,
+        1238,
+        1502,
+        1532,
+        1658,
+        1664,
+        1829,
+        1898,
+        1913,
+        1964,
+        2003,
+        2039,
+        2057,
+        2147,
+        2174,
+        2183,
+        2234,
+        2258,
+        2339,
+        2384,
+        2399,
+        2483,
+        2573,
+        2609,
+        2624,
+        2633,
+        2687,
+        2723,
+        2729,
+        2774,
+        2879,
+        3014,
+        3119,
+        3143,
+        3218,
+        3263,
+        3269,
+        3344,
+        3509,
+        3527,
+        3533,
+        3602
+      ],
+      "best_coverage_id": 3602,
+      "best_id": 3269,
+      "best": {
+        "coverage": 1.0,
+        "purity": 0.8654010408955802,
+        "iou": 0.8654010408955802,
+        "pred_points": 87809
+      },
+      "model": {
+        "audit_id": 3269,
+        "coefficients": [
+          -0.024534422008898115,
+          -0.004084622320086214,
+          0.0689902204774532,
+          0.8087947143566678,
+          -0.5293091593769871,
+          0.2562867999494773,
+          0.01652732321732058
+        ],
+        "fit_threshold": 0.000450847945335095,
+        "id": 3269,
+        "parent_model": -1,
+        "points": 67887,
+        "proposal_source": "local_k16384",
+        "regions": 1,
+        "rmse": 0.00017494997344016748,
+        "score": 57543.84825421196,
+        "type": "cylinder"
+      }
+    },
+    "accepted": {
+      "events": 98,
+      "best_coverage": 1.0,
+      "best_iou": 0.8652729384436701,
+      "qualified_ids": [
+        71,
+        257,
+        281,
+        635,
+        788,
+        800,
+        845,
+        1193,
+        1238,
+        1502,
+        1532,
+        1658,
+        1664,
+        1829,
+        1898,
+        1913,
+        1964,
+        2003,
+        2039,
+        2057,
+        2147,
+        2174,
+        2183,
+        2234,
+        2258,
+        2339,
+        2384,
+        2399,
+        2483,
+        2573,
+        2609,
+        2624,
+        2633,
+        2687,
+        2723,
+        2729,
+        2774,
+        2879,
+        3014,
+        3119,
+        3143,
+        3218,
+        3263,
+        3269,
+        3344,
+        3509,
+        3527,
+        3533,
+        3602
+      ],
+      "best_coverage_id": 3602,
+      "best_id": 257,
+      "best": {
+        "coverage": 1.0,
+        "purity": 0.8652729384436701,
+        "iou": 0.8652729384436701,
+        "pred_points": 87822
+      },
+      "model": {
+        "audit_id": 257,
+        "coefficients": [
+          -0.02420392164810312,
+          -0.0045387032325463796,
+          0.06912909861464828,
+          0.8190311521678598,
+          -0.5149782608919253,
+          0.25295328143219675,
+          0.016490848385353182
+        ],
+        "fit_threshold": 0.000450847945335095,
+        "id": 257,
+        "parent_model": -1,
+        "points": 87822,
+        "proposal_source": "global+refit+refit",
+        "regions": 1,
+        "rmse": 2.3091350288846143e-05,
+        "score": 87417.8686510111,
+        "type": "cylinder"
+      }
+    },
+    "selected": {
+      "events": 2,
+      "best_coverage": 1.0,
+      "best_iou": 0.7496374631297537,
+      "qualified_ids": [
+        2183
+      ],
+      "best_coverage_id": 2183,
+      "best_id": 2183,
+      "best": {
+        "coverage": 1.0,
+        "purity": 0.7496374631297537,
+        "iou": 0.7496374631297537,
+        "pred_points": 101369
+      },
+      "model": {
+        "audit_id": 2183,
+        "coefficients": [
+          -0.023811823112154823,
+          -0.004380763194147026,
+          0.06807418980198696,
+          0.8211804561302781,
+          -0.5108418005297047,
+          0.25436845972179384,
+          0.015476173370539475
+        ],
+        "fit_threshold": 0.0012429543790332164,
+        "id": 2183,
+        "parent_model": -1,
+        "points": 101369,
+        "proposal_source": "local_k4096+refit+refit",
+        "regions": 1,
+        "rmse": 0.0002591640132095138,
+        "score": 96751.04810812855,
+        "type": "cylinder"
+      }
+    },
+    "initial_assignment": {
+      "events": 2,
+      "best_coverage": 1.0,
+      "best_iou": 0.7496374631297537,
+      "qualified_ids": [
+        2183
+      ],
+      "best_coverage_id": 2183,
+      "best_id": 2183,
+      "best": {
+        "coverage": 1.0,
+        "purity": 0.7496374631297537,
+        "iou": 0.7496374631297537,
+        "pred_points": 101369
+      },
+      "model": {
+        "audit_id": 2183,
+        "coefficients": [
+          -0.023811823112154823,
+          -0.004380763194147026,
+          0.06807418980198696,
+          0.8211804561302781,
+          -0.5108418005297047,
+          0.25436845972179384,
+          0.015476173370539475
+        ],
+        "fit_threshold": 0.0012429543790332164,
+        "id": 2183,
+        "parent_model": -1,
+        "points": 101369,
+        "proposal_source": "local_k4096+refit+refit",
+        "regions": 1,
+        "rmse": 0.0002591640132095138,
+        "score": 96751.04810812855,
+        "type": "cylinder"
+      }
+    },
+    "joint_refit_attempt": {
+      "events": 5,
+      "best_coverage": 1.0,
+      "best_iou": 0.7496374631297537,
+      "qualified_ids": [
+        2183
+      ],
+      "best_coverage_id": 2183,
+      "best_id": 2183,
+      "best": {
+        "coverage": 1.0,
+        "purity": 0.7496374631297537,
+        "iou": 0.7496374631297537,
+        "pred_points": 101369
+      },
+      "model": {
+        "audit_id": 2183,
+        "coefficients": [
+          -0.023811823112154823,
+          -0.004380763194147026,
+          0.06807418980198696,
+          0.8211804561302781,
+          -0.5108418005297047,
+          0.25436845972179384,
+          0.015476173370539475
+        ],
+        "fit_threshold": 0.0012429543790332164,
+        "id": 2183,
+        "parent_model": -1,
+        "points": 101369,
+        "proposal_source": "local_k4096+refit+refit",
+        "regions": 1,
+        "rmse": 0.0002591640132095138,
+        "score": 96751.04810812855,
+        "type": "cylinder"
+      }
+    },
+    "joint_refit_pass": {
+      "events": 5,
+      "best_coverage": 1.0,
+      "best_iou": 0.7419666656902663,
+      "qualified_ids": [
+        2183
+      ],
+      "best_coverage_id": 2183,
+      "best_id": 2183,
+      "best": {
+        "coverage": 1.0,
+        "purity": 0.7419666656902663,
+        "iou": 0.7419666656902663,
+        "pred_points": 102417
+      },
+      "model": {
+        "audit_id": 2183,
+        "coefficients": [
+          -0.02428906219123193,
+          -0.004147564203878183,
+          0.0679128666440495,
+          0.8210343354840444,
+          -0.5068502052608984,
+          0.26268895938592296,
+          0.01552690071202983
+        ],
+        "fit_threshold": 0.0012429543790332164,
+        "id": 2183,
+        "parent_model": -1,
+        "points": 101369,
+        "proposal_source": "local_k4096+refit+refit",
+        "regions": 1,
+        "rmse": 0.0002591640132095138,
+        "score": 96751.04810812855,
+        "type": "cylinder"
+      }
+    },
+    "joint_assignment": {
+      "events": 5,
+      "best_coverage": 0.9317804974338729,
+      "best_iou": 0.7237139323568793,
+      "qualified_ids": [
+        2183
+      ],
+      "best_coverage_id": 2183,
+      "best_id": 2183,
+      "best": {
+        "coverage": 0.9317804974338729,
+        "purity": 0.7642062318543382,
+        "iou": 0.7237139323568793,
+        "pred_points": 92653
+      },
+      "model": {
+        "audit_id": 2183,
+        "coefficients": [
+          -0.02428906219123193,
+          -0.004147564203878183,
+          0.0679128666440495,
+          0.8210343354840444,
+          -0.5068502052608984,
+          0.26268895938592296,
+          0.01552690071202983
+        ],
+        "fit_threshold": 0.000450847945335095,
+        "id": 2183,
+        "parent_model": -1,
+        "points": 40750,
+        "proposal_source": "local_k4096+refit+refit",
+        "regions": 1,
+        "rmse": 0.00011258925384427602,
+        "score": 96751.04810812855,
+        "type": "cylinder"
+      }
+    },
+    "joint_pruned_support": {
+      "events": 1,
+      "best_coverage": 0.9276088959073562,
+      "best_iou": 0.7232905105893942,
+      "qualified_ids": [
+        2183
+      ],
+      "best_coverage_id": 2183,
+      "best_id": 2183,
+      "best": {
+        "coverage": 0.9276088959073562,
+        "purity": 0.7665597303028655,
+        "iou": 0.7232905105893942,
+        "pred_points": 91955
+      },
+      "model": {
+        "audit_id": 2183,
+        "coefficients": [
+          -0.024947620729794246,
+          -0.003726035869775072,
+          0.0676136485181048,
+          0.8180995988360905,
+          -0.5056089765282988,
+          0.27399381240866333,
+          0.015559081250760987
+        ],
+        "fit_threshold": 0.000450847945335095,
+        "id": 2183,
+        "parent_model": -1,
+        "points": 19781,
+        "proposal_source": "local_k4096+refit+refit",
+        "regions": 1,
+        "rmse": 6.556782276964757e-05,
+        "score": 96751.04810812855,
+        "type": "cylinder"
+      }
+    },
+    "premerge": {
+      "events": 1,
+      "best_coverage": 0.0,
+      "best_iou": 0.0,
+      "qualified_ids": []
+    },
+    "surface_refitted": {
+      "events": 1,
+      "best_coverage": 0.0,
+      "best_iou": 0.0,
+      "qualified_ids": []
+    },
+    "final": {
+      "events": 1,
+      "best_coverage": 0.0,
+      "best_iou": 0.0,
+      "qualified_ids": []
+    }
+  },
+  "pure_minimal_samples": [
+    {
+      "id": 257,
+      "event": "sampled",
+      "source": "global"
+    },
+    {
+      "id": 788,
+      "event": "sampled",
+      "source": "global"
+    },
+    {
+      "id": 800,
+      "event": "sampled",
+      "source": "global"
+    },
+    {
+      "id": 1829,
+      "event": "sampled",
+      "source": "local_k16384"
+    },
+    {
+      "id": 1832,
+      "event": "sampled",
+      "source": "local_k1024"
+    },
+    {
+      "id": 1859,
+      "event": "sampled",
+      "source": "local_k16384"
+    },
+    {
+      "id": 1865,
+      "event": "invalid_model",
+      "source": "local_k64"
+    },
+    {
+      "id": 1886,
+      "event": "invalid_model",
+      "source": "local_k256"
+    },
+    {
+      "id": 1898,
+      "event": "sampled",
+      "source": "local_k4096"
+    },
+    {
+      "id": 1901,
+      "event": "invalid_model",
+      "source": "local_k256"
+    },
+    {
+      "id": 1913,
+      "event": "sampled",
+      "source": "local_k4096"
+    },
+    {
+      "id": 1916,
+      "event": "invalid_model",
+      "source": "local_k256"
+    },
+    {
+      "id": 1925,
+      "event": "invalid_model",
+      "source": "local_k64"
+    },
+    {
+      "id": 1955,
+      "event": "sampled",
+      "source": "local_k64"
+    },
+    {
+      "id": 1964,
+      "event": "sampled",
+      "source": "local_k16384"
+    },
+    {
+      "id": 2003,
+      "event": "sampled",
+      "source": "local_k4096"
+    },
+    {
+      "id": 2039,
+      "event": "sampled",
+      "source": "local_k16384"
+    },
+    {
+      "id": 2057,
+      "event": "sampled",
+      "source": "local_k1024"
+    },
+    {
+      "id": 2066,
+      "event": "sampled",
+      "source": "local_k256"
+    },
+    {
+      "id": 2090,
+      "event": "sampled",
+      "source": "local_k64"
+    },
+    {
+      "id": 2099,
+      "event": "sampled",
+      "source": "local_k16384"
+    },
+    {
+      "id": 2105,
+      "event": "invalid_model",
+      "source": "local_k64"
+    },
+    {
+      "id": 2117,
+      "event": "sampled",
+      "source": "local_k1024"
+    },
+    {
+      "id": 2147,
+      "event": "sampled",
+      "source": "local_k1024"
+    },
+    {
+      "id": 2174,
+      "event": "sampled",
+      "source": "local_k16384"
+    },
+    {
+      "id": 2183,
+      "event": "sampled",
+      "source": "local_k4096"
+    },
+    {
+      "id": 2234,
+      "event": "sampled",
+      "source": "local_k16384"
+    },
+    {
+      "id": 2258,
+      "event": "sampled",
+      "source": "local_k4096"
+    },
+    {
+      "id": 2282,
+      "event": "sampled",
+      "source": "local_k1024"
+    },
+    {
+      "id": 2285,
+      "event": "sampled",
+      "source": "local_k64"
+    },
+    {
+      "id": 2312,
+      "event": "sampled",
+      "source": "local_k1024"
+    },
+    {
+      "id": 2339,
+      "event": "sampled",
+      "source": "local_k16384"
+    },
+    {
+      "id": 2384,
+      "event": "sampled",
+      "source": "local_k16384"
+    },
+    {
+      "id": 2399,
+      "event": "sampled",
+      "source": "local_k16384"
+    },
+    {
+      "id": 2423,
+      "event": "sampled",
+      "source": "local_k4096"
+    },
+    {
+      "id": 2426,
+      "event": "invalid_model",
+      "source": "local_k256"
+    },
+    {
+      "id": 2447,
+      "event": "sampled",
+      "source": "local_k1024"
+    },
+    {
+      "id": 2480,
+      "event": "invalid_model",
+      "source": "local_k64"
+    },
+    {
+      "id": 2483,
+      "event": "sampled",
+      "source": "local_k4096"
+    },
+    {
+      "id": 2534,
+      "event": "sampled",
+      "source": "local_k16384"
+    },
+    {
+      "id": 2540,
+      "event": "sampled",
+      "source": "local_k64"
+    },
+    {
+      "id": 2552,
+      "event": "sampled",
+      "source": "local_k1024"
+    },
+    {
+      "id": 2573,
+      "event": "sampled",
+      "source": "local_k4096"
+    },
+    {
+      "id": 2576,
+      "event": "invalid_model",
+      "source": "local_k256"
+    },
+    {
+      "id": 2609,
+      "event": "sampled",
+      "source": "local_k16384"
+    },
+    {
+      "id": 2615,
+      "event": "invalid_model",
+      "source": "local_k64"
+    },
+    {
+      "id": 2624,
+      "event": "sampled",
+      "source": "local_k16384"
+    },
+    {
+      "id": 2633,
+      "event": "sampled",
+      "source": "local_k4096"
+    },
+    {
+      "id": 2642,
+      "event": "sampled",
+      "source": "local_k1024"
+    },
+    {
+      "id": 2675,
+      "event": "invalid_model",
+      "source": "local_k64"
+    },
+    {
+      "id": 2681,
+      "event": "invalid_model",
+      "source": "local_k256"
+    },
+    {
+      "id": 2687,
+      "event": "sampled",
+      "source": "local_k1024"
+    },
+    {
+      "id": 2702,
+      "event": "sampled",
+      "source": "local_k1024"
+    },
+    {
+      "id": 2723,
+      "event": "sampled",
+      "source": "local_k4096"
+    },
+    {
+      "id": 2729,
+      "event": "sampled",
+      "source": "local_k16384"
+    },
+    {
+      "id": 2753,
+      "event": "sampled",
+      "source": "local_k4096"
+    },
+    {
+      "id": 2762,
+      "event": "sampled",
+      "source": "local_k1024"
+    },
+    {
+      "id": 2774,
+      "event": "sampled",
+      "source": "local_k16384"
+    },
+    {
+      "id": 2786,
+      "event": "invalid_model",
+      "source": "local_k256"
+    },
+    {
+      "id": 2792,
+      "event": "sampled",
+      "source": "local_k1024"
+    },
+    {
+      "id": 2798,
+      "event": "sampled",
+      "source": "local_k4096"
+    },
+    {
+      "id": 2801,
+      "event": "sampled",
+      "source": "local_k256"
+    },
+    {
+      "id": 2825,
+      "event": "invalid_model",
+      "source": "local_k64"
+    },
+    {
+      "id": 2843,
+      "event": "sampled",
+      "source": "local_k4096"
+    },
+    {
+      "id": 2879,
+      "event": "sampled",
+      "source": "local_k16384"
+    },
+    {
+      "id": 2891,
+      "event": "invalid_model",
+      "source": "local_k256"
+    },
+    {
+      "id": 2900,
+      "event": "sampled",
+      "source": "local_k64"
+    },
+    {
+      "id": 2912,
+      "event": "sampled",
+      "source": "local_k1024"
+    },
+    {
+      "id": 2942,
+      "event": "sampled",
+      "source": "local_k1024"
+    },
+    {
+      "id": 2969,
+      "event": "sampled",
+      "source": "local_k16384"
+    },
+    {
+      "id": 2972,
+      "event": "sampled",
+      "source": "local_k1024"
+    },
+    {
+      "id": 2975,
+      "event": "sampled",
+      "source": "local_k64"
+    },
+    {
+      "id": 2990,
+      "event": "invalid_model",
+      "source": "local_k64"
+    },
+    {
+      "id": 3005,
+      "event": "sampled",
+      "source": "local_k64"
+    },
+    {
+      "id": 3014,
+      "event": "sampled",
+      "source": "local_k16384"
+    },
+    {
+      "id": 3017,
+      "event": "sampled",
+      "source": "local_k1024"
+    },
+    {
+      "id": 3026,
+      "event": "sampled",
+      "source": "local_k256"
+    },
+    {
+      "id": 3056,
+      "event": "sampled",
+      "source": "local_k256"
+    },
+    {
+      "id": 3077,
+      "event": "invalid_model",
+      "source": "local_k1024"
+    },
+    {
+      "id": 3083,
+      "event": "sampled",
+      "source": "local_k4096"
+    },
+    {
+      "id": 3092,
+      "event": "invalid_model",
+      "source": "local_k1024"
+    },
+    {
+      "id": 3098,
+      "event": "sampled",
+      "source": "local_k4096"
+    },
+    {
+      "id": 3113,
+      "event": "sampled",
+      "source": "local_k4096"
+    },
+    {
+      "id": 3119,
+      "event": "sampled",
+      "source": "local_k16384"
+    },
+    {
+      "id": 3143,
+      "event": "sampled",
+      "source": "local_k4096"
+    },
+    {
+      "id": 3146,
+      "event": "invalid_model",
+      "source": "local_k256"
+    },
+    {
+      "id": 3167,
+      "event": "sampled",
+      "source": "local_k1024"
+    },
+    {
+      "id": 3170,
+      "event": "invalid_model",
+      "source": "local_k64"
+    },
+    {
+      "id": 3191,
+      "event": "invalid_model",
+      "source": "local_k256"
+    },
+    {
+      "id": 3209,
+      "event": "sampled",
+      "source": "local_k16384"
+    },
+    {
+      "id": 3212,
+      "event": "sampled",
+      "source": "local_k1024"
+    },
+    {
+      "id": 3218,
+      "event": "sampled",
+      "source": "local_k4096"
+    },
+    {
+      "id": 3230,
+      "event": "invalid_model",
+      "source": "local_k64"
+    },
+    {
+      "id": 3233,
+      "event": "sampled",
+      "source": "local_k4096"
+    },
+    {
+      "id": 3248,
+      "event": "sampled",
+      "source": "local_k4096"
+    },
+    {
+      "id": 3257,
+      "event": "sampled",
+      "source": "local_k1024"
+    },
+    {
+      "id": 3260,
+      "event": "invalid_model",
+      "source": "local_k64"
+    },
+    {
+      "id": 3263,
+      "event": "sampled",
+      "source": "local_k4096"
+    },
+    {
+      "id": 3266,
+      "event": "sampled",
+      "source": "local_k256"
+    },
+    {
+      "id": 3269,
+      "event": "sampled",
+      "source": "local_k16384"
+    },
+    {
+      "id": 3290,
+      "event": "sampled",
+      "source": "local_k64"
+    },
+    {
+      "id": 3305,
+      "event": "invalid_model",
+      "source": "local_k64"
+    },
+    {
+      "id": 3320,
+      "event": "invalid_model",
+      "source": "local_k64"
+    },
+    {
+      "id": 3344,
+      "event": "sampled",
+      "source": "local_k16384"
+    },
+    {
+      "id": 3371,
+      "event": "sampled",
+      "source": "local_k256"
+    },
+    {
+      "id": 3398,
+      "event": "sampled",
+      "source": "local_k4096"
+    },
+    {
+      "id": 3416,
+      "event": "sampled",
+      "source": "local_k256"
+    },
+    {
+      "id": 3431,
+      "event": "sampled",
+      "source": "local_k256"
+    },
+    {
+      "id": 3452,
+      "event": "sampled",
+      "source": "local_k1024"
+    },
+    {
+      "id": 3485,
+      "event": "invalid_model",
+      "source": "local_k64"
+    },
+    {
+      "id": 3509,
+      "event": "sampled",
+      "source": "local_k16384"
+    },
+    {
+      "id": 3515,
+      "event": "sampled",
+      "source": "local_k64"
+    },
+    {
+      "id": 3527,
+      "event": "sampled",
+      "source": "local_k1024"
+    },
+    {
+      "id": 3533,
+      "event": "sampled",
+      "source": "local_k4096"
+    },
+    {
+      "id": 3536,
+      "event": "invalid_model",
+      "source": "local_k256"
+    },
+    {
+      "id": 3575,
+      "event": "invalid_model",
+      "source": "local_k64"
+    },
+    {
+      "id": 3590,
+      "event": "sampled",
+      "source": "local_k64"
+    },
+    {
+      "id": 3599,
+      "event": "sampled",
+      "source": "local_k16384"
+    }
+  ],
+  "qualified_lineages": {
+    "71": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "257": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "281": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "512": [
+      "sampled",
+      "pool_seen"
+    ],
+    "560": [
+      "sampled",
+      "pool_seen"
+    ],
+    "635": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "677": [
+      "sampled",
+      "pool_seen"
+    ],
+    "710": [
+      "sampled",
+      "pool_seen"
+    ],
+    "752": [
+      "sampled",
+      "pool_seen"
+    ],
+    "788": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "800": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "845": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "959": [
+      "sampled",
+      "pool_seen"
+    ],
+    "1076": [
+      "sampled",
+      "pool_seen"
+    ],
+    "1085": [
+      "sampled",
+      "pilot_observability_rejected"
+    ],
+    "1109": [
+      "sampled",
+      "pool_seen"
+    ],
+    "1193": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "1238": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "1274": [
+      "sampled",
+      "pool_seen"
+    ],
+    "1502": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "1532": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "1559": [
+      "sampled",
+      "pool_seen"
+    ],
+    "1658": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "1664": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "1733": [
+      "sampled",
+      "pool_seen"
+    ],
+    "1829": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "1832": [
+      "sampled",
+      "pool_seen"
+    ],
+    "1859": [
+      "sampled",
+      "pool_seen"
+    ],
+    "1898": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "1913": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "1955": [
+      "sampled",
+      "pool_seen"
+    ],
+    "1964": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "2003": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "2039": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "2057": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "2117": [
+      "sampled",
+      "pool_seen"
+    ],
+    "2129": [
+      "sampled",
+      "pool_seen"
+    ],
+    "2147": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "2174": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "2177": [
+      "sampled",
+      "pool_seen"
+    ],
+    "2183": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted",
+      "selected",
+      "initial_assignment",
+      "joint_refit_attempt",
+      "joint_refit_pass",
+      "joint_assignment",
+      "joint_refit_attempt",
+      "joint_refit_pass",
+      "joint_assignment",
+      "joint_pruned_support"
+    ],
+    "2234": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "2258": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "2309": [
+      "sampled",
+      "pool_seen"
+    ],
+    "2333": [
+      "sampled",
+      "pool_seen"
+    ],
+    "2339": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "2384": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "2399": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "2423": [
+      "sampled",
+      "pool_seen"
+    ],
+    "2447": [
+      "sampled",
+      "pool_seen"
+    ],
+    "2483": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "2573": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "2609": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "2624": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "2633": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "2642": [
+      "sampled",
+      "pool_seen"
+    ],
+    "2687": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "2702": [
+      "sampled",
+      "pool_seen"
+    ],
+    "2723": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "2729": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "2753": [
+      "sampled",
+      "pool_seen"
+    ],
+    "2774": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "2792": [
+      "sampled",
+      "pool_seen"
+    ],
+    "2798": [
+      "sampled",
+      "pool_seen"
+    ],
+    "2879": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "2912": [
+      "sampled",
+      "pool_seen"
+    ],
+    "2954": [
+      "sampled",
+      "pool_seen"
+    ],
+    "2969": [
+      "sampled",
+      "pool_seen"
+    ],
+    "2972": [
+      "sampled",
+      "pool_seen"
+    ],
+    "2975": [
+      "sampled",
+      "pool_seen"
+    ],
+    "3014": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "3017": [
+      "sampled",
+      "pool_seen"
+    ],
+    "3083": [
+      "sampled",
+      "pool_seen"
+    ],
+    "3098": [
+      "sampled",
+      "pool_seen"
+    ],
+    "3113": [
+      "sampled",
+      "pool_seen"
+    ],
+    "3119": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "3134": [
+      "sampled",
+      "pool_seen"
+    ],
+    "3143": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "3167": [
+      "sampled",
+      "pool_seen"
+    ],
+    "3209": [
+      "sampled",
+      "pool_seen"
+    ],
+    "3212": [
+      "sampled",
+      "pool_seen"
+    ],
+    "3218": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "3233": [
+      "sampled",
+      "pool_seen"
+    ],
+    "3263": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "3269": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "3344": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "3398": [
+      "sampled",
+      "pool_seen"
+    ],
+    "3431": [
+      "sampled",
+      "pool_seen"
+    ],
+    "3452": [
+      "sampled",
+      "pool_seen"
+    ],
+    "3509": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "3527": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "3533": [
+      "sampled",
+      "pool_seen",
+      "pool_kept",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ],
+    "3599": [
+      "sampled",
+      "pool_seen"
+    ],
+    "3602": [
+      "region_accepted",
+      "screened",
+      "refit_updated",
+      "refit_updated",
+      "accepted"
+    ]
+  },
+  "qualified_assignment_counts": {
+    "71": [],
+    "257": [],
+    "281": [],
+    "512": [],
+    "560": [],
+    "635": [],
+    "677": [],
+    "710": [],
+    "752": [],
+    "788": [],
+    "800": [],
+    "845": [],
+    "959": [],
+    "1076": [],
+    "1085": [],
+    "1109": [],
+    "1193": [],
+    "1238": [],
+    "1274": [],
+    "1502": [],
+    "1532": [],
+    "1559": [],
+    "1658": [],
+    "1664": [],
+    "1733": [],
+    "1829": [],
+    "1832": [],
+    "1859": [],
+    "1898": [],
+    "1913": [],
+    "1955": [],
+    "1964": [],
+    "2003": [],
+    "2039": [],
+    "2057": [],
+    "2117": [],
+    "2129": [],
+    "2147": [],
+    "2174": [],
+    "2177": [],
+    "2183": [
+      {
+        "event": "initial_assignment",
+        "winning_support": 40750
+      },
+      {
+        "event": "joint_assignment",
+        "winning_support": 19781
+      },
+      {
+        "event": "joint_assignment",
+        "winning_support": 35
+      },
+      {
+        "event": "joint_pruned_support",
+        "winning_support": 35
+      }
+    ],
+    "2234": [],
+    "2258": [],
+    "2309": [],
+    "2333": [],
+    "2339": [],
+    "2384": [],
+    "2399": [],
+    "2423": [],
+    "2447": [],
+    "2483": [],
+    "2573": [],
+    "2609": [],
+    "2624": [],
+    "2633": [],
+    "2642": [],
+    "2687": [],
+    "2702": [],
+    "2723": [],
+    "2729": [],
+    "2753": [],
+    "2774": [],
+    "2792": [],
+    "2798": [],
+    "2879": [],
+    "2912": [],
+    "2954": [],
+    "2969": [],
+    "2972": [],
+    "2975": [],
+    "3014": [],
+    "3017": [],
+    "3083": [],
+    "3098": [],
+    "3113": [],
+    "3119": [],
+    "3134": [],
+    "3143": [],
+    "3167": [],
+    "3209": [],
+    "3212": [],
+    "3218": [],
+    "3233": [],
+    "3263": [],
+    "3269": [],
+    "3344": [],
+    "3398": [],
+    "3431": [],
+    "3452": [],
+    "3509": [],
+    "3527": [],
+    "3533": [],
+    "3599": [],
+    "3602": []
+  },
+  "trace_events": 8465,
+  "unique_geometries": 1319,
+  "elapsed_seconds": 198.1731016
+}

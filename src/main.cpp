@@ -42,7 +42,9 @@ void usage() {
         << "  [--min-points N] [--small-min-points N] [--global-iterations N]\n"
         << "  [--local-iterations N] [--adaptive-local-anchors N]\n"
         << "  [--max-refit-rmse-factor VALUE] (0 disables the post-refit gate)\n"
-        << "  [--normal-k N] [--seed N] [--threads N] [--repair-invalid-normals]\n";
+        << "  [--normal-k N] [--seed N] [--threads N] [--repair-invalid-normals]\n"
+        << "  [--surface-experiment NAME] (repeatable; see configs/surface_refine_v4_experiments.json)\n"
+        << "  [--audit-candidates]\n";
 }
 
 template <typename T>
@@ -77,6 +79,8 @@ Arguments parse_args(int argc, char** argv) {
         else if (key == "--adaptive-local-anchors")
             args.config.adaptive_local_anchors = parse_number<int>(value(), "--adaptive-local-anchors");
         else if (key == "--repair-invalid-normals") args.config.repair_invalid_normals = true;
+        else if (key == "--surface-experiment") pcl_eval::enable_surface_experiment(args.config, value());
+        else if (key == "--audit-candidates") args.config.audit_candidates = true;
         else if (key == "--normal-k") args.config.normal_k = parse_number<int>(value(), "--normal-k");
         else if (key == "--max-refit-rmse-factor")
             args.config.max_refit_rmse_factor = parse_number<double>(

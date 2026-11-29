@@ -1,0 +1,20 @@
+{
+  "schema_version": 5,
+  "executable": "build-native/Release/native_surface_refine_safe.exe",
+  "dataset_manifest": "datasets/abc_geometry_v3_manifest.json",
+  "samples": "results/abc_geometry_v3_algorithm/validation_samples",
+  "split": "validation",
+  "distance_ratio": 0.005,
+  "min_points": 1000,
+  "threads": 4,
+  "seed": 1337,
+  "complete_coverage": 0.95,
+  "complete_purity": 0.95,
+  "primary_points": 50000,
+  "parameter_rule": "No new parameters: combine the separately ablated fixed-threshold policy and support connectivity. Only connectivity differs between these two variants.",
+  "variants": [
+    {"name":"fixed","anchor":null,"flags":["compact_memory","safe","fixed_threshold"]},
+    {"name":"fixed_connected","anchor":"fixed","flags":["compact_memory","safe","fixed_threshold","surface_connectivity"]}
+  ],
+  "algorithm_acceptance":"Require all three matched seeds to retain every originally complete face; inspect all coverage and purity changes. GT is only for offline evaluation, not numerical parameter selection."
+}

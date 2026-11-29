@@ -1,0 +1,21 @@
+{
+  "schema_version": 4,
+  "executable": "build-native/Release/native_surface_refine_safe.exe",
+  "dataset_manifest": "datasets/abc_geometry_v3_manifest.json",
+  "samples": "results/abc_geometry_v3_algorithm/validation_samples",
+  "split": "validation",
+  "distance_ratio": 0.005,
+  "min_points": 1000,
+  "threads": 4,
+  "seed": 1337,
+  "complete_coverage": 0.95,
+  "complete_purity": 0.95,
+  "primary_points": 50000,
+  "parameter_rule": "Repeat proposal/threshold controls on finite-only transaction safety. All constants unchanged; GT is offline evaluation only.",
+  "variants": [
+    {"name":"safe_control","anchor":null,"flags":["compact_memory","safe"]},
+    {"name":"safe_dedup","anchor":"safe_control","flags":["compact_memory","safe","dedup_pool"]},
+    {"name":"safe_fixed","anchor":"safe_control","flags":["compact_memory","safe","fixed_threshold"]},
+    {"name":"safe_robust","anchor":"safe_control","flags":["compact_memory","safe","robust_threshold"]}
+  ]
+}

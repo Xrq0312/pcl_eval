@@ -249,7 +249,7 @@ void evaluate_model(PrimitiveModel& model, const Observations& obs,
                     const std::vector<int>& indices, double threshold,
                     double min_normal_alignment) {
     model.points.clear();
-    model.points.reserve(indices.size());
+    // Support is sparse in many candidates. Never reserve N for every model.
     double score = 0.0;
     double squared_error = 0.0;
     for (int index : indices) {
@@ -271,6 +271,59 @@ void evaluate_model(PrimitiveModel& model, const Observations& obs,
     model.rmse = model.points.empty()
         ? std::numeric_limits<double>::infinity()
         : std::sqrt(squared_error / static_cast<double>(model.points.size()));
+}
+
+PrimitiveModel diagnostic_model(const PrimitiveModel& model, bool compact) {
+    if (!compact) return model;
+    PrimitiveModel result;
+    result.type=model.type; result.coefficients=model.coefficients;
+    result.rmse=model.rmse; result.score=model.score; result.fit_threshold=model.fit_threshold;
+    result.proposal_source=model.proposal_source; result.parent_model=model.parent_model;
+    result.local_scope=model.local_scope; result.scope_center=model.scope_center;
+    result.scope_radius=model.scope_radius; result.audit_id=model.audit_id;
+    result.diagnostic_support_points=model.points.empty()?model.diagnostic_support_points:model.points.size();
+    return result;
+}
+
+void audit_event(std::vector<CandidateAuditEntry>* entries, const PrimitiveModel& model,
+                 const std::string& event, const std::vector<int>& sample={},std::int64_t winning_support=-1) {
+    if(entries) entries->push_back({model.audit_id,event,diagnostic_model(model,true),sample,winning_support});
+}
+
+void audit_assignment(std::vector<CandidateAuditEntry>* entries,const std::vector<PrimitiveModel>& models,
+                      const std::vector<int>& labels,const std::string& event) {
+    if(!entries)return;
+    std::vector<std::int64_t> counts(models.size(),0);
+    for(int label:labels)if(label>=0)++counts[label];
+    for(std::size_t m=0;m<models.size();++m)audit_event(entries,models[m],event,{},counts[m]);
+}
+
+double sampled_residual_quantile(const Observations& obs, const std::vector<int>& points,
+                                const PrimitiveModel& model, double q) {
+    if (points.empty() || !finite_coefficients(model)) return std::numeric_limits<double>::infinity();
+    std::vector<double> errors;
+    const auto stride=std::max<std::size_t>(1,(points.size()+4095)/4096);
+    for (std::size_t j=0;j<points.size();j+=stride) errors.push_back(residual(model,obs.points[points[j]]));
+    const auto k=static_cast<std::size_t>(q*(errors.size()-1));
+    std::nth_element(errors.begin(),errors.begin()+k,errors.end());
+    return errors[k];
+}
+
+double joint_threshold(const Observations& obs, const Config& config,
+                       const PrimitiveModel& model, double threshold) {
+    if (config.joint_threshold_policy=="fixed") return threshold;
+    if (config.joint_threshold_policy=="robust") {
+        const double median=sampled_residual_quantile(obs,model.points,model,.5);
+        std::vector<double> deviations;
+        const auto stride=std::max<std::size_t>(1,(model.points.size()+4095)/4096);
+        for(std::size_t j=0;j<model.points.size();j+=stride)
+            deviations.push_back(std::abs(residual(model,obs.points[model.points[j]])-median));
+        if(deviations.empty()) return threshold;
+        const auto k=deviations.size()/2;
+        std::nth_element(deviations.begin(),deviations.begin()+k,deviations.end());
+        return std::clamp(median+3.0*1.4826*deviations[k],.1*threshold,threshold);
+    }
+    return std::clamp(4.0*model.rmse,threshold,3.0*threshold);
 }
 
 bool refit_plane(const Observations& obs, const std::vector<int>& indices, PrimitiveModel& model) {
@@ -393,6 +446,21 @@ bool geometry_is_observable(const PrimitiveModel& model, const Observations& obs
     // A plane fitted as a huge sphere/cylinder has effectively rank-one normals.
     // Requiring measurable normal variation rejects that ill-conditioned fit.
     return eigenvalues[1] / largest >= 0.012;
+}
+
+bool refit_transaction(const Observations& obs, const Config& config,
+                       const std::vector<int>& support, double threshold, PrimitiveModel& model) {
+    if (!config.transactional_refit) return refit_model(obs,support,model);
+    const bool old_valid=finite_coefficients(model);
+    auto trial=diagnostic_model(model,true);
+    if (!refit_model(obs,support,trial) || !finite_coefficients(trial)) return old_valid;
+    if(config.refit_drift_guard) {
+        const double before=sampled_residual_quantile(obs,support,model,.8);
+        const double after=sampled_residual_quantile(obs,support,trial,.8);
+        if (!std::isfinite(after) || after>std::max(1.05*before,.1*threshold)) return old_valid;
+    }
+    model.type=trial.type; model.coefficients=std::move(trial.coefficients);
+    return true;
 }
 
 Observations prepare_observations(const std::vector<Eigen::Vector3d>& points,
@@ -636,12 +704,29 @@ std::vector<int> sample_distinct(const std::vector<int>& source, int count,
     return static_cast<int>(result.size()) == count ? result : std::vector<int>{};
 }
 
-void trim_pool(std::vector<Candidate>& pool, int limit) {
+void trim_pool(std::vector<Candidate>& pool, int limit, bool deduplicate=false) {
     std::sort(pool.begin(), pool.end(), [](const Candidate& a, const Candidate& b) {
         if (a.model.score != b.model.score) return a.model.score > b.model.score;
         if (a.model.rmse != b.model.rmse) return a.model.rmse < b.model.rmse;
         return a.model.coefficients < b.model.coefficients;
     });
+    if(deduplicate) {
+        std::vector<Candidate> unique;
+        for(auto& candidate:pool) {
+            std::sort(candidate.model.points.begin(),candidate.model.points.end());
+            bool duplicate=false;
+            for(const auto& kept:unique) {
+                if(candidate.model.type!=kept.model.type) continue;
+                std::vector<int> overlap;
+                std::set_intersection(candidate.model.points.begin(),candidate.model.points.end(),
+                    kept.model.points.begin(),kept.model.points.end(),std::back_inserter(overlap));
+                const auto smaller=std::min(candidate.model.points.size(),kept.model.points.size());
+                if(smaller>=12 && overlap.size()>=.90*smaller) {duplicate=true;break;}
+            }
+            if(!duplicate) unique.push_back(std::move(candidate));
+        }
+        pool=std::move(unique);
+    }
     if (static_cast<int>(pool.size()) > limit) pool.resize(limit);
 }
 
@@ -747,7 +832,8 @@ std::vector<Candidate> generate_proposals(
     std::vector<PrimitiveModel>* screened,
     std::vector<PrimitiveModel>* refit_failed,
     std::vector<PrimitiveModel>* filtered,
-    std::map<std::string, std::uint64_t>* counts) {
+    std::map<std::string, std::uint64_t>* counts,
+    std::vector<CandidateAuditEntry>* audit=nullptr) {
     const int n = static_cast<int>(obs.points.size());
     std::vector<int> all(n);
     std::iota(all.begin(), all.end(), 0);
@@ -772,6 +858,7 @@ std::vector<Candidate> generate_proposals(
                                    : config.proposal_pool_size / 10);
     };
     std::vector<Candidate> region_candidates;
+    int audit_id=0;
 
     auto propose = [&](PrimitiveType type, const std::vector<int>& source,
                        const std::string& origin, int local_scale = -1) {
@@ -782,9 +869,15 @@ std::vector<Candidate> generate_proposals(
         auto sample = sample_distinct(source, sample_count, rng);
         if (sample.empty()) { count("invalid_sample"); return; }
         PrimitiveModel model;
-        if (!model_from_sample(type, obs, sample, max_radius, model)) {
+        const int id=audit_id++;
+        const bool valid=model_from_sample(type,obs,sample,max_radius,model);
+        model.audit_id=id;
+        model.fit_threshold=threshold; model.proposal_source=origin;
+        if (!valid) {
+            audit_event(audit,model,"invalid_model",sample);
             count("invalid_model"); return;
         }
+        audit_event(audit,model,"sampled",sample);
         model.proposal_source = origin;
         std::vector<int> validation;
         const bool verify_local = local_pilot && local_scale >= 0;
@@ -804,10 +897,12 @@ std::vector<Candidate> generate_proposals(
             0.55 * std::min(config.min_points, static_cast<int>(source.size()) / 4) *
             validation.size() / source.size())) : pilot_min;
         if (static_cast<int>(model.points.size()) < required) {
+            audit_event(audit,model,"pilot_rejected");
             count("pilot_rejected"); return;
         }
         if (model.points.size() >= 12 &&
             !geometry_is_observable(model, obs, model.points, threshold)) {
+            audit_event(audit,model,"pilot_observability_rejected");
             count("observability_rejected"); return;
         }
         count("pilot_passed");
@@ -818,8 +913,9 @@ std::vector<Candidate> generate_proposals(
         int slot = type == PrimitiveType::Plane ? 0 : type == PrimitiveType::Sphere ? 1 : 2;
         if (quota && local_scale >= 0) slot += 3 * (local_scale + 1);
         pools[slot].push_back({std::move(model)});
+        audit_event(audit,pools[slot].back().model,"pool_seen");
         if (static_cast<int>(pools[slot].size()) > 2 * pool_limit(slot))
-            trim_pool(pools[slot], pool_limit(slot));
+            trim_pool(pools[slot], pool_limit(slot),config.deduplicate_pool);
     };
 
     for (int iteration = 0; iteration < config.global_iterations; ++iteration) {
@@ -860,13 +956,15 @@ std::vector<Candidate> generate_proposals(
             for (PrimitiveType type : {PrimitiveType::Plane, PrimitiveType::Sphere,
                                        PrimitiveType::Cylinder}) {
                 PrimitiveModel model;
-                model.type = type;
-                if (!refit_model(obs, region, model)) continue;
+                model.type = type; model.audit_id=audit_id++;
+                model.fit_threshold=threshold;
+                if (!refit_transaction(obs,config,region,threshold,model)) continue;
                 model.proposal_source = "smooth_region";
                 evaluate_model(model, obs, region, threshold, minimum_alignment);
                 if (static_cast<int>(model.points.size()) < config.min_points) continue;
                 if (!geometry_is_observable(model, obs, model.points, threshold)) continue;
                 region_candidates.push_back({std::move(model)});
+                audit_event(audit,region_candidates.back().model,"region_accepted");
             }
         }
     }
@@ -874,9 +972,12 @@ std::vector<Candidate> generate_proposals(
     std::vector<Candidate> result;
     for (int slot = 0; slot < 18; ++slot) {
         auto& pool = pools[slot];
-        trim_pool(pool, pool_limit(slot));
+        trim_pool(pool, pool_limit(slot),config.deduplicate_pool);
         for (const auto& candidate : pool)
+        {
             ++(*counts)[candidate.model.proposal_source + ":pool_retained"];
+            audit_event(audit,candidate.model,"pool_kept");
+        }
         region_candidates.insert(region_candidates.end(),
                                  std::make_move_iterator(pool.begin()),
                                  std::make_move_iterator(pool.end()));
@@ -885,18 +986,22 @@ std::vector<Candidate> generate_proposals(
     for (auto& candidate : region_candidates) {
         evaluate_model(candidate.model, obs, all, threshold, minimum_alignment);
         candidate.model.fit_threshold = threshold;
-        if (screened != nullptr) screened->push_back(candidate.model);
+        if (screened != nullptr) screened->push_back(diagnostic_model(candidate.model,config.compact_memory));
+        audit_event(audit,candidate.model,"screened");
         for (int pass = 0; pass < 2 &&
              static_cast<int>(candidate.model.points.size()) >= candidate_minimum; ++pass) {
             const auto support = candidate.model.points;
-            if (!refit_model(obs, support, candidate.model)) {
-                if (refit_failed != nullptr) refit_failed->push_back(candidate.model);
+            const auto before=candidate.model.coefficients;
+            if (!refit_transaction(obs,config,support,threshold,candidate.model)) {
+                if (refit_failed != nullptr) refit_failed->push_back(diagnostic_model(candidate.model,config.compact_memory));
+                audit_event(audit,candidate.model,"refit_failed");
                 break;
             }
+            audit_event(audit,candidate.model,before==candidate.model.coefficients?"refit_unchanged":"refit_updated");
             candidate.model.proposal_source += "+refit";
             const bool adaptive = uses_joint_assignment(config.stage);
             const double adaptive_threshold = adaptive
-                ? std::clamp(4.0 * candidate.model.rmse, threshold, 3.0 * threshold)
+                ? joint_threshold(obs,config,candidate.model,threshold)
                 : threshold;
             candidate.model.fit_threshold = adaptive_threshold;
             evaluate_model(candidate.model, obs, all, adaptive_threshold, minimum_alignment);
@@ -904,10 +1009,24 @@ std::vector<Candidate> generate_proposals(
         if (static_cast<int>(candidate.model.points.size()) >= candidate_minimum &&
             finite_coefficients(candidate.model) &&
             geometry_is_observable(candidate.model, obs, candidate.model.points, threshold))
+        {
+            audit_event(audit,candidate.model,"accepted");
+            // Full support is reproducible from input and parameters. Keep its
+            // count for ranking, materialize only one candidate at selection.
+            if(config.compact_memory)candidate.model=diagnostic_model(candidate.model,true);
             result.push_back(std::move(candidate));
-        else if (filtered != nullptr)
-            filtered->push_back(candidate.model);
+        }
+        else {
+            audit_event(audit,candidate.model,static_cast<int>(candidate.model.points.size())<candidate_minimum?
+                "filtered_support":"filtered_observability");
+            if (filtered != nullptr) filtered->push_back(diagnostic_model(candidate.model,config.compact_memory));
+        }
     }
+    std::uint64_t capacity=0,logical=0;
+    for(const auto& candidate:result){capacity+=sizeof(int)*candidate.model.points.capacity();
+        logical+=candidate.model.points.empty()?candidate.model.diagnostic_support_points:candidate.model.points.size();}
+    (*counts)["memory:retained_candidate_index_bytes"]=capacity;
+    (*counts)["memory:logical_candidate_support_points"]=logical;
     return result;
 }
 
@@ -923,10 +1042,11 @@ double support_iou(const std::vector<int>& a, const std::vector<int>& b) {
 }
 
 std::vector<PrimitiveModel> select_models(std::vector<Candidate> candidates,
-                                          const Config& config, int point_count) {
+                                          const Config& config, int point_count,const Observations* obs=nullptr) {
+    auto support_size=[](const PrimitiveModel& m){return m.points.empty()?m.diagnostic_support_points:m.points.size();};
     const bool balanced = config.stage == PipelineStage::BalancedSelection;
     auto quality = [&](const PrimitiveModel& model) {
-        const double points = static_cast<double>(std::max<std::size_t>(1, model.points.size()));
+        const double points = static_cast<double>(std::max<std::size_t>(1, support_size(model)));
         if (!balanced) return model.score / std::sqrt(points);
         const double threshold = model.fit_threshold > 0.0
             ? model.fit_threshold : config.distance_threshold;
@@ -941,16 +1061,26 @@ std::vector<PrimitiveModel> select_models(std::vector<Candidate> candidates,
         return a.model.rmse < b.model.rmse;
     });
     std::vector<unsigned char> covered(point_count, 0);
+    std::vector<int> all;
+    if(config.compact_memory){all.resize(point_count);std::iota(all.begin(),all.end(),0);}
     std::vector<PrimitiveModel> selected;
     for (auto& candidate : candidates) {
         if (static_cast<int>(selected.size()) >= config.max_models) break;
         if (balanced) {
             const double count = static_cast<double>(
-                std::max<std::size_t>(1, candidate.model.points.size()));
+                std::max<std::size_t>(1, support_size(candidate.model)));
             const double threshold = candidate.model.fit_threshold > 0.0
                 ? candidate.model.fit_threshold : config.distance_threshold;
             if (candidate.model.score / count < 0.65 ||
                 candidate.model.rmse / std::max(threshold, kEps) > 0.60) continue;
+        }
+        if(candidate.model.points.empty() && candidate.model.diagnostic_support_points>0) {
+            if(!obs)throw std::runtime_error("candidate support materialization requires observations");
+            const auto expected=candidate.model.diagnostic_support_points;
+            const double score=candidate.model.score,rmse=candidate.model.rmse;
+            evaluate_model(candidate.model,*obs,all,candidate.model.fit_threshold,std::cos(config.normal_angle_deg*kPi/180.0));
+            if(candidate.model.points.size()!=expected)throw std::runtime_error("candidate support changed during materialization");
+            candidate.model.score=score;candidate.model.rmse=rmse;
         }
         bool duplicate = false;
         for (const auto& existing : selected) {
@@ -963,13 +1093,22 @@ std::vector<PrimitiveModel> select_models(std::vector<Candidate> candidates,
                 break;
             }
         }
-        if (duplicate) continue;
+        if (duplicate) {
+            if(config.compact_memory)std::vector<int>().swap(candidate.model.points);
+            continue;
+        }
         const int novel = static_cast<int>(std::count_if(
             candidate.model.points.begin(), candidate.model.points.end(),
             [&](int index) { return !covered[index]; }));
-        if (novel < std::max(8, effective_min_points(config) / 2)) continue;
+        if (novel < std::max(8, effective_min_points(config) / 2)) {
+            if(config.compact_memory)std::vector<int>().swap(candidate.model.points);
+            continue;
+        }
         if (balanced && novel < static_cast<int>(
-                std::ceil(0.30 * candidate.model.points.size()))) continue;
+                std::ceil(0.30 * candidate.model.points.size()))) {
+            if(config.compact_memory)std::vector<int>().swap(candidate.model.points);
+            continue;
+        }
         for (int index : candidate.model.points) covered[index] = 1;
         selected.push_back(std::move(candidate.model));
     }
@@ -1010,7 +1149,7 @@ std::vector<int> assign_points(const Observations& obs,
 
 void compact_and_refit(Observations& obs, const Config& config, double threshold,
                        double support_prior_weight, std::vector<PrimitiveModel>& models,
-                       std::vector<int>& labels) {
+                       std::vector<int>& labels,std::vector<CandidateAuditEntry>* audit=nullptr) {
     std::vector<PrimitiveModel> kept;
     std::vector<int> remap(models.size(), -1);
     const int minimum_points = effective_min_points(config);
@@ -1018,11 +1157,17 @@ void compact_and_refit(Observations& obs, const Config& config, double threshold
         std::vector<int> support;
         for (std::size_t i = 0; i < labels.size(); ++i)
             if (labels[i] == static_cast<int>(model_id)) support.push_back(static_cast<int>(i));
-        if (static_cast<int>(support.size()) < minimum_points) continue;
-        PrimitiveModel model = models[model_id];
+        if (static_cast<int>(support.size()) < minimum_points) {
+            audit_event(audit,models[model_id],"joint_pruned_support",{},static_cast<std::int64_t>(support.size()));continue;
+        }
+        PrimitiveModel model = config.compact_memory?diagnostic_model(models[model_id],true):models[model_id];
         const double previous_threshold = model.fit_threshold > 0.0
             ? model.fit_threshold : threshold;
-        if (!refit_model(obs, support, model)) continue;
+        audit_event(audit,model,"joint_refit_attempt");
+        if (!refit_transaction(obs,config,support,previous_threshold,model)) {
+            audit_event(audit,model,"joint_refit_failed");continue;
+        }
+        audit_event(audit,model,"joint_refit_pass");
         model.points = std::move(support);
         double squared = 0.0;
         for (int index : model.points) { const double r = residual(model, obs.points[index]); squared += r * r; }
@@ -1035,7 +1180,7 @@ void compact_and_refit(Observations& obs, const Config& config, double threshold
         if (config.stage == PipelineStage::BalancedSelection &&
             model.rmse > 0.45 * previous_threshold) continue;
         if (uses_joint_assignment(config.stage)) {
-            model.fit_threshold = std::clamp(4.0 * model.rmse, threshold, 3.0 * threshold);
+            model.fit_threshold = joint_threshold(obs,config,model,threshold);
         } else {
             model.fit_threshold = threshold;
         }
@@ -1047,6 +1192,7 @@ void compact_and_refit(Observations& obs, const Config& config, double threshold
     const double minimum_alignment = std::cos(config.normal_angle_deg * kPi / 180.0);
     labels = assign_points(obs, models, threshold, minimum_alignment,
                            support_prior_weight);
+    audit_assignment(audit,models,labels,"joint_assignment");
 }
 
 std::vector<std::vector<int>> connected_components(const Observations& obs,
@@ -1223,6 +1369,37 @@ PipelineStage parse_stage(const std::string& value) {
     throw std::runtime_error("unknown stage: " + value);
 }
 
+void enable_surface_experiment(Config& config,const std::string& name) {
+    if(name=="baseline")return;
+    if(name=="legal_support")config.surface_legal_support=true;
+    else if(name=="redistribute")config.surface_redistribute=true;
+    else if(name=="knn_union")config.surface_knn_union=true;
+    else if(name=="transactional"){config.transactional_refit=true;config.refit_drift_guard=true;}
+    else if(name=="finite_transaction"){config.transactional_refit=true;config.refit_drift_guard=false;}
+    else if(name=="no_support_prior")config.joint_support_prior=0.0;
+    else if(name=="safe") {
+        config.surface_legal_support=true;config.surface_redistribute=true;
+        config.surface_knn_union=true;config.transactional_refit=true;config.refit_drift_guard=false;
+    }
+    else if(name=="recommended") {
+        enable_surface_experiment(config,"compact_memory");
+        enable_surface_experiment(config,"correctness");
+        enable_surface_experiment(config,"no_support_prior");
+        enable_surface_experiment(config,"surface_connectivity");
+    }
+    else if(name=="dedup_pool")config.deduplicate_pool=true;
+    else if(name=="fixed_threshold")config.joint_threshold_policy="fixed";
+    else if(name=="robust_threshold")config.joint_threshold_policy="robust";
+    else if(name=="soft_boundary")config.surface_soft_boundary=true;
+    else if(name=="rescue")config.surface_rescue=true;
+    else if(name=="surface_connectivity")config.surface_connectivity=true;
+    else if(name=="compact_memory")config.compact_memory=true;
+    else if(name=="correctness") {
+        config.surface_legal_support=true;config.surface_redistribute=true;
+        config.surface_knn_union=true;config.transactional_refit=true;config.refit_drift_guard=true;
+    } else throw std::runtime_error("unknown surface experiment: "+name);
+}
+
 PreparedNormals prepare_input_normals(const std::vector<Eigen::Vector3d>& points,
                                      const Config& config,
                                      const std::vector<Eigen::Vector3d>* supplied_normals,
@@ -1265,30 +1442,40 @@ FitResult fit_primitives(const std::vector<Eigen::Vector3d>& points,
     auto candidates = generate_proposals(
         obs, config, result.distance_threshold, result.spacing,
         &result.screened_proposals, &result.refit_failed_proposals,
-        &result.filtered_proposals, &result.proposal_counts);
+        &result.filtered_proposals, &result.proposal_counts,
+        config.audit_candidates?&result.candidate_audit:nullptr);
     result.proposals.reserve(candidates.size());
-    for (const auto& candidate : candidates) result.proposals.push_back(candidate.model);
+    for (const auto& candidate : candidates) result.proposals.push_back(diagnostic_model(candidate.model,config.compact_memory));
     result.timing.proposals = seconds(proposal_begin, Clock::now());
 
     const auto selection_begin = Clock::now();
-    auto models = select_models(std::move(candidates), config, static_cast<int>(points.size()));
-    result.selected_models = models;
+    auto models = select_models(std::move(candidates), config, static_cast<int>(points.size()),&obs);
+    std::uint64_t selected_bytes=0;for(const auto& model:models)selected_bytes+=sizeof(int)*model.points.capacity();
+    result.proposal_counts["memory:selected_support_capacity_bytes"]=selected_bytes;
+    for(const auto& model:models) {
+        result.selected_models.push_back(diagnostic_model(model,config.compact_memory));
+        audit_event(config.audit_candidates?&result.candidate_audit:nullptr,model,"selected");
+    }
     const double minimum_alignment = std::cos(config.normal_angle_deg * kPi / 180.0);
     const bool joint_stage = uses_joint_assignment(config.stage);
     const double support_prior_weight = config.stage == PipelineStage::BalancedSelection
         ? 0.0 : (joint_stage ? config.joint_support_prior : 0.0);
     auto labels = assign_points(obs, models, result.distance_threshold, minimum_alignment,
                                 support_prior_weight);
+    audit_assignment(config.audit_candidates?&result.candidate_audit:nullptr,models,labels,"initial_assignment");
     result.timing.selection = seconds(selection_begin, Clock::now());
 
     const auto refinement_begin = Clock::now();
     for (int pass = 0; pass < config.refinement_iterations; ++pass) {
         compact_and_refit(obs, config, result.distance_threshold, support_prior_weight,
-                          models, labels);
+                          models, labels,config.audit_candidates?&result.candidate_audit:nullptr);
     }
     compact_and_refit(obs, config, result.distance_threshold, support_prior_weight,
-                      models, labels);
-    result.premerge_models = models;
+                      models, labels,config.audit_candidates?&result.candidate_audit:nullptr);
+    for(const auto& model:models) {
+        result.premerge_models.push_back(diagnostic_model(model,config.compact_memory));
+        audit_event(config.audit_candidates?&result.candidate_audit:nullptr,model,"premerge");
+    }
     result.premerge_labels = labels;
     result.timing.refinement = seconds(refinement_begin, Clock::now());
 
@@ -1301,7 +1488,7 @@ FitResult fit_primitives(const std::vector<Eigen::Vector3d>& points,
                config.stage == PipelineStage::SurfaceRefine ||
                config.stage == PipelineStage::SurfaceRegions) {
         refine_surface_instances(obs, config, result.distance_threshold, result.spacing,
-                                 models, labels, result.proposal_counts);
+                                 models, labels, result.proposal_counts,config.audit_candidates?&result.candidate_audit:nullptr);
         result.models = std::move(models);
         result.labels = std::move(labels);
     } else {

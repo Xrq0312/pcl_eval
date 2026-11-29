@@ -1,0 +1,419 @@
+{
+  "finite_safety/baseline": {
+    "seeds": [
+      1337,
+      2027,
+      7331
+    ],
+    "gains": 0,
+    "losses": 0,
+    "complete_counts": {
+      "1337": 22,
+      "2027": 19,
+      "7331": 22
+    },
+    "eligible_complete_metric": false,
+    "largest_coverage_drop": 0.0,
+    "largest_purity_drop": 0.0
+  },
+  "finite_safety/finite_transaction": {
+    "seeds": [
+      1337,
+      2027,
+      7331
+    ],
+    "gains": 0,
+    "losses": 0,
+    "complete_counts": {
+      "1337": 22,
+      "2027": 19,
+      "7331": 22
+    },
+    "eligible_complete_metric": false,
+    "largest_coverage_drop": 0.0,
+    "largest_purity_drop": 0.0
+  },
+  "finite_safety/prior_connectivity": {
+    "seeds": [
+      1337
+    ],
+    "gains": 2,
+    "losses": 1,
+    "complete_counts": {
+      "1337": 23
+    },
+    "eligible_complete_metric": false,
+    "largest_coverage_drop": -1.0,
+    "largest_purity_drop": -0.9994881450743104
+  },
+  "finite_safety/prior_rescue": {
+    "seeds": [
+      1337
+    ],
+    "gains": 1,
+    "losses": 1,
+    "complete_counts": {
+      "1337": 22
+    },
+    "eligible_complete_metric": false,
+    "largest_coverage_drop": -0.9354000914494742,
+    "largest_purity_drop": -0.0004277774505909715
+  },
+  "finite_safety/rescue_connectivity": {
+    "seeds": [
+      1337
+    ],
+    "gains": 1,
+    "losses": 0,
+    "complete_counts": {
+      "1337": 23
+    },
+    "eligible_complete_metric": false,
+    "largest_coverage_drop": -6.398976163812797e-05,
+    "largest_purity_drop": 0.0
+  },
+  "finite_safety/safe": {
+    "seeds": [
+      1337,
+      2027,
+      7331
+    ],
+    "gains": 0,
+    "losses": 0,
+    "complete_counts": {
+      "1337": 22,
+      "2027": 19,
+      "7331": 22
+    },
+    "eligible_complete_metric": false,
+    "largest_coverage_drop": 0.0,
+    "largest_purity_drop": 0.0
+  },
+  "finite_safety/safe_connectivity": {
+    "seeds": [
+      1337,
+      2027,
+      7331
+    ],
+    "gains": 3,
+    "losses": 0,
+    "complete_counts": {
+      "1337": 23,
+      "2027": 20,
+      "7331": 23
+    },
+    "eligible_complete_metric": true,
+    "largest_coverage_drop": -0.0001218832706504358,
+    "largest_purity_drop": 0.0
+  },
+  "finite_safety/safe_prior": {
+    "seeds": [
+      1337
+    ],
+    "gains": 1,
+    "losses": 1,
+    "complete_counts": {
+      "1337": 22
+    },
+    "eligible_complete_metric": false,
+    "largest_coverage_drop": -1.0,
+    "largest_purity_drop": -0.9994881450743104
+  },
+  "finite_safety/safe_rescue": {
+    "seeds": [
+      1337
+    ],
+    "gains": 0,
+    "losses": 0,
+    "complete_counts": {
+      "1337": 22
+    },
+    "eligible_complete_metric": false,
+    "largest_coverage_drop": 0.0,
+    "largest_purity_drop": 0.0
+  },
+  "fixed_connected/fixed": {
+    "seeds": [
+      1337,
+      2027,
+      7331
+    ],
+    "gains": 3,
+    "losses": 0,
+    "complete_counts": {
+      "1337": 23,
+      "2027": 21,
+      "7331": 22
+    },
+    "eligible_complete_metric": true,
+    "largest_coverage_drop": -1.0,
+    "largest_purity_drop": -0.7143255893846352
+  },
+  "fixed_connected/fixed_connected": {
+    "seeds": [
+      1337,
+      2027,
+      7331
+    ],
+    "gains": 6,
+    "losses": 0,
+    "complete_counts": {
+      "1337": 24,
+      "2027": 22,
+      "7331": 23
+    },
+    "eligible_complete_metric": true,
+    "largest_coverage_drop": -1.0,
+    "largest_purity_drop": -0.7143255893846352
+  },
+  "interactions/guard_prior_connected": {
+    "seeds": [
+      1337,
+      2027,
+      7331
+    ],
+    "gains": 8,
+    "losses": 0,
+    "complete_counts": {
+      "1337": 24,
+      "2027": 23,
+      "7331": 24
+    },
+    "eligible_complete_metric": true,
+    "largest_coverage_drop": -0.27575996841689693,
+    "largest_purity_drop": -0.00431169255698205
+  },
+  "interactions/joint_guard_prior": {
+    "seeds": [
+      1337,
+      2027,
+      7331
+    ],
+    "gains": 5,
+    "losses": 0,
+    "complete_counts": {
+      "1337": 23,
+      "2027": 22,
+      "7331": 23
+    },
+    "eligible_complete_metric": true,
+    "largest_coverage_drop": -0.19246145059965736,
+    "largest_purity_drop": -0.021742008485081232
+  },
+  "phase1/baseline": {
+    "seeds": [
+      1337,
+      2027,
+      7331
+    ],
+    "gains": 0,
+    "losses": 0,
+    "complete_counts": {
+      "1337": 22,
+      "2027": 19,
+      "7331": 22
+    },
+    "eligible_complete_metric": false,
+    "largest_coverage_drop": 0.0,
+    "largest_purity_drop": 0.0
+  },
+  "phase1/correctness": {
+    "seeds": [
+      1337,
+      2027,
+      7331
+    ],
+    "gains": 3,
+    "losses": 1,
+    "complete_counts": {
+      "1337": 22,
+      "2027": 21,
+      "7331": 22
+    },
+    "eligible_complete_metric": false,
+    "largest_coverage_drop": -1.0,
+    "largest_purity_drop": -0.9994881450743104
+  },
+  "phase1/dedup_pool": {
+    "seeds": [
+      1337
+    ],
+    "gains": 1,
+    "losses": 1,
+    "complete_counts": {
+      "1337": 22
+    },
+    "eligible_complete_metric": false,
+    "largest_coverage_drop": -1.0,
+    "largest_purity_drop": -0.9994881450743104
+  },
+  "phase1/fixed_threshold": {
+    "seeds": [
+      1337
+    ],
+    "gains": 1,
+    "losses": 1,
+    "complete_counts": {
+      "1337": 22
+    },
+    "eligible_complete_metric": false,
+    "largest_coverage_drop": -1.0,
+    "largest_purity_drop": -0.7143255893846352
+  },
+  "phase1/knn_union": {
+    "seeds": [
+      1337
+    ],
+    "gains": 0,
+    "losses": 0,
+    "complete_counts": {
+      "1337": 22
+    },
+    "eligible_complete_metric": false,
+    "largest_coverage_drop": 0.0,
+    "largest_purity_drop": 0.0
+  },
+  "phase1/legal_support": {
+    "seeds": [
+      1337
+    ],
+    "gains": 0,
+    "losses": 0,
+    "complete_counts": {
+      "1337": 22
+    },
+    "eligible_complete_metric": false,
+    "largest_coverage_drop": 0.0,
+    "largest_purity_drop": 0.0
+  },
+  "phase1/redistribute": {
+    "seeds": [
+      1337
+    ],
+    "gains": 0,
+    "losses": 0,
+    "complete_counts": {
+      "1337": 22
+    },
+    "eligible_complete_metric": false,
+    "largest_coverage_drop": 0.0,
+    "largest_purity_drop": 0.0
+  },
+  "phase1/rescue": {
+    "seeds": [
+      1337
+    ],
+    "gains": 1,
+    "losses": 1,
+    "complete_counts": {
+      "1337": 22
+    },
+    "eligible_complete_metric": false,
+    "largest_coverage_drop": -0.9245541838134431,
+    "largest_purity_drop": -0.003650990506555818
+  },
+  "phase1/robust_threshold": {
+    "seeds": [
+      1337
+    ],
+    "gains": 1,
+    "losses": 1,
+    "complete_counts": {
+      "1337": 22
+    },
+    "eligible_complete_metric": false,
+    "largest_coverage_drop": -1.0,
+    "largest_purity_drop": -0.7143255893846352
+  },
+  "phase1/soft_boundary": {
+    "seeds": [
+      1337
+    ],
+    "gains": 1,
+    "losses": 13,
+    "complete_counts": {
+      "1337": 10
+    },
+    "eligible_complete_metric": false,
+    "largest_coverage_drop": -1.0,
+    "largest_purity_drop": -0.9994881450743104
+  },
+  "phase1/surface_connectivity": {
+    "seeds": [
+      1337
+    ],
+    "gains": 2,
+    "losses": 1,
+    "complete_counts": {
+      "1337": 23
+    },
+    "eligible_complete_metric": false,
+    "largest_coverage_drop": -1.0,
+    "largest_purity_drop": -0.9994881450743104
+  },
+  "phase1/transactional": {
+    "seeds": [
+      1337
+    ],
+    "gains": 1,
+    "losses": 1,
+    "complete_counts": {
+      "1337": 22
+    },
+    "eligible_complete_metric": false,
+    "largest_coverage_drop": -1.0,
+    "largest_purity_drop": -0.9994881450743104
+  },
+  "safe_controls/safe_control": {
+    "seeds": [
+      1337
+    ],
+    "gains": 0,
+    "losses": 0,
+    "complete_counts": {
+      "1337": 22
+    },
+    "eligible_complete_metric": false,
+    "largest_coverage_drop": 0.0,
+    "largest_purity_drop": 0.0
+  },
+  "safe_controls/safe_dedup": {
+    "seeds": [
+      1337
+    ],
+    "gains": 1,
+    "losses": 1,
+    "complete_counts": {
+      "1337": 22
+    },
+    "eligible_complete_metric": false,
+    "largest_coverage_drop": -1.0,
+    "largest_purity_drop": -0.9994881450743104
+  },
+  "safe_controls/safe_fixed": {
+    "seeds": [
+      1337
+    ],
+    "gains": 1,
+    "losses": 0,
+    "complete_counts": {
+      "1337": 23
+    },
+    "eligible_complete_metric": false,
+    "largest_coverage_drop": -1.0,
+    "largest_purity_drop": -0.7143255893846352
+  },
+  "safe_controls/safe_robust": {
+    "seeds": [
+      1337
+    ],
+    "gains": 1,
+    "losses": 1,
+    "complete_counts": {
+      "1337": 22
+    },
+    "eligible_complete_metric": false,
+    "largest_coverage_drop": -1.0,
+    "largest_purity_drop": -0.7143255893846352
+  }
+}

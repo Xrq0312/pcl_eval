@@ -1,0 +1,32 @@
+{
+  "schema_version": 2,
+  "baseline_commit": "7d6e4d37a7fafde42e3746554ec4d0dbd7f1e67f",
+  "executable": "build-native/Release/native_surface_refine_safe.exe",
+  "dataset_manifest": "datasets/abc_geometry_v3_manifest.json",
+  "samples": "results/abc_geometry_v3_algorithm/validation_samples",
+  "split": "validation",
+  "test_policy": "Do not run test15. GT only for offline evaluation and failure attribution.",
+  "distance_ratio": 0.005,
+  "min_points": 1000,
+  "threads": 4,
+  "seed": 1337,
+  "stability_seeds": [2027, 7331],
+  "complete_coverage": 0.95,
+  "complete_purity": 0.95,
+  "primary_points": 50000,
+  "parameter_rule": "No new numerical constants. Separate finite-parameter transaction safety from the optional drift rejection strategy; keep all geometry and candidate constants from phase one.",
+  "variants": [
+    {"name":"baseline","anchor":null,"flags":["compact_memory"]},
+    {"name":"finite_transaction","anchor":"baseline","flags":["compact_memory","finite_transaction"]},
+    {"name":"safe","anchor":"finite_transaction","flags":["compact_memory","safe"]},
+    {"name":"safe_prior","anchor":"safe","flags":["compact_memory","safe","no_support_prior"]},
+    {"name":"safe_rescue","anchor":"safe","flags":["compact_memory","safe","rescue"]},
+    {"name":"safe_boundary","anchor":"safe","flags":["compact_memory","safe","soft_boundary"]},
+    {"name":"safe_connectivity","anchor":"safe","flags":["compact_memory","safe","surface_connectivity"]},
+    {"name":"prior_rescue","anchor":"safe_prior","flags":["compact_memory","safe","no_support_prior","rescue"],"role":"interaction check after separate ablations"},
+    {"name":"prior_boundary","anchor":"safe_prior","flags":["compact_memory","safe","no_support_prior","soft_boundary"],"role":"interaction check after separate ablations"},
+    {"name":"rescue_connectivity","anchor":"safe_rescue","flags":["compact_memory","safe","rescue","surface_connectivity"],"role":"interaction check after separate ablations"},
+    {"name":"prior_connectivity","anchor":"safe_prior","flags":["compact_memory","safe","no_support_prior","surface_connectivity"],"role":"interaction check after separate ablations"}
+  ],
+  "algorithm_acceptance": "Compare every face against both its anchor and original baseline. Require no complete-face losses and a positive effect benefit across all three matched seeds before recommendation. Never use GT to adjust numeric constants."
+}

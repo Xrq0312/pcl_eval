@@ -1,0 +1,15 @@
+Test project C:/Users/13437/Desktop/past/sx/pcl_eval/build-native
+    Start 1: surface_invariant_tests
+1/5 Test #1: surface_invariant_tests ..........   Passed    0.09 sec
+    Start 2: primitive_core_tests
+2/5 Test #2: primitive_core_tests .............   Passed    2.78 sec
+    Start 3: geometric_features_tests
+3/5 Test #3: geometric_features_tests .........   Passed    0.05 sec
+    Start 4: robust_candidates_tests
+4/5 Test #4: robust_candidates_tests ..........   Passed    0.10 sec
+    Start 5: cylinder_voting_tests
+5/5 Test #5: cylinder_voting_tests ............   Passed    0.82 sec
+
+100% tests passed, 0 tests failed out of 5
+
+Total Test time (real) =   3.87 sec

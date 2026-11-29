@@ -1,0 +1,201 @@
+{
+  "gt": 46,
+  "gt_points": 75990,
+  "scope": "Offline first-assignment counterfactual only; not a full detector rerun.",
+  "assignments": {
+    "configured_prior": [
+      {
+        "model_index": 0,
+        "points": 44841,
+        "fraction": 0.5900908014212396,
+        "model": {
+          "audit_id": 2554,
+          "coefficients": [
+            -0.015020261603047286,
+            -0.010109859100483894,
+            0.07106627993144701,
+            0.01595475121736475
+          ],
+          "fit_threshold": 0.001105096079972641,
+          "id": 0,
+          "parent_model": -1,
+          "points": 125973,
+          "proposal_source": "local_k16384+refit+refit",
+          "regions": 1,
+          "rmse": 0.00023123165280984162,
+          "score": 119381.36813796054,
+          "type": "sphere"
+        }
+      },
+      {
+        "model_index": 2,
+        "points": 29953,
+        "fraction": 0.39417028556389,
+        "model": {
+          "audit_id": 2183,
+          "coefficients": [
+            -0.023811823112154823,
+            -0.004380763194147026,
+            0.06807418980198696,
+            0.8211804561302781,
+            -0.5108418005297047,
+            0.25436845972179384,
+            0.015476173370539475
+          ],
+          "fit_threshold": 0.0012429543790332164,
+          "id": 2,
+          "parent_model": -1,
+          "points": 101369,
+          "proposal_source": "local_k4096+refit+refit",
+          "regions": 1,
+          "rmse": 0.0002591640132095138,
+          "score": 96751.04810812855,
+          "type": "cylinder"
+        }
+      },
+      {
+        "model_index": 4,
+        "points": 666,
+        "fraction": 0.008764311093564943,
+        "model": {
+          "audit_id": 444,
+          "coefficients": [
+            0.09175539906744418,
+            -0.4920860251465677,
+            -0.8656975745590522,
+            0.04292040636435534
+          ],
+          "fit_threshold": 0.0013525438360052862,
+          "id": 4,
+          "parent_model": -1,
+          "points": 90998,
+          "proposal_source": "global+refit+refit",
+          "regions": 1,
+          "rmse": 0.0005148330355886585,
+          "score": 76729.64103855126,
+          "type": "plane"
+        }
+      },
+      {
+        "model_index": 5,
+        "points": 530,
+        "fraction": 0.006974601921305435,
+        "model": {
+          "audit_id": 21,
+          "coefficients": [
+            0.19010371660944467,
+            -0.4081749822496803,
+            -0.8928906768450152,
+            0.04719542959108295
+          ],
+          "fit_threshold": 0.0013525438360052862,
+          "id": 5,
+          "parent_model": -1,
+          "points": 92005,
+          "proposal_source": "global+refit+refit",
+          "regions": 1,
+          "rmse": 0.0005672865881052857,
+          "score": 74538.9493926012,
+          "type": "plane"
+        }
+      }
+    ],
+    "prior_disabled": [
+      {
+        "model_index": 0,
+        "points": 24291,
+        "fraction": 0.31966048164232136,
+        "model": {
+          "audit_id": 2554,
+          "coefficients": [
+            -0.015020261603047286,
+            -0.010109859100483894,
+            0.07106627993144701,
+            0.01595475121736475
+          ],
+          "fit_threshold": 0.001105096079972641,
+          "id": 0,
+          "parent_model": -1,
+          "points": 125973,
+          "proposal_source": "local_k16384+refit+refit",
+          "regions": 1,
+          "rmse": 0.00023123165280984162,
+          "score": 119381.36813796054,
+          "type": "sphere"
+        }
+      },
+      {
+        "model_index": 2,
+        "points": 46897,
+        "fraction": 0.6171469930253981,
+        "model": {
+          "audit_id": 2183,
+          "coefficients": [
+            -0.023811823112154823,
+            -0.004380763194147026,
+            0.06807418980198696,
+            0.8211804561302781,
+            -0.5108418005297047,
+            0.25436845972179384,
+            0.015476173370539475
+          ],
+          "fit_threshold": 0.0012429543790332164,
+          "id": 2,
+          "parent_model": -1,
+          "points": 101369,
+          "proposal_source": "local_k4096+refit+refit",
+          "regions": 1,
+          "rmse": 0.0002591640132095138,
+          "score": 96751.04810812855,
+          "type": "cylinder"
+        }
+      },
+      {
+        "model_index": 4,
+        "points": 2019,
+        "fraction": 0.026569285432293723,
+        "model": {
+          "audit_id": 444,
+          "coefficients": [
+            0.09175539906744418,
+            -0.4920860251465677,
+            -0.8656975745590522,
+            0.04292040636435534
+          ],
+          "fit_threshold": 0.0013525438360052862,
+          "id": 4,
+          "parent_model": -1,
+          "points": 90998,
+          "proposal_source": "global+refit+refit",
+          "regions": 1,
+          "rmse": 0.0005148330355886585,
+          "score": 76729.64103855126,
+          "type": "plane"
+        }
+      },
+      {
+        "model_index": 5,
+        "points": 2783,
+        "fraction": 0.03662323989998684,
+        "model": {
+          "audit_id": 21,
+          "coefficients": [
+            0.19010371660944467,
+            -0.4081749822496803,
+            -0.8928906768450152,
+            0.04719542959108295
+          ],
+          "fit_threshold": 0.0013525438360052862,
+          "id": 5,
+          "parent_model": -1,
+          "points": 92005,
+          "proposal_source": "global+refit+refit",
+          "regions": 1,
+          "rmse": 0.0005672865881052857,
+          "score": 74538.9493926012,
+          "type": "plane"
+        }
+      }
+    ]
+  }
+}

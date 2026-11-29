@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "baseline_commit": "7d6e4d37a7fafde42e3746554ec4d0dbd7f1e67f",
+  "dataset_manifest": "datasets/abc_geometry_v3_manifest.json",
+  "samples": "results/abc_geometry_v3_algorithm/validation_samples",
+  "split": "validation",
+  "test_policy": "Do not run test15. No GT-dependent detector rules or numerical parameter selection.",
+  "distance_ratio": 0.005,
+  "min_points": 1000,
+  "threads": 4,
+  "seed": 1337,
+  "stability_seeds": [2027, 7331],
+  "complete_coverage": 0.95,
+  "complete_purity": 0.95,
+  "primary_points": 50000,
+  "parameter_rule": "All constants fixed from input geometry, numerical constraints and synthetic invariant fixtures before real-scene evaluation; do not tune constants against GT scores.",
+  "variants": [
+    {"name": "baseline", "anchor": null, "flags": ["compact_memory"]},
+    {"name": "legal_support", "anchor": "baseline", "flags": ["compact_memory", "legal_support"]},
+    {"name": "redistribute", "anchor": "legal_support", "flags": ["compact_memory", "legal_support", "redistribute"]},
+    {"name": "knn_union", "anchor": "baseline", "flags": ["compact_memory", "knn_union"]},
+    {"name": "transactional", "anchor": "baseline", "flags": ["compact_memory", "transactional"]},
+    {"name": "correctness", "anchor": "baseline", "flags": ["compact_memory", "correctness"], "role": "combined code fixes, after separate fix ablations"},
+    {"name": "dedup_pool", "anchor": "correctness", "flags": ["compact_memory", "correctness", "dedup_pool"]},
+    {"name": "fixed_threshold", "anchor": "correctness", "flags": ["compact_memory", "correctness", "fixed_threshold"]},
+    {"name": "robust_threshold", "anchor": "correctness", "flags": ["compact_memory", "correctness", "robust_threshold"]},
+    {"name": "soft_boundary", "anchor": "correctness", "flags": ["compact_memory", "correctness", "soft_boundary"]},
+    {"name": "rescue", "anchor": "correctness", "flags": ["compact_memory", "correctness", "rescue"]},
+    {"name": "surface_connectivity", "anchor": "correctness", "flags": ["compact_memory", "correctness", "surface_connectivity"]}
+  ],
+  "algorithm_acceptance": "Report every paired face change. No complete-face losses on regression or matched-seed stability checks; require a positive completeness/contamination benefit before recommendation. Rejected experiments remain opt-in. Correctness invariants must hold independently of GT scores."
+}

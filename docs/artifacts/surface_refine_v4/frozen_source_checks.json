@@ -1,0 +1,730 @@
+[
+  {
+    "phase": "phase1",
+    "seed": 1337,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\src\\primitive_pipeline.cpp",
+    "checked_path": "results\\surface_refine_v4\\phase1_source\\src\\primitive_pipeline.cpp",
+    "identical": true
+  },
+  {
+    "phase": "phase1",
+    "seed": 1337,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\src\\surface_refinement.inc",
+    "checked_path": "results\\surface_refine_v4\\phase1_source\\src\\surface_refinement.inc",
+    "identical": true
+  },
+  {
+    "phase": "phase1",
+    "seed": 1337,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\include\\pcl_eval\\primitive_pipeline.hpp",
+    "checked_path": "results\\surface_refine_v4\\phase1_source\\include\\pcl_eval\\primitive_pipeline.hpp",
+    "identical": true
+  },
+  {
+    "phase": "phase1",
+    "seed": 1337,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\include\\pcl_eval\\cloud_io.hpp",
+    "checked_path": "results\\surface_refine_v4\\phase1_source\\include\\pcl_eval\\cloud_io.hpp",
+    "identical": true
+  },
+  {
+    "phase": "phase1",
+    "seed": 1337,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\evaluate_large_surfaces.py",
+    "checked_path": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\evaluate_large_surfaces.py",
+    "identical": true
+  },
+  {
+    "phase": "phase1",
+    "seed": 1337,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\run_surface_refine_ablation.py",
+    "checked_path": "results\\surface_refine_v4\\phase1_source\\tools\\run_surface_refine_ablation.py",
+    "identical": true
+  },
+  {
+    "phase": "phase1",
+    "seed": 1337,
+    "file": "configs\\surface_refine_v4_experiments.json",
+    "checked_path": "results\\surface_refine_v4\\phase1_source\\configs\\surface_refine_v4_experiments.json",
+    "identical": true
+  },
+  {
+    "phase": "phase1",
+    "seed": 1337,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\build-native\\Release\\native_primitive_fit.exe",
+    "checked_path": "results\\surface_refine_v4\\phase1_source\\native_primitive_fit.exe",
+    "identical": true
+  },
+  {
+    "phase": "phase1",
+    "seed": 2027,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\src\\primitive_pipeline.cpp",
+    "checked_path": "results\\surface_refine_v4\\phase1_source\\src\\primitive_pipeline.cpp",
+    "identical": true
+  },
+  {
+    "phase": "phase1",
+    "seed": 2027,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\src\\surface_refinement.inc",
+    "checked_path": "results\\surface_refine_v4\\phase1_source\\src\\surface_refinement.inc",
+    "identical": true
+  },
+  {
+    "phase": "phase1",
+    "seed": 2027,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\include\\pcl_eval\\primitive_pipeline.hpp",
+    "checked_path": "results\\surface_refine_v4\\phase1_source\\include\\pcl_eval\\primitive_pipeline.hpp",
+    "identical": true
+  },
+  {
+    "phase": "phase1",
+    "seed": 2027,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\include\\pcl_eval\\cloud_io.hpp",
+    "checked_path": "results\\surface_refine_v4\\phase1_source\\include\\pcl_eval\\cloud_io.hpp",
+    "identical": true
+  },
+  {
+    "phase": "phase1",
+    "seed": 2027,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\evaluate_large_surfaces.py",
+    "checked_path": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\evaluate_large_surfaces.py",
+    "identical": true
+  },
+  {
+    "phase": "phase1",
+    "seed": 2027,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\run_surface_refine_ablation.py",
+    "checked_path": "results\\surface_refine_v4\\phase1_source\\tools\\run_surface_refine_ablation.py",
+    "identical": true
+  },
+  {
+    "phase": "phase1",
+    "seed": 2027,
+    "file": "configs\\surface_refine_v4_experiments.json",
+    "checked_path": "results\\surface_refine_v4\\phase1_source\\configs\\surface_refine_v4_experiments.json",
+    "identical": true
+  },
+  {
+    "phase": "phase1",
+    "seed": 2027,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\build-native\\Release\\native_primitive_fit.exe",
+    "checked_path": "results\\surface_refine_v4\\phase1_source\\native_primitive_fit.exe",
+    "identical": true
+  },
+  {
+    "phase": "phase1",
+    "seed": 7331,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\src\\primitive_pipeline.cpp",
+    "checked_path": "results\\surface_refine_v4\\phase1_source\\src\\primitive_pipeline.cpp",
+    "identical": true
+  },
+  {
+    "phase": "phase1",
+    "seed": 7331,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\src\\surface_refinement.inc",
+    "checked_path": "results\\surface_refine_v4\\phase1_source\\src\\surface_refinement.inc",
+    "identical": true
+  },
+  {
+    "phase": "phase1",
+    "seed": 7331,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\include\\pcl_eval\\primitive_pipeline.hpp",
+    "checked_path": "results\\surface_refine_v4\\phase1_source\\include\\pcl_eval\\primitive_pipeline.hpp",
+    "identical": true
+  },
+  {
+    "phase": "phase1",
+    "seed": 7331,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\include\\pcl_eval\\cloud_io.hpp",
+    "checked_path": "results\\surface_refine_v4\\phase1_source\\include\\pcl_eval\\cloud_io.hpp",
+    "identical": true
+  },
+  {
+    "phase": "phase1",
+    "seed": 7331,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\evaluate_large_surfaces.py",
+    "checked_path": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\evaluate_large_surfaces.py",
+    "identical": true
+  },
+  {
+    "phase": "phase1",
+    "seed": 7331,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\run_surface_refine_ablation.py",
+    "checked_path": "results\\surface_refine_v4\\phase1_source\\tools\\run_surface_refine_ablation.py",
+    "identical": true
+  },
+  {
+    "phase": "phase1",
+    "seed": 7331,
+    "file": "configs\\surface_refine_v4_experiments.json",
+    "checked_path": "results\\surface_refine_v4\\phase1_source\\configs\\surface_refine_v4_experiments.json",
+    "identical": true
+  },
+  {
+    "phase": "phase1",
+    "seed": 7331,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\build-native\\Release\\native_primitive_fit.exe",
+    "checked_path": "results\\surface_refine_v4\\phase1_source\\native_primitive_fit.exe",
+    "identical": true
+  },
+  {
+    "phase": "finite_safety",
+    "seed": 1337,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\src\\primitive_pipeline.cpp",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\src\\primitive_pipeline.cpp",
+    "identical": true
+  },
+  {
+    "phase": "finite_safety",
+    "seed": 1337,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\src\\surface_refinement.inc",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\src\\surface_refinement.inc",
+    "identical": true
+  },
+  {
+    "phase": "finite_safety",
+    "seed": 1337,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\include\\pcl_eval\\primitive_pipeline.hpp",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\include\\pcl_eval\\primitive_pipeline.hpp",
+    "identical": true
+  },
+  {
+    "phase": "finite_safety",
+    "seed": 1337,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\include\\pcl_eval\\cloud_io.hpp",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\include\\pcl_eval\\cloud_io.hpp",
+    "identical": true
+  },
+  {
+    "phase": "finite_safety",
+    "seed": 1337,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\evaluate_large_surfaces.py",
+    "checked_path": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\evaluate_large_surfaces.py",
+    "identical": true
+  },
+  {
+    "phase": "finite_safety",
+    "seed": 1337,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\run_surface_refine_ablation.py",
+    "checked_path": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\run_surface_refine_ablation.py",
+    "identical": true
+  },
+  {
+    "phase": "finite_safety",
+    "seed": 1337,
+    "file": "configs\\surface_refine_v4_safe_experiments.json",
+    "checked_path": "configs\\surface_refine_v4_safe_experiments.json",
+    "identical": true
+  },
+  {
+    "phase": "finite_safety",
+    "seed": 1337,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\build-native\\Release\\native_surface_refine_safe.exe",
+    "checked_path": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\build-native\\Release\\native_surface_refine_safe.exe",
+    "identical": true
+  },
+  {
+    "phase": "finite_safety",
+    "seed": 2027,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\src\\primitive_pipeline.cpp",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\src\\primitive_pipeline.cpp",
+    "identical": true
+  },
+  {
+    "phase": "finite_safety",
+    "seed": 2027,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\src\\surface_refinement.inc",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\src\\surface_refinement.inc",
+    "identical": true
+  },
+  {
+    "phase": "finite_safety",
+    "seed": 2027,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\include\\pcl_eval\\primitive_pipeline.hpp",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\include\\pcl_eval\\primitive_pipeline.hpp",
+    "identical": true
+  },
+  {
+    "phase": "finite_safety",
+    "seed": 2027,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\include\\pcl_eval\\cloud_io.hpp",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\include\\pcl_eval\\cloud_io.hpp",
+    "identical": true
+  },
+  {
+    "phase": "finite_safety",
+    "seed": 2027,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\evaluate_large_surfaces.py",
+    "checked_path": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\evaluate_large_surfaces.py",
+    "identical": true
+  },
+  {
+    "phase": "finite_safety",
+    "seed": 2027,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\run_surface_refine_ablation.py",
+    "checked_path": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\run_surface_refine_ablation.py",
+    "identical": true
+  },
+  {
+    "phase": "finite_safety",
+    "seed": 2027,
+    "file": "configs\\surface_refine_v4_safe_experiments.json",
+    "checked_path": "configs\\surface_refine_v4_safe_experiments.json",
+    "identical": true
+  },
+  {
+    "phase": "finite_safety",
+    "seed": 2027,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\build-native\\Release\\native_surface_refine_safe.exe",
+    "checked_path": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\build-native\\Release\\native_surface_refine_safe.exe",
+    "identical": true
+  },
+  {
+    "phase": "finite_safety",
+    "seed": 7331,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\src\\primitive_pipeline.cpp",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\src\\primitive_pipeline.cpp",
+    "identical": true
+  },
+  {
+    "phase": "finite_safety",
+    "seed": 7331,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\src\\surface_refinement.inc",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\src\\surface_refinement.inc",
+    "identical": true
+  },
+  {
+    "phase": "finite_safety",
+    "seed": 7331,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\include\\pcl_eval\\primitive_pipeline.hpp",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\include\\pcl_eval\\primitive_pipeline.hpp",
+    "identical": true
+  },
+  {
+    "phase": "finite_safety",
+    "seed": 7331,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\include\\pcl_eval\\cloud_io.hpp",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\include\\pcl_eval\\cloud_io.hpp",
+    "identical": true
+  },
+  {
+    "phase": "finite_safety",
+    "seed": 7331,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\evaluate_large_surfaces.py",
+    "checked_path": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\evaluate_large_surfaces.py",
+    "identical": true
+  },
+  {
+    "phase": "finite_safety",
+    "seed": 7331,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\run_surface_refine_ablation.py",
+    "checked_path": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\run_surface_refine_ablation.py",
+    "identical": true
+  },
+  {
+    "phase": "finite_safety",
+    "seed": 7331,
+    "file": "configs\\surface_refine_v4_safe_experiments.json",
+    "checked_path": "configs\\surface_refine_v4_safe_experiments.json",
+    "identical": true
+  },
+  {
+    "phase": "finite_safety",
+    "seed": 7331,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\build-native\\Release\\native_surface_refine_safe.exe",
+    "checked_path": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\build-native\\Release\\native_surface_refine_safe.exe",
+    "identical": true
+  },
+  {
+    "phase": "safe_controls",
+    "seed": 1337,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\src\\primitive_pipeline.cpp",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\src\\primitive_pipeline.cpp",
+    "identical": true
+  },
+  {
+    "phase": "safe_controls",
+    "seed": 1337,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\src\\surface_refinement.inc",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\src\\surface_refinement.inc",
+    "identical": true
+  },
+  {
+    "phase": "safe_controls",
+    "seed": 1337,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\include\\pcl_eval\\primitive_pipeline.hpp",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\include\\pcl_eval\\primitive_pipeline.hpp",
+    "identical": true
+  },
+  {
+    "phase": "safe_controls",
+    "seed": 1337,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\include\\pcl_eval\\cloud_io.hpp",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\include\\pcl_eval\\cloud_io.hpp",
+    "identical": true
+  },
+  {
+    "phase": "safe_controls",
+    "seed": 1337,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\evaluate_large_surfaces.py",
+    "checked_path": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\evaluate_large_surfaces.py",
+    "identical": true
+  },
+  {
+    "phase": "safe_controls",
+    "seed": 1337,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\run_surface_refine_ablation.py",
+    "checked_path": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\run_surface_refine_ablation.py",
+    "identical": true
+  },
+  {
+    "phase": "safe_controls",
+    "seed": 1337,
+    "file": "configs\\surface_refine_v4_safe_controls.json",
+    "checked_path": "configs\\surface_refine_v4_safe_controls.json",
+    "identical": true
+  },
+  {
+    "phase": "safe_controls",
+    "seed": 1337,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\build-native\\Release\\native_surface_refine_safe.exe",
+    "checked_path": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\build-native\\Release\\native_surface_refine_safe.exe",
+    "identical": true
+  },
+  {
+    "phase": "interactions",
+    "seed": 1337,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\src\\primitive_pipeline.cpp",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\src\\primitive_pipeline.cpp",
+    "identical": true
+  },
+  {
+    "phase": "interactions",
+    "seed": 1337,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\src\\surface_refinement.inc",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\src\\surface_refinement.inc",
+    "identical": true
+  },
+  {
+    "phase": "interactions",
+    "seed": 1337,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\include\\pcl_eval\\primitive_pipeline.hpp",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\include\\pcl_eval\\primitive_pipeline.hpp",
+    "identical": true
+  },
+  {
+    "phase": "interactions",
+    "seed": 1337,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\include\\pcl_eval\\cloud_io.hpp",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\include\\pcl_eval\\cloud_io.hpp",
+    "identical": true
+  },
+  {
+    "phase": "interactions",
+    "seed": 1337,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\evaluate_large_surfaces.py",
+    "checked_path": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\evaluate_large_surfaces.py",
+    "identical": true
+  },
+  {
+    "phase": "interactions",
+    "seed": 1337,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\run_surface_refine_ablation.py",
+    "checked_path": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\run_surface_refine_ablation.py",
+    "identical": true
+  },
+  {
+    "phase": "interactions",
+    "seed": 1337,
+    "file": "configs\\surface_refine_v4_interactions.json",
+    "checked_path": "configs\\surface_refine_v4_interactions.json",
+    "identical": true
+  },
+  {
+    "phase": "interactions",
+    "seed": 1337,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\build-native\\Release\\native_surface_refine_safe.exe",
+    "checked_path": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\build-native\\Release\\native_surface_refine_safe.exe",
+    "identical": true
+  },
+  {
+    "phase": "interactions",
+    "seed": 2027,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\src\\primitive_pipeline.cpp",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\src\\primitive_pipeline.cpp",
+    "identical": true
+  },
+  {
+    "phase": "interactions",
+    "seed": 2027,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\src\\surface_refinement.inc",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\src\\surface_refinement.inc",
+    "identical": true
+  },
+  {
+    "phase": "interactions",
+    "seed": 2027,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\include\\pcl_eval\\primitive_pipeline.hpp",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\include\\pcl_eval\\primitive_pipeline.hpp",
+    "identical": true
+  },
+  {
+    "phase": "interactions",
+    "seed": 2027,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\include\\pcl_eval\\cloud_io.hpp",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\include\\pcl_eval\\cloud_io.hpp",
+    "identical": true
+  },
+  {
+    "phase": "interactions",
+    "seed": 2027,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\evaluate_large_surfaces.py",
+    "checked_path": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\evaluate_large_surfaces.py",
+    "identical": true
+  },
+  {
+    "phase": "interactions",
+    "seed": 2027,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\run_surface_refine_ablation.py",
+    "checked_path": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\run_surface_refine_ablation.py",
+    "identical": true
+  },
+  {
+    "phase": "interactions",
+    "seed": 2027,
+    "file": "configs\\surface_refine_v4_interactions.json",
+    "checked_path": "configs\\surface_refine_v4_interactions.json",
+    "identical": true
+  },
+  {
+    "phase": "interactions",
+    "seed": 2027,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\build-native\\Release\\native_surface_refine_safe.exe",
+    "checked_path": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\build-native\\Release\\native_surface_refine_safe.exe",
+    "identical": true
+  },
+  {
+    "phase": "interactions",
+    "seed": 7331,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\src\\primitive_pipeline.cpp",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\src\\primitive_pipeline.cpp",
+    "identical": true
+  },
+  {
+    "phase": "interactions",
+    "seed": 7331,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\src\\surface_refinement.inc",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\src\\surface_refinement.inc",
+    "identical": true
+  },
+  {
+    "phase": "interactions",
+    "seed": 7331,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\include\\pcl_eval\\primitive_pipeline.hpp",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\include\\pcl_eval\\primitive_pipeline.hpp",
+    "identical": true
+  },
+  {
+    "phase": "interactions",
+    "seed": 7331,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\include\\pcl_eval\\cloud_io.hpp",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\include\\pcl_eval\\cloud_io.hpp",
+    "identical": true
+  },
+  {
+    "phase": "interactions",
+    "seed": 7331,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\evaluate_large_surfaces.py",
+    "checked_path": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\evaluate_large_surfaces.py",
+    "identical": true
+  },
+  {
+    "phase": "interactions",
+    "seed": 7331,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\run_surface_refine_ablation.py",
+    "checked_path": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\run_surface_refine_ablation.py",
+    "identical": true
+  },
+  {
+    "phase": "interactions",
+    "seed": 7331,
+    "file": "configs\\surface_refine_v4_interactions.json",
+    "checked_path": "configs\\surface_refine_v4_interactions.json",
+    "identical": true
+  },
+  {
+    "phase": "interactions",
+    "seed": 7331,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\build-native\\Release\\native_surface_refine_safe.exe",
+    "checked_path": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\build-native\\Release\\native_surface_refine_safe.exe",
+    "identical": true
+  },
+  {
+    "phase": "fixed_connected",
+    "seed": 1337,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\src\\primitive_pipeline.cpp",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\src\\primitive_pipeline.cpp",
+    "identical": true
+  },
+  {
+    "phase": "fixed_connected",
+    "seed": 1337,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\src\\surface_refinement.inc",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\src\\surface_refinement.inc",
+    "identical": true
+  },
+  {
+    "phase": "fixed_connected",
+    "seed": 1337,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\include\\pcl_eval\\primitive_pipeline.hpp",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\include\\pcl_eval\\primitive_pipeline.hpp",
+    "identical": true
+  },
+  {
+    "phase": "fixed_connected",
+    "seed": 1337,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\include\\pcl_eval\\cloud_io.hpp",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\include\\pcl_eval\\cloud_io.hpp",
+    "identical": true
+  },
+  {
+    "phase": "fixed_connected",
+    "seed": 1337,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\evaluate_large_surfaces.py",
+    "checked_path": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\evaluate_large_surfaces.py",
+    "identical": true
+  },
+  {
+    "phase": "fixed_connected",
+    "seed": 1337,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\run_surface_refine_ablation.py",
+    "checked_path": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\run_surface_refine_ablation.py",
+    "identical": true
+  },
+  {
+    "phase": "fixed_connected",
+    "seed": 1337,
+    "file": "configs\\surface_refine_v4_fixed_connected.json",
+    "checked_path": "configs\\surface_refine_v4_fixed_connected.json",
+    "identical": true
+  },
+  {
+    "phase": "fixed_connected",
+    "seed": 1337,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\build-native\\Release\\native_surface_refine_safe.exe",
+    "checked_path": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\build-native\\Release\\native_surface_refine_safe.exe",
+    "identical": true
+  },
+  {
+    "phase": "fixed_connected",
+    "seed": 2027,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\src\\primitive_pipeline.cpp",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\src\\primitive_pipeline.cpp",
+    "identical": true
+  },
+  {
+    "phase": "fixed_connected",
+    "seed": 2027,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\src\\surface_refinement.inc",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\src\\surface_refinement.inc",
+    "identical": true
+  },
+  {
+    "phase": "fixed_connected",
+    "seed": 2027,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\include\\pcl_eval\\primitive_pipeline.hpp",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\include\\pcl_eval\\primitive_pipeline.hpp",
+    "identical": true
+  },
+  {
+    "phase": "fixed_connected",
+    "seed": 2027,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\include\\pcl_eval\\cloud_io.hpp",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\include\\pcl_eval\\cloud_io.hpp",
+    "identical": true
+  },
+  {
+    "phase": "fixed_connected",
+    "seed": 2027,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\evaluate_large_surfaces.py",
+    "checked_path": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\evaluate_large_surfaces.py",
+    "identical": true
+  },
+  {
+    "phase": "fixed_connected",
+    "seed": 2027,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\run_surface_refine_ablation.py",
+    "checked_path": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\run_surface_refine_ablation.py",
+    "identical": true
+  },
+  {
+    "phase": "fixed_connected",
+    "seed": 2027,
+    "file": "configs\\surface_refine_v4_fixed_connected.json",
+    "checked_path": "configs\\surface_refine_v4_fixed_connected.json",
+    "identical": true
+  },
+  {
+    "phase": "fixed_connected",
+    "seed": 2027,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\build-native\\Release\\native_surface_refine_safe.exe",
+    "checked_path": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\build-native\\Release\\native_surface_refine_safe.exe",
+    "identical": true
+  },
+  {
+    "phase": "fixed_connected",
+    "seed": 7331,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\src\\primitive_pipeline.cpp",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\src\\primitive_pipeline.cpp",
+    "identical": true
+  },
+  {
+    "phase": "fixed_connected",
+    "seed": 7331,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\src\\surface_refinement.inc",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\src\\surface_refinement.inc",
+    "identical": true
+  },
+  {
+    "phase": "fixed_connected",
+    "seed": 7331,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\include\\pcl_eval\\primitive_pipeline.hpp",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\include\\pcl_eval\\primitive_pipeline.hpp",
+    "identical": true
+  },
+  {
+    "phase": "fixed_connected",
+    "seed": 7331,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\include\\pcl_eval\\cloud_io.hpp",
+    "checked_path": "results\\surface_refine_v4\\phase2_source\\include\\pcl_eval\\cloud_io.hpp",
+    "identical": true
+  },
+  {
+    "phase": "fixed_connected",
+    "seed": 7331,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\evaluate_large_surfaces.py",
+    "checked_path": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\evaluate_large_surfaces.py",
+    "identical": true
+  },
+  {
+    "phase": "fixed_connected",
+    "seed": 7331,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\run_surface_refine_ablation.py",
+    "checked_path": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\run_surface_refine_ablation.py",
+    "identical": true
+  },
+  {
+    "phase": "fixed_connected",
+    "seed": 7331,
+    "file": "configs\\surface_refine_v4_fixed_connected.json",
+    "checked_path": "configs\\surface_refine_v4_fixed_connected.json",
+    "identical": true
+  },
+  {
+    "phase": "fixed_connected",
+    "seed": 7331,
+    "file": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\build-native\\Release\\native_surface_refine_safe.exe",
+    "checked_path": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\build-native\\Release\\native_surface_refine_safe.exe",
+    "identical": true
+  }
+]

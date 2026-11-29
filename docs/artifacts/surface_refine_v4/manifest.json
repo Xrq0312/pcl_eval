@@ -1,0 +1,50 @@
+{
+  "baseline_commit": "7d6e4d37a7fafde42e3746554ec4d0dbd7f1e67f",
+  "dataset": "v3 validation15; 26 faces >= 50k points; test15 untouched",
+  "acceptance": "Correct type, coverage >= .95 and purity >= .95; original evaluator unchanged.",
+  "audit_output_identical": {
+    "out_labels.csv": true,
+    "out_models.csv": true
+  },
+  "sources_sha256": {
+    "src\\main.cpp": "d29ea3bae2c8575211aeff43160aec3c6abfbb7dbd36c8f4d9196b25c8720eca",
+    "src\\primitive_pipeline.cpp": "094239db228a5f5a79dd58d171976ed261a9029cfbf96baf0b2a297e281058b1",
+    "src\\surface_refinement.inc": "a005f4a05a98e3e6fded4d34636488b6b2c789407d875c98bfc240782871542c",
+    "include\\pcl_eval\\primitive_pipeline.hpp": "8973e7978e5183197909b036df723982f9e13ab4fb440cad7f281c96c4a594db",
+    "include\\pcl_eval\\cloud_io.hpp": "cd16b3f59e0813999db14d7cb9886993fb3558d67fea7169d6e423682b768d5b",
+    "tests\\test_surface_invariants.cpp": "cf437435f0b3f56aaa9c7476a8d83febd0b6f0f6346adbdd80e11e2949dca909",
+    "tests\\test_core.cpp": "d6d20ced1cc9cfa0e6d50922427f8abf848a56320f8a64aca162d1249b0af9d6",
+    "CMakeLists.txt": "faea3acb0e412d6bd01761dda445db37dc8d4ea0623748af03ccfb92e52f5e58",
+    "tools\\evaluate_large_surfaces.py": "f94938f6423f4acb279727a4c48a1e74ad5c8f55a0c4eb6c94ec91b4aae489e8",
+    "tools\\run_surface_refine_ablation.py": "add8460f8560b5f712e4a0e8ca64417c98c05fb56ccdccf109cb224ef8afb1c0",
+    "tools\\report_surface_refine_v4.py": "b888b55f3c42512c54c64fa5ce3d1d9ef4ff6efafbc37d8a24a3778ea17d0743",
+    "tools\\audit_candidate_lifecycle.py": "ca9f93f8d6659071ffd6d5799163698a731c832543916fbb86a3a9e808808534",
+    "tools\\verify_surface_v4_profiles.py": "e41f40cfcd14711c3e20580c0b9776452bd769d7793f6f8ebd29437cea869d07",
+    "tools\\package_surface_v4_evidence.py": "6ca4752c1e0755cc5a077e2d05fa95fe54a760ffb59f86172b930a86ac1e5770",
+    "configs\\surface_refine_v4_experiments.json": "efaa47938d2920b55b6cbd06ac76a676592eaf87ee97501d4bcf30ea95841647",
+    "configs\\surface_refine_v4_fixed_connected.json": "4fa3cfca33e0abd8b8dcdb49b4648683ad3f6b759a44092ca5e8be1db1d4b5c7",
+    "configs\\surface_refine_v4_interactions.json": "84be632bf90c0e3b313f6f6f34bbb932483a55f0175d40e4f2556758deb98c14",
+    "configs\\surface_refine_v4_safe_controls.json": "dea9223cbdbddb6768b95c3afaed630fc01926a4d008b3a0c176c85646c7cfa0",
+    "configs\\surface_refine_v4_safe_experiments.json": "f67818b9c224e40a2878e44b5fbde2772abebcc69ed5b8152c73ed38e098cfd7"
+  },
+  "evidence_sha256": {
+    "all_paired_faces.json.gz": "22011c2b1383ce13c1a82fbabc1104818987d2dfe3a403192b2ec02e770780fc",
+    "axis_regressions.json": "48c5a0b92ddadb403fabbd238bfd247d0fc1455e34b56acabcfe5fb69f32b0e2",
+    "candidate_competition.json": "ed4a802def48d642681c49273199ecd0f74f72cba09b3b8712aa537d12315fa5",
+    "candidate_lifecycle.json": "5d7054634f78b168ba57d9f57f8f96ded0f44e2765a69d7c4d2c098bb27c9f4f",
+    "cases.png": "76ab39f081270ebb145447227419adbe39bc94e838ed629e0561890588ae21bb",
+    "completeness_paired_faces.csv": "7c6c63b20f464eacb89b5783f7457c0f93519cccc75ec54230af5f12d57ff1cf",
+    "conservative_paired_faces.csv": "2b67d01533b0967e02460d994429867c7bbd00a1bb9e076fee722daa8ed91720",
+    "ctest.log": "8ad510dcba38421614900c6fedfe3f8f08614a62eec3dd2bf9f676a859436e34",
+    "frozen_source_checks.json": "3761a86ebecb7d660d2732a450cc4e8762d8cd8d593a524d1f05b4eede0149bb",
+    "input_equivalence.json": "1e62099dec0c12e476d178b92f4072719868d2c50b8ea773e9e3915f5069a0b2",
+    "memory.json": "1209dcd3e9fe6d295fef19b0628ac25a505fdbb139fbf07b7dfbdcaebfbc65c1",
+    "python_tests.log": "1167597b8016255a9626d7d6f572b3d35bcd1ee1d71a4650164cbee234feea39",
+    "remaining_failures.json": "4714af38a1652a8103d2f5631140aad831196ce49a64a45239a8bdfbe9fea8e9",
+    "stability.json": "c8322b30e6bf9a50883f3d45d6a411c45906d34b8fe2cb2459b807515e203f3e",
+    "storage_verification.json": "f40cf80b259c0380740581941a847e27e92f8f0f239891558f395cdc440dc4b6",
+    "summary.csv": "2c9fad32219ddd33a2c429e82130d10c71e4955c2884f67f24854408158b91ec",
+    "summary.json": "d963a5e521890c95295952cd82d7d865bfea3b4728ce6fb4dd8be391b7d479f0",
+    "support_legality.json": "f4d5f454ca0db87dd3ab3d09987a2843bfb34bc7a305cbec2eb363c5571a4ad6"
+  }
+}

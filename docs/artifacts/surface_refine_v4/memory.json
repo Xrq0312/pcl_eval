@@ -1,0 +1,32 @@
+{
+  "scope": "Graph plus sparse candidate/support descriptors; not a full 10M-point RANSAC pipeline benchmark.",
+  "points": 10000000,
+  "measurements": [
+    {
+      "mode": "streamed",
+      "peak_working_bytes": 846016512,
+      "peak_private_observed_bytes": 802766848,
+      "allocations": {
+        "points": "10000000",
+        "components": "1",
+        "graph_capacity_bytes": "399736020",
+        "sparse_support": "1000",
+        "sparse_capacity_bytes": "4264",
+        "diagnostic_support_bytes": "0"
+      }
+    },
+    {
+      "mode": "edge_arrays",
+      "peak_working_bytes": 1485512704,
+      "peak_private_observed_bytes": 1486737408,
+      "allocations": {
+        "points": "10000000",
+        "components": "1",
+        "graph_capacity_bytes": "399736020",
+        "sparse_support": "1000",
+        "sparse_capacity_bytes": "4264",
+        "diagnostic_support_bytes": "0"
+      }
+    }
+  ]
+}

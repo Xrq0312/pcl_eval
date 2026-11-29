@@ -1,0 +1,122 @@
+[
+  {
+    "sample": "scene_000006",
+    "illegal_support_points": 0,
+    "maximum_excess": 0.0,
+    "support_count_mismatches": 0,
+    "minimum_model_support": 326211,
+    "configured_min_points": 1000
+  },
+  {
+    "sample": "scene_000013",
+    "illegal_support_points": 0,
+    "maximum_excess": 0.0,
+    "support_count_mismatches": 0,
+    "minimum_model_support": 1098,
+    "configured_min_points": 1000
+  },
+  {
+    "sample": "scene_000020",
+    "illegal_support_points": 0,
+    "maximum_excess": 0.0,
+    "support_count_mismatches": 0,
+    "minimum_model_support": 3650,
+    "configured_min_points": 1000
+  },
+  {
+    "sample": "scene_000026",
+    "illegal_support_points": 0,
+    "maximum_excess": 0.0,
+    "support_count_mismatches": 0,
+    "minimum_model_support": 3067,
+    "configured_min_points": 1000
+  },
+  {
+    "sample": "scene_000033",
+    "illegal_support_points": 0,
+    "maximum_excess": 0.0,
+    "support_count_mismatches": 0,
+    "minimum_model_support": 1525,
+    "configured_min_points": 1000
+  },
+  {
+    "sample": "scene_000040",
+    "illegal_support_points": 0,
+    "maximum_excess": 0.0,
+    "support_count_mismatches": 0,
+    "minimum_model_support": 1370,
+    "configured_min_points": 1000
+  },
+  {
+    "sample": "scene_000046",
+    "illegal_support_points": 0,
+    "maximum_excess": 0.0,
+    "support_count_mismatches": 0,
+    "minimum_model_support": 4168,
+    "configured_min_points": 1000
+  },
+  {
+    "sample": "scene_000053",
+    "illegal_support_points": 0,
+    "maximum_excess": 0.0,
+    "support_count_mismatches": 0,
+    "minimum_model_support": 1149,
+    "configured_min_points": 1000
+  },
+  {
+    "sample": "scene_000060",
+    "illegal_support_points": 0,
+    "maximum_excess": 0.0,
+    "support_count_mismatches": 0,
+    "minimum_model_support": 9797,
+    "configured_min_points": 1000
+  },
+  {
+    "sample": "scene_000065",
+    "illegal_support_points": 0,
+    "maximum_excess": 0.0,
+    "support_count_mismatches": 0,
+    "minimum_model_support": 1002,
+    "configured_min_points": 1000
+  },
+  {
+    "sample": "scene_000071",
+    "illegal_support_points": 0,
+    "maximum_excess": 0.0,
+    "support_count_mismatches": 0,
+    "minimum_model_support": 2484,
+    "configured_min_points": 1000
+  },
+  {
+    "sample": "scene_000077",
+    "illegal_support_points": 0,
+    "maximum_excess": 0.0,
+    "support_count_mismatches": 0,
+    "minimum_model_support": 28302,
+    "configured_min_points": 1000
+  },
+  {
+    "sample": "scene_000083",
+    "illegal_support_points": 0,
+    "maximum_excess": 0.0,
+    "support_count_mismatches": 0,
+    "minimum_model_support": 2905,
+    "configured_min_points": 1000
+  },
+  {
+    "sample": "scene_000090",
+    "illegal_support_points": 0,
+    "maximum_excess": 0.0,
+    "support_count_mismatches": 0,
+    "minimum_model_support": 1346,
+    "configured_min_points": 1000
+  },
+  {
+    "sample": "scene_000100",
+    "illegal_support_points": 0,
+    "maximum_excess": 0.0,
+    "support_count_mismatches": 0,
+    "minimum_model_support": 3294,
+    "configured_min_points": 1000
+  }
+]

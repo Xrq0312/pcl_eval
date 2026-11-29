@@ -141,6 +141,8 @@ void test_local_validation_stages() {
         const auto result = pcl_eval::fit_primitives(points, config, &normals);
         std::uint64_t attempts = 0, outcomes = 0, retained = 0;
         for (const auto& entry : result.proposal_counts) {
+            // Allocation telemetry is not a RANSAC sampling outcome.
+            if (entry.first.rfind("memory:", 0) == 0) continue;
             if (entry.first.find(":attempted") != std::string::npos) attempts += entry.second;
             else if (entry.first.find(":pool_retained") != std::string::npos) retained += entry.second;
             else outcomes += entry.second;

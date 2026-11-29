@@ -27,6 +27,37 @@ endif()
 add_executable(native_primitive_fit src/main.cpp)
 target_link_libraries(native_primitive_fit PRIVATE primitive_core)
 
+# Separate driver for the root-cause prior ablation; leaves the frozen runner's
+# executable untouched while independent experiments are in progress.
+add_executable(native_surface_competition_probe src/surface_competition_probe.cpp)
+target_link_libraries(native_surface_competition_probe PRIVATE primitive_core)
+
+# Versioned second phase: independent binary, so phase-one fits stay frozen.
+add_library(primitive_core_safe src/primitive_pipeline.cpp)
+target_include_directories(primitive_core_safe PUBLIC include ${PCL_INCLUDE_DIRS})
+target_link_libraries(primitive_core_safe PUBLIC Eigen3::Eigen ${PCL_LIBRARIES} nlohmann_json::nlohmann_json PRIVATE robust_candidates)
+target_compile_definitions(primitive_core_safe PUBLIC ${PCL_DEFINITIONS})
+if(MSVC)
+    target_compile_options(primitive_core_safe PRIVATE /W4 /permissive- /EHsc /bigobj)
+else()
+    target_compile_options(primitive_core_safe PRIVATE -Wall -Wextra -Wpedantic)
+endif()
+add_executable(native_surface_refine_safe src/main.cpp)
+target_link_libraries(native_surface_refine_safe PRIVATE primitive_core_safe)
+
+# Final profile and storage-only verification keep both earlier binaries intact.
+add_library(primitive_core_v4 src/primitive_pipeline.cpp)
+target_include_directories(primitive_core_v4 PUBLIC include ${PCL_INCLUDE_DIRS})
+target_link_libraries(primitive_core_v4 PUBLIC Eigen3::Eigen ${PCL_LIBRARIES} nlohmann_json::nlohmann_json PRIVATE robust_candidates)
+target_compile_definitions(primitive_core_v4 PUBLIC ${PCL_DEFINITIONS})
+if(MSVC)
+    target_compile_options(primitive_core_v4 PRIVATE /W4 /permissive- /EHsc /bigobj)
+else()
+    target_compile_options(primitive_core_v4 PRIVATE -Wall -Wextra -Wpedantic)
+endif()
+add_executable(native_surface_refine_v4 src/main.cpp)
+target_link_libraries(native_surface_refine_v4 PRIVATE primitive_core_v4)
+
 option(PCL_EVAL_WITH_CGAL "Build independent CGAL Efficient RANSAC comparison" OFF)
 if(PCL_EVAL_WITH_CGAL)
     find_package(CGAL CONFIG REQUIRED)
@@ -88,6 +119,16 @@ target_link_libraries(cylinder_voting_scene_probe PRIVATE
     cylinder_voting nlohmann_json::nlohmann_json)
 
 if(BUILD_TESTING)
+    # Include the implementation in a separate test TU to exercise private
+    # support/graph invariants without exposing detector internals as public API.
+    add_executable(surface_invariant_tests tests/test_surface_invariants.cpp)
+    target_include_directories(surface_invariant_tests PRIVATE include ${PCL_INCLUDE_DIRS})
+    target_link_libraries(surface_invariant_tests PRIVATE robust_candidates Eigen3::Eigen ${PCL_LIBRARIES} nlohmann_json::nlohmann_json)
+    target_compile_definitions(surface_invariant_tests PRIVATE ${PCL_DEFINITIONS})
+    if(MSVC)
+        target_compile_options(surface_invariant_tests PRIVATE /bigobj /permissive- /EHsc)
+    endif()
+    add_test(NAME surface_invariant_tests COMMAND surface_invariant_tests)
     add_executable(primitive_core_tests tests/test_core.cpp)
     target_link_libraries(primitive_core_tests PRIVATE primitive_core)
     add_test(NAME primitive_core_tests COMMAND primitive_core_tests)

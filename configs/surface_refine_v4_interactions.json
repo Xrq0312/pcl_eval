@@ -1,0 +1,23 @@
+{
+  "schema_version": 3,
+  "baseline_commit": "7d6e4d37a7fafde42e3746554ec4d0dbd7f1e67f",
+  "executable": "build-native/Release/native_surface_refine_safe.exe",
+  "dataset_manifest": "datasets/abc_geometry_v3_manifest.json",
+  "samples": "results/abc_geometry_v3_algorithm/validation_samples",
+  "split": "validation",
+  "test_policy": "Do not run test15. GT is offline evaluation/attribution only; no numeric parameter tuning.",
+  "distance_ratio": 0.005,
+  "min_points": 1000,
+  "threads": 4,
+  "seed": 1337,
+  "stability_seeds": [2027, 7331],
+  "complete_coverage": 0.95,
+  "complete_purity": 0.95,
+  "primary_points": 50000,
+  "parameter_rule": "All constants unchanged. Test the interaction of two separately ablated mechanisms; add support connectivity as one further variable.",
+  "variants": [
+    {"name":"joint_guard_prior","anchor":null,"flags":["compact_memory","correctness","no_support_prior"],"role":"interaction control; compare against saved original baseline and finite-only safety control"},
+    {"name":"guard_prior_connected","anchor":"joint_guard_prior","flags":["compact_memory","correctness","no_support_prior","surface_connectivity"],"role":"only support connectivity differs from interaction control"}
+  ],
+  "algorithm_acceptance": "All three matched seeds must preserve every originally complete large face and demonstrate a completeness benefit. Otherwise do not recommend. Report standalone regressions even when an interaction succeeds."
+}

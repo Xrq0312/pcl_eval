@@ -10,6 +10,13 @@ v3 与 CGAL 的同输入比较、已解决问题和剩余失败案例。
 当前是无需模型训练的传统几何算法；`train` 分组用于开发集选参，不涉及学习权重。
 优化取舍以大面完整性、误合并和碎片表现为依据，耗时只作为记录。
 
+最新 `surface_refine` 修复、独立消融和逐面退化见
+[`docs/SURFACE_REFINE_V4_REVIEW.md`](docs/SURFACE_REFINE_V4_REVIEW.md)。
+完整性优先组合在三种种子下为 **24/26、23/26、24/26**（原基线 **22/26、19/26、22/26**），
+通过 `--stage surface_refine --surface-experiment recommended` 显式启用。
+GT46 仍不完整，GT48 以及另一种子下的 GT46 存在覆盖退化；文档保留更稳妥的 23/20/23 配置，
+旧基线和失败实验均保留，未把总分提高解释为逐面均改善。
+
 独立传统几何特征实验（ASO、法向补偿低秩、点对不变量及真实数据反例）见
 [`docs/GEOMETRIC_FEATURE_LAB.md`](docs/GEOMETRIC_FEATURE_LAB.md)。该实验模块不链接
 生产检测核心，现有算法仍作为基线保留。

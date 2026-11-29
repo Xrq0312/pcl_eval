@@ -5,7 +5,59 @@ struct SurfaceGraph {
     int count = 0;
 };
 
-SurfaceGraph surface_graph(const Observations& obs, double spacing) {
+SurfaceGraph surface_graph_compact(const Observations& obs, double spacing, const Config& config) {
+    const int n=static_cast<int>(obs.points.size());
+    std::vector<double> pitch(n,std::numeric_limits<double>::infinity());
+    auto enumerate=[&](auto&& visit) {
+        if(obs.grid_width>0) {
+            const int w=obs.grid_width,h=obs.grid_height;
+            for(int y=0;y<h;++y) for(int x=0;x<w;++x) {
+                const int a=obs.pixel_to_point[y*w+x]; if(a<0)continue;
+                if(x+1<w) visit(a,obs.pixel_to_point[y*w+x+1]);
+                if(y+1<h) for(int dx=-1;dx<=1;++dx)
+                    if(x+dx>=0 && x+dx<w) visit(a,obs.pixel_to_point[(y+1)*w+x+dx]);
+            }
+        } else {
+            std::vector<int> near(24);std::vector<float> distances(24);
+            for(int a=0;a<n;++a) {
+                const int found=obs.tree.nearestKSearch(a,std::min(24,n),near,distances);
+                for(int j=0;j<found;++j) if(near[j]!=a && (config.surface_knn_union || near[j]>a)) visit(a,near[j]);
+            }
+        }
+    };
+    enumerate([&](int a,int b) {if(b<0 || a==b)return;const double d=(obs.points[a]-obs.points[b]).norm();
+        if(d>kEps){pitch[a]=std::min(pitch[a],d);pitch[b]=std::min(pitch[b],d);}});
+    auto legal=[&](int a,int b) {if(b<0 || a==b)return false;
+        const double pa=std::isfinite(pitch[a])?pitch[a]:spacing,pb=std::isfinite(pitch[b])?pitch[b]:spacing;
+        return (obs.points[a]-obs.points[b]).norm()<=4.0*std::max({pa,pb,.5*spacing});};
+    SurfaceGraph graph;graph.offsets.assign(n+1,0);
+    std::vector<int> parent(n);std::iota(parent.begin(),parent.end(),0);
+    auto root=[&](int a){while(parent[a]!=a){parent[a]=parent[parent[a]];a=parent[a];}return a;};
+    enumerate([&](int a,int b) {if(!legal(a,b))return;++graph.offsets[a+1];++graph.offsets[b+1];
+        int ra=root(a),rb=root(b);if(ra!=rb)parent[std::max(ra,rb)]=std::min(ra,rb);});
+    std::partial_sum(graph.offsets.begin(),graph.offsets.end(),graph.offsets.begin());
+    graph.neighbors.resize(graph.offsets.back());
+    auto cursor=graph.offsets;
+    enumerate([&](int a,int b) {if(!legal(a,b))return;graph.neighbors[cursor[a]++]=b;graph.neighbors[cursor[b]++]=a;});
+    // In the union KNN graph mutual directed edges have duplicate entries.
+    // Compact per row in place, avoiding a second full edge-pair array.
+    int read=0,write=0;
+    for(int a=0;a<n;++a) {
+        const int end=graph.offsets[a+1];
+        auto first=graph.neighbors.begin()+read,last=graph.neighbors.begin()+end;
+        std::sort(first,last);last=std::unique(first,last);
+        graph.offsets[a]=write;
+        for(auto it=first;it!=last;++it)graph.neighbors[write++]=*it;
+        read=end;
+    }
+    graph.offsets[n]=write;graph.neighbors.resize(write);
+    graph.component.resize(n);std::fill(cursor.begin(),cursor.end(),-1);
+    for(int a=0;a<n;++a){const int r=root(a);if(cursor[r]<0)cursor[r]=graph.count++;graph.component[a]=cursor[r];}
+    return graph;
+}
+
+SurfaceGraph surface_graph(const Observations& obs, double spacing, const Config& config) {
+    if(config.compact_memory)return surface_graph_compact(obs,spacing,config);
     const int n = static_cast<int>(obs.points.size());
     std::vector<std::pair<int, int>> edges;
     std::vector<double> pitch(n, std::numeric_limits<double>::infinity());
@@ -30,8 +82,12 @@ SurfaceGraph surface_graph(const Observations& obs, double spacing) {
         std::vector<int> near(24); std::vector<float> distances(24);
         for (int a = 0; a < n; ++a) {
             const int found = obs.tree.nearestKSearch(a, std::min(24, n), near, distances);
-            for (int j = 0; j < found; ++j) if (near[j] > a) add(a, near[j]);
+            for (int j = 0; j < found; ++j) {
+                if(config.surface_knn_union && near[j]!=a) add(std::min(a,near[j]),std::max(a,near[j]));
+                else if(!config.surface_knn_union && near[j]>a) add(a,near[j]);
+            }
         }
+        if(config.surface_knn_union){std::sort(edges.begin(),edges.end());edges.erase(std::unique(edges.begin(),edges.end()),edges.end());}
     }
     std::vector<int> parent(n); std::iota(parent.begin(), parent.end(), 0);
     auto root = [&](int a) { while (parent[a] != a) { parent[a] = parent[parent[a]]; a = parent[a]; } return a; };
@@ -102,13 +158,13 @@ double surface_quantile(std::vector<double> values, double q) {
 }
 
 bool fit_surface_type(const Observations& obs, const std::vector<int>& points,
-                      PrimitiveType type, double threshold, PrimitiveModel& model) {
+                      PrimitiveType type, double threshold, PrimitiveModel& model, const Config& config) {
     auto sampled = surface_subsample(points);
     if (sampled.size() < 12) return false;
     model.type = type;
     auto core = sampled;
     for (int pass = 0; pass < 3; ++pass) {
-        if (!refit_model(obs, core, model) || !finite_coefficients(model)) return false;
+        if (!refit_transaction(obs,config,core,threshold,model) || !finite_coefficients(model)) return false;
         std::vector<std::pair<double, int>> ranked;
         for (int i : sampled) ranked.emplace_back(residual(model, obs.points[i]), i);
         std::sort(ranked.begin(), ranked.end());
@@ -128,11 +184,11 @@ bool fit_surface_type(const Observations& obs, const std::vector<int>& points,
 }
 
 bool fit_surface_patch(const Observations& obs, const std::vector<int>& points,
-                       double threshold, PrimitiveModel& best) {
+                       double threshold, PrimitiveModel& best, const Config& config) {
     double best_cost = std::numeric_limits<double>::infinity();
     for (PrimitiveType type : {PrimitiveType::Plane, PrimitiveType::Sphere, PrimitiveType::Cylinder}) {
         PrimitiveModel model;
-        if (!fit_surface_type(obs, points, type, threshold, model)) continue;
+        if (!fit_surface_type(obs, points, type, threshold, model,config)) continue;
         const double dof = type == PrimitiveType::Plane ? 3 : type == PrimitiveType::Sphere ? 4 : 5;
         const double cost = std::log(std::max(model.rmse, 0.01 * threshold)) + 0.02 * dof;
         if (cost < best_cost) { best_cost = cost; best = std::move(model); }
@@ -171,10 +227,159 @@ bool compatible_surface_parameters(const PrimitiveModel& a, const PrimitiveModel
         std::abs(a.coefficients[6] - b.coefficients[6]) < std::max(0.02 * a.coefficients[6], 2 * tolerance);
 }
 
+void compete_surface_models(const Observations& obs, const Config& config,
+                            std::vector<PrimitiveModel>& models, std::vector<int>& labels,
+                            std::map<std::string,std::uint64_t>& counts,
+                            const std::vector<Eigen::Vector2d>* curvature=nullptr,double spacing=1.0) {
+    std::vector<unsigned char> active(models.size(),1);
+    std::vector<double> best(obs.points.size());
+    for(;;) {
+        labels.assign(obs.points.size(),-1);std::fill(best.begin(),best.end(),curvature?1.0:std::numeric_limits<double>::infinity());
+        for(std::size_t m=0;m<models.size();++m) if(active[m]) {
+            const auto& model=models[m];
+            for(int i:model.points) {
+                double cost=0;
+                if(config.stage!=PipelineStage::SurfaceSplit) {
+                    const double r=residual(model,obs.points[i]);
+                    if((config.surface_legal_support || config.surface_redistribute) &&
+                       (!(model.fit_threshold>0) || !std::isfinite(r) || r>model.fit_threshold)) {
+                        ++counts["surface:illegal_support_rejected"];continue;
+                    }
+                    cost=r/model.fit_threshold;
+                    if(obs.normal_valid[i])cost+=.05*(1-normal_alignment(model,obs.points[i],obs.normals[i]));
+                }
+                if(curvature) {
+                    const auto k=(*curvature)[i];
+                    if(k.allFinite()) {
+                        Eigen::Vector2d expected=Eigen::Vector2d::Zero();
+                        if(model.type==PrimitiveType::Sphere)expected.setConstant(1.0/model.coefficients[3]);
+                        if(model.type==PrimitiveType::Cylinder)expected[1]=1.0/model.coefficients[6];
+                        // A 1 mrad normal-difference floor prevents numerical
+                        // curvature on a plane from becoming a constant penalty.
+                        cost+=2.0*(k-expected).norm()/(k.norm()+expected.norm()+.001/std::max(spacing,kEps));
+                    }
+                }
+                if(cost<best[i]){best[i]=cost;labels[i]=static_cast<int>(m);}
+            }
+        }
+        if(!config.surface_redistribute)break;
+        std::vector<int> support(models.size(),0);for(int label:labels)if(label>=0)++support[label];
+        int retire=-1;
+        for(std::size_t m=0;m<models.size();++m) if(active[m] && support[m]<config.min_points &&
+            (retire<0 || support[m]<support[retire])) retire=static_cast<int>(m);
+        if(retire<0)break;
+        active[retire]=0;++counts["surface:retired_and_recompeted"];
+    }
+    synchronize_surface_models(obs,config,models,labels);
+}
+
+std::vector<Eigen::Vector2d> surface_curvatures(const Observations& obs,const SurfaceGraph& graph) {
+    std::vector<Eigen::Vector2d> result(obs.points.size(),Eigen::Vector2d::Constant(std::numeric_limits<double>::quiet_NaN()));
+    for(std::size_t i=0;i<obs.points.size();++i) {
+        if(!obs.normal_valid[i])continue;
+        const auto normal=obs.normals[i];const auto frame=perpendicular_frame(normal);
+        Eigen::Matrix2d gram=Eigen::Matrix2d::Zero(),cross=Eigen::Matrix2d::Zero();int count=0;
+        for(int e=graph.offsets[i];e<graph.offsets[i+1];++e) {
+            const int j=graph.neighbors[e];if(!obs.normal_valid[j])continue;
+            auto nj=obs.normals[j];if(normal.dot(nj)<0)nj=-nj;
+            const auto delta=obs.points[j]-obs.points[i];const double length=delta.norm();if(length<=kEps)continue;
+            Eigen::Vector2d x(delta.dot(frame.first),delta.dot(frame.second));
+            Eigen::Vector2d y((nj-normal).dot(frame.first),(nj-normal).dot(frame.second));
+            const double weight=1.0/(length*length);
+            gram.noalias()+=weight*x*x.transpose();cross.noalias()+=weight*y*x.transpose();++count;
+        }
+        if(count<4)continue;
+        Eigen::SelfAdjointEigenSolver<Eigen::Matrix2d> condition(gram);
+        if(condition.info()!=Eigen::Success || condition.eigenvalues()[0]<.01*condition.eigenvalues()[1])continue;
+        const Eigen::Matrix2d derivative=cross*gram.inverse();
+        const Eigen::Matrix2d shape=.5*(derivative+derivative.transpose());
+        Eigen::SelfAdjointEigenSolver<Eigen::Matrix2d> fit(shape);if(fit.info()!=Eigen::Success)continue;
+        auto k=fit.eigenvalues().cwiseAbs().eval();if(k[0]>k[1])std::swap(k[0],k[1]);result[i]=k;
+    }
+    return result;
+}
+
+std::vector<std::vector<int>> induced_surface_components(const SurfaceGraph& graph,const std::vector<int>& labels,int wanted) {
+    std::vector<unsigned char> seen(labels.size(),0);std::vector<std::vector<int>> components;
+    for(std::size_t seed=0;seed<labels.size();++seed) {
+        if(seen[seed] || labels[seed]!=wanted)continue;
+        std::vector<int> queue{static_cast<int>(seed)};seen[seed]=1;
+        for(std::size_t head=0;head<queue.size();++head) {
+            const int i=queue[head];
+            for(int e=graph.offsets[i];e<graph.offsets[i+1];++e) {
+                const int j=graph.neighbors[e];if(seen[j] || labels[j]!=wanted)continue;
+                seen[j]=1;queue.push_back(j);
+            }
+        }
+        std::sort(queue.begin(),queue.end());components.push_back(std::move(queue));
+    }
+    return components;
+}
+
+void split_surface_support(const Observations& obs,const Config& config,const SurfaceGraph& graph,
+                           std::vector<PrimitiveModel>& models,std::vector<int>& labels,
+                           std::map<std::string,std::uint64_t>& counts) {
+    std::vector<PrimitiveModel> split;
+    auto original_labels=labels;labels.assign(labels.size(),-1);
+    for(std::size_t m=0;m<models.size();++m) {
+        auto components=induced_surface_components(graph,original_labels,static_cast<int>(m));
+        if(components.size()>1)counts["surface:disconnected_supports"]+=components.size()-1;
+        for(auto& support:components) {
+            if(support.size()<static_cast<std::size_t>(config.min_points))continue;
+            auto model=diagnostic_model(models[m],true);model.points=std::move(support);
+            const int id=static_cast<int>(split.size());for(int i:model.points)labels[i]=id;
+            split.push_back(std::move(model));
+        }
+    }
+    models=std::move(split);synchronize_surface_models(obs,config,models,labels);
+}
+
+void rescue_surface_regions(Observations& obs,const Config& config,const SurfaceGraph& graph,double threshold,
+                            std::vector<PrimitiveModel>& models,std::vector<int>& labels,
+                            std::map<std::string,std::uint64_t>& counts) {
+    auto components=induced_surface_components(graph,labels,-1);
+    std::mt19937_64 rng(config.seed^0xd1b54a32d192ed03ULL);
+    const double alignment=std::cos(config.normal_angle_deg*kPi/180.0);
+    for(const auto& component:components) {
+        if(component.size()<static_cast<std::size_t>(config.min_points))continue;
+        ++counts["surface:rescue_regions"];
+        std::vector<int> train,holdout;
+        for(std::size_t j=0;j<component.size();++j)(j%4==0?holdout:train).push_back(component[j]);
+        std::vector<Candidate> pool;
+        Eigen::AlignedBox3d bounds;for(int i:component)bounds.extend(obs.points[i]);
+        const double radius_bound=2.0*bounds.diagonal().norm();
+        for(int attempt=0;attempt<600;++attempt) {
+            const auto type=attempt%3==0?PrimitiveType::Plane:attempt%3==1?PrimitiveType::Sphere:PrimitiveType::Cylinder;
+            const int size=type==PrimitiveType::Plane?1:type==PrimitiveType::Sphere?4:3;
+            const auto sample=sample_distinct(train,size,rng);PrimitiveModel candidate;
+            if(!model_from_sample(type,obs,sample,radius_bound,candidate))continue;
+            evaluate_model(candidate,obs,train,.20*threshold,alignment);
+            if(candidate.points.size()<static_cast<std::size_t>(.75*config.min_points))continue;
+            PrimitiveModel fitted;
+            if(!fit_surface_type(obs,candidate.points,type,threshold,fitted,config))continue;
+            auto validation=diagnostic_model(fitted,true);
+            evaluate_model(validation,obs,holdout,fitted.fit_threshold,alignment);
+            if(validation.points.size()<static_cast<std::size_t>(std::max(12,config.min_points/8)))continue;
+            // Holdout points never participate in minimal sampling or refitting.
+            evaluate_model(fitted,obs,component,fitted.fit_threshold,alignment);
+            if(fitted.points.size()<static_cast<std::size_t>(config.min_points))continue;
+            fitted.proposal_source="residual_holdout_ransac";
+            pool.push_back({std::move(fitted)});
+            if(pool.size()>24)trim_pool(pool,12,true);
+        }
+        trim_pool(pool,12,true);
+        counts["surface:rescue_candidates"]+=pool.size();
+        for(auto& candidate:pool)models.push_back(std::move(candidate.model));
+    }
+    compete_surface_models(obs,config,models,labels,counts);
+}
+
 void refine_surface_instances(Observations& obs, const Config& config, double threshold,
                               double spacing, std::vector<PrimitiveModel>& models,
-                              std::vector<int>& labels, std::map<std::string, std::uint64_t>& counts) {
-    const auto graph = surface_graph(obs, spacing);
+                              std::vector<int>& labels, std::map<std::string, std::uint64_t>& counts,
+                              std::vector<CandidateAuditEntry>* audit=nullptr) {
+    const auto graph = surface_graph(obs, spacing,config);
+    counts["surface:graph_allocated_bytes"]=sizeof(int)*(graph.component.capacity()+graph.offsets.capacity()+graph.neighbors.capacity());
     counts["surface:object_components"] = graph.count;
     // Partition every primitive by observed physical continuity. Normal jumps
     // do not split objects, so corners remain connected while empty gaps do not.
@@ -184,7 +389,7 @@ void refine_surface_instances(Observations& obs, const Config& config, double th
     std::vector<SurfacePatch> patches;
     for (auto& group : groups) {
         if (group.second.size() < static_cast<std::size_t>(config.min_points)) continue;
-        auto model = models[group.first.first];
+        auto model = config.compact_memory?diagnostic_model(models[group.first.first],true):models[group.first.first];
         model.points = std::move(group.second);
         model.parent_model = group.first.first;
         model.proposal_source += "+physical_component";
@@ -201,11 +406,13 @@ void refine_surface_instances(Observations& obs, const Config& config, double th
         for (const auto& patch : patches) {
             if (patch.model.points.size() < seed_minimum) continue;
             PrimitiveModel model;
-            if (fit_surface_patch(obs, patch.model.points, threshold, model)) {
+            if (fit_surface_patch(obs, patch.model.points, threshold, model,config)) {
+                model.audit_id=patch.model.audit_id;
                 model.proposal_source = "surface_robust_refit";
+                audit_event(audit,model,"surface_refitted");
                 if (model.type != patch.model.type) ++counts["surface:reclassified"];
                 fitted.push_back({std::move(model), patch.component});
-            }
+            } else audit_event(audit,patch.model,"surface_refit_rejected");
         }
         if (config.stage == PipelineStage::SurfaceRegions) {
             const auto regions = smooth_regions(obs, config, threshold, spacing);
@@ -218,7 +425,7 @@ void refine_surface_instances(Observations& obs, const Config& config, double th
                     if (piece.second.size() < seed_minimum) continue;
                     std::sort(piece.second.begin(), piece.second.end());
                     PrimitiveModel model;
-                    if (fit_surface_patch(obs, piece.second, threshold, model)) {
+                    if (fit_surface_patch(obs, piece.second, threshold, model,config)) {
                         model.proposal_source = "surface_region";
                         fitted.push_back({std::move(model), piece.first}); ++accepted;
                     }
@@ -246,7 +453,7 @@ void refine_surface_instances(Observations& obs, const Config& config, double th
                     std::vector<int> joined;
                     std::set_union(ap.begin(), ap.end(), bp.begin(), bp.end(), std::back_inserter(joined));
                     PrimitiveModel trial;
-                    if (!fit_surface_type(obs, joined, patches[a].model.type, threshold, trial)) continue;
+                    if (!fit_surface_type(obs, joined, patches[a].model.type, threshold, trial,config)) continue;
                     bool safe = true;
                     for (const auto* source : {&ap, &bp}) {
                         std::vector<double> errors;
@@ -254,29 +461,25 @@ void refine_surface_instances(Observations& obs, const Config& config, double th
                         if (surface_quantile(errors, 0.95) > trial.fit_threshold) safe = false;
                     }
                     if (!safe) continue;
+                    trial.audit_id=patches[a].model.audit_id;
                     trial.proposal_source = "surface_transactional_merge";
+                    audit_event(audit,trial,"surface_merged");
                     patches[a].model = std::move(trial);
-                    patches[b].model.points.clear(); ++counts["surface:merged"];
+                    std::vector<int>().swap(patches[b].model.points); ++counts["surface:merged"];
                 }
             }
         }
     }
-    labels.assign(obs.points.size(), -1);
-    std::vector<double> best(obs.points.size(), std::numeric_limits<double>::infinity());
     models.clear();
     for (auto& patch : patches) {
         if (patch.model.points.size() < static_cast<std::size_t>(config.min_points)) continue;
-        const int id = static_cast<int>(models.size());
-        for (int i : patch.model.points) {
-            double cost = 0;
-            if (config.stage != PipelineStage::SurfaceSplit) {
-                cost = residual(patch.model, obs.points[i]) / patch.model.fit_threshold;
-                if (obs.normal_valid[i]) cost += 0.05 * (1 - normal_alignment(patch.model, obs.points[i], obs.normals[i]));
-            }
-            if (cost < best[i]) { best[i] = cost; labels[i] = id; }
-        }
         models.push_back(std::move(patch.model));
     }
-    synchronize_surface_models(obs, config, models, labels);
+    std::vector<Eigen::Vector2d> curvature;
+    if(config.surface_soft_boundary)curvature=surface_curvatures(obs,graph);
+    compete_surface_models(obs,config,models,labels,counts,config.surface_soft_boundary?&curvature:nullptr,spacing);
+    if(config.surface_connectivity)split_surface_support(obs,config,graph,models,labels,counts);
+    if(config.surface_rescue)rescue_surface_regions(obs,config,graph,threshold,models,labels,counts);
+    for(const auto& model:models)audit_event(audit,model,"final");
     counts["surface:final_models"] = models.size();
 }

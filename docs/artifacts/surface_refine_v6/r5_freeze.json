@@ -1,0 +1,39 @@
+{
+  "source_sha256": {
+    "CMakeLists.txt": "484a3291331b8e320e153531bc1dbecaef05662826dab841d74c0a46d108ca02",
+    "src\\main.cpp": "a237b29771192108721c8285b0755a1c5d68aecadd1cd938539894d0b3267e5c",
+    "configs\\surface_refine_v6_r5_experiments.json": "4360b05df63564162f684d82590dddd2b2c4a003b99efef2e6f32cace1f4a5b0",
+    "src\\surface_competition_v5.inc": "9aeb5f853305103aa4d945eecfcfe10577d35823dd7ce30289364f32ccf3dc8d",
+    "src\\surface_domains_v6.inc": "ac8c550efcb37ab0b15f68db121ee3245acd116f7951e8c96c7a40329d0a6fa7",
+    "src\\surface_energy_v6.inc": "6340c1fb1ed9901bbf7cc033d66023a99c2161968ede91e286c7d11963a5655e",
+    "src\\surface_fit_controls_v6.inc": "31175fa71c39682235f91e065fe1f2fd4d85ed669aa7c4109e091100bf18d429",
+    "src\\surface_fitting_v6.inc": "9aa9464f5a8297670eca77370e16f817b4ffa7c3a90166e01e9e072dadcbbc9b",
+    "src\\surface_geometric_v5.inc": "b92611cf3e462f508cc8422a608581c5da1b69ab871220e278751a3ebaec3f08",
+    "src\\surface_refinement.inc": "cca4ae91847a8cb79f6e4852240497c8e960c38f6cd5d92da86aad6cb2f3cc52",
+    "src\\surface_state_sweep_v6.inc": "8da922ad56a92e12fdf52f96d685d2c56858476708e077ff28fdc45b587bd077",
+    "src\\surface_transactions_final_v6.inc": "5330db37e152784fcdf280e2d34555e0dc2410431a61cecd578c026027285edd",
+    "src\\surface_transactions_v6.inc": "1b5119a6ffa84edc56b9e95d340018dc20a06a89e620d1742699962450b7579c",
+    "src\\primitive_pipeline.cpp": "8711493773cfc129fccfb4a9d9d962e18a765bd02ff63934dc1c55e96efde21b",
+    "include\\pcl_eval\\cloud_io.hpp": "670a49a715d728c8495913ca93fff3f752e7d975fc947b9da1d7d289ac23680b",
+    "include\\pcl_eval\\cylinder_voting.hpp": "960f2c681fc008039bf354907490608e7e2c1aec1f6af9373f6806db247bf483",
+    "include\\pcl_eval\\geometric_features.hpp": "22ce36ba9f6314a67744ee2256b8d326f09b72e469f993ffa5433b6baf1defa0",
+    "include\\pcl_eval\\primitive_pipeline.hpp": "38eafc8162e41d32aa5900f6387657749f213d472a41de80cd8a4a853f2d1bda",
+    "include\\pcl_eval\\robust_candidates.hpp": "8c7d65cdcab98dffceef31b23a7daad772c27b49325c4df47238a73499c8a88b",
+    "tools\\run_surface_v6_r5.py": "15da0d9198db3c277378933279f0cb3bd8f5f5eea04eb6dbfb373fff65aea629",
+    "tools\\evaluate_large_surfaces.py": "f94938f6423f4acb279727a4c48a1e74ad5c8f55a0c4eb6c94ec91b4aae489e8",
+    "tools\\evaluate.py": "df54b2aa9c79e6256665f61fea02410ce436ef05f140adf525842692d9c5cef4",
+    "build-native\\Release\\native_surface_refine_v6_r5.exe": "22180c4cf02be8603e8455555d9c3a080a3da37cb752eb9f4c060ba9228f6c7e"
+  },
+  "frozen_utc": "2026-11-30T15:03:44.541658+00:00",
+  "development_decision": {
+    "recommended": "v4 recommended unchanged",
+    "v5_lm": "comparison baseline only",
+    "new_profiles": "experimental; no new production profile promoted",
+    "reason": "Already violates mandatory no complete-face losses on old100 development: scene_000039/GT45/seed2027 changes correct type while coverage and purity stay1. Final300 regression continues without tuning.",
+    "data_use": "New-CAD r4 and C5 performance remains unopened; all r5 design and rejection based solely on existing100 and synthetic geometry. No further detector or numeric parameter changes after this freeze."
+  },
+  "protocol": "configs/surface_refine_v6_r5_experiments.json",
+  "new_data_manifest_sha256": "fb11fd3a793caa0090a1a6dc12f138ef060fdf3ea6fb931c64bd350966923035",
+  "existing_data_audit_sha256": "8fcc1c0e5d8e4018fe7655745af4b6960e782e7952435c6b61eb60774ec952fd",
+  "holdout_evaluation": "14 valid source-disjoint CADs at1024;2 paired2048 frames; seeds1337,2027,7331; primary threshold scaled by image area; no tuning after opening scores"
+}

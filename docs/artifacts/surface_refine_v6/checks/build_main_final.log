@@ -1,0 +1,7 @@
+适用于 .NET Framework MSBuild 版本 17.11.2+c078802d4
+
+  geometric_features.vcxproj -> C:\Users\13437\Desktop\past\sx\pcl_eval\build-native\Release\geometric_features.lib
+  robust_candidates.vcxproj -> C:\Users\13437\Desktop\past\sx\pcl_eval\build-native\Release\robust_candidates.lib
+  primitive_core.vcxproj -> C:\Users\13437\Desktop\past\sx\pcl_eval\build-native\Release\primitive_core.lib
+  main.cpp
+  native_primitive_fit.vcxproj -> C:\Users\13437\Desktop\past\sx\pcl_eval\build-native\Release\native_primitive_fit.exe

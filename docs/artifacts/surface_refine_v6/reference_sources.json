@@ -1,0 +1,51 @@
+[
+  {
+    "repository": "ceres-solver/ceres-solver",
+    "commit": "d1dfeb45470588b7b763b63593e1d05ead3758dc",
+    "path": "LICENSE",
+    "url": "https://raw.githubusercontent.com/ceres-solver/ceres-solver/d1dfeb45470588b7b763b63593e1d05ead3758dc/LICENSE",
+    "sha256": "8b6853e74176ea2bc7cabd5acbc1b0a65aaa197531e4243b57fc266ad0354c25"
+  },
+  {
+    "repository": "ceres-solver/ceres-solver",
+    "commit": "d1dfeb45470588b7b763b63593e1d05ead3758dc",
+    "path": "docs/source/nnls_solving.rst",
+    "url": "https://raw.githubusercontent.com/ceres-solver/ceres-solver/d1dfeb45470588b7b763b63593e1d05ead3758dc/docs/source/nnls_solving.rst",
+    "sha256": "59a85950ce8ddcc3329dc45ddaa39269304d96fce2bee0730eb740edb6f58aeb"
+  },
+  {
+    "repository": "ceres-solver/ceres-solver",
+    "commit": "d1dfeb45470588b7b763b63593e1d05ead3758dc",
+    "path": "internal/ceres/trust_region_minimizer.cc",
+    "url": "https://raw.githubusercontent.com/ceres-solver/ceres-solver/d1dfeb45470588b7b763b63593e1d05ead3758dc/internal/ceres/trust_region_minimizer.cc",
+    "sha256": "d2148c7d685c4daee23aae3f1a5782daca4a83114f7e0ceb13dd06d127a998af"
+  },
+  {
+    "repository": "CGAL/cgal",
+    "commit": "2f0c3f1de4d919e961170ec9fb75c361c4c616b7",
+    "path": "Shape_detection/include/CGAL/Shape_detection/Efficient_RANSAC/Cylinder.h",
+    "url": "https://raw.githubusercontent.com/CGAL/cgal/2f0c3f1de4d919e961170ec9fb75c361c4c616b7/Shape_detection/include/CGAL/Shape_detection/Efficient_RANSAC/Cylinder.h",
+    "sha256": "5a82e52b843e19c93cdeb39f5283a356fd89d75710a15990bf2fc30a9048efb0"
+  },
+  {
+    "repository": "CGAL/cgal",
+    "commit": "2f0c3f1de4d919e961170ec9fb75c361c4c616b7",
+    "path": "Shape_detection/include/CGAL/Shape_detection/Efficient_RANSAC/Shape_base.h",
+    "url": "https://raw.githubusercontent.com/CGAL/cgal/2f0c3f1de4d919e961170ec9fb75c361c4c616b7/Shape_detection/include/CGAL/Shape_detection/Efficient_RANSAC/Shape_base.h",
+    "sha256": "8cbc51c8714a3c96f0c2c92e3366ee9b29dab8439f2bafa7911251bb278697f2"
+  },
+  {
+    "repository": "PointCloudLibrary/pcl",
+    "commit": "fd39f32af932d50e033dba17b29e6d5fa4f64255",
+    "path": "LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/PointCloudLibrary/pcl/fd39f32af932d50e033dba17b29e6d5fa4f64255/LICENSE.txt",
+    "sha256": "303429f6701ee55a5f53106ea337e9ce4653f1dcda66d190054643bf94e947ae"
+  },
+  {
+    "repository": "PointCloudLibrary/pcl",
+    "commit": "fd39f32af932d50e033dba17b29e6d5fa4f64255",
+    "path": "sample_consensus/src/sac_model_cylinder.cpp",
+    "url": "https://raw.githubusercontent.com/PointCloudLibrary/pcl/fd39f32af932d50e033dba17b29e6d5fa4f64255/sample_consensus/src/sac_model_cylinder.cpp",
+    "sha256": "61f2b051436d71a8629529b0b3d2bf82df39f0337be0b327b5a3c09cb649869f"
+  }
+]

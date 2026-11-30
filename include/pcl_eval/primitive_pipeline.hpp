@@ -59,6 +59,30 @@ struct Config {
     bool soft_competition = false;
     bool coaxial_refit = false;
     bool protect_surface_models = false;
+    bool joint_transaction = false;
+    bool exclusive_parameters = false;
+    bool unified_scale = false;
+    bool unified_outlier = false;
+    bool local_noise = false;
+    bool energy_complexity = false;
+    bool spatial_validation = false;
+    bool adaptive_fitter = false;
+    bool trust_update = false;
+    bool cylinder_boundary = false;
+    bool fixed_parameters = false;
+    bool final_scale = false;
+    bool linear_energy = false;
+    bool controlled_sampling = false;
+    bool blocked_validation = false;
+    bool covariance_guard = false;
+    bool cylinder_geometric_boundary = false;
+    bool transaction_full_support = false;
+    bool observed_domains = false;
+    bool curved_parameter_versions = false;
+    bool surface_soft_normal_gate = false;
+    bool surface_transaction = false;
+    bool surface_state_sweep = false;
+    std::string stage_trace_prefix;
 };
 
 struct OrganizedGrid {
@@ -95,6 +119,7 @@ struct CandidateAuditEntry {
     PrimitiveModel model;
     std::vector<int> sample;
     std::int64_t winning_support = -1;
+    std::map<std::string,double> metrics;
 };
 
 struct Timing {

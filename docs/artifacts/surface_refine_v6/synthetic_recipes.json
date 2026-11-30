@@ -1,0 +1,3674 @@
+[
+  {
+    "seed": 1337,
+    "scenario": 0,
+    "policy": "adaptive",
+    "experiment_flags": [
+      "c4_adaptive"
+    ],
+    "accepted_candidates": 236
+  },
+  {
+    "seed": 1337,
+    "scenario": 0,
+    "policy": "block",
+    "experiment_flags": [
+      "c4_block"
+    ],
+    "accepted_candidates": 236
+  },
+  {
+    "seed": 1337,
+    "scenario": 0,
+    "policy": "boundary",
+    "experiment_flags": [
+      "c5_boundary"
+    ],
+    "accepted_candidates": 236
+  },
+  {
+    "seed": 1337,
+    "scenario": 0,
+    "policy": "c1",
+    "experiment_flags": [
+      "c1_transaction"
+    ],
+    "accepted_candidates": 236
+  },
+  {
+    "seed": 1337,
+    "scenario": 0,
+    "policy": "c1_support",
+    "experiment_flags": [
+      "c1_support"
+    ],
+    "accepted_candidates": 236
+  },
+  {
+    "seed": 1337,
+    "scenario": 0,
+    "policy": "c2",
+    "experiment_flags": [
+      "c2_exclusive"
+    ],
+    "accepted_candidates": 236
+  },
+  {
+    "seed": 1337,
+    "scenario": 0,
+    "policy": "covariance",
+    "experiment_flags": [
+      "c4_adaptive",
+      "c4_covariance"
+    ],
+    "accepted_candidates": 236
+  },
+  {
+    "seed": 1337,
+    "scenario": 0,
+    "policy": "curve",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains",
+      "c2_curved_versions"
+    ],
+    "accepted_candidates": 236
+  },
+  {
+    "seed": 1337,
+    "scenario": 0,
+    "policy": "domain",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains"
+    ],
+    "accepted_candidates": 236
+  },
+  {
+    "seed": 1337,
+    "scenario": 0,
+    "policy": "final_l1_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_linear",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 236
+  },
+  {
+    "seed": 1337,
+    "scenario": 0,
+    "policy": "final_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 236
+  },
+  {
+    "seed": 1337,
+    "scenario": 0,
+    "policy": "geometry",
+    "experiment_flags": [
+      "c5_geometry"
+    ],
+    "accepted_candidates": 236
+  },
+  {
+    "seed": 1337,
+    "scenario": 0,
+    "policy": "lm",
+    "experiment_flags": [],
+    "accepted_candidates": 236
+  },
+  {
+    "seed": 1337,
+    "scenario": 0,
+    "policy": "noise",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier",
+      "c3_noise"
+    ],
+    "accepted_candidates": 236
+  },
+  {
+    "seed": 1337,
+    "scenario": 0,
+    "policy": "outlier",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier"
+    ],
+    "accepted_candidates": 236
+  },
+  {
+    "seed": 1337,
+    "scenario": 0,
+    "policy": "scale",
+    "experiment_flags": [
+      "c3_scale"
+    ],
+    "accepted_candidates": 236
+  },
+  {
+    "seed": 1337,
+    "scenario": 0,
+    "policy": "spatial",
+    "experiment_flags": [
+      "c4_spatial"
+    ],
+    "accepted_candidates": 236
+  },
+  {
+    "seed": 1337,
+    "scenario": 0,
+    "policy": "state_sweep",
+    "experiment_flags": [
+      "c1_state_sweep"
+    ],
+    "accepted_candidates": 236
+  },
+  {
+    "seed": 1337,
+    "scenario": 0,
+    "policy": "surface_transaction",
+    "experiment_flags": [
+      "c1_surface"
+    ],
+    "accepted_candidates": 236
+  },
+  {
+    "seed": 1337,
+    "scenario": 0,
+    "policy": "trust",
+    "experiment_flags": [
+      "c4_trust"
+    ],
+    "accepted_candidates": 236
+  },
+  {
+    "seed": 1337,
+    "scenario": 0,
+    "policy": "uniform",
+    "experiment_flags": [
+      "c4_uniform"
+    ],
+    "accepted_candidates": 236
+  },
+  {
+    "seed": 1337,
+    "scenario": 0,
+    "policy": "v4",
+    "experiment_flags": [],
+    "accepted_candidates": 236
+  },
+  {
+    "seed": 1337,
+    "scenario": 1,
+    "policy": "adaptive",
+    "experiment_flags": [
+      "c4_adaptive"
+    ],
+    "accepted_candidates": 204
+  },
+  {
+    "seed": 1337,
+    "scenario": 1,
+    "policy": "block",
+    "experiment_flags": [
+      "c4_block"
+    ],
+    "accepted_candidates": 204
+  },
+  {
+    "seed": 1337,
+    "scenario": 1,
+    "policy": "boundary",
+    "experiment_flags": [
+      "c5_boundary"
+    ],
+    "accepted_candidates": 204
+  },
+  {
+    "seed": 1337,
+    "scenario": 1,
+    "policy": "c1",
+    "experiment_flags": [
+      "c1_transaction"
+    ],
+    "accepted_candidates": 204
+  },
+  {
+    "seed": 1337,
+    "scenario": 1,
+    "policy": "c1_support",
+    "experiment_flags": [
+      "c1_support"
+    ],
+    "accepted_candidates": 204
+  },
+  {
+    "seed": 1337,
+    "scenario": 1,
+    "policy": "c2",
+    "experiment_flags": [
+      "c2_exclusive"
+    ],
+    "accepted_candidates": 204
+  },
+  {
+    "seed": 1337,
+    "scenario": 1,
+    "policy": "covariance",
+    "experiment_flags": [
+      "c4_adaptive",
+      "c4_covariance"
+    ],
+    "accepted_candidates": 204
+  },
+  {
+    "seed": 1337,
+    "scenario": 1,
+    "policy": "curve",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains",
+      "c2_curved_versions"
+    ],
+    "accepted_candidates": 204
+  },
+  {
+    "seed": 1337,
+    "scenario": 1,
+    "policy": "domain",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains"
+    ],
+    "accepted_candidates": 204
+  },
+  {
+    "seed": 1337,
+    "scenario": 1,
+    "policy": "final_l1_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_linear",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 204
+  },
+  {
+    "seed": 1337,
+    "scenario": 1,
+    "policy": "final_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 204
+  },
+  {
+    "seed": 1337,
+    "scenario": 1,
+    "policy": "geometry",
+    "experiment_flags": [
+      "c5_geometry"
+    ],
+    "accepted_candidates": 204
+  },
+  {
+    "seed": 1337,
+    "scenario": 1,
+    "policy": "lm",
+    "experiment_flags": [],
+    "accepted_candidates": 204
+  },
+  {
+    "seed": 1337,
+    "scenario": 1,
+    "policy": "noise",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier",
+      "c3_noise"
+    ],
+    "accepted_candidates": 204
+  },
+  {
+    "seed": 1337,
+    "scenario": 1,
+    "policy": "outlier",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier"
+    ],
+    "accepted_candidates": 204
+  },
+  {
+    "seed": 1337,
+    "scenario": 1,
+    "policy": "scale",
+    "experiment_flags": [
+      "c3_scale"
+    ],
+    "accepted_candidates": 204
+  },
+  {
+    "seed": 1337,
+    "scenario": 1,
+    "policy": "spatial",
+    "experiment_flags": [
+      "c4_spatial"
+    ],
+    "accepted_candidates": 204
+  },
+  {
+    "seed": 1337,
+    "scenario": 1,
+    "policy": "state_sweep",
+    "experiment_flags": [
+      "c1_state_sweep"
+    ],
+    "accepted_candidates": 204
+  },
+  {
+    "seed": 1337,
+    "scenario": 1,
+    "policy": "surface_transaction",
+    "experiment_flags": [
+      "c1_surface"
+    ],
+    "accepted_candidates": 204
+  },
+  {
+    "seed": 1337,
+    "scenario": 1,
+    "policy": "trust",
+    "experiment_flags": [
+      "c4_trust"
+    ],
+    "accepted_candidates": 204
+  },
+  {
+    "seed": 1337,
+    "scenario": 1,
+    "policy": "uniform",
+    "experiment_flags": [
+      "c4_uniform"
+    ],
+    "accepted_candidates": 204
+  },
+  {
+    "seed": 1337,
+    "scenario": 1,
+    "policy": "v4",
+    "experiment_flags": [],
+    "accepted_candidates": 204
+  },
+  {
+    "seed": 1337,
+    "scenario": 2,
+    "policy": "adaptive",
+    "experiment_flags": [
+      "c4_adaptive"
+    ],
+    "accepted_candidates": 217
+  },
+  {
+    "seed": 1337,
+    "scenario": 2,
+    "policy": "block",
+    "experiment_flags": [
+      "c4_block"
+    ],
+    "accepted_candidates": 217
+  },
+  {
+    "seed": 1337,
+    "scenario": 2,
+    "policy": "boundary",
+    "experiment_flags": [
+      "c5_boundary"
+    ],
+    "accepted_candidates": 217
+  },
+  {
+    "seed": 1337,
+    "scenario": 2,
+    "policy": "c1",
+    "experiment_flags": [
+      "c1_transaction"
+    ],
+    "accepted_candidates": 217
+  },
+  {
+    "seed": 1337,
+    "scenario": 2,
+    "policy": "c1_support",
+    "experiment_flags": [
+      "c1_support"
+    ],
+    "accepted_candidates": 217
+  },
+  {
+    "seed": 1337,
+    "scenario": 2,
+    "policy": "c2",
+    "experiment_flags": [
+      "c2_exclusive"
+    ],
+    "accepted_candidates": 217
+  },
+  {
+    "seed": 1337,
+    "scenario": 2,
+    "policy": "covariance",
+    "experiment_flags": [
+      "c4_adaptive",
+      "c4_covariance"
+    ],
+    "accepted_candidates": 217
+  },
+  {
+    "seed": 1337,
+    "scenario": 2,
+    "policy": "curve",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains",
+      "c2_curved_versions"
+    ],
+    "accepted_candidates": 217
+  },
+  {
+    "seed": 1337,
+    "scenario": 2,
+    "policy": "domain",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains"
+    ],
+    "accepted_candidates": 217
+  },
+  {
+    "seed": 1337,
+    "scenario": 2,
+    "policy": "final_l1_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_linear",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 217
+  },
+  {
+    "seed": 1337,
+    "scenario": 2,
+    "policy": "final_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 217
+  },
+  {
+    "seed": 1337,
+    "scenario": 2,
+    "policy": "geometry",
+    "experiment_flags": [
+      "c5_geometry"
+    ],
+    "accepted_candidates": 217
+  },
+  {
+    "seed": 1337,
+    "scenario": 2,
+    "policy": "lm",
+    "experiment_flags": [],
+    "accepted_candidates": 217
+  },
+  {
+    "seed": 1337,
+    "scenario": 2,
+    "policy": "noise",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier",
+      "c3_noise"
+    ],
+    "accepted_candidates": 217
+  },
+  {
+    "seed": 1337,
+    "scenario": 2,
+    "policy": "outlier",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier"
+    ],
+    "accepted_candidates": 217
+  },
+  {
+    "seed": 1337,
+    "scenario": 2,
+    "policy": "scale",
+    "experiment_flags": [
+      "c3_scale"
+    ],
+    "accepted_candidates": 217
+  },
+  {
+    "seed": 1337,
+    "scenario": 2,
+    "policy": "spatial",
+    "experiment_flags": [
+      "c4_spatial"
+    ],
+    "accepted_candidates": 217
+  },
+  {
+    "seed": 1337,
+    "scenario": 2,
+    "policy": "state_sweep",
+    "experiment_flags": [
+      "c1_state_sweep"
+    ],
+    "accepted_candidates": 217
+  },
+  {
+    "seed": 1337,
+    "scenario": 2,
+    "policy": "surface_transaction",
+    "experiment_flags": [
+      "c1_surface"
+    ],
+    "accepted_candidates": 217
+  },
+  {
+    "seed": 1337,
+    "scenario": 2,
+    "policy": "trust",
+    "experiment_flags": [
+      "c4_trust"
+    ],
+    "accepted_candidates": 217
+  },
+  {
+    "seed": 1337,
+    "scenario": 2,
+    "policy": "uniform",
+    "experiment_flags": [
+      "c4_uniform"
+    ],
+    "accepted_candidates": 217
+  },
+  {
+    "seed": 1337,
+    "scenario": 2,
+    "policy": "v4",
+    "experiment_flags": [],
+    "accepted_candidates": 217
+  },
+  {
+    "seed": 1337,
+    "scenario": 3,
+    "policy": "adaptive",
+    "experiment_flags": [
+      "c4_adaptive"
+    ],
+    "accepted_candidates": 164
+  },
+  {
+    "seed": 1337,
+    "scenario": 3,
+    "policy": "block",
+    "experiment_flags": [
+      "c4_block"
+    ],
+    "accepted_candidates": 164
+  },
+  {
+    "seed": 1337,
+    "scenario": 3,
+    "policy": "boundary",
+    "experiment_flags": [
+      "c5_boundary"
+    ],
+    "accepted_candidates": 164
+  },
+  {
+    "seed": 1337,
+    "scenario": 3,
+    "policy": "c1",
+    "experiment_flags": [
+      "c1_transaction"
+    ],
+    "accepted_candidates": 164
+  },
+  {
+    "seed": 1337,
+    "scenario": 3,
+    "policy": "c1_support",
+    "experiment_flags": [
+      "c1_support"
+    ],
+    "accepted_candidates": 164
+  },
+  {
+    "seed": 1337,
+    "scenario": 3,
+    "policy": "c2",
+    "experiment_flags": [
+      "c2_exclusive"
+    ],
+    "accepted_candidates": 164
+  },
+  {
+    "seed": 1337,
+    "scenario": 3,
+    "policy": "covariance",
+    "experiment_flags": [
+      "c4_adaptive",
+      "c4_covariance"
+    ],
+    "accepted_candidates": 164
+  },
+  {
+    "seed": 1337,
+    "scenario": 3,
+    "policy": "curve",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains",
+      "c2_curved_versions"
+    ],
+    "accepted_candidates": 164
+  },
+  {
+    "seed": 1337,
+    "scenario": 3,
+    "policy": "domain",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains"
+    ],
+    "accepted_candidates": 164
+  },
+  {
+    "seed": 1337,
+    "scenario": 3,
+    "policy": "final_l1_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_linear",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 164
+  },
+  {
+    "seed": 1337,
+    "scenario": 3,
+    "policy": "final_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 164
+  },
+  {
+    "seed": 1337,
+    "scenario": 3,
+    "policy": "geometry",
+    "experiment_flags": [
+      "c5_geometry"
+    ],
+    "accepted_candidates": 164
+  },
+  {
+    "seed": 1337,
+    "scenario": 3,
+    "policy": "lm",
+    "experiment_flags": [],
+    "accepted_candidates": 164
+  },
+  {
+    "seed": 1337,
+    "scenario": 3,
+    "policy": "noise",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier",
+      "c3_noise"
+    ],
+    "accepted_candidates": 164
+  },
+  {
+    "seed": 1337,
+    "scenario": 3,
+    "policy": "outlier",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier"
+    ],
+    "accepted_candidates": 164
+  },
+  {
+    "seed": 1337,
+    "scenario": 3,
+    "policy": "scale",
+    "experiment_flags": [
+      "c3_scale"
+    ],
+    "accepted_candidates": 164
+  },
+  {
+    "seed": 1337,
+    "scenario": 3,
+    "policy": "spatial",
+    "experiment_flags": [
+      "c4_spatial"
+    ],
+    "accepted_candidates": 164
+  },
+  {
+    "seed": 1337,
+    "scenario": 3,
+    "policy": "state_sweep",
+    "experiment_flags": [
+      "c1_state_sweep"
+    ],
+    "accepted_candidates": 164
+  },
+  {
+    "seed": 1337,
+    "scenario": 3,
+    "policy": "surface_transaction",
+    "experiment_flags": [
+      "c1_surface"
+    ],
+    "accepted_candidates": 164
+  },
+  {
+    "seed": 1337,
+    "scenario": 3,
+    "policy": "trust",
+    "experiment_flags": [
+      "c4_trust"
+    ],
+    "accepted_candidates": 164
+  },
+  {
+    "seed": 1337,
+    "scenario": 3,
+    "policy": "uniform",
+    "experiment_flags": [
+      "c4_uniform"
+    ],
+    "accepted_candidates": 164
+  },
+  {
+    "seed": 1337,
+    "scenario": 3,
+    "policy": "v4",
+    "experiment_flags": [],
+    "accepted_candidates": 164
+  },
+  {
+    "seed": 1337,
+    "scenario": 4,
+    "policy": "adaptive",
+    "experiment_flags": [
+      "c4_adaptive"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 1337,
+    "scenario": 4,
+    "policy": "block",
+    "experiment_flags": [
+      "c4_block"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 1337,
+    "scenario": 4,
+    "policy": "boundary",
+    "experiment_flags": [
+      "c5_boundary"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 1337,
+    "scenario": 4,
+    "policy": "c1",
+    "experiment_flags": [
+      "c1_transaction"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 1337,
+    "scenario": 4,
+    "policy": "c1_support",
+    "experiment_flags": [
+      "c1_support"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 1337,
+    "scenario": 4,
+    "policy": "c2",
+    "experiment_flags": [
+      "c2_exclusive"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 1337,
+    "scenario": 4,
+    "policy": "covariance",
+    "experiment_flags": [
+      "c4_adaptive",
+      "c4_covariance"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 1337,
+    "scenario": 4,
+    "policy": "curve",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains",
+      "c2_curved_versions"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 1337,
+    "scenario": 4,
+    "policy": "domain",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 1337,
+    "scenario": 4,
+    "policy": "final_l1_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_linear",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 1337,
+    "scenario": 4,
+    "policy": "final_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 1337,
+    "scenario": 4,
+    "policy": "geometry",
+    "experiment_flags": [
+      "c5_geometry"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 1337,
+    "scenario": 4,
+    "policy": "lm",
+    "experiment_flags": [],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 1337,
+    "scenario": 4,
+    "policy": "noise",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier",
+      "c3_noise"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 1337,
+    "scenario": 4,
+    "policy": "outlier",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 1337,
+    "scenario": 4,
+    "policy": "scale",
+    "experiment_flags": [
+      "c3_scale"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 1337,
+    "scenario": 4,
+    "policy": "spatial",
+    "experiment_flags": [
+      "c4_spatial"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 1337,
+    "scenario": 4,
+    "policy": "state_sweep",
+    "experiment_flags": [
+      "c1_state_sweep"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 1337,
+    "scenario": 4,
+    "policy": "surface_transaction",
+    "experiment_flags": [
+      "c1_surface"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 1337,
+    "scenario": 4,
+    "policy": "trust",
+    "experiment_flags": [
+      "c4_trust"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 1337,
+    "scenario": 4,
+    "policy": "uniform",
+    "experiment_flags": [
+      "c4_uniform"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 1337,
+    "scenario": 4,
+    "policy": "v4",
+    "experiment_flags": [],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 1337,
+    "scenario": 5,
+    "policy": "adaptive",
+    "experiment_flags": [
+      "c4_adaptive"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 1337,
+    "scenario": 5,
+    "policy": "block",
+    "experiment_flags": [
+      "c4_block"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 1337,
+    "scenario": 5,
+    "policy": "boundary",
+    "experiment_flags": [
+      "c5_boundary"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 1337,
+    "scenario": 5,
+    "policy": "c1",
+    "experiment_flags": [
+      "c1_transaction"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 1337,
+    "scenario": 5,
+    "policy": "c1_support",
+    "experiment_flags": [
+      "c1_support"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 1337,
+    "scenario": 5,
+    "policy": "c2",
+    "experiment_flags": [
+      "c2_exclusive"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 1337,
+    "scenario": 5,
+    "policy": "covariance",
+    "experiment_flags": [
+      "c4_adaptive",
+      "c4_covariance"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 1337,
+    "scenario": 5,
+    "policy": "curve",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains",
+      "c2_curved_versions"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 1337,
+    "scenario": 5,
+    "policy": "domain",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 1337,
+    "scenario": 5,
+    "policy": "final_l1_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_linear",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 1337,
+    "scenario": 5,
+    "policy": "final_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 1337,
+    "scenario": 5,
+    "policy": "geometry",
+    "experiment_flags": [
+      "c5_geometry"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 1337,
+    "scenario": 5,
+    "policy": "lm",
+    "experiment_flags": [],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 1337,
+    "scenario": 5,
+    "policy": "noise",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier",
+      "c3_noise"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 1337,
+    "scenario": 5,
+    "policy": "outlier",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 1337,
+    "scenario": 5,
+    "policy": "scale",
+    "experiment_flags": [
+      "c3_scale"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 1337,
+    "scenario": 5,
+    "policy": "spatial",
+    "experiment_flags": [
+      "c4_spatial"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 1337,
+    "scenario": 5,
+    "policy": "state_sweep",
+    "experiment_flags": [
+      "c1_state_sweep"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 1337,
+    "scenario": 5,
+    "policy": "surface_transaction",
+    "experiment_flags": [
+      "c1_surface"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 1337,
+    "scenario": 5,
+    "policy": "trust",
+    "experiment_flags": [
+      "c4_trust"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 1337,
+    "scenario": 5,
+    "policy": "uniform",
+    "experiment_flags": [
+      "c4_uniform"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 1337,
+    "scenario": 5,
+    "policy": "v4",
+    "experiment_flags": [],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 2027,
+    "scenario": 0,
+    "policy": "adaptive",
+    "experiment_flags": [
+      "c4_adaptive"
+    ],
+    "accepted_candidates": 235
+  },
+  {
+    "seed": 2027,
+    "scenario": 0,
+    "policy": "block",
+    "experiment_flags": [
+      "c4_block"
+    ],
+    "accepted_candidates": 235
+  },
+  {
+    "seed": 2027,
+    "scenario": 0,
+    "policy": "boundary",
+    "experiment_flags": [
+      "c5_boundary"
+    ],
+    "accepted_candidates": 235
+  },
+  {
+    "seed": 2027,
+    "scenario": 0,
+    "policy": "c1",
+    "experiment_flags": [
+      "c1_transaction"
+    ],
+    "accepted_candidates": 235
+  },
+  {
+    "seed": 2027,
+    "scenario": 0,
+    "policy": "c1_support",
+    "experiment_flags": [
+      "c1_support"
+    ],
+    "accepted_candidates": 235
+  },
+  {
+    "seed": 2027,
+    "scenario": 0,
+    "policy": "c2",
+    "experiment_flags": [
+      "c2_exclusive"
+    ],
+    "accepted_candidates": 235
+  },
+  {
+    "seed": 2027,
+    "scenario": 0,
+    "policy": "covariance",
+    "experiment_flags": [
+      "c4_adaptive",
+      "c4_covariance"
+    ],
+    "accepted_candidates": 235
+  },
+  {
+    "seed": 2027,
+    "scenario": 0,
+    "policy": "curve",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains",
+      "c2_curved_versions"
+    ],
+    "accepted_candidates": 235
+  },
+  {
+    "seed": 2027,
+    "scenario": 0,
+    "policy": "domain",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains"
+    ],
+    "accepted_candidates": 235
+  },
+  {
+    "seed": 2027,
+    "scenario": 0,
+    "policy": "final_l1_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_linear",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 235
+  },
+  {
+    "seed": 2027,
+    "scenario": 0,
+    "policy": "final_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 235
+  },
+  {
+    "seed": 2027,
+    "scenario": 0,
+    "policy": "geometry",
+    "experiment_flags": [
+      "c5_geometry"
+    ],
+    "accepted_candidates": 235
+  },
+  {
+    "seed": 2027,
+    "scenario": 0,
+    "policy": "lm",
+    "experiment_flags": [],
+    "accepted_candidates": 235
+  },
+  {
+    "seed": 2027,
+    "scenario": 0,
+    "policy": "noise",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier",
+      "c3_noise"
+    ],
+    "accepted_candidates": 235
+  },
+  {
+    "seed": 2027,
+    "scenario": 0,
+    "policy": "outlier",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier"
+    ],
+    "accepted_candidates": 235
+  },
+  {
+    "seed": 2027,
+    "scenario": 0,
+    "policy": "scale",
+    "experiment_flags": [
+      "c3_scale"
+    ],
+    "accepted_candidates": 235
+  },
+  {
+    "seed": 2027,
+    "scenario": 0,
+    "policy": "spatial",
+    "experiment_flags": [
+      "c4_spatial"
+    ],
+    "accepted_candidates": 235
+  },
+  {
+    "seed": 2027,
+    "scenario": 0,
+    "policy": "state_sweep",
+    "experiment_flags": [
+      "c1_state_sweep"
+    ],
+    "accepted_candidates": 235
+  },
+  {
+    "seed": 2027,
+    "scenario": 0,
+    "policy": "surface_transaction",
+    "experiment_flags": [
+      "c1_surface"
+    ],
+    "accepted_candidates": 235
+  },
+  {
+    "seed": 2027,
+    "scenario": 0,
+    "policy": "trust",
+    "experiment_flags": [
+      "c4_trust"
+    ],
+    "accepted_candidates": 235
+  },
+  {
+    "seed": 2027,
+    "scenario": 0,
+    "policy": "uniform",
+    "experiment_flags": [
+      "c4_uniform"
+    ],
+    "accepted_candidates": 235
+  },
+  {
+    "seed": 2027,
+    "scenario": 0,
+    "policy": "v4",
+    "experiment_flags": [],
+    "accepted_candidates": 235
+  },
+  {
+    "seed": 2027,
+    "scenario": 1,
+    "policy": "adaptive",
+    "experiment_flags": [
+      "c4_adaptive"
+    ],
+    "accepted_candidates": 207
+  },
+  {
+    "seed": 2027,
+    "scenario": 1,
+    "policy": "block",
+    "experiment_flags": [
+      "c4_block"
+    ],
+    "accepted_candidates": 207
+  },
+  {
+    "seed": 2027,
+    "scenario": 1,
+    "policy": "boundary",
+    "experiment_flags": [
+      "c5_boundary"
+    ],
+    "accepted_candidates": 207
+  },
+  {
+    "seed": 2027,
+    "scenario": 1,
+    "policy": "c1",
+    "experiment_flags": [
+      "c1_transaction"
+    ],
+    "accepted_candidates": 207
+  },
+  {
+    "seed": 2027,
+    "scenario": 1,
+    "policy": "c1_support",
+    "experiment_flags": [
+      "c1_support"
+    ],
+    "accepted_candidates": 207
+  },
+  {
+    "seed": 2027,
+    "scenario": 1,
+    "policy": "c2",
+    "experiment_flags": [
+      "c2_exclusive"
+    ],
+    "accepted_candidates": 207
+  },
+  {
+    "seed": 2027,
+    "scenario": 1,
+    "policy": "covariance",
+    "experiment_flags": [
+      "c4_adaptive",
+      "c4_covariance"
+    ],
+    "accepted_candidates": 207
+  },
+  {
+    "seed": 2027,
+    "scenario": 1,
+    "policy": "curve",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains",
+      "c2_curved_versions"
+    ],
+    "accepted_candidates": 207
+  },
+  {
+    "seed": 2027,
+    "scenario": 1,
+    "policy": "domain",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains"
+    ],
+    "accepted_candidates": 207
+  },
+  {
+    "seed": 2027,
+    "scenario": 1,
+    "policy": "final_l1_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_linear",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 207
+  },
+  {
+    "seed": 2027,
+    "scenario": 1,
+    "policy": "final_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 207
+  },
+  {
+    "seed": 2027,
+    "scenario": 1,
+    "policy": "geometry",
+    "experiment_flags": [
+      "c5_geometry"
+    ],
+    "accepted_candidates": 207
+  },
+  {
+    "seed": 2027,
+    "scenario": 1,
+    "policy": "lm",
+    "experiment_flags": [],
+    "accepted_candidates": 207
+  },
+  {
+    "seed": 2027,
+    "scenario": 1,
+    "policy": "noise",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier",
+      "c3_noise"
+    ],
+    "accepted_candidates": 207
+  },
+  {
+    "seed": 2027,
+    "scenario": 1,
+    "policy": "outlier",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier"
+    ],
+    "accepted_candidates": 207
+  },
+  {
+    "seed": 2027,
+    "scenario": 1,
+    "policy": "scale",
+    "experiment_flags": [
+      "c3_scale"
+    ],
+    "accepted_candidates": 207
+  },
+  {
+    "seed": 2027,
+    "scenario": 1,
+    "policy": "spatial",
+    "experiment_flags": [
+      "c4_spatial"
+    ],
+    "accepted_candidates": 207
+  },
+  {
+    "seed": 2027,
+    "scenario": 1,
+    "policy": "state_sweep",
+    "experiment_flags": [
+      "c1_state_sweep"
+    ],
+    "accepted_candidates": 207
+  },
+  {
+    "seed": 2027,
+    "scenario": 1,
+    "policy": "surface_transaction",
+    "experiment_flags": [
+      "c1_surface"
+    ],
+    "accepted_candidates": 207
+  },
+  {
+    "seed": 2027,
+    "scenario": 1,
+    "policy": "trust",
+    "experiment_flags": [
+      "c4_trust"
+    ],
+    "accepted_candidates": 207
+  },
+  {
+    "seed": 2027,
+    "scenario": 1,
+    "policy": "uniform",
+    "experiment_flags": [
+      "c4_uniform"
+    ],
+    "accepted_candidates": 207
+  },
+  {
+    "seed": 2027,
+    "scenario": 1,
+    "policy": "v4",
+    "experiment_flags": [],
+    "accepted_candidates": 207
+  },
+  {
+    "seed": 2027,
+    "scenario": 2,
+    "policy": "adaptive",
+    "experiment_flags": [
+      "c4_adaptive"
+    ],
+    "accepted_candidates": 212
+  },
+  {
+    "seed": 2027,
+    "scenario": 2,
+    "policy": "block",
+    "experiment_flags": [
+      "c4_block"
+    ],
+    "accepted_candidates": 212
+  },
+  {
+    "seed": 2027,
+    "scenario": 2,
+    "policy": "boundary",
+    "experiment_flags": [
+      "c5_boundary"
+    ],
+    "accepted_candidates": 212
+  },
+  {
+    "seed": 2027,
+    "scenario": 2,
+    "policy": "c1",
+    "experiment_flags": [
+      "c1_transaction"
+    ],
+    "accepted_candidates": 212
+  },
+  {
+    "seed": 2027,
+    "scenario": 2,
+    "policy": "c1_support",
+    "experiment_flags": [
+      "c1_support"
+    ],
+    "accepted_candidates": 212
+  },
+  {
+    "seed": 2027,
+    "scenario": 2,
+    "policy": "c2",
+    "experiment_flags": [
+      "c2_exclusive"
+    ],
+    "accepted_candidates": 212
+  },
+  {
+    "seed": 2027,
+    "scenario": 2,
+    "policy": "covariance",
+    "experiment_flags": [
+      "c4_adaptive",
+      "c4_covariance"
+    ],
+    "accepted_candidates": 212
+  },
+  {
+    "seed": 2027,
+    "scenario": 2,
+    "policy": "curve",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains",
+      "c2_curved_versions"
+    ],
+    "accepted_candidates": 212
+  },
+  {
+    "seed": 2027,
+    "scenario": 2,
+    "policy": "domain",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains"
+    ],
+    "accepted_candidates": 212
+  },
+  {
+    "seed": 2027,
+    "scenario": 2,
+    "policy": "final_l1_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_linear",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 212
+  },
+  {
+    "seed": 2027,
+    "scenario": 2,
+    "policy": "final_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 212
+  },
+  {
+    "seed": 2027,
+    "scenario": 2,
+    "policy": "geometry",
+    "experiment_flags": [
+      "c5_geometry"
+    ],
+    "accepted_candidates": 212
+  },
+  {
+    "seed": 2027,
+    "scenario": 2,
+    "policy": "lm",
+    "experiment_flags": [],
+    "accepted_candidates": 212
+  },
+  {
+    "seed": 2027,
+    "scenario": 2,
+    "policy": "noise",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier",
+      "c3_noise"
+    ],
+    "accepted_candidates": 212
+  },
+  {
+    "seed": 2027,
+    "scenario": 2,
+    "policy": "outlier",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier"
+    ],
+    "accepted_candidates": 212
+  },
+  {
+    "seed": 2027,
+    "scenario": 2,
+    "policy": "scale",
+    "experiment_flags": [
+      "c3_scale"
+    ],
+    "accepted_candidates": 212
+  },
+  {
+    "seed": 2027,
+    "scenario": 2,
+    "policy": "spatial",
+    "experiment_flags": [
+      "c4_spatial"
+    ],
+    "accepted_candidates": 212
+  },
+  {
+    "seed": 2027,
+    "scenario": 2,
+    "policy": "state_sweep",
+    "experiment_flags": [
+      "c1_state_sweep"
+    ],
+    "accepted_candidates": 212
+  },
+  {
+    "seed": 2027,
+    "scenario": 2,
+    "policy": "surface_transaction",
+    "experiment_flags": [
+      "c1_surface"
+    ],
+    "accepted_candidates": 212
+  },
+  {
+    "seed": 2027,
+    "scenario": 2,
+    "policy": "trust",
+    "experiment_flags": [
+      "c4_trust"
+    ],
+    "accepted_candidates": 212
+  },
+  {
+    "seed": 2027,
+    "scenario": 2,
+    "policy": "uniform",
+    "experiment_flags": [
+      "c4_uniform"
+    ],
+    "accepted_candidates": 212
+  },
+  {
+    "seed": 2027,
+    "scenario": 2,
+    "policy": "v4",
+    "experiment_flags": [],
+    "accepted_candidates": 212
+  },
+  {
+    "seed": 2027,
+    "scenario": 3,
+    "policy": "adaptive",
+    "experiment_flags": [
+      "c4_adaptive"
+    ],
+    "accepted_candidates": 154
+  },
+  {
+    "seed": 2027,
+    "scenario": 3,
+    "policy": "block",
+    "experiment_flags": [
+      "c4_block"
+    ],
+    "accepted_candidates": 154
+  },
+  {
+    "seed": 2027,
+    "scenario": 3,
+    "policy": "boundary",
+    "experiment_flags": [
+      "c5_boundary"
+    ],
+    "accepted_candidates": 154
+  },
+  {
+    "seed": 2027,
+    "scenario": 3,
+    "policy": "c1",
+    "experiment_flags": [
+      "c1_transaction"
+    ],
+    "accepted_candidates": 154
+  },
+  {
+    "seed": 2027,
+    "scenario": 3,
+    "policy": "c1_support",
+    "experiment_flags": [
+      "c1_support"
+    ],
+    "accepted_candidates": 154
+  },
+  {
+    "seed": 2027,
+    "scenario": 3,
+    "policy": "c2",
+    "experiment_flags": [
+      "c2_exclusive"
+    ],
+    "accepted_candidates": 154
+  },
+  {
+    "seed": 2027,
+    "scenario": 3,
+    "policy": "covariance",
+    "experiment_flags": [
+      "c4_adaptive",
+      "c4_covariance"
+    ],
+    "accepted_candidates": 154
+  },
+  {
+    "seed": 2027,
+    "scenario": 3,
+    "policy": "curve",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains",
+      "c2_curved_versions"
+    ],
+    "accepted_candidates": 154
+  },
+  {
+    "seed": 2027,
+    "scenario": 3,
+    "policy": "domain",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains"
+    ],
+    "accepted_candidates": 154
+  },
+  {
+    "seed": 2027,
+    "scenario": 3,
+    "policy": "final_l1_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_linear",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 154
+  },
+  {
+    "seed": 2027,
+    "scenario": 3,
+    "policy": "final_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 154
+  },
+  {
+    "seed": 2027,
+    "scenario": 3,
+    "policy": "geometry",
+    "experiment_flags": [
+      "c5_geometry"
+    ],
+    "accepted_candidates": 154
+  },
+  {
+    "seed": 2027,
+    "scenario": 3,
+    "policy": "lm",
+    "experiment_flags": [],
+    "accepted_candidates": 154
+  },
+  {
+    "seed": 2027,
+    "scenario": 3,
+    "policy": "noise",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier",
+      "c3_noise"
+    ],
+    "accepted_candidates": 154
+  },
+  {
+    "seed": 2027,
+    "scenario": 3,
+    "policy": "outlier",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier"
+    ],
+    "accepted_candidates": 154
+  },
+  {
+    "seed": 2027,
+    "scenario": 3,
+    "policy": "scale",
+    "experiment_flags": [
+      "c3_scale"
+    ],
+    "accepted_candidates": 154
+  },
+  {
+    "seed": 2027,
+    "scenario": 3,
+    "policy": "spatial",
+    "experiment_flags": [
+      "c4_spatial"
+    ],
+    "accepted_candidates": 154
+  },
+  {
+    "seed": 2027,
+    "scenario": 3,
+    "policy": "state_sweep",
+    "experiment_flags": [
+      "c1_state_sweep"
+    ],
+    "accepted_candidates": 154
+  },
+  {
+    "seed": 2027,
+    "scenario": 3,
+    "policy": "surface_transaction",
+    "experiment_flags": [
+      "c1_surface"
+    ],
+    "accepted_candidates": 154
+  },
+  {
+    "seed": 2027,
+    "scenario": 3,
+    "policy": "trust",
+    "experiment_flags": [
+      "c4_trust"
+    ],
+    "accepted_candidates": 154
+  },
+  {
+    "seed": 2027,
+    "scenario": 3,
+    "policy": "uniform",
+    "experiment_flags": [
+      "c4_uniform"
+    ],
+    "accepted_candidates": 154
+  },
+  {
+    "seed": 2027,
+    "scenario": 3,
+    "policy": "v4",
+    "experiment_flags": [],
+    "accepted_candidates": 154
+  },
+  {
+    "seed": 2027,
+    "scenario": 4,
+    "policy": "adaptive",
+    "experiment_flags": [
+      "c4_adaptive"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 2027,
+    "scenario": 4,
+    "policy": "block",
+    "experiment_flags": [
+      "c4_block"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 2027,
+    "scenario": 4,
+    "policy": "boundary",
+    "experiment_flags": [
+      "c5_boundary"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 2027,
+    "scenario": 4,
+    "policy": "c1",
+    "experiment_flags": [
+      "c1_transaction"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 2027,
+    "scenario": 4,
+    "policy": "c1_support",
+    "experiment_flags": [
+      "c1_support"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 2027,
+    "scenario": 4,
+    "policy": "c2",
+    "experiment_flags": [
+      "c2_exclusive"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 2027,
+    "scenario": 4,
+    "policy": "covariance",
+    "experiment_flags": [
+      "c4_adaptive",
+      "c4_covariance"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 2027,
+    "scenario": 4,
+    "policy": "curve",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains",
+      "c2_curved_versions"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 2027,
+    "scenario": 4,
+    "policy": "domain",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 2027,
+    "scenario": 4,
+    "policy": "final_l1_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_linear",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 2027,
+    "scenario": 4,
+    "policy": "final_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 2027,
+    "scenario": 4,
+    "policy": "geometry",
+    "experiment_flags": [
+      "c5_geometry"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 2027,
+    "scenario": 4,
+    "policy": "lm",
+    "experiment_flags": [],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 2027,
+    "scenario": 4,
+    "policy": "noise",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier",
+      "c3_noise"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 2027,
+    "scenario": 4,
+    "policy": "outlier",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 2027,
+    "scenario": 4,
+    "policy": "scale",
+    "experiment_flags": [
+      "c3_scale"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 2027,
+    "scenario": 4,
+    "policy": "spatial",
+    "experiment_flags": [
+      "c4_spatial"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 2027,
+    "scenario": 4,
+    "policy": "state_sweep",
+    "experiment_flags": [
+      "c1_state_sweep"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 2027,
+    "scenario": 4,
+    "policy": "surface_transaction",
+    "experiment_flags": [
+      "c1_surface"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 2027,
+    "scenario": 4,
+    "policy": "trust",
+    "experiment_flags": [
+      "c4_trust"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 2027,
+    "scenario": 4,
+    "policy": "uniform",
+    "experiment_flags": [
+      "c4_uniform"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 2027,
+    "scenario": 4,
+    "policy": "v4",
+    "experiment_flags": [],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 2027,
+    "scenario": 5,
+    "policy": "adaptive",
+    "experiment_flags": [
+      "c4_adaptive"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 2027,
+    "scenario": 5,
+    "policy": "block",
+    "experiment_flags": [
+      "c4_block"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 2027,
+    "scenario": 5,
+    "policy": "boundary",
+    "experiment_flags": [
+      "c5_boundary"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 2027,
+    "scenario": 5,
+    "policy": "c1",
+    "experiment_flags": [
+      "c1_transaction"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 2027,
+    "scenario": 5,
+    "policy": "c1_support",
+    "experiment_flags": [
+      "c1_support"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 2027,
+    "scenario": 5,
+    "policy": "c2",
+    "experiment_flags": [
+      "c2_exclusive"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 2027,
+    "scenario": 5,
+    "policy": "covariance",
+    "experiment_flags": [
+      "c4_adaptive",
+      "c4_covariance"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 2027,
+    "scenario": 5,
+    "policy": "curve",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains",
+      "c2_curved_versions"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 2027,
+    "scenario": 5,
+    "policy": "domain",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 2027,
+    "scenario": 5,
+    "policy": "final_l1_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_linear",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 2027,
+    "scenario": 5,
+    "policy": "final_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 2027,
+    "scenario": 5,
+    "policy": "geometry",
+    "experiment_flags": [
+      "c5_geometry"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 2027,
+    "scenario": 5,
+    "policy": "lm",
+    "experiment_flags": [],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 2027,
+    "scenario": 5,
+    "policy": "noise",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier",
+      "c3_noise"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 2027,
+    "scenario": 5,
+    "policy": "outlier",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 2027,
+    "scenario": 5,
+    "policy": "scale",
+    "experiment_flags": [
+      "c3_scale"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 2027,
+    "scenario": 5,
+    "policy": "spatial",
+    "experiment_flags": [
+      "c4_spatial"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 2027,
+    "scenario": 5,
+    "policy": "state_sweep",
+    "experiment_flags": [
+      "c1_state_sweep"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 2027,
+    "scenario": 5,
+    "policy": "surface_transaction",
+    "experiment_flags": [
+      "c1_surface"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 2027,
+    "scenario": 5,
+    "policy": "trust",
+    "experiment_flags": [
+      "c4_trust"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 2027,
+    "scenario": 5,
+    "policy": "uniform",
+    "experiment_flags": [
+      "c4_uniform"
+    ],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 2027,
+    "scenario": 5,
+    "policy": "v4",
+    "experiment_flags": [],
+    "accepted_candidates": 237
+  },
+  {
+    "seed": 7331,
+    "scenario": 0,
+    "policy": "adaptive",
+    "experiment_flags": [
+      "c4_adaptive"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 0,
+    "policy": "block",
+    "experiment_flags": [
+      "c4_block"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 0,
+    "policy": "boundary",
+    "experiment_flags": [
+      "c5_boundary"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 0,
+    "policy": "c1",
+    "experiment_flags": [
+      "c1_transaction"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 0,
+    "policy": "c1_support",
+    "experiment_flags": [
+      "c1_support"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 0,
+    "policy": "c2",
+    "experiment_flags": [
+      "c2_exclusive"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 0,
+    "policy": "covariance",
+    "experiment_flags": [
+      "c4_adaptive",
+      "c4_covariance"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 0,
+    "policy": "curve",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains",
+      "c2_curved_versions"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 0,
+    "policy": "domain",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 0,
+    "policy": "final_l1_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_linear",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 0,
+    "policy": "final_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 0,
+    "policy": "geometry",
+    "experiment_flags": [
+      "c5_geometry"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 0,
+    "policy": "lm",
+    "experiment_flags": [],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 0,
+    "policy": "noise",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier",
+      "c3_noise"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 0,
+    "policy": "outlier",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 0,
+    "policy": "scale",
+    "experiment_flags": [
+      "c3_scale"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 0,
+    "policy": "spatial",
+    "experiment_flags": [
+      "c4_spatial"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 0,
+    "policy": "state_sweep",
+    "experiment_flags": [
+      "c1_state_sweep"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 0,
+    "policy": "surface_transaction",
+    "experiment_flags": [
+      "c1_surface"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 0,
+    "policy": "trust",
+    "experiment_flags": [
+      "c4_trust"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 0,
+    "policy": "uniform",
+    "experiment_flags": [
+      "c4_uniform"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 0,
+    "policy": "v4",
+    "experiment_flags": [],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 1,
+    "policy": "adaptive",
+    "experiment_flags": [
+      "c4_adaptive"
+    ],
+    "accepted_candidates": 206
+  },
+  {
+    "seed": 7331,
+    "scenario": 1,
+    "policy": "block",
+    "experiment_flags": [
+      "c4_block"
+    ],
+    "accepted_candidates": 206
+  },
+  {
+    "seed": 7331,
+    "scenario": 1,
+    "policy": "boundary",
+    "experiment_flags": [
+      "c5_boundary"
+    ],
+    "accepted_candidates": 206
+  },
+  {
+    "seed": 7331,
+    "scenario": 1,
+    "policy": "c1",
+    "experiment_flags": [
+      "c1_transaction"
+    ],
+    "accepted_candidates": 206
+  },
+  {
+    "seed": 7331,
+    "scenario": 1,
+    "policy": "c1_support",
+    "experiment_flags": [
+      "c1_support"
+    ],
+    "accepted_candidates": 206
+  },
+  {
+    "seed": 7331,
+    "scenario": 1,
+    "policy": "c2",
+    "experiment_flags": [
+      "c2_exclusive"
+    ],
+    "accepted_candidates": 206
+  },
+  {
+    "seed": 7331,
+    "scenario": 1,
+    "policy": "covariance",
+    "experiment_flags": [
+      "c4_adaptive",
+      "c4_covariance"
+    ],
+    "accepted_candidates": 206
+  },
+  {
+    "seed": 7331,
+    "scenario": 1,
+    "policy": "curve",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains",
+      "c2_curved_versions"
+    ],
+    "accepted_candidates": 206
+  },
+  {
+    "seed": 7331,
+    "scenario": 1,
+    "policy": "domain",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains"
+    ],
+    "accepted_candidates": 206
+  },
+  {
+    "seed": 7331,
+    "scenario": 1,
+    "policy": "final_l1_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_linear",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 206
+  },
+  {
+    "seed": 7331,
+    "scenario": 1,
+    "policy": "final_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 206
+  },
+  {
+    "seed": 7331,
+    "scenario": 1,
+    "policy": "geometry",
+    "experiment_flags": [
+      "c5_geometry"
+    ],
+    "accepted_candidates": 206
+  },
+  {
+    "seed": 7331,
+    "scenario": 1,
+    "policy": "lm",
+    "experiment_flags": [],
+    "accepted_candidates": 206
+  },
+  {
+    "seed": 7331,
+    "scenario": 1,
+    "policy": "noise",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier",
+      "c3_noise"
+    ],
+    "accepted_candidates": 206
+  },
+  {
+    "seed": 7331,
+    "scenario": 1,
+    "policy": "outlier",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier"
+    ],
+    "accepted_candidates": 206
+  },
+  {
+    "seed": 7331,
+    "scenario": 1,
+    "policy": "scale",
+    "experiment_flags": [
+      "c3_scale"
+    ],
+    "accepted_candidates": 206
+  },
+  {
+    "seed": 7331,
+    "scenario": 1,
+    "policy": "spatial",
+    "experiment_flags": [
+      "c4_spatial"
+    ],
+    "accepted_candidates": 206
+  },
+  {
+    "seed": 7331,
+    "scenario": 1,
+    "policy": "state_sweep",
+    "experiment_flags": [
+      "c1_state_sweep"
+    ],
+    "accepted_candidates": 206
+  },
+  {
+    "seed": 7331,
+    "scenario": 1,
+    "policy": "surface_transaction",
+    "experiment_flags": [
+      "c1_surface"
+    ],
+    "accepted_candidates": 206
+  },
+  {
+    "seed": 7331,
+    "scenario": 1,
+    "policy": "trust",
+    "experiment_flags": [
+      "c4_trust"
+    ],
+    "accepted_candidates": 206
+  },
+  {
+    "seed": 7331,
+    "scenario": 1,
+    "policy": "uniform",
+    "experiment_flags": [
+      "c4_uniform"
+    ],
+    "accepted_candidates": 206
+  },
+  {
+    "seed": 7331,
+    "scenario": 1,
+    "policy": "v4",
+    "experiment_flags": [],
+    "accepted_candidates": 206
+  },
+  {
+    "seed": 7331,
+    "scenario": 2,
+    "policy": "adaptive",
+    "experiment_flags": [
+      "c4_adaptive"
+    ],
+    "accepted_candidates": 221
+  },
+  {
+    "seed": 7331,
+    "scenario": 2,
+    "policy": "block",
+    "experiment_flags": [
+      "c4_block"
+    ],
+    "accepted_candidates": 221
+  },
+  {
+    "seed": 7331,
+    "scenario": 2,
+    "policy": "boundary",
+    "experiment_flags": [
+      "c5_boundary"
+    ],
+    "accepted_candidates": 221
+  },
+  {
+    "seed": 7331,
+    "scenario": 2,
+    "policy": "c1",
+    "experiment_flags": [
+      "c1_transaction"
+    ],
+    "accepted_candidates": 221
+  },
+  {
+    "seed": 7331,
+    "scenario": 2,
+    "policy": "c1_support",
+    "experiment_flags": [
+      "c1_support"
+    ],
+    "accepted_candidates": 221
+  },
+  {
+    "seed": 7331,
+    "scenario": 2,
+    "policy": "c2",
+    "experiment_flags": [
+      "c2_exclusive"
+    ],
+    "accepted_candidates": 221
+  },
+  {
+    "seed": 7331,
+    "scenario": 2,
+    "policy": "covariance",
+    "experiment_flags": [
+      "c4_adaptive",
+      "c4_covariance"
+    ],
+    "accepted_candidates": 221
+  },
+  {
+    "seed": 7331,
+    "scenario": 2,
+    "policy": "curve",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains",
+      "c2_curved_versions"
+    ],
+    "accepted_candidates": 221
+  },
+  {
+    "seed": 7331,
+    "scenario": 2,
+    "policy": "domain",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains"
+    ],
+    "accepted_candidates": 221
+  },
+  {
+    "seed": 7331,
+    "scenario": 2,
+    "policy": "final_l1_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_linear",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 221
+  },
+  {
+    "seed": 7331,
+    "scenario": 2,
+    "policy": "final_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 221
+  },
+  {
+    "seed": 7331,
+    "scenario": 2,
+    "policy": "geometry",
+    "experiment_flags": [
+      "c5_geometry"
+    ],
+    "accepted_candidates": 221
+  },
+  {
+    "seed": 7331,
+    "scenario": 2,
+    "policy": "lm",
+    "experiment_flags": [],
+    "accepted_candidates": 221
+  },
+  {
+    "seed": 7331,
+    "scenario": 2,
+    "policy": "noise",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier",
+      "c3_noise"
+    ],
+    "accepted_candidates": 221
+  },
+  {
+    "seed": 7331,
+    "scenario": 2,
+    "policy": "outlier",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier"
+    ],
+    "accepted_candidates": 221
+  },
+  {
+    "seed": 7331,
+    "scenario": 2,
+    "policy": "scale",
+    "experiment_flags": [
+      "c3_scale"
+    ],
+    "accepted_candidates": 221
+  },
+  {
+    "seed": 7331,
+    "scenario": 2,
+    "policy": "spatial",
+    "experiment_flags": [
+      "c4_spatial"
+    ],
+    "accepted_candidates": 221
+  },
+  {
+    "seed": 7331,
+    "scenario": 2,
+    "policy": "state_sweep",
+    "experiment_flags": [
+      "c1_state_sweep"
+    ],
+    "accepted_candidates": 221
+  },
+  {
+    "seed": 7331,
+    "scenario": 2,
+    "policy": "surface_transaction",
+    "experiment_flags": [
+      "c1_surface"
+    ],
+    "accepted_candidates": 221
+  },
+  {
+    "seed": 7331,
+    "scenario": 2,
+    "policy": "trust",
+    "experiment_flags": [
+      "c4_trust"
+    ],
+    "accepted_candidates": 221
+  },
+  {
+    "seed": 7331,
+    "scenario": 2,
+    "policy": "uniform",
+    "experiment_flags": [
+      "c4_uniform"
+    ],
+    "accepted_candidates": 221
+  },
+  {
+    "seed": 7331,
+    "scenario": 2,
+    "policy": "v4",
+    "experiment_flags": [],
+    "accepted_candidates": 221
+  },
+  {
+    "seed": 7331,
+    "scenario": 3,
+    "policy": "adaptive",
+    "experiment_flags": [
+      "c4_adaptive"
+    ],
+    "accepted_candidates": 145
+  },
+  {
+    "seed": 7331,
+    "scenario": 3,
+    "policy": "block",
+    "experiment_flags": [
+      "c4_block"
+    ],
+    "accepted_candidates": 145
+  },
+  {
+    "seed": 7331,
+    "scenario": 3,
+    "policy": "boundary",
+    "experiment_flags": [
+      "c5_boundary"
+    ],
+    "accepted_candidates": 145
+  },
+  {
+    "seed": 7331,
+    "scenario": 3,
+    "policy": "c1",
+    "experiment_flags": [
+      "c1_transaction"
+    ],
+    "accepted_candidates": 145
+  },
+  {
+    "seed": 7331,
+    "scenario": 3,
+    "policy": "c1_support",
+    "experiment_flags": [
+      "c1_support"
+    ],
+    "accepted_candidates": 145
+  },
+  {
+    "seed": 7331,
+    "scenario": 3,
+    "policy": "c2",
+    "experiment_flags": [
+      "c2_exclusive"
+    ],
+    "accepted_candidates": 145
+  },
+  {
+    "seed": 7331,
+    "scenario": 3,
+    "policy": "covariance",
+    "experiment_flags": [
+      "c4_adaptive",
+      "c4_covariance"
+    ],
+    "accepted_candidates": 145
+  },
+  {
+    "seed": 7331,
+    "scenario": 3,
+    "policy": "curve",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains",
+      "c2_curved_versions"
+    ],
+    "accepted_candidates": 145
+  },
+  {
+    "seed": 7331,
+    "scenario": 3,
+    "policy": "domain",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains"
+    ],
+    "accepted_candidates": 145
+  },
+  {
+    "seed": 7331,
+    "scenario": 3,
+    "policy": "final_l1_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_linear",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 145
+  },
+  {
+    "seed": 7331,
+    "scenario": 3,
+    "policy": "final_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 145
+  },
+  {
+    "seed": 7331,
+    "scenario": 3,
+    "policy": "geometry",
+    "experiment_flags": [
+      "c5_geometry"
+    ],
+    "accepted_candidates": 145
+  },
+  {
+    "seed": 7331,
+    "scenario": 3,
+    "policy": "lm",
+    "experiment_flags": [],
+    "accepted_candidates": 145
+  },
+  {
+    "seed": 7331,
+    "scenario": 3,
+    "policy": "noise",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier",
+      "c3_noise"
+    ],
+    "accepted_candidates": 145
+  },
+  {
+    "seed": 7331,
+    "scenario": 3,
+    "policy": "outlier",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier"
+    ],
+    "accepted_candidates": 145
+  },
+  {
+    "seed": 7331,
+    "scenario": 3,
+    "policy": "scale",
+    "experiment_flags": [
+      "c3_scale"
+    ],
+    "accepted_candidates": 145
+  },
+  {
+    "seed": 7331,
+    "scenario": 3,
+    "policy": "spatial",
+    "experiment_flags": [
+      "c4_spatial"
+    ],
+    "accepted_candidates": 145
+  },
+  {
+    "seed": 7331,
+    "scenario": 3,
+    "policy": "state_sweep",
+    "experiment_flags": [
+      "c1_state_sweep"
+    ],
+    "accepted_candidates": 145
+  },
+  {
+    "seed": 7331,
+    "scenario": 3,
+    "policy": "surface_transaction",
+    "experiment_flags": [
+      "c1_surface"
+    ],
+    "accepted_candidates": 145
+  },
+  {
+    "seed": 7331,
+    "scenario": 3,
+    "policy": "trust",
+    "experiment_flags": [
+      "c4_trust"
+    ],
+    "accepted_candidates": 145
+  },
+  {
+    "seed": 7331,
+    "scenario": 3,
+    "policy": "uniform",
+    "experiment_flags": [
+      "c4_uniform"
+    ],
+    "accepted_candidates": 145
+  },
+  {
+    "seed": 7331,
+    "scenario": 3,
+    "policy": "v4",
+    "experiment_flags": [],
+    "accepted_candidates": 145
+  },
+  {
+    "seed": 7331,
+    "scenario": 4,
+    "policy": "adaptive",
+    "experiment_flags": [
+      "c4_adaptive"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 7331,
+    "scenario": 4,
+    "policy": "block",
+    "experiment_flags": [
+      "c4_block"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 7331,
+    "scenario": 4,
+    "policy": "boundary",
+    "experiment_flags": [
+      "c5_boundary"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 7331,
+    "scenario": 4,
+    "policy": "c1",
+    "experiment_flags": [
+      "c1_transaction"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 7331,
+    "scenario": 4,
+    "policy": "c1_support",
+    "experiment_flags": [
+      "c1_support"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 7331,
+    "scenario": 4,
+    "policy": "c2",
+    "experiment_flags": [
+      "c2_exclusive"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 7331,
+    "scenario": 4,
+    "policy": "covariance",
+    "experiment_flags": [
+      "c4_adaptive",
+      "c4_covariance"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 7331,
+    "scenario": 4,
+    "policy": "curve",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains",
+      "c2_curved_versions"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 7331,
+    "scenario": 4,
+    "policy": "domain",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 7331,
+    "scenario": 4,
+    "policy": "final_l1_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_linear",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 7331,
+    "scenario": 4,
+    "policy": "final_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 7331,
+    "scenario": 4,
+    "policy": "geometry",
+    "experiment_flags": [
+      "c5_geometry"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 7331,
+    "scenario": 4,
+    "policy": "lm",
+    "experiment_flags": [],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 7331,
+    "scenario": 4,
+    "policy": "noise",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier",
+      "c3_noise"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 7331,
+    "scenario": 4,
+    "policy": "outlier",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 7331,
+    "scenario": 4,
+    "policy": "scale",
+    "experiment_flags": [
+      "c3_scale"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 7331,
+    "scenario": 4,
+    "policy": "spatial",
+    "experiment_flags": [
+      "c4_spatial"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 7331,
+    "scenario": 4,
+    "policy": "state_sweep",
+    "experiment_flags": [
+      "c1_state_sweep"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 7331,
+    "scenario": 4,
+    "policy": "surface_transaction",
+    "experiment_flags": [
+      "c1_surface"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 7331,
+    "scenario": 4,
+    "policy": "trust",
+    "experiment_flags": [
+      "c4_trust"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 7331,
+    "scenario": 4,
+    "policy": "uniform",
+    "experiment_flags": [
+      "c4_uniform"
+    ],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 7331,
+    "scenario": 4,
+    "policy": "v4",
+    "experiment_flags": [],
+    "accepted_candidates": 292
+  },
+  {
+    "seed": 7331,
+    "scenario": 5,
+    "policy": "adaptive",
+    "experiment_flags": [
+      "c4_adaptive"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 5,
+    "policy": "block",
+    "experiment_flags": [
+      "c4_block"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 5,
+    "policy": "boundary",
+    "experiment_flags": [
+      "c5_boundary"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 5,
+    "policy": "c1",
+    "experiment_flags": [
+      "c1_transaction"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 5,
+    "policy": "c1_support",
+    "experiment_flags": [
+      "c1_support"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 5,
+    "policy": "c2",
+    "experiment_flags": [
+      "c2_exclusive"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 5,
+    "policy": "covariance",
+    "experiment_flags": [
+      "c4_adaptive",
+      "c4_covariance"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 5,
+    "policy": "curve",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains",
+      "c2_curved_versions"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 5,
+    "policy": "domain",
+    "experiment_flags": [
+      "c2_exclusive",
+      "observed_domains"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 5,
+    "policy": "final_l1_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_linear",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 5,
+    "policy": "final_soft",
+    "experiment_flags": [
+      "c3_final",
+      "c3_soft_normals"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 5,
+    "policy": "geometry",
+    "experiment_flags": [
+      "c5_geometry"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 5,
+    "policy": "lm",
+    "experiment_flags": [],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 5,
+    "policy": "noise",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier",
+      "c3_noise"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 5,
+    "policy": "outlier",
+    "experiment_flags": [
+      "c3_scale",
+      "c3_outlier"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 5,
+    "policy": "scale",
+    "experiment_flags": [
+      "c3_scale"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 5,
+    "policy": "spatial",
+    "experiment_flags": [
+      "c4_spatial"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 5,
+    "policy": "state_sweep",
+    "experiment_flags": [
+      "c1_state_sweep"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 5,
+    "policy": "surface_transaction",
+    "experiment_flags": [
+      "c1_surface"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 5,
+    "policy": "trust",
+    "experiment_flags": [
+      "c4_trust"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 5,
+    "policy": "uniform",
+    "experiment_flags": [
+      "c4_uniform"
+    ],
+    "accepted_candidates": 234
+  },
+  {
+    "seed": 7331,
+    "scenario": 5,
+    "policy": "v4",
+    "experiment_flags": [],
+    "accepted_candidates": 234
+  }
+]

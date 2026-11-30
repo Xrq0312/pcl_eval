@@ -1,0 +1,10 @@
+{
+  "completed_renders": 16,
+  "failed_scenes": [
+    {
+      "scene_id": "scene_100001",
+      "error": "RuntimeError: no view preserves the large faces of scene_100001 within quality gates"
+    }
+  ],
+  "output_root": "results\\surface_refine_v6\\holdout\\scenes"
+}

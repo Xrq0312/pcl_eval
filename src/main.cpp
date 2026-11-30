@@ -82,6 +82,7 @@ Arguments parse_args(int argc, char** argv) {
         else if (key == "--surface-experiment") pcl_eval::enable_surface_experiment(args.config, value());
         else if (key == "--audit-candidates") args.config.audit_candidates = true;
         else if (key == "--accepted-candidates") args.config.accepted_candidates_file = value();
+        else if (key == "--trace-stages") args.config.stage_trace_prefix = "enabled";
         else if (key == "--normal-k") args.config.normal_k = parse_number<int>(value(), "--normal-k");
         else if (key == "--max-refit-rmse-factor")
             args.config.max_refit_rmse_factor = parse_number<double>(
@@ -95,6 +96,7 @@ Arguments parse_args(int argc, char** argv) {
         usage();
         throw std::runtime_error("--input and --output-prefix are required");
     }
+    if(!args.config.stage_trace_prefix.empty())args.config.stage_trace_prefix=args.output_prefix.string();
     return args;
 }
 
@@ -104,6 +106,7 @@ Arguments parse_args(int argc, char** argv) {
 int main(int argc, char** argv) {
     try {
         const auto arguments = parse_args(argc, argv);
+        if(!arguments.output_prefix.parent_path().empty())fs::create_directories(arguments.output_prefix.parent_path());
         const auto loaded = load_cloud(arguments.input);
         pcl_eval::OrganizedGrid grid;
         const pcl_eval::OrganizedGrid* grid_ptr = nullptr;

@@ -192,6 +192,15 @@ inline void write_outputs(const fs::path& prefix,
     metadata["config"]["repair_invalid_normals"] = config.repair_invalid_normals;
     metadata["config"]["threads"] = config.threads;
     metadata["config"]["joint_support_prior"] = config.joint_support_prior;
+    metadata["config"]["v6"]={{"transaction",config.joint_transaction},{"exclusive",config.exclusive_parameters},
+        {"scale",config.unified_scale},{"outlier",config.unified_outlier},{"local_noise",config.local_noise},
+        {"complexity",config.energy_complexity},{"spatial_validation",config.spatial_validation},{"adaptive",config.adaptive_fitter},
+        {"trust",config.trust_update},{"boundary",config.cylinder_boundary},{"fixed_parameters",config.fixed_parameters},
+        {"final_scale",config.final_scale},{"linear_energy",config.linear_energy},{"controlled_sampling",config.controlled_sampling},
+        {"blocked_validation",config.blocked_validation},{"covariance_guard",config.covariance_guard},{"boundary_geometry",config.cylinder_geometric_boundary},
+        {"transaction_full_support",config.transaction_full_support},{"observed_domains",config.observed_domains},
+        {"curved_parameter_versions",config.curved_parameter_versions},{"surface_soft_normal_gate",config.surface_soft_normal_gate},
+        {"surface_transaction",config.surface_transaction},{"surface_state_sweep",config.surface_state_sweep}};
     metadata["config"]["v5"]={{"accepted_candidates",config.accepted_candidates_file},
         {"quality_selection",config.quality_selection},{"geometric_refit",config.geometric_refit},
         {"soft_competition",config.soft_competition},{"coaxial_refit",config.coaxial_refit},
@@ -203,9 +212,11 @@ inline void write_outputs(const fs::path& prefix,
         {"soft_boundary",config.surface_soft_boundary},{"rescue",config.surface_rescue},
         {"surface_connectivity",config.surface_connectivity},{"compact_memory",config.compact_memory}};
     auto events=json::array();
-    for(const auto& event:result.candidate_audit)
+    for(const auto& event:result.candidate_audit) {
         events.push_back({{"id",event.id},{"event",event.event},{"model",model_json(event.model,event.id)},{"sample",event.sample},
                           {"winning_support",event.winning_support}});
+        if(!event.metrics.empty())events.back()["metrics"]=event.metrics;
+    }
     metadata["diagnostics"]["candidate_audit"]=std::move(events);
     metadata["config"].update(extra_config);
     std::ofstream primitives(prefix.string() + "_primitives.json");

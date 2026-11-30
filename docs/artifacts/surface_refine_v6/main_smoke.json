@@ -1,0 +1,17 @@
+[
+  {
+    "sample": "scene_000045",
+    "prediction_csv_sha256": true,
+    "model_csv_sha256": true
+  },
+  {
+    "sample": "scene_000065",
+    "prediction_csv_sha256": true,
+    "model_csv_sha256": true
+  },
+  {
+    "sample": "scene_000067",
+    "prediction_csv_sha256": true,
+    "model_csv_sha256": true
+  }
+]

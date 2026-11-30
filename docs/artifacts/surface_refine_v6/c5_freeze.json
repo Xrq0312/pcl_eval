@@ -1,0 +1,28 @@
+{
+  "source_sha256": {
+    "CMakeLists.txt": "3e3833459a6951c5a5893c6c827e5384ed4492db6cd7365d795d97d829bfe06f",
+    "src\\main.cpp": "4a4567c513904e74aba2773765b0be4a004b8bf729f437c9938ec9dc9d36ca9e",
+    "configs\\surface_refine_v6_experiments.json": "cbe920dd9b155149206845c25330b65deb3d04a04076487ed6c127cec021974e",
+    "src\\surface_competition_v5.inc": "9aeb5f853305103aa4d945eecfcfe10577d35823dd7ce30289364f32ccf3dc8d",
+    "src\\surface_domains_v6.inc": "28d049752cdb030a52b107a03de22ef27982bab9df0eb51c17ede8ad13b997f0",
+    "src\\surface_energy_v6.inc": "d85d2f08ce38c41d2f5492c5dead09129ff5af63d341aeab9ba3d2f1b5c919ed",
+    "src\\surface_fitting_v6.inc": "51e50a786d9f88894345b5bae4cc6dfdaf5680c93ec3f89aed0c6c0b9c4cd52f",
+    "src\\surface_geometric_v5.inc": "b92611cf3e462f508cc8422a608581c5da1b69ab871220e278751a3ebaec3f08",
+    "src\\surface_refinement.inc": "a80885ab1d8a55092f5af5ee42b78594538682733c3addbcc34eb85570db34a3",
+    "src\\surface_transactions_v6.inc": "d85807edf05497fccd8fb4a051b687cc69eccfce18ae83b617ff759d6f6b6ed7",
+    "src\\primitive_pipeline.cpp": "50fc4bbefc03d79682e50db4b6106a83e81f8f5b3bc08cc2f63467bf4df78fe6",
+    "include\\pcl_eval\\cloud_io.hpp": "409b24102f668fbdc781a4629045767315402a85eaa083220e95dc3d499e1bd9",
+    "include\\pcl_eval\\cylinder_voting.hpp": "960f2c681fc008039bf354907490608e7e2c1aec1f6af9373f6806db247bf483",
+    "include\\pcl_eval\\geometric_features.hpp": "22ce36ba9f6314a67744ee2256b8d326f09b72e469f993ffa5433b6baf1defa0",
+    "include\\pcl_eval\\primitive_pipeline.hpp": "1dd4fdf0045ed28e56369ce01a54518842a3ec51509ed782b2636a3eb7d83d32",
+    "include\\pcl_eval\\robust_candidates.hpp": "8c7d65cdcab98dffceef31b23a7daad772c27b49325c4df47238a73499c8a88b",
+    "tools\\run_surface_v6.py": "2ff50d90ef9c7193433f5de117df7555afe142b8caf90819e0ae8738ec8c4809",
+    "tools\\evaluate_large_surfaces.py": "f94938f6423f4acb279727a4c48a1e74ad5c8f55a0c4eb6c94ec91b4aae489e8",
+    "tools\\evaluate.py": "df54b2aa9c79e6256665f61fea02410ce436ef05f140adf525842692d9c5cef4",
+    "build-native\\Release\\native_surface_refine_v6.exe": "97f45968b2428018e7b3d2c818a4ab7e29ecdcaa0f059fa82aff1db79e5f658d"
+  },
+  "methods": [
+    "c5"
+  ],
+  "purpose": "Predeclared C5 boundary diagnostic only; failed development promotion, regardless of independent scores."
+}

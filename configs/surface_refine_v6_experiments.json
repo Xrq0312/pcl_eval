@@ -1,0 +1,33 @@
+{
+  "base_commit":"da51fe08dbbbc86342e46fe28566ae7f4bbf58f5",
+  "seeds":[1337,2027,7331],
+  "candidate_rule":"Reuse each input/seed's frozen v4 accepted collection; never use GT in detection or parameter rules.",
+  "input_rule":"Existing100 scenes are development regression, including the former test15. New CAD holdout excludes historical source IDs, STEP hashes and exact geometry fingerprints; reject render-quality failures before detector evaluation without replacing assets using scores.",
+  "distance_ratio":0.005,"min_points":1000,"threads":4,
+  "constants":"Declared from physical residual units and numerical/support invariants before real-scene evaluation; no scene-specific tuning.",
+  "c1":"2% reliable-core retention/connectivity budget; core residual<=min(.25*search,.5*legal); normal within one third of original tolerance; two-to-one residual margin. Conflict groups from adjacency, assignment changes and alternate legal recipients. Common clipped energy, outlier cost1. Parameter/labels/domains commit together.",
+  "c2":"One parameter version per parent/physical component; original, robust algebraic and geometric alternatives; common held-out domain; q80<=.2*search; legal gate bounded by original v4 surface limits .025-.2*search. No duplicate independent instances.",
+  "c3":"Uniform r/search squared scale; separately ablate outlier cost1, input-only local normal-distance noise with robust loss normalized at search tolerance, and model complexity. First freeze parameters, then compare full pipeline.",
+  "c4":"32^3 spatial cells; max4096 representative points; spatial block holdout. Arc<.3rad or axial span<3noise or normal reliability>.05 is unobservable. Condition cap1e8 for adaptive LM; radius stability max(3noise,.05radius). Trust interpolation steps1,.5,.25,.125, radius step<=max(3noise,.02radius), axis step<=min(.05rad,3noise/axial_span).",
+  "c5":"Sparse periodic angular/axial grid, pitch max(4spacing,.02radius), interior radial/axial-normal evidence. Boundary-only axial-normal penalty calibrated from core quantiles; no global principal-curvature penalty.",
+  "variants":{
+    "v4":["recommended"],"lm":["recommended","b2_lm"],
+    "c1":["recommended","b2_lm","c1_transaction"],
+    "c2":["recommended","b2_lm","c2_exclusive"],
+    "fixed":["recommended","fixed_parameters"],
+    "c3_scale_fixed":["recommended","fixed_parameters","c3_scale"],
+    "c3_outlier_fixed":["recommended","fixed_parameters","c3_scale","c3_outlier"],
+    "c3_noise_fixed":["recommended","fixed_parameters","c3_scale","c3_outlier","c3_noise"],
+    "c3_quality_fixed":["recommended","fixed_parameters","c3_scale","c3_outlier","c3_noise","b1_quality"],
+    "c3_complex_fixed":["recommended","fixed_parameters","c3_scale","c3_outlier","c3_noise","c3_complexity"],
+    "c3_scale":["recommended","b2_lm","c3_scale"],
+    "c3_outlier":["recommended","b2_lm","c3_scale","c3_outlier"],
+    "c3_noise":["recommended","b2_lm","c3_scale","c3_outlier","c3_noise"],
+    "c4_spatial":["recommended","b2_lm","c4_spatial"],
+    "c4_adaptive":["recommended","b2_lm","c4_adaptive"],
+    "c4_trust":["recommended","b2_lm","c4_trust"],
+    "c5":["recommended","b2_lm","c5_boundary"]
+  },
+  "anchors":{"c1":"lm","c2":"lm","fixed":null,"c3_scale_fixed":"fixed","c3_outlier_fixed":"c3_scale_fixed","c3_noise_fixed":"c3_outlier_fixed","c3_quality_fixed":"c3_noise_fixed","c3_complex_fixed":"c3_quality_fixed","c3_scale":"lm","c3_outlier":"c3_scale","c3_noise":"c3_outlier","c4_spatial":"lm","c4_adaptive":"c4_spatial","c4_trust":"c4_spatial","c5":"lm"},
+  "promotion":"No complete-face exchange losses against v4 or v5-LM at every matched seed; inspect all per-face coverage/purity/fragment/parameter regressions and focus-pair simultaneous behavior. Only independently stable mechanisms may be combined; freeze before new source-disjoint holdout."
+}

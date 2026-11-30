@@ -1,0 +1,45 @@
+{
+  "source_sha256": {
+    "CMakeLists.txt": "9fbb9fbf0de5c2884e739c5cd3b5c67b02f96cf0e90c2f2f7f6bc8a12871ad02",
+    "src\\main.cpp": "a237b29771192108721c8285b0755a1c5d68aecadd1cd938539894d0b3267e5c",
+    "configs\\surface_refine_v6_r4_experiments.json": "ae1884d02cb9eb06b8da283c5130e6823c56ad39a434e765cc9299b8022ee693",
+    "src\\surface_competition_v5.inc": "9aeb5f853305103aa4d945eecfcfe10577d35823dd7ce30289364f32ccf3dc8d",
+    "src\\surface_domains_v6.inc": "ac8c550efcb37ab0b15f68db121ee3245acd116f7951e8c96c7a40329d0a6fa7",
+    "src\\surface_energy_v6.inc": "6340c1fb1ed9901bbf7cc033d66023a99c2161968ede91e286c7d11963a5655e",
+    "src\\surface_fit_controls_v6.inc": "31175fa71c39682235f91e065fe1f2fd4d85ed669aa7c4109e091100bf18d429",
+    "src\\surface_fitting_v6.inc": "9aa9464f5a8297670eca77370e16f817b4ffa7c3a90166e01e9e072dadcbbc9b",
+    "src\\surface_geometric_v5.inc": "b92611cf3e462f508cc8422a608581c5da1b69ab871220e278751a3ebaec3f08",
+    "src\\surface_refinement.inc": "85129cae3220b0b02145ca2fd964f7b4637e525f02061b8ab1bcf027c674bc26",
+    "src\\surface_transactions_final_v6.inc": "1329f993d1c8dcb6baa23e410bfb863599101e1c2942c1f7c0c5aed20f4c2ccf",
+    "src\\surface_transactions_v6.inc": "1b5119a6ffa84edc56b9e95d340018dc20a06a89e620d1742699962450b7579c",
+    "src\\primitive_pipeline.cpp": "0a74c8c19b541004301db9ad1565f4f2db0e7b73f2445322380f75d5cb7a6021",
+    "include\\pcl_eval\\cloud_io.hpp": "bf41f7dc3279537c2d88c7c73eb0bb9f04789d9ea1876c6b0766b066c0938d9e",
+    "include\\pcl_eval\\cylinder_voting.hpp": "960f2c681fc008039bf354907490608e7e2c1aec1f6af9373f6806db247bf483",
+    "include\\pcl_eval\\geometric_features.hpp": "22ce36ba9f6314a67744ee2256b8d326f09b72e469f993ffa5433b6baf1defa0",
+    "include\\pcl_eval\\primitive_pipeline.hpp": "ef9cad1ea177e95db8233d9c5e8fa764ffff9eb2f10f61573463bb98965bde6d",
+    "include\\pcl_eval\\robust_candidates.hpp": "8c7d65cdcab98dffceef31b23a7daad772c27b49325c4df47238a73499c8a88b",
+    "tools\\run_surface_v6_r4.py": "c8523b1b664b88db7fa5abc4d5ea4aaae1a8712b861d732852bcfd44ac1a3959",
+    "tools\\evaluate_large_surfaces.py": "f94938f6423f4acb279727a4c48a1e74ad5c8f55a0c4eb6c94ec91b4aae489e8",
+    "tools\\evaluate.py": "df54b2aa9c79e6256665f61fea02410ce436ef05f140adf525842692d9c5cef4",
+    "build-native\\Release\\native_surface_refine_v6_r4.exe": "4a825e4754b670fbe3c77a36d5f99c413c0a47da9830290a3818e103269c71fc"
+  },
+  "transitive_source_sha256": {
+    "src\\robust_candidates.cpp": "0745e91bff1d2d4f1222ba7bdf6f70bfa8850aea3dc87efa36f85a82f5e43aa7",
+    "src\\geometric_features.cpp": "9b616b655e5518cb2dea7ab877d8aec4df68d9e5852e22450bfca0b4997ba27b"
+  },
+  "methods": [
+    "v4",
+    "lm",
+    "c2_curve",
+    "c1_surface"
+  ],
+  "data_verified_sha256": "d8fcee63aeaa1427b547fd2116e96d125828561a72b7b64eb5275e28bf8ec557",
+  "protocol": "All detector source, executable, flags and constants frozen before new-CAD scores. Same accepted pool per input/seed. New holdout is reporting only; never tune or choose parameters from its GT. 50k primary visible-face count scales by image area for the high-resolution pair.",
+  "pre_holdout_decision": {
+    "recommended": "v4 recommended",
+    "v5_b2_lm": "retained comparison baseline",
+    "new_recommended": null,
+    "reason": "Known face-level regressions and the GT46/GT48 tradeoff remain; a positive holdout average cannot override them."
+  },
+  "inspection_policy": "Do not inspect new-CAD scores until development regression tables are complete."
+}

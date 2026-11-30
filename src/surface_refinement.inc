@@ -18,10 +18,20 @@ SurfaceGraph surface_graph_compact(const Observations& obs, double spacing, cons
                     if(x+dx>=0 && x+dx<w) visit(a,obs.pixel_to_point[(y+1)*w+x+dx]);
             }
         } else {
-            std::vector<int> near(24);std::vector<float> distances(24);
+            std::vector<int> near(24),reverse(24);std::vector<float> distances(24),reverse_distances(24);
             for(int a=0;a<n;++a) {
                 const int found=obs.tree.nearestKSearch(a,std::min(24,n),near,distances);
-                for(int j=0;j<found;++j) if(near[j]!=a && (config.surface_knn_union || near[j]>a)) visit(a,near[j]);
+                for(int j=0;j<found;++j) {
+                    const int b=near[j];if(b==a)continue;
+                    if(b>a){visit(a,b);continue;}
+                    if(config.surface_knn_union) {
+                        // Retain descending asymmetric edges, but emit a
+                        // mutual pair only once. Reverse queries trade time
+                        // for exact CSR allocation without an N*K cache.
+                        const int back=obs.tree.nearestKSearch(b,std::min(24,n),reverse,reverse_distances);
+                        if(std::find(reverse.begin(),reverse.begin()+back,a)==reverse.begin()+back)visit(a,b);
+                    }
+                }
             }
         }
     };
@@ -39,8 +49,8 @@ SurfaceGraph surface_graph_compact(const Observations& obs, double spacing, cons
     graph.neighbors.resize(graph.offsets.back());
     auto cursor=graph.offsets;
     enumerate([&](int a,int b) {if(!legal(a,b))return;graph.neighbors[cursor[a]++]=b;graph.neighbors[cursor[b]++]=a;});
-    // In the union KNN graph mutual directed edges have duplicate entries.
-    // Compact per row in place, avoiding a second full edge-pair array.
+    // Deterministic row order; also tolerate duplicate links in external grids.
+    // KNN mutual pairs already have exact capacity, without a full pair array.
     int read=0,write=0;
     for(int a=0;a<n;++a) {
         const int end=graph.offsets[a+1];
@@ -136,6 +146,12 @@ void synchronize_surface_models(const Observations& obs, const Config& config,
         double squared = 0;
         for (int i : model.points) { const double r = residual(model, obs.points[i]); squared += r * r; }
         model.rmse = std::sqrt(squared / model.points.size());
+        if(config.observed_domains) {
+            Eigen::AlignedBox3d bounds;for(int i:model.points)bounds.extend(obs.points[i]);
+            model.scope_center=bounds.center();model.scope_radius=0;
+            for(int i:model.points)model.scope_radius=std::max(model.scope_radius,(obs.points[i]-model.scope_center).norm());
+            model.scope_radius+=1e-12;model.local_scope=true;
+        }
         model.score = static_cast<double>(model.points.size());
         remap[m] = static_cast<int>(kept.size()); kept.push_back(std::move(model));
     }
@@ -196,6 +212,7 @@ bool fit_surface_patch(const Observations& obs, const std::vector<int>& points,
     return std::isfinite(best_cost);
 }
 
+#include "surface_domains_v6.inc"
 struct SurfacePatch { PrimitiveModel model; int component = -1; };
 
 void grow_surface_patch(const Observations& obs, const SurfaceGraph& graph,
@@ -233,8 +250,11 @@ void compete_surface_models(const Observations& obs, const Config& config,
                             const std::vector<Eigen::Vector2d>* curvature=nullptr,double spacing=1.0) {
     std::vector<unsigned char> active(models.size(),1);
     std::vector<double> best(obs.points.size());
+    std::vector<V6CylinderBoundary> boundaries;
+    if(config.cylinder_boundary)for(const auto& model:models)boundaries.push_back(v6_cylinder_profile(obs,model,spacing,config.cylinder_geometric_boundary));
+    std::vector<unsigned char> ambiguous(config.cylinder_boundary?obs.points.size():0,0);
     for(;;) {
-        labels.assign(obs.points.size(),-1);std::fill(best.begin(),best.end(),curvature?1.0:std::numeric_limits<double>::infinity());
+        labels.assign(obs.points.size(),-1);std::fill(best.begin(),best.end(),curvature || config.unified_outlier?1.0:std::numeric_limits<double>::infinity());
         for(std::size_t m=0;m<models.size();++m) if(active[m]) {
             const auto& model=models[m];
             for(int i:model.points) {
@@ -249,7 +269,9 @@ void compete_surface_models(const Observations& obs, const Config& config,
                     }
                     cost=r/model.fit_threshold;
                     if(obs.normal_valid[i])cost+=.05*(1-normal_alignment(model,obs.points[i],obs.normals[i]));
+                    if(config.unified_scale || config.final_scale)cost=v6_energy_cost(obs,model,i,obs.energy_threshold>0?obs.energy_threshold:std::max(config.distance_threshold,model.fit_threshold),config.surface_soft_normal_gate?-1.:std::cos(config.normal_angle_deg*kPi/180.));
                 }
+                if(config.cylinder_boundary){const double penalty=v6_boundary_cost(obs,model,i,boundaries[m]);if(penalty>0){ambiguous[i]=1;cost+=penalty;}}
                 if(curvature) {
                     const auto k=(*curvature)[i];
                     if(k.allFinite()) {
@@ -264,6 +286,7 @@ void compete_surface_models(const Observations& obs, const Config& config,
                 if(cost<best[i]){best[i]=cost;labels[i]=static_cast<int>(m);}
             }
         }
+        if(config.cylinder_boundary)for(std::size_t i=0;i<labels.size();++i)if(ambiguous[i] && best[i]>=1.)labels[i]=-1;
         if(!config.surface_redistribute)break;
         std::vector<int> support(models.size(),0);for(int label:labels)if(label>=0)++support[label];
         int retire=-1;
@@ -376,11 +399,12 @@ void rescue_surface_regions(Observations& obs,const Config& config,const Surface
     compete_surface_models(obs,config,models,labels,counts);
 }
 
-void refine_surface_instances(Observations& obs, const Config& config, double threshold,
+void refine_surface_instances_unchecked(Observations& obs, const Config& config, double threshold,
                               double spacing, std::vector<PrimitiveModel>& models,
                               std::vector<int>& labels, std::map<std::string, std::uint64_t>& counts,
                               std::vector<CandidateAuditEntry>* audit=nullptr) {
-    const auto graph = surface_graph(obs, spacing,config);
+    const auto graph_owner=obs.transaction_graph?obs.transaction_graph:std::make_shared<SurfaceGraph>(surface_graph(obs,spacing,config));
+    const auto& graph=*graph_owner;
     counts["surface:graph_allocated_bytes"]=sizeof(int)*(graph.component.capacity()+graph.offsets.capacity()+graph.neighbors.capacity());
     counts["surface:object_components"] = graph.count;
     // Partition every primitive by observed physical continuity. Normal jumps
@@ -405,9 +429,15 @@ void refine_surface_instances(Observations& obs, const Config& config, double th
             config.min_points, std::min(1000, static_cast<int>(obs.points.size() / 100))));
         counts["surface:seed_minimum"] = seed_minimum;
         std::vector<SurfacePatch> fitted;
-        for (const auto& patch : patches) {
+        for (auto& patch : patches) {
             if (patch.model.points.size() < seed_minimum) continue;
             PrimitiveModel model;
+            if(config.exclusive_parameters) {
+                if(v6_choose_parameters(obs,config,patch.model,threshold,model,audit)) {
+                    model.points=std::move(patch.model.points);fitted.push_back({std::move(model),patch.component});
+                } else audit_event(audit,patch.model,"c2_no_reliable_version");
+                continue;
+            }
             if(config.protect_surface_models) {
                 std::vector<int> train,holdout;const auto sample=surface_subsample(patch.model.points);
                 for(std::size_t j=0;j<sample.size();++j)(j%5==0?holdout:train).push_back(sample[j]);
@@ -456,10 +486,12 @@ void refine_surface_instances(Observations& obs, const Config& config, double th
             counts["surface:region_patches"] = accepted;
         }
         patches = std::move(fitted);
+        if(!config.stage_trace_prefix.empty()){std::vector<const PrimitiveModel*> ptr;for(const auto& patch:patches)ptr.push_back(&patch.model);v6_trace_models(config,"surface_fitted",ptr);}
         std::vector<int> visited(obs.points.size(), 0);
         int epoch = 0;
         for (int pass = 0; pass < 2; ++pass) {
             for (auto& patch : patches) grow_surface_patch(obs, graph, patch, visited, ++epoch);
+            if(!config.stage_trace_prefix.empty()){std::vector<const PrimitiveModel*> ptr;for(const auto& patch:patches)ptr.push_back(&patch.model);v6_trace_models(config,"surface_grow_"+std::to_string(pass),ptr);}
             // Shared spatial support is positive evidence of a fragmented
             // explanation. Each source patch must independently fit the union.
             for (std::size_t a = 0; a < patches.size(); ++a) {
@@ -498,7 +530,9 @@ void refine_surface_instances(Observations& obs, const Config& config, double th
     }
     std::vector<Eigen::Vector2d> curvature;
     if(config.surface_soft_boundary)curvature=surface_curvatures(obs,graph);
+    if(!config.stage_trace_prefix.empty()){std::vector<const PrimitiveModel*> ptr;for(const auto& model:models)ptr.push_back(&model);v6_trace_models(config,"surface_merged",ptr);}
     compete_surface_models(obs,config,models,labels,counts,config.surface_soft_boundary?&curvature:nullptr,spacing);
+    v6_trace_state(obs,config,"surface_competed",models,labels);
     if(config.surface_connectivity)split_surface_support(obs,config,graph,models,labels,counts);
     if(config.surface_rescue)rescue_surface_regions(obs,config,graph,threshold,models,labels,counts);
     for(const auto& model:models)audit_event(audit,model,"final");

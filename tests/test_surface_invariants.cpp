@@ -29,6 +29,7 @@ void graph_tests(){
     auto old=surface_graph(obs,.001,cfg);check(old.count==2,"fixture must contain a missing reverse-only KNN edge");
     cfg.surface_knn_union=true;auto fixed=surface_graph(obs,.001,cfg);check(fixed.count==1,"union KNN must include sparse-to-dense edges regardless of point index");
     cfg.compact_memory=true;auto compact=surface_graph(obs,.001,cfg);
+    check(compact.neighbors.capacity()==compact.neighbors.size(),"compact KNN must allocate unique union edges rather than keep duplicate directed-edge capacity");
     check(compact.component==fixed.component,"compact graph must preserve components");
     for(std::size_t i=0;i<p.size();++i){
         std::vector<int> a(fixed.neighbors.begin()+fixed.offsets[i],fixed.neighbors.begin()+fixed.offsets[i+1]);

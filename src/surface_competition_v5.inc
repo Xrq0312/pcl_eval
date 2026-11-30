@@ -24,7 +24,8 @@ std::vector<Candidate> read_frozen_candidates(const Observations& obs,const Conf
     return result;
 }
 
-double common_model_cost(const Observations& obs,const PrimitiveModel& m,int i,double noise,double min_alignment) {
+double common_model_cost(const Observations& obs,const PrimitiveModel& m,int i,double noise,double min_alignment,const Config* config=nullptr) {
+    if(config && config->unified_scale)return std::min(1.,v6_energy_cost(obs,m,i,10*noise,min_alignment));
     if(m.local_scope && (obs.points[i]-m.scope_center).norm()>m.scope_radius)return 1.;
     const double distance=residual(m,obs.points[i]);
     if(!std::isfinite(distance) || distance>m.fit_threshold)return 1.;
@@ -39,7 +40,7 @@ std::vector<PrimitiveModel> select_quality_models(const std::vector<Candidate>& 
     const double noise=.1*threshold,alignment=std::cos(config.normal_angle_deg*kPi/180.);
     std::vector<int> pilot;const auto stride=std::max<std::size_t>(1,(obs.points.size()+8191)/8192);
     for(std::size_t i=0;i<obs.points.size();i+=stride)pilot.push_back(static_cast<int>(i));
-    const double penalty=std::max(1.,.25*config.min_points*pilot.size()/obs.points.size());
+    const double penalty=config.energy_complexity?5*std::log(static_cast<double>(pilot.size())):std::max(1.,.25*config.min_points*pilot.size()/obs.points.size());
     struct Active {int candidate;std::vector<float> costs;};std::vector<Active> active;
     std::vector<int> order(candidates.size());std::iota(order.begin(),order.end(),0);
     std::stable_sort(order.begin(),order.end(),[&](int a,int b){return candidates[a].model.rmse<candidates[b].model.rmse;});
@@ -54,7 +55,7 @@ std::vector<PrimitiveModel> select_quality_models(const std::vector<Candidate>& 
     for(int pass=0;pass<2;++pass)for(int id:order) {
         if(std::any_of(active.begin(),active.end(),[&](const Active& a){return a.candidate==id;}))continue;
         const auto& model=candidates[id].model;std::vector<float> costs(pilot.size());double gain=0;
-        for(std::size_t j=0;j<pilot.size();++j){costs[j]=static_cast<float>(common_model_cost(obs,model,pilot[j],noise,alignment));gain+=std::max(0.f,best[j]-costs[j]);}
+        for(std::size_t j=0;j<pilot.size();++j){costs[j]=static_cast<float>(common_model_cost(obs,model,pilot[j],noise,alignment,&config));gain+=std::max(0.f,best[j]-costs[j]);}
         if(gain<=penalty){audit_event(audit,model,"b1_no_explanation_gain");continue;}
         int replace=-1;
         if(active.size()>=static_cast<std::size_t>(config.max_models)) {
@@ -86,7 +87,7 @@ std::vector<int> common_assign(const Observations& obs,const std::vector<Primiti
     std::vector<int> labels(obs.points.size(),-1);const double alignment=std::cos(config.normal_angle_deg*kPi/180.);
     for(std::size_t i=0;i<obs.points.size();++i) {
         double best=1.;for(std::size_t m=0;m<models.size();++m) {
-            const double cost=common_model_cost(obs,models[m],static_cast<int>(i),.1*threshold,alignment);
+            const double cost=common_model_cost(obs,models[m],static_cast<int>(i),.1*threshold,alignment,&config);
             if(cost<best){best=cost;labels[i]=static_cast<int>(m);}
         }
     }return labels;
@@ -110,7 +111,7 @@ void soft_refine_models(const Observations& obs,const Config& config,double thre
         for(std::size_t i=0;i<obs.points.size();++i) {
             std::vector<std::pair<int,double>> preference;double total=std::exp(-1./temperature);
             for(std::size_t m=0;m<models.size();++m) {
-                const double cost=common_model_cost(obs,models[m],static_cast<int>(i),noise,alignment);
+                const double cost=common_model_cost(obs,models[m],static_cast<int>(i),noise,alignment,&config);
                 if(cost<1.){const double p=std::exp(-cost/temperature);preference.emplace_back(static_cast<int>(m),p);total+=p;}
             }
             for(auto entry:preference) {

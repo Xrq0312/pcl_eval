@@ -1,0 +1,46 @@
+适用于 .NET Framework MSBuild 版本 17.11.2+c078802d4
+
+  geometric_features.vcxproj -> C:\Users\13437\Desktop\past\sx\pcl_eval\build-native\Release\geometric_features.lib
+  robust_candidates.vcxproj -> C:\Users\13437\Desktop\past\sx\pcl_eval\build-native\Release\robust_candidates.lib
+  primitive_pipeline.cpp
+  primitive_core_v6_r5.vcxproj -> C:\Users\13437\Desktop\past\sx\pcl_eval\build-native\Release\primitive_core_v6_r5.lib
+  native_surface_refine_v6_r5.vcxproj -> C:\Users\13437\Desktop\past\sx\pcl_eval\build-native\Release\native_surface_refine_v6_r5.exe
+适用于 .NET Framework MSBuild 版本 17.11.2+c078802d4
+
+  geometric_features.vcxproj -> C:\Users\13437\Desktop\past\sx\pcl_eval\build-native\Release\geometric_features.lib
+  robust_candidates.vcxproj -> C:\Users\13437\Desktop\past\sx\pcl_eval\build-native\Release\robust_candidates.lib
+  test_surface_v6.cpp
+  surface_v6_tests.vcxproj -> C:\Users\13437\Desktop\past\sx\pcl_eval\build-native\Release\surface_v6_tests.exe
+适用于 .NET Framework MSBuild 版本 17.11.2+c078802d4
+
+  geometric_features.vcxproj -> C:\Users\13437\Desktop\past\sx\pcl_eval\build-native\Release\geometric_features.lib
+  robust_candidates.vcxproj -> C:\Users\13437\Desktop\past\sx\pcl_eval\build-native\Release\robust_candidates.lib
+  test_surface_v5.cpp
+  surface_v5_tests.vcxproj -> C:\Users\13437\Desktop\past\sx\pcl_eval\build-native\Release\surface_v5_tests.exe
+适用于 .NET Framework MSBuild 版本 17.11.2+c078802d4
+
+  geometric_features.vcxproj -> C:\Users\13437\Desktop\past\sx\pcl_eval\build-native\Release\geometric_features.lib
+  robust_candidates.vcxproj -> C:\Users\13437\Desktop\past\sx\pcl_eval\build-native\Release\robust_candidates.lib
+  test_surface_invariants.cpp
+  surface_invariant_tests.vcxproj -> C:\Users\13437\Desktop\past\sx\pcl_eval\build-native\Release\surface_invariant_tests.exe
+适用于 .NET Framework MSBuild 版本 17.11.2+c078802d4
+
+  geometric_features.vcxproj -> C:\Users\13437\Desktop\past\sx\pcl_eval\build-native\Release\geometric_features.lib
+  robust_candidates.vcxproj -> C:\Users\13437\Desktop\past\sx\pcl_eval\build-native\Release\robust_candidates.lib
+  primitive_pipeline.cpp
+  primitive_core.vcxproj -> C:\Users\13437\Desktop\past\sx\pcl_eval\build-native\Release\primitive_core.lib
+  test_core.cpp
+  primitive_core_tests.vcxproj -> C:\Users\13437\Desktop\past\sx\pcl_eval\build-native\Release\primitive_core_tests.exe
+适用于 .NET Framework MSBuild 版本 17.11.2+c078802d4
+
+  geometric_features.vcxproj -> C:\Users\13437\Desktop\past\sx\pcl_eval\build-native\Release\geometric_features.lib
+  geometric_features_tests.vcxproj -> C:\Users\13437\Desktop\past\sx\pcl_eval\build-native\Release\geometric_features_tests.exe
+适用于 .NET Framework MSBuild 版本 17.11.2+c078802d4
+
+  geometric_features.vcxproj -> C:\Users\13437\Desktop\past\sx\pcl_eval\build-native\Release\geometric_features.lib
+  robust_candidates.vcxproj -> C:\Users\13437\Desktop\past\sx\pcl_eval\build-native\Release\robust_candidates.lib
+  robust_candidates_tests.vcxproj -> C:\Users\13437\Desktop\past\sx\pcl_eval\build-native\Release\robust_candidates_tests.exe
+适用于 .NET Framework MSBuild 版本 17.11.2+c078802d4
+
+  cylinder_voting.vcxproj -> C:\Users\13437\Desktop\past\sx\pcl_eval\build-native\Release\cylinder_voting.lib
+  cylinder_voting_tests.vcxproj -> C:\Users\13437\Desktop\past\sx\pcl_eval\build-native\Release\cylinder_voting_tests.exe

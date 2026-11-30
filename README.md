@@ -10,7 +10,16 @@ v3 与 CGAL 的同输入比较、已解决问题和剩余失败案例。
 当前是无需模型训练的传统几何算法；`train` 分组用于开发集选参，不涉及学习权重。
 优化取舍以大面完整性、误合并和碎片表现为依据，耗时只作为记录。
 
-最新 `surface_refine` 修复、独立消融和逐面退化见
+v6 的算法、参数、独立消融及逐面归因见
+[实验报告](docs/SURFACE_REFINE_V6_EXPERIMENTS.md)、
+[算法流程](docs/SURFACE_REFINE_V6_ALGORITHM.md)和
+[失败归因](docs/SURFACE_REFINE_V6_FAILURE_ATTRIBUTION.md)。
+已完成旧100场景三种子回归、新来源14个CAD及2个配对高分辨率帧、1944次合成拟合与396次合成分割。
+最终C1事务完整大面为149/151/150（每次167面），LM为153/154/153；
+新增CAD两者同为17/18，**没有新机制稳定替代v4**，所有新开关继续作为实验保留。
+论文与许可证见[参考文档](docs/SURFACE_REFINE_V6_REFERENCES.md)，证据见[精简归档](docs/artifacts/surface_refine_v6/README.md)。
+
+历史 `surface_refine` 修复、独立消融和逐面退化见
 [`docs/SURFACE_REFINE_V4_REVIEW.md`](docs/SURFACE_REFINE_V4_REVIEW.md)。
 完整性优先组合在三种种子下为 **24/26、23/26、24/26**（原基线 **22/26、19/26、22/26**），
 通过 `--stage surface_refine --surface-experiment recommended` 显式启用。

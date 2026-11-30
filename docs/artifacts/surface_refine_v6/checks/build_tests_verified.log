@@ -1,0 +1,6 @@
+适用于 .NET Framework MSBuild 版本 17.11.2+c078802d4
+
+  geometric_features.vcxproj -> C:\Users\13437\Desktop\past\sx\pcl_eval\build-native\Release\geometric_features.lib
+  robust_candidates.vcxproj -> C:\Users\13437\Desktop\past\sx\pcl_eval\build-native\Release\robust_candidates.lib
+  test_surface_v6.cpp
+  surface_v6_tests.vcxproj -> C:\Users\13437\Desktop\past\sx\pcl_eval\build-native\Release\surface_v6_tests.exe

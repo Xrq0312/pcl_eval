@@ -24,6 +24,8 @@
 #include <utility>
 #include <fstream>
 #include <nlohmann/json.hpp>
+#include <memory>
+#include <set>
 
 namespace pcl_eval {
 namespace {
@@ -53,7 +55,15 @@ int effective_min_points(const Config& config) {
         : config.min_points;
 }
 
+struct SurfaceGraph;
 struct Observations {
+    std::shared_ptr<SurfaceGraph> transaction_graph;
+    std::vector<float> input_noise;
+    double energy_threshold=0;
+    bool linear_energy=false;
+    std::vector<PrimitiveModel> algebraic_shadow_models;
+    std::vector<int> algebraic_shadow_labels;
+    bool algebraic_shadow_ready=false;
     std::vector<Eigen::Vector3d> points;
     std::vector<Eigen::Vector3d> normals;
     std::vector<double> curvature;
@@ -451,6 +461,8 @@ bool geometry_is_observable(const PrimitiveModel& model, const Observations& obs
 }
 
 #include "surface_geometric_v5.inc"
+#include "surface_energy_v6.inc"
+#include "surface_fitting_v6.inc"
 
 bool refit_transaction(const Observations& obs, const Config& config,
                        const std::vector<int>& support, double threshold, PrimitiveModel& model) {
@@ -1132,10 +1144,10 @@ std::vector<PrimitiveModel> select_models(std::vector<Candidate> candidates,
 std::vector<int> assign_points(const Observations& obs,
                                const std::vector<PrimitiveModel>& models,
                                double threshold, double minimum_alignment,
-                               double support_prior_weight) {
+                               double support_prior_weight,const Config* config=nullptr) {
     std::vector<int> labels(obs.points.size(), -1);
     for (std::size_t i = 0; i < obs.points.size(); ++i) {
-        double best_cost = std::numeric_limits<double>::infinity();
+        double best_cost = config && config->unified_outlier?1.:std::numeric_limits<double>::infinity();
         int best = -1;
         for (std::size_t m = 0; m < models.size(); ++m) {
             if (models[m].local_scope &&
@@ -1152,7 +1164,7 @@ std::vector<int> assign_points(const Observations& obs,
             }
             const double support_prior = std::log1p(
                 static_cast<double>(models[m].points.size()));
-            const double cost = distance / std::max(model_threshold, kEps) +
+            const double cost = config && config->unified_scale?v6_energy_cost(obs,models[m],static_cast<int>(i),threshold,minimum_alignment):distance / std::max(model_threshold, kEps) +
                 0.2 * (1.0 - alignment) - support_prior_weight * support_prior;
             if (cost < best_cost) { best_cost = cost; best = static_cast<int>(m); }
         }
@@ -1161,7 +1173,7 @@ std::vector<int> assign_points(const Observations& obs,
     return labels;
 }
 
-void compact_and_refit(Observations& obs, const Config& config, double threshold,
+void compact_and_refit_unchecked(Observations& obs, const Config& config, double threshold,
                        double support_prior_weight, std::vector<PrimitiveModel>& models,
                        std::vector<int>& labels,std::vector<CandidateAuditEntry>* audit=nullptr) {
     std::vector<PrimitiveModel> kept;
@@ -1185,12 +1197,16 @@ void compact_and_refit(Observations& obs, const Config& config, double threshold
             const auto sampled=geometric_sample(support);std::vector<double> confidence;
             const double alignment=std::cos(config.normal_angle_deg*kPi/180.);
             if(config.geometric_refit=="confidence")for(int i:sampled) {
-                double own=std::exp(-common_model_cost(obs,models[model_id],i,.1*threshold,alignment)),total=std::exp(-1.);
-                for(const auto& other:models)total+=std::exp(-common_model_cost(obs,other,i,.1*threshold,alignment));
+                double own=std::exp(-common_model_cost(obs,models[model_id],i,.1*threshold,alignment,&config)),total=std::exp(-1.);
+                for(const auto& other:models)total+=std::exp(-common_model_cost(obs,other,i,.1*threshold,alignment,&config));
                 confidence.push_back(own/total);
             }
             auto trial=diagnostic_model(model,true);
-            if(geometric_refit_validated(obs,support,threshold,config.geometric_refit,model,trial,
+            if(config.controlled_sampling?
+                v6_controlled_spatial_fit(obs,support,threshold,config,model,trial):
+                (config.spatial_validation || config.adaptive_fitter || config.trust_update)?
+                v6_fit_validated(obs,support,threshold,config,models[model_id],trial):
+                geometric_refit_validated(obs,support,threshold,config.geometric_refit,model,trial,
                 config.geometric_refit=="confidence"?&confidence:nullptr)) {
                 model.coefficients=std::move(trial.coefficients);audit_event(audit,model,"b2_"+config.geometric_refit+"_refit");
             } else audit_event(audit,model,"b2_"+config.geometric_refit+"_rollback");
@@ -1219,7 +1235,7 @@ void compact_and_refit(Observations& obs, const Config& config, double threshold
     models = std::move(kept);
     const double minimum_alignment = std::cos(config.normal_angle_deg * kPi / 180.0);
     labels = assign_points(obs, models, threshold, minimum_alignment,
-                           support_prior_weight);
+                           support_prior_weight,&config);
     audit_assignment(audit,models,labels,"joint_assignment");
 }
 
@@ -1359,6 +1375,8 @@ void split_disconnected(Observations& obs, const Config& config, double threshol
 }
 
 #include "surface_refinement.inc"
+#include "surface_transactions_v6.inc"
+#include "surface_transactions_final_v6.inc"
 
 }  // namespace
 
@@ -1399,7 +1417,30 @@ PipelineStage parse_stage(const std::string& value) {
 
 void enable_surface_experiment(Config& config,const std::string& name) {
     if(name=="baseline")return;
-    if(name=="b1_quality")config.quality_selection=true;
+    if(name=="c1_transaction")config.joint_transaction=true;
+    else if(name=="c2_exclusive")config.exclusive_parameters=true;
+    else if(name=="c3_scale")config.unified_scale=true;
+    else if(name=="c3_outlier")config.unified_outlier=true;
+    else if(name=="c3_noise")config.local_noise=true;
+    else if(name=="c3_complexity"){config.quality_selection=true;config.energy_complexity=true;}
+    else if(name=="c4_spatial")config.spatial_validation=true;
+    else if(name=="c4_adaptive"){config.spatial_validation=true;config.adaptive_fitter=true;}
+    else if(name=="c4_trust"){config.spatial_validation=true;config.trust_update=true;}
+    else if(name=="c5_boundary")config.cylinder_boundary=true;
+    else if(name=="fixed_parameters")config.fixed_parameters=true;
+    else if(name=="c3_final")config.final_scale=true;
+    else if(name=="c3_linear")config.linear_energy=true;
+    else if(name=="c4_uniform"){config.spatial_validation=true;config.controlled_sampling=true;}
+    else if(name=="c4_block"){config.spatial_validation=true;config.controlled_sampling=true;config.blocked_validation=true;}
+    else if(name=="c4_covariance")config.covariance_guard=true;
+    else if(name=="c5_geometry"){config.cylinder_boundary=true;config.cylinder_geometric_boundary=true;}
+    else if(name=="c1_support"){config.joint_transaction=true;config.transaction_full_support=true;}
+    else if(name=="observed_domains")config.observed_domains=true;
+    else if(name=="c2_curved_versions")config.curved_parameter_versions=true;
+    else if(name=="c3_soft_normals")config.surface_soft_normal_gate=true;
+    else if(name=="c1_surface"){config.surface_transaction=true;config.exclusive_parameters=true;config.curved_parameter_versions=true;config.observed_domains=true;}
+    else if(name=="c1_state_sweep"){enable_surface_experiment(config,"c1_surface");config.surface_state_sweep=true;}
+    else if(name=="b1_quality")config.quality_selection=true;
     else if(name=="b2_lm")config.geometric_refit="lm";
     else if(name=="b2_huber")config.geometric_refit="huber";
     else if(name=="b2_confidence")config.geometric_refit="confidence";
@@ -1471,6 +1512,9 @@ FitResult fit_primitives(const std::vector<Eigen::Vector3d>& points,
     if (!(result.distance_threshold > 0.0) || !std::isfinite(result.distance_threshold))
         throw std::runtime_error("invalid inferred distance threshold");
     result.normals = obs.normals;
+    obs.energy_threshold=result.distance_threshold;
+    obs.linear_energy=config.linear_energy;
+    if(config.local_noise)v6_estimate_noise(obs,result.distance_threshold);
     result.timing.normals = seconds(normals_begin, Clock::now());
 
     const auto proposal_begin = Clock::now();
@@ -1502,17 +1546,27 @@ FitResult fit_primitives(const std::vector<Eigen::Vector3d>& points,
     const double support_prior_weight = config.stage == PipelineStage::BalancedSelection
         ? 0.0 : (joint_stage ? config.joint_support_prior : 0.0);
     auto labels = assign_points(obs, models, result.distance_threshold, minimum_alignment,
-                                support_prior_weight);
+                                support_prior_weight,&config);
+    v6_trace_state(obs,config,"initial",models,labels);
     audit_assignment(config.audit_candidates?&result.candidate_audit:nullptr,models,labels,"initial_assignment");
+    if(config.surface_state_sweep){for(const auto& m:models)obs.algebraic_shadow_models.push_back(diagnostic_model(m,true));obs.algebraic_shadow_labels=labels;obs.algebraic_shadow_ready=true;}
     result.timing.selection = seconds(selection_begin, Clock::now());
 
     const auto refinement_begin = Clock::now();
+    if(config.fixed_parameters) {
+        v6_sync(obs,models,labels);
+        for(const auto& model:models)result.premerge_models.push_back(diagnostic_model(model,config.compact_memory));
+        result.premerge_labels=labels;result.models=std::move(models);result.labels=std::move(labels);
+        result.timing.refinement=seconds(refinement_begin,Clock::now());result.timing.total=seconds(total_begin,Clock::now());
+        return result;
+    }
     if(config.soft_competition) {
         soft_refine_models(obs,config,result.distance_threshold,reservoir,models,labels,config.audit_candidates?&result.candidate_audit:nullptr);
     } else {
     for (int pass = 0; pass < config.refinement_iterations; ++pass) {
         compact_and_refit(obs, config, result.distance_threshold, support_prior_weight,
                           models, labels,config.audit_candidates?&result.candidate_audit:nullptr);
+        v6_trace_state(obs,config,"joint_"+std::to_string(pass),models,labels);
     }
     compact_and_refit(obs, config, result.distance_threshold, support_prior_weight,
                       models, labels,config.audit_candidates?&result.candidate_audit:nullptr);
@@ -1522,6 +1576,17 @@ FitResult fit_primitives(const std::vector<Eigen::Vector3d>& points,
         audit_event(config.audit_candidates?&result.candidate_audit:nullptr,model,"premerge");
     }
     result.premerge_labels = labels;
+    if(config.surface_state_sweep){
+        auto conservative=config;conservative.geometric_refit="algebraic";conservative.joint_transaction=false;conservative.surface_state_sweep=false;
+        if(!config.stage_trace_prefix.empty())conservative.stage_trace_prefix+="_shadow_v4";
+        std::vector<CandidateAuditEntry> shadow_audit;
+        v6_trace_state(obs,conservative,"initial",obs.algebraic_shadow_models,obs.algebraic_shadow_labels);
+        for(int pass=0;pass<config.refinement_iterations;++pass){compact_and_refit_unchecked(obs,conservative,result.distance_threshold,support_prior_weight,obs.algebraic_shadow_models,obs.algebraic_shadow_labels,config.audit_candidates?&shadow_audit:nullptr);v6_trace_state(obs,conservative,"joint_"+std::to_string(pass),obs.algebraic_shadow_models,obs.algebraic_shadow_labels);}
+        compact_and_refit_unchecked(obs,conservative,result.distance_threshold,support_prior_weight,obs.algebraic_shadow_models,obs.algebraic_shadow_labels,config.audit_candidates?&shadow_audit:nullptr);
+        v6_trace_state(obs,conservative,"pre_surface",obs.algebraic_shadow_models,obs.algebraic_shadow_labels);
+        if(config.audit_candidates)for(auto& event:shadow_audit){event.event="c1_v4_joint:"+event.event;result.candidate_audit.push_back(std::move(event));}
+    }
+    v6_trace_state(obs,config,"pre_surface",models,labels);
     result.timing.refinement = seconds(refinement_begin, Clock::now());
 
     const auto connectivity_begin = Clock::now();
@@ -1542,6 +1607,7 @@ FitResult fit_primitives(const std::vector<Eigen::Vector3d>& points,
     }
     result.timing.connectivity = seconds(connectivity_begin, Clock::now());
     result.timing.total = seconds(total_begin, Clock::now());
+    v6_trace_state(obs,config,"final",result.models,result.labels);
     return result;
 }
 

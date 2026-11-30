@@ -81,6 +81,7 @@ Arguments parse_args(int argc, char** argv) {
         else if (key == "--repair-invalid-normals") args.config.repair_invalid_normals = true;
         else if (key == "--surface-experiment") pcl_eval::enable_surface_experiment(args.config, value());
         else if (key == "--audit-candidates") args.config.audit_candidates = true;
+        else if (key == "--accepted-candidates") args.config.accepted_candidates_file = value();
         else if (key == "--normal-k") args.config.normal_k = parse_number<int>(value(), "--normal-k");
         else if (key == "--max-refit-rmse-factor")
             args.config.max_refit_rmse_factor = parse_number<double>(

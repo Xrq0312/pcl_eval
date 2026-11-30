@@ -1,0 +1,9 @@
+{
+  "purpose":"Increase input coverage without choosing scenes from GT scores",
+  "development_extension":"All 70 train scenes, seed1337, v4 reference and validation-surviving experiment(s). Expansion supersedes the smaller 15-train minimum in the initial protocol; no algorithm constants change.",
+  "regression":"All 15 validation scenes, seeds1337/2027/7331, every independent experiment",
+  "holdout":"All 15 test scenes, seeds1337/2027/7331, v3/v4 conservative/v4 completeness references and any frozen survivor",
+  "total_unique_abc_scenes":100,
+  "test_gate":"Write source/executable/protocol/decision hashes before adapting/running test15. No code or parameter changes justified by test scores.",
+  "resolution":"1024x1024 for unchanged face-size bins; no change to GT or evaluation standards"
+}

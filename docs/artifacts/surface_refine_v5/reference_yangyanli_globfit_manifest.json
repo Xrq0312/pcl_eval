@@ -1,0 +1,186 @@
+{
+  "repository": "yangyanli/globfit",
+  "commit": "336d1bd306a80c125c331dab0dfe3d470809ed65",
+  "files": [
+    {
+      "path": "CMakeLists.txt",
+      "sha256": "29544db0de407e320cbdeebf7c9f2c6ccd7e3a7e6a3716e53a8b8f2b94fb8a8f"
+    },
+    {
+      "path": "README.md",
+      "sha256": "f3670bc4d42845931db14b2ac9d0cf13bd1aa09758e86d861b58273247750682"
+    },
+    {
+      "path": "include/ColorMap.h",
+      "sha256": "eb75bb8e228f1ba54e39b5076964152f34422f9323fdccda56e9f3344766fe09"
+    },
+    {
+      "path": "include/Cone.h",
+      "sha256": "9b6ae1336a8d496f4b6100d82046707706035eaebd9cfbe2be674049ffaa9099"
+    },
+    {
+      "path": "include/CoreExports.h",
+      "sha256": "01044172662cc6ecd98a75c06087555a3974f0c1d59680b8384b320f571817d9"
+    },
+    {
+      "path": "include/Cylinder.h",
+      "sha256": "6a27a0a609f449d7846fd6a8ec465b0b01c92ad7a677fbf1702130129c56c2c8"
+    },
+    {
+      "path": "include/GlobFit.h",
+      "sha256": "d73ca3a4be54bf84d366d4623c91dde0c5e8407e2ced295e580957b0551d6598"
+    },
+    {
+      "path": "include/Plane.h",
+      "sha256": "5b636295ab66d2607047af2dff6be42e34332307d6be7d0ff668c532d4a2d690"
+    },
+    {
+      "path": "include/Primitive.h",
+      "sha256": "2bd8bbb2a088586153f32ded0c488bfa750ae04b1a79b04a690e5fdae8ff0841"
+    },
+    {
+      "path": "include/RelationEdge.h",
+      "sha256": "d0a8af41115d3b0e836a3791eed7aac3e1a878b6321f7c5dcb2b49198ec31bf9"
+    },
+    {
+      "path": "include/RelationGraph.h",
+      "sha256": "a0f681e90df5dca3cd5b939da6a95d5e787af28763b1df6192bea5be5f4e3387"
+    },
+    {
+      "path": "include/RelationVertex.h",
+      "sha256": "7907443d9856b56703990f3611154e9165dd98218ed478ed61d98aac6d2c6f34"
+    },
+    {
+      "path": "include/Sphere.h",
+      "sha256": "e145ff7ebf2ee88eb830cd8f8e7fbafc3bc9854946745edb745a961550ada986"
+    },
+    {
+      "path": "include/Types.h",
+      "sha256": "f7385743d69d0e7471a8a6cb78d4b87560e267cb22eb43e70db5eef0bb48df45"
+    },
+    {
+      "path": "include/Viewer.h",
+      "sha256": "f51c007470dd8dfbfd9d2c283e532483c3bb5d13ec8a64c889e042a94d22de06"
+    },
+    {
+      "path": "matlab/LoadData.m",
+      "sha256": "6a8bea9877d939e0dd7cc5060d677337eb5c93b6b7cfdfdaffa1f11065b90450"
+    },
+    {
+      "path": "matlab/LoadNameMap.m",
+      "sha256": "825a58335a7913e82e1d62d076968a06c2cc271635fc16f3764e00ab0dfdf166"
+    },
+    {
+      "path": "matlab/OptimizeDistance.m",
+      "sha256": "bf66dd1043a6423ee1e59360312c82b2fdb5468998e3fae03c9ad21c3619711c"
+    },
+    {
+      "path": "matlab/OptimizeNormal.m",
+      "sha256": "16813b303626506c231c6fe01f23d93f3fd8c4791717b91b17e27a8d980b877f"
+    },
+    {
+      "path": "matlab/OptimizePoint.m",
+      "sha256": "ed79d83b2ebace1e0fead45c211723756dcd120f3b2c8f7272d23c7db56a39ce"
+    },
+    {
+      "path": "matlab/OptimizeRadius.m",
+      "sha256": "d4e1d84ab2f49c64fd5497896d57e0e087660b66ff95917e0b7f0b31afa1c8d0"
+    },
+    {
+      "path": "matlab/Run_1_ParaOrth.m",
+      "sha256": "25fa1245cef4e29b4368115e1a04b163f10f2584ba0f196ade3744d81a9d8c34"
+    },
+    {
+      "path": "matlab/Run_2_EqualAngle.m",
+      "sha256": "11b887538c92056e84e7c32d7e54cf831451ca8af48a00f29e757a83fb7aff61"
+    },
+    {
+      "path": "matlab/Run_3_CoAxial.m",
+      "sha256": "455e3b82f15a1e70ad11fa8b2d848a8e066bb49b190669464a8af71d97d988e2"
+    },
+    {
+      "path": "matlab/Run_4_CoPlanar.m",
+      "sha256": "9c2c8a58734a587b8a1b7865855df3f3001d809596c1105399576665df92c552"
+    },
+    {
+      "path": "matlab/Run_5_EqualLength.m",
+      "sha256": "19679a9c8227ce026b7624e0531407962419a7f3183fe3bedd134b2bf438ac3b"
+    },
+    {
+      "path": "matlab/Run_6_EqualRadius.m",
+      "sha256": "b18eea5a167151b128f11760f7cc87f71a4c7d277be3ab835b9722c02cd7825b"
+    },
+    {
+      "path": "src/ColorMap.cpp",
+      "sha256": "164eaec25d8ce2392e36078c01b478d039208ed3d60af887cebc036fbd9a0e04"
+    },
+    {
+      "path": "src/Cone.cpp",
+      "sha256": "5cfe1fa663025c1725b76e9186b23e7163a2e7ff7c570cb6498138e5bd7b1d37"
+    },
+    {
+      "path": "src/Cylinder.cpp",
+      "sha256": "e01e943c88f50c076d1310042ba1011975ea0d2442616d13264e87f6eb24c01a"
+    },
+    {
+      "path": "src/EqualityAlignment.cpp",
+      "sha256": "6f2a177843020d2c3cb52ec4a0381a4dac05be7d72dcb13cbeebbccdb1e40f01"
+    },
+    {
+      "path": "src/GlobFit.cpp",
+      "sha256": "538ec757875bc23d29808bfc070f6faea4aacff2028fc97eb91cd7af01dbd6c9"
+    },
+    {
+      "path": "src/OrientationAlignment.cpp",
+      "sha256": "19b74f53f8169d4ceedc0a99febbd4f8b32428a64a3793d156c72c320483155c"
+    },
+    {
+      "path": "src/PlacementAlignment.cpp",
+      "sha256": "31014fd022ce2f4d641357e7731fa6f0427e02a333b715c079d11b6c782cfa9a"
+    },
+    {
+      "path": "src/Plane.cpp",
+      "sha256": "66869c050cb0766d895993141ef972d23651b5cbadffd450ba075a0fccbf2025"
+    },
+    {
+      "path": "src/Primitive.cpp",
+      "sha256": "0c4ca7d626ec2f4eca0241901e299399177db8859ede6182c88f7b0c91bcb363"
+    },
+    {
+      "path": "src/Relation.cpp",
+      "sha256": "0c1c5fc8771a1034bd20ac45f320ff46f0eb655dfb0e1245f0ccbff26e683409"
+    },
+    {
+      "path": "src/RelationEdge.cpp",
+      "sha256": "d2aa5a105bd76b7423b4d96ce237adcfb120017bace75e1c5d5d4b3c0ce1ff8f"
+    },
+    {
+      "path": "src/RelationGraph.cpp",
+      "sha256": "bc690d5335f970420f14514cd2584494ee0fd820a4832e20bc4a0b0fe897de67"
+    },
+    {
+      "path": "src/RelationVertex.cpp",
+      "sha256": "f25ce77bc80f363ebb98ae129f17f26b5c12f4a1982143bd865a9ea17e2820f5"
+    },
+    {
+      "path": "src/Render.cpp",
+      "sha256": "16d40caf8f9e08e179130aec260f9a7aceb3fcbb6fc1712f5d5a636ea94ab1c1"
+    },
+    {
+      "path": "src/Solver.cpp",
+      "sha256": "88400948f3e9d7d269002214b0b4264a4eb1e17154535d6118387cc9246319af"
+    },
+    {
+      "path": "src/Sphere.cpp",
+      "sha256": "2b21b6bbe0b855bee7446efcccba50be73c688d887781b49df8c9feaa494ffec"
+    },
+    {
+      "path": "src/Viewer.cpp",
+      "sha256": "fd393f8e1b13f2c559fef6f48460f77c3c1e7400307c47928c58e44301894918"
+    },
+    {
+      "path": "src/main.cpp",
+      "sha256": "795698e54882a8505a6cd77569d26b6531056d8422044ad058dfee5fa100c704"
+    }
+  ]
+}

@@ -1,0 +1,995 @@
+{
+  "scope": "Offline attribution only. Contact does not prove every semantic CAD seam is observable; no evaluation exemptions.",
+  "rows": [
+    {
+      "case": "seed_1337\\b1\\scene_000065",
+      "gt": 46,
+      "contaminant": 51,
+      "fraction": 0.04568365619710363,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1659
+    },
+    {
+      "case": "seed_1337\\b1\\scene_000065",
+      "gt": 46,
+      "contaminant": 52,
+      "fraction": 0.01410569870227572,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1674
+    },
+    {
+      "case": "seed_1337\\b1\\scene_000065",
+      "gt": 48,
+      "contaminant": 49,
+      "fraction": 0.027549038382622494,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1455
+    },
+    {
+      "case": "seed_1337\\b2_confidence\\scene_000065",
+      "gt": 46,
+      "contaminant": 51,
+      "fraction": 0.05486484814746088,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1659
+    },
+    {
+      "case": "seed_1337\\b2_confidence\\scene_000065",
+      "gt": 46,
+      "contaminant": 52,
+      "fraction": 0.051376260283293125,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1674
+    },
+    {
+      "case": "seed_1337\\b2_confidence\\scene_000065",
+      "gt": 48,
+      "contaminant": 49,
+      "fraction": 0.10844139333841851,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1455
+    },
+    {
+      "case": "seed_1337\\b2_confidence\\scene_000065",
+      "gt": 48,
+      "contaminant": 50,
+      "fraction": 0.04652936689549962,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1437
+    },
+    {
+      "case": "seed_1337\\b2_huber\\scene_000065",
+      "gt": 46,
+      "contaminant": 51,
+      "fraction": 0.037131616245540296,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1659
+    },
+    {
+      "case": "seed_1337\\b2_huber\\scene_000065",
+      "gt": 46,
+      "contaminant": 52,
+      "fraction": 0.0343947021162211,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1674
+    },
+    {
+      "case": "seed_1337\\b2_huber\\scene_000065",
+      "gt": 48,
+      "contaminant": 49,
+      "fraction": 0.11410996572530724,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1455
+    },
+    {
+      "case": "seed_1337\\b2_huber\\scene_000065",
+      "gt": 48,
+      "contaminant": 50,
+      "fraction": 0.04271956003284115,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1437
+    },
+    {
+      "case": "seed_1337\\b2_lm\\scene_000065",
+      "gt": 46,
+      "contaminant": 51,
+      "fraction": 0.04789331548885118,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1659
+    },
+    {
+      "case": "seed_1337\\b2_lm\\scene_000065",
+      "gt": 46,
+      "contaminant": 52,
+      "fraction": 0.04406949788495089,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1674
+    },
+    {
+      "case": "seed_1337\\b2_lm\\scene_000065",
+      "gt": 48,
+      "contaminant": 49,
+      "fraction": 0.11245151833547366,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1455
+    },
+    {
+      "case": "seed_1337\\b2_lm\\scene_000065",
+      "gt": 48,
+      "contaminant": 50,
+      "fraction": 0.04335136397244815,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1437
+    },
+    {
+      "case": "seed_1337\\b3\\scene_000065",
+      "gt": 46,
+      "contaminant": 51,
+      "fraction": 0.04332004851845434,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1659
+    },
+    {
+      "case": "seed_1337\\b3\\scene_000065",
+      "gt": 46,
+      "contaminant": 52,
+      "fraction": 0.03711084156414255,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1674
+    },
+    {
+      "case": "seed_1337\\b3\\scene_000065",
+      "gt": 48,
+      "contaminant": 49,
+      "fraction": 0.07978024413799654,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1455
+    },
+    {
+      "case": "seed_1337\\b3\\scene_000065",
+      "gt": 48,
+      "contaminant": 50,
+      "fraction": 0.03739649467234528,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1437
+    },
+    {
+      "case": "seed_1337\\b4\\scene_000065",
+      "gt": 46,
+      "contaminant": 51,
+      "fraction": 0.0662525481749298,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1659
+    },
+    {
+      "case": "seed_1337\\b4\\scene_000065",
+      "gt": 46,
+      "contaminant": 52,
+      "fraction": 0.08263779376129851,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1674
+    },
+    {
+      "case": "seed_1337\\b4\\scene_000065",
+      "gt": 48,
+      "contaminant": 49,
+      "fraction": 0.14058856020621088,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1455
+    },
+    {
+      "case": "seed_1337\\b4\\scene_000065",
+      "gt": 48,
+      "contaminant": 50,
+      "fraction": 0.03501288817969805,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1437
+    },
+    {
+      "case": "seed_1337\\b5\\scene_000040",
+      "gt": 27,
+      "contaminant": 33,
+      "fraction": 0.017574179452573415,
+      "same_analytic_surface": false,
+      "classification": "different_analytic_parameters",
+      "observed_contact_edges": 2722
+    },
+    {
+      "case": "seed_1337\\b5\\scene_000040",
+      "gt": 27,
+      "contaminant": 34,
+      "fraction": 0.0161725223181386,
+      "same_analytic_surface": false,
+      "classification": "different_analytic_parameters",
+      "observed_contact_edges": 2554
+    },
+    {
+      "case": "seed_1337\\b5\\scene_000046",
+      "gt": 38,
+      "contaminant": 35,
+      "fraction": 0.12026233035418736,
+      "same_analytic_surface": false,
+      "classification": "different_analytic_parameters",
+      "observed_contact_edges": 2558
+    },
+    {
+      "case": "seed_1337\\b5\\scene_000046",
+      "gt": 38,
+      "contaminant": 37,
+      "fraction": 0.021154005296259517,
+      "same_analytic_surface": false,
+      "classification": "different_analytic_parameters",
+      "observed_contact_edges": 1356
+    },
+    {
+      "case": "seed_1337\\b5\\scene_000065",
+      "gt": 46,
+      "contaminant": 51,
+      "fraction": 0.14019053949263321,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1659
+    },
+    {
+      "case": "seed_1337\\b5\\scene_000065",
+      "gt": 46,
+      "contaminant": 52,
+      "fraction": 0.04292677522986596,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1674
+    },
+    {
+      "case": "seed_1337\\b5\\scene_000065",
+      "gt": 48,
+      "contaminant": 49,
+      "fraction": 0.05068017699406182,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1455
+    },
+    {
+      "case": "seed_1337\\b5\\scene_000065",
+      "gt": 48,
+      "contaminant": 50,
+      "fraction": 0.062145312782721694,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1437
+    },
+    {
+      "case": "seed_1337\\control\\scene_000065",
+      "gt": 46,
+      "contaminant": 51,
+      "fraction": 0.0662525481749298,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1659
+    },
+    {
+      "case": "seed_1337\\control\\scene_000065",
+      "gt": 46,
+      "contaminant": 52,
+      "fraction": 0.08263779376129851,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1674
+    },
+    {
+      "case": "seed_1337\\control\\scene_000065",
+      "gt": 48,
+      "contaminant": 49,
+      "fraction": 0.14058856020621088,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1455
+    },
+    {
+      "case": "seed_1337\\control\\scene_000065",
+      "gt": 48,
+      "contaminant": 50,
+      "fraction": 0.03501288817969805,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1437
+    },
+    {
+      "case": "seed_2027\\b1\\scene_000065",
+      "gt": 46,
+      "contaminant": 51,
+      "fraction": 0.03799784300130961,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1659
+    },
+    {
+      "case": "seed_2027\\b1\\scene_000065",
+      "gt": 46,
+      "contaminant": 52,
+      "fraction": 0.02748247438564055,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1674
+    },
+    {
+      "case": "seed_2027\\b1\\scene_000065",
+      "gt": 48,
+      "contaminant": 49,
+      "fraction": 0.013633154092661996,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1455
+    },
+    {
+      "case": "seed_2027\\b1\\scene_000065",
+      "gt": 48,
+      "contaminant": 50,
+      "fraction": 0.050078757264678725,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1437
+    },
+    {
+      "case": "seed_2027\\b2_confidence\\scene_000065",
+      "gt": 46,
+      "contaminant": 51,
+      "fraction": 0.03519671792450046,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1659
+    },
+    {
+      "case": "seed_2027\\b2_confidence\\scene_000065",
+      "gt": 46,
+      "contaminant": 52,
+      "fraction": 0.036849561701248486,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1674
+    },
+    {
+      "case": "seed_2027\\b2_confidence\\scene_000065",
+      "gt": 48,
+      "contaminant": 49,
+      "fraction": 0.10471244470090402,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1455
+    },
+    {
+      "case": "seed_2027\\b2_confidence\\scene_000065",
+      "gt": 48,
+      "contaminant": 50,
+      "fraction": 0.04618836955824838,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1437
+    },
+    {
+      "case": "seed_2027\\b2_confidence\\scene_000100",
+      "gt": 32,
+      "contaminant": 16,
+      "fraction": 0.04374559661820278,
+      "same_analytic_surface": false,
+      "classification": "different_analytic_parameters",
+      "observed_contact_edges": 1480
+    },
+    {
+      "case": "seed_2027\\b2_huber\\scene_000065",
+      "gt": 46,
+      "contaminant": 51,
+      "fraction": 0.04046194633760393,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1659
+    },
+    {
+      "case": "seed_2027\\b2_huber\\scene_000065",
+      "gt": 46,
+      "contaminant": 52,
+      "fraction": 0.06336493483058729,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1674
+    },
+    {
+      "case": "seed_2027\\b2_huber\\scene_000065",
+      "gt": 48,
+      "contaminant": 49,
+      "fraction": 0.10815625397633287,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1455
+    },
+    {
+      "case": "seed_2027\\b2_huber\\scene_000065",
+      "gt": 48,
+      "contaminant": 50,
+      "fraction": 0.04649446494464945,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1437
+    },
+    {
+      "case": "seed_2027\\b2_lm\\scene_000065",
+      "gt": 46,
+      "contaminant": 51,
+      "fraction": 0.026425658228153584,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1659
+    },
+    {
+      "case": "seed_2027\\b2_lm\\scene_000065",
+      "gt": 46,
+      "contaminant": 52,
+      "fraction": 0.034896348673890486,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1674
+    },
+    {
+      "case": "seed_2027\\b2_lm\\scene_000065",
+      "gt": 48,
+      "contaminant": 49,
+      "fraction": 0.10270367653682327,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1455
+    },
+    {
+      "case": "seed_2027\\b2_lm\\scene_000065",
+      "gt": 48,
+      "contaminant": 50,
+      "fraction": 0.04529719852269364,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1437
+    },
+    {
+      "case": "seed_2027\\b3\\scene_000065",
+      "gt": 46,
+      "contaminant": 51,
+      "fraction": 0.04292909481744151,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1659
+    },
+    {
+      "case": "seed_2027\\b3\\scene_000065",
+      "gt": 46,
+      "contaminant": 52,
+      "fraction": 0.03353051009681013,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1674
+    },
+    {
+      "case": "seed_2027\\b3\\scene_000065",
+      "gt": 48,
+      "contaminant": 49,
+      "fraction": 0.06319096154883244,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1455
+    },
+    {
+      "case": "seed_2027\\b3\\scene_000065",
+      "gt": 48,
+      "contaminant": 50,
+      "fraction": 0.04236099875963976,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1437
+    },
+    {
+      "case": "seed_2027\\b4\\scene_000065",
+      "gt": 48,
+      "contaminant": 49,
+      "fraction": 0.1378623188405797,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1455
+    },
+    {
+      "case": "seed_2027\\b4\\scene_000065",
+      "gt": 48,
+      "contaminant": 50,
+      "fraction": 0.036216787439613526,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1437
+    },
+    {
+      "case": "seed_2027\\b5\\scene_000046",
+      "gt": 38,
+      "contaminant": 35,
+      "fraction": 0.12026233035418736,
+      "same_analytic_surface": false,
+      "classification": "different_analytic_parameters",
+      "observed_contact_edges": 2558
+    },
+    {
+      "case": "seed_2027\\b5\\scene_000046",
+      "gt": 38,
+      "contaminant": 37,
+      "fraction": 0.021154005296259517,
+      "same_analytic_surface": false,
+      "classification": "different_analytic_parameters",
+      "observed_contact_edges": 1356
+    },
+    {
+      "case": "seed_2027\\b5\\scene_000065",
+      "gt": 46,
+      "contaminant": 49,
+      "fraction": 0.15236830455953962,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 0
+    },
+    {
+      "case": "seed_2027\\b5\\scene_000065",
+      "gt": 46,
+      "contaminant": 51,
+      "fraction": 0.06627458420287105,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1659
+    },
+    {
+      "case": "seed_2027\\b5\\scene_000065",
+      "gt": 46,
+      "contaminant": 52,
+      "fraction": 0.1514829570606463,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1674
+    },
+    {
+      "case": "seed_2027\\b5\\scene_000065",
+      "gt": 48,
+      "contaminant": 49,
+      "fraction": 0.051801017208945865,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1455
+    },
+    {
+      "case": "seed_2027\\b5\\scene_000065",
+      "gt": 48,
+      "contaminant": 50,
+      "fraction": 0.05760119835574445,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1437
+    },
+    {
+      "case": "seed_2027\\b5\\scene_000100",
+      "gt": 4,
+      "contaminant": 6,
+      "fraction": 0.014412468898173795,
+      "same_analytic_surface": false,
+      "classification": "different_analytic_parameters",
+      "observed_contact_edges": 1073
+    },
+    {
+      "case": "seed_2027\\control\\scene_000065",
+      "gt": 48,
+      "contaminant": 49,
+      "fraction": 0.1378623188405797,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1455
+    },
+    {
+      "case": "seed_2027\\control\\scene_000065",
+      "gt": 48,
+      "contaminant": 50,
+      "fraction": 0.036216787439613526,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1437
+    },
+    {
+      "case": "seed_7331\\b1\\scene_000065",
+      "gt": 46,
+      "contaminant": 51,
+      "fraction": 0.028727100200492815,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1659
+    },
+    {
+      "case": "seed_7331\\b1\\scene_000065",
+      "gt": 46,
+      "contaminant": 52,
+      "fraction": 0.014447726472703898,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1674
+    },
+    {
+      "case": "seed_7331\\b1\\scene_000065",
+      "gt": 48,
+      "contaminant": 49,
+      "fraction": 0.1106561142392146,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1455
+    },
+    {
+      "case": "seed_7331\\b1\\scene_000065",
+      "gt": 48,
+      "contaminant": 50,
+      "fraction": 0.044191571182948114,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1437
+    },
+    {
+      "case": "seed_7331\\b2_confidence\\scene_000065",
+      "gt": 46,
+      "contaminant": 51,
+      "fraction": 0.03722763604511114,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1659
+    },
+    {
+      "case": "seed_7331\\b2_confidence\\scene_000065",
+      "gt": 46,
+      "contaminant": 52,
+      "fraction": 0.041254547002931984,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1674
+    },
+    {
+      "case": "seed_7331\\b2_confidence\\scene_000065",
+      "gt": 48,
+      "contaminant": 49,
+      "fraction": 0.10974347175888646,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1455
+    },
+    {
+      "case": "seed_7331\\b2_confidence\\scene_000065",
+      "gt": 48,
+      "contaminant": 50,
+      "fraction": 0.0453238237662487,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1437
+    },
+    {
+      "case": "seed_7331\\b2_huber\\scene_000065",
+      "gt": 46,
+      "contaminant": 51,
+      "fraction": 0.04040737422792211,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1659
+    },
+    {
+      "case": "seed_7331\\b2_huber\\scene_000065",
+      "gt": 46,
+      "contaminant": 52,
+      "fraction": 0.06386439718987222,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1674
+    },
+    {
+      "case": "seed_7331\\b2_huber\\scene_000065",
+      "gt": 48,
+      "contaminant": 49,
+      "fraction": 0.11833386769263653,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1455
+    },
+    {
+      "case": "seed_7331\\b2_huber\\scene_000065",
+      "gt": 48,
+      "contaminant": 50,
+      "fraction": 0.040865127711873464,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1437
+    },
+    {
+      "case": "seed_7331\\b2_lm\\scene_000065",
+      "gt": 46,
+      "contaminant": 51,
+      "fraction": 0.03510172009478324,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1659
+    },
+    {
+      "case": "seed_7331\\b2_lm\\scene_000065",
+      "gt": 46,
+      "contaminant": 52,
+      "fraction": 0.031921816105783984,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1674
+    },
+    {
+      "case": "seed_7331\\b2_lm\\scene_000065",
+      "gt": 48,
+      "contaminant": 49,
+      "fraction": 0.108120141972089,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1455
+    },
+    {
+      "case": "seed_7331\\b2_lm\\scene_000065",
+      "gt": 48,
+      "contaminant": 50,
+      "fraction": 0.046509852812090524,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1437
+    },
+    {
+      "case": "seed_7331\\b3\\scene_000065",
+      "gt": 46,
+      "contaminant": 51,
+      "fraction": 0.04021367963576159,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1659
+    },
+    {
+      "case": "seed_7331\\b3\\scene_000065",
+      "gt": 46,
+      "contaminant": 52,
+      "fraction": 0.06123240894039735,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1674
+    },
+    {
+      "case": "seed_7331\\b3\\scene_000065",
+      "gt": 48,
+      "contaminant": 49,
+      "fraction": 0.06680542228108824,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1455
+    },
+    {
+      "case": "seed_7331\\b3\\scene_000065",
+      "gt": 48,
+      "contaminant": 50,
+      "fraction": 0.033923044694625024,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1437
+    },
+    {
+      "case": "seed_7331\\b4\\scene_000065",
+      "gt": 46,
+      "contaminant": 51,
+      "fraction": 0.06129358790882753,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1659
+    },
+    {
+      "case": "seed_7331\\b4\\scene_000065",
+      "gt": 46,
+      "contaminant": 52,
+      "fraction": 0.08646026039303291,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1674
+    },
+    {
+      "case": "seed_7331\\b4\\scene_000065",
+      "gt": 48,
+      "contaminant": 46,
+      "fraction": 0.04230694417428516,
+      "same_analytic_surface": false,
+      "classification": "different_analytic_parameters",
+      "observed_contact_edges": 0
+    },
+    {
+      "case": "seed_7331\\b4\\scene_000065",
+      "gt": 48,
+      "contaminant": 49,
+      "fraction": 0.1583349542890488,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1455
+    },
+    {
+      "case": "seed_7331\\b4\\scene_000065",
+      "gt": 48,
+      "contaminant": 50,
+      "fraction": 0.029371717564676134,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1437
+    },
+    {
+      "case": "seed_7331\\b4\\scene_000065",
+      "gt": 48,
+      "contaminant": 51,
+      "fraction": 0.011184594436879984,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 0
+    },
+    {
+      "case": "seed_7331\\b4\\scene_000065",
+      "gt": 48,
+      "contaminant": 52,
+      "fraction": 0.024508850418206576,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 0
+    },
+    {
+      "case": "seed_7331\\b5\\scene_000040",
+      "gt": 27,
+      "contaminant": 33,
+      "fraction": 0.022976324885291628,
+      "same_analytic_surface": false,
+      "classification": "different_analytic_parameters",
+      "observed_contact_edges": 2722
+    },
+    {
+      "case": "seed_7331\\b5\\scene_000040",
+      "gt": 27,
+      "contaminant": 34,
+      "fraction": 0.013207705168445886,
+      "same_analytic_surface": false,
+      "classification": "different_analytic_parameters",
+      "observed_contact_edges": 2554
+    },
+    {
+      "case": "seed_7331\\b5\\scene_000046",
+      "gt": 38,
+      "contaminant": 35,
+      "fraction": 0.12026233035418736,
+      "same_analytic_surface": false,
+      "classification": "different_analytic_parameters",
+      "observed_contact_edges": 2558
+    },
+    {
+      "case": "seed_7331\\b5\\scene_000046",
+      "gt": 38,
+      "contaminant": 37,
+      "fraction": 0.021154005296259517,
+      "same_analytic_surface": false,
+      "classification": "different_analytic_parameters",
+      "observed_contact_edges": 1356
+    },
+    {
+      "case": "seed_7331\\b5\\scene_000065",
+      "gt": 46,
+      "contaminant": 51,
+      "fraction": 0.1218175687067948,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1659
+    },
+    {
+      "case": "seed_7331\\b5\\scene_000065",
+      "gt": 46,
+      "contaminant": 52,
+      "fraction": 0.0719946046197943,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1674
+    },
+    {
+      "case": "seed_7331\\b5\\scene_000065",
+      "gt": 48,
+      "contaminant": 49,
+      "fraction": 0.043829645067375154,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1455
+    },
+    {
+      "case": "seed_7331\\b5\\scene_000065",
+      "gt": 48,
+      "contaminant": 50,
+      "fraction": 0.06580014954579443,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1437
+    },
+    {
+      "case": "seed_7331\\control\\scene_000065",
+      "gt": 46,
+      "contaminant": 51,
+      "fraction": 0.06129358790882753,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1659
+    },
+    {
+      "case": "seed_7331\\control\\scene_000065",
+      "gt": 46,
+      "contaminant": 52,
+      "fraction": 0.08646026039303291,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1674
+    },
+    {
+      "case": "seed_7331\\control\\scene_000065",
+      "gt": 48,
+      "contaminant": 46,
+      "fraction": 0.04230694417428516,
+      "same_analytic_surface": false,
+      "classification": "different_analytic_parameters",
+      "observed_contact_edges": 0
+    },
+    {
+      "case": "seed_7331\\control\\scene_000065",
+      "gt": 48,
+      "contaminant": 49,
+      "fraction": 0.1583349542890488,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1455
+    },
+    {
+      "case": "seed_7331\\control\\scene_000065",
+      "gt": 48,
+      "contaminant": 50,
+      "fraction": 0.029371717564676134,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 1437
+    },
+    {
+      "case": "seed_7331\\control\\scene_000065",
+      "gt": 48,
+      "contaminant": 51,
+      "fraction": 0.011184594436879984,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 0
+    },
+    {
+      "case": "seed_7331\\control\\scene_000065",
+      "gt": 48,
+      "contaminant": 52,
+      "fraction": 0.024508850418206576,
+      "same_analytic_surface": false,
+      "classification": "unknown_analytic_parameters",
+      "observed_contact_edges": 0
+    }
+  ]
+}

@@ -1,0 +1,3906 @@
+[
+  {
+    "method": "control",
+    "seed": 1337,
+    "large_faces": 26,
+    "typed_detected": 26,
+    "typed_recall_iou_0_5": 1.0,
+    "complete_faces": 24,
+    "complete_face_recall": 0.9230769230769231,
+    "point_weighted_coverage": 0.9868077462498771,
+    "fragmented_faces": 0,
+    "gained": 0,
+    "lost": 0,
+    "worst_coverage_change": 0.0,
+    "worst_purity_change": 0.0,
+    "missed": 0,
+    "merged": 2,
+    "focus": [
+      {
+        "sample": "scene_000065",
+        "gt": 46,
+        "type": "cylinder",
+        "before": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 1,
+          "pred_points": 51998,
+          "iou": 0.5282331729334082,
+          "coverage": 0.582168706408738,
+          "purity": 0.8507827224124005,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 1337,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 3445,
+              "fraction": 0.0662525481749298
+            },
+            {
+              "gt": 52,
+              "points": 4297,
+              "fraction": 0.08263779376129851
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 1,
+          "pred_points": 51998,
+          "iou": 0.5282331729334082,
+          "coverage": 0.582168706408738,
+          "purity": 0.8507827224124005,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 1337,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 3445,
+              "fraction": 0.0662525481749298
+            },
+            {
+              "gt": 52,
+              "points": 4297,
+              "fraction": 0.08263779376129851
+            }
+          ],
+          "merged": true
+        },
+        "coverage_change": 0.0,
+        "purity_change": 0.0
+      },
+      {
+        "sample": "scene_000065",
+        "gt": 48,
+        "type": "cylinder",
+        "before": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 3,
+          "pred_points": 65176,
+          "iou": 0.6890091430183501,
+          "coverage": 0.8075235203943611,
+          "purity": 0.824398551614091,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 1337,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 9163,
+              "fraction": 0.14058856020621088
+            },
+            {
+              "gt": 50,
+              "points": 2282,
+              "fraction": 0.03501288817969805
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 3,
+          "pred_points": 65176,
+          "iou": 0.6890091430183501,
+          "coverage": 0.8075235203943611,
+          "purity": 0.824398551614091,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 1337,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 9163,
+              "fraction": 0.14058856020621088
+            },
+            {
+              "gt": 50,
+              "points": 2282,
+              "fraction": 0.03501288817969805
+            }
+          ],
+          "merged": true
+        },
+        "coverage_change": 0.0,
+        "purity_change": 0.0
+      }
+    ]
+  },
+  {
+    "method": "b1",
+    "seed": 1337,
+    "large_faces": 26,
+    "typed_detected": 25,
+    "typed_recall_iou_0_5": 0.9615384615384616,
+    "complete_faces": 23,
+    "complete_face_recall": 0.8846153846153846,
+    "point_weighted_coverage": 0.9663325144830627,
+    "fragmented_faces": 2,
+    "gained": 0,
+    "lost": 1,
+    "worst_coverage_change": -0.900960219478738,
+    "worst_purity_change": -0.003707770988750969,
+    "missed": 1,
+    "merged": 0,
+    "focus": [
+      {
+        "sample": "scene_000065",
+        "gt": 46,
+        "type": "cylinder",
+        "before": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 1,
+          "pred_points": 51998,
+          "iou": 0.5282331729334082,
+          "coverage": 0.582168706408738,
+          "purity": 0.8507827224124005,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 1337,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 3445,
+              "fraction": 0.0662525481749298
+            },
+            {
+              "gt": 52,
+              "points": 4297,
+              "fraction": 0.08263779376129851
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 1,
+          "pred_points": 53170,
+          "iou": 0.631446652098675,
+          "coverage": 0.6578628766943019,
+          "purity": 0.9402106451006207,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "b1",
+          "seed": 1337,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 2429,
+              "fraction": 0.04568365619710363
+            },
+            {
+              "gt": 52,
+              "points": 750,
+              "fraction": 0.01410569870227572
+            }
+          ],
+          "merged": false
+        },
+        "coverage_change": 0.07569417028556391,
+        "purity_change": 0.0894279226882202
+      },
+      {
+        "sample": "scene_000065",
+        "gt": 48,
+        "type": "cylinder",
+        "before": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 3,
+          "pred_points": 65176,
+          "iou": 0.6890091430183501,
+          "coverage": 0.8075235203943611,
+          "purity": 0.824398551614091,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 1337,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 9163,
+              "fraction": 0.14058856020621088
+            },
+            {
+              "gt": 50,
+              "points": 2282,
+              "fraction": 0.03501288817969805
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 16,
+          "pred_points": 36553,
+          "iou": 0.5229646481807035,
+          "coverage": 0.5320268117466711,
+          "purity": 0.9684567614149318,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 4,
+          "sample": "scene_000065",
+          "method": "b1",
+          "seed": 1337,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 1007,
+              "fraction": 0.027549038382622494
+            }
+          ],
+          "merged": false
+        },
+        "coverage_change": -0.27549670864769005,
+        "purity_change": 0.14405820980084072
+      }
+    ]
+  },
+  {
+    "method": "b2_lm",
+    "seed": 1337,
+    "large_faces": 26,
+    "typed_detected": 26,
+    "typed_recall_iou_0_5": 1.0,
+    "complete_faces": 24,
+    "complete_face_recall": 0.9230769230769231,
+    "point_weighted_coverage": 0.9992091686410789,
+    "fragmented_faces": 0,
+    "gained": 0,
+    "lost": 0,
+    "worst_coverage_change": -0.0014641288433382416,
+    "worst_purity_change": -0.0028035502965922943,
+    "missed": 0,
+    "merged": 1,
+    "focus": [
+      {
+        "sample": "scene_000065",
+        "gt": 46,
+        "type": "cylinder",
+        "before": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 1,
+          "pred_points": 51998,
+          "iou": 0.5282331729334082,
+          "coverage": 0.582168706408738,
+          "purity": 0.8507827224124005,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 1337,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 3445,
+              "fraction": 0.0662525481749298
+            },
+            {
+              "gt": 52,
+              "points": 4297,
+              "fraction": 0.08263779376129851
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 1,
+          "pred_points": 83686,
+          "iou": 0.9080371866261979,
+          "coverage": 1.0,
+          "purity": 0.9080371866261979,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "b2_lm",
+          "seed": 1337,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 4008,
+              "fraction": 0.04789331548885118
+            },
+            {
+              "gt": 52,
+              "points": 3688,
+              "fraction": 0.04406949788495089
+            }
+          ],
+          "merged": false
+        },
+        "coverage_change": 0.41783129359126203,
+        "purity_change": 0.05725446421379743
+      },
+      {
+        "sample": "scene_000065",
+        "gt": 48,
+        "type": "cylinder",
+        "before": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 3,
+          "pred_points": 65176,
+          "iou": 0.6890091430183501,
+          "coverage": 0.8075235203943611,
+          "purity": 0.824398551614091,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 1337,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 9163,
+              "fraction": 0.14058856020621088
+            },
+            {
+              "gt": 50,
+              "points": 2282,
+              "fraction": 0.03501288817969805
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 2,
+          "pred_points": 77091,
+          "iou": 0.8285274160078422,
+          "coverage": 0.9780877092789083,
+          "purity": 0.8441971176920782,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "b2_lm",
+          "seed": 1337,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 8669,
+              "fraction": 0.11245151833547366
+            },
+            {
+              "gt": 50,
+              "points": 3342,
+              "fraction": 0.04335136397244815
+            }
+          ],
+          "merged": true
+        },
+        "coverage_change": 0.17056418888454716,
+        "purity_change": 0.019798566077987134
+      }
+    ]
+  },
+  {
+    "method": "b2_huber",
+    "seed": 1337,
+    "large_faces": 26,
+    "typed_detected": 25,
+    "typed_recall_iou_0_5": 0.9615384615384616,
+    "complete_faces": 23,
+    "complete_face_recall": 0.8846153846153846,
+    "point_weighted_coverage": 0.9832191926248796,
+    "fragmented_faces": 0,
+    "gained": 0,
+    "lost": 1,
+    "worst_coverage_change": -0.9984453589391861,
+    "worst_purity_change": -0.9995971581337435,
+    "missed": 1,
+    "merged": 1,
+    "focus": [
+      {
+        "sample": "scene_000065",
+        "gt": 46,
+        "type": "cylinder",
+        "before": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 1,
+          "pred_points": 51998,
+          "iou": 0.5282331729334082,
+          "coverage": 0.582168706408738,
+          "purity": 0.8507827224124005,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 1337,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 3445,
+              "fraction": 0.0662525481749298
+            },
+            {
+              "gt": 52,
+              "points": 4297,
+              "fraction": 0.08263779376129851
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 1,
+          "pred_points": 81844,
+          "iou": 0.9284736816382386,
+          "coverage": 1.0,
+          "purity": 0.9284736816382386,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "b2_huber",
+          "seed": 1337,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 3039,
+              "fraction": 0.037131616245540296
+            },
+            {
+              "gt": 52,
+              "points": 2815,
+              "fraction": 0.0343947021162211
+            }
+          ],
+          "merged": false
+        },
+        "coverage_change": 0.41783129359126203,
+        "purity_change": 0.07769095922583813
+      },
+      {
+        "sample": "scene_000065",
+        "gt": 48,
+        "type": "cylinder",
+        "before": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 3,
+          "pred_points": 65176,
+          "iou": 0.6890091430183501,
+          "coverage": 0.8075235203943611,
+          "purity": 0.824398551614091,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 1337,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 9163,
+              "fraction": 0.14058856020621088
+            },
+            {
+              "gt": 50,
+              "points": 2282,
+              "fraction": 0.03501288817969805
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 2,
+          "pred_points": 76733,
+          "iou": 0.8234358295576032,
+          "coverage": 0.9723616579999399,
+          "purity": 0.8431704742418517,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "b2_huber",
+          "seed": 1337,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 8756,
+              "fraction": 0.11410996572530724
+            },
+            {
+              "gt": 50,
+              "points": 3278,
+              "fraction": 0.04271956003284115
+            }
+          ],
+          "merged": true
+        },
+        "coverage_change": 0.16483813760557875,
+        "purity_change": 0.018771922627760618
+      }
+    ]
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 1337,
+    "large_faces": 26,
+    "typed_detected": 25,
+    "typed_recall_iou_0_5": 0.9615384615384616,
+    "complete_faces": 23,
+    "complete_face_recall": 0.8846153846153846,
+    "point_weighted_coverage": 0.9826494101195001,
+    "fragmented_faces": 0,
+    "gained": 0,
+    "lost": 1,
+    "worst_coverage_change": -0.9984453589391861,
+    "worst_purity_change": -0.9995971581337435,
+    "missed": 1,
+    "merged": 2,
+    "focus": [
+      {
+        "sample": "scene_000065",
+        "gt": 46,
+        "type": "cylinder",
+        "before": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 1,
+          "pred_points": 51998,
+          "iou": 0.5282331729334082,
+          "coverage": 0.582168706408738,
+          "purity": 0.8507827224124005,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 1337,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 3445,
+              "fraction": 0.0662525481749298
+            },
+            {
+              "gt": 52,
+              "points": 4297,
+              "fraction": 0.08263779376129851
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 1,
+          "pred_points": 80835,
+          "iou": 0.8542055853768119,
+          "coverage": 0.9507435188840637,
+          "purity": 0.893758891569246,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "b2_confidence",
+          "seed": 1337,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 4435,
+              "fraction": 0.05486484814746088
+            },
+            {
+              "gt": 52,
+              "points": 4153,
+              "fraction": 0.051376260283293125
+            }
+          ],
+          "merged": true
+        },
+        "coverage_change": 0.36857481247532575,
+        "purity_change": 0.042976169156845545
+      },
+      {
+        "sample": "scene_000065",
+        "gt": 48,
+        "type": "cylinder",
+        "before": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 3,
+          "pred_points": 65176,
+          "iou": 0.6890091430183501,
+          "coverage": 0.8075235203943611,
+          "purity": 0.824398551614091,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 1337,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 9163,
+              "fraction": 0.14058856020621088
+            },
+            {
+              "gt": 50,
+              "points": 2282,
+              "fraction": 0.03501288817969805
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 2,
+          "pred_points": 78660,
+          "iou": 0.8442993598211563,
+          "coverage": 0.9989780275932549,
+          "purity": 0.8450292397660819,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "b2_confidence",
+          "seed": 1337,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 8530,
+              "fraction": 0.10844139333841851
+            },
+            {
+              "gt": 50,
+              "points": 3660,
+              "fraction": 0.04652936689549962
+            }
+          ],
+          "merged": true
+        },
+        "coverage_change": 0.1914545071988938,
+        "purity_change": 0.020630688151990872
+      }
+    ]
+  },
+  {
+    "method": "b3",
+    "seed": 1337,
+    "large_faces": 26,
+    "typed_detected": 25,
+    "typed_recall_iou_0_5": 0.9615384615384616,
+    "complete_faces": 23,
+    "complete_face_recall": 0.8846153846153846,
+    "point_weighted_coverage": 0.978921828399775,
+    "fragmented_faces": 2,
+    "gained": 0,
+    "lost": 1,
+    "worst_coverage_change": -0.8880475537265661,
+    "worst_purity_change": -0.0027461195756992574,
+    "missed": 1,
+    "merged": 1,
+    "focus": [
+      {
+        "sample": "scene_000065",
+        "gt": 46,
+        "type": "cylinder",
+        "before": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 1,
+          "pred_points": 51998,
+          "iou": 0.5282331729334082,
+          "coverage": 0.582168706408738,
+          "purity": 0.8507827224124005,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 1337,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 3445,
+              "fraction": 0.0662525481749298
+            },
+            {
+              "gt": 52,
+              "points": 4297,
+              "fraction": 0.08263779376129851
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 1,
+          "pred_points": 69252,
+          "iou": 0.7807994114762138,
+          "coverage": 0.8380313199105145,
+          "purity": 0.9195691099174031,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "b3",
+          "seed": 1337,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 3000,
+              "fraction": 0.04332004851845434
+            },
+            {
+              "gt": 52,
+              "points": 2570,
+              "fraction": 0.03711084156414255
+            }
+          ],
+          "merged": false
+        },
+        "coverage_change": 0.2558626135017765,
+        "purity_change": 0.06878638750500266
+      },
+      {
+        "sample": "scene_000065",
+        "gt": 48,
+        "type": "cylinder",
+        "before": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 3,
+          "pred_points": 65176,
+          "iou": 0.6890091430183501,
+          "coverage": 0.8075235203943611,
+          "purity": 0.824398551614091,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 1337,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 9163,
+              "fraction": 0.14058856020621088
+            },
+            {
+              "gt": 50,
+              "points": 2282,
+              "fraction": 0.03501288817969805
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 2,
+          "pred_points": 63161,
+          "iou": 0.7541351654742423,
+          "coverage": 0.8380173735309147,
+          "purity": 0.8828232611896581,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 2,
+          "sample": "scene_000065",
+          "method": "b3",
+          "seed": 1337,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 5039,
+              "fraction": 0.07978024413799654
+            },
+            {
+              "gt": 50,
+              "points": 2362,
+              "fraction": 0.03739649467234528
+            }
+          ],
+          "merged": true
+        },
+        "coverage_change": 0.030493853136553506,
+        "purity_change": 0.05842470957556711
+      }
+    ]
+  },
+  {
+    "method": "b4",
+    "seed": 1337,
+    "large_faces": 26,
+    "typed_detected": 26,
+    "typed_recall_iou_0_5": 1.0,
+    "complete_faces": 24,
+    "complete_face_recall": 0.9230769230769231,
+    "point_weighted_coverage": 0.9868077462498771,
+    "fragmented_faces": 0,
+    "gained": 0,
+    "lost": 0,
+    "worst_coverage_change": 0.0,
+    "worst_purity_change": 0.0,
+    "missed": 0,
+    "merged": 2,
+    "focus": [
+      {
+        "sample": "scene_000065",
+        "gt": 46,
+        "type": "cylinder",
+        "before": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 1,
+          "pred_points": 51998,
+          "iou": 0.5282331729334082,
+          "coverage": 0.582168706408738,
+          "purity": 0.8507827224124005,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 1337,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 3445,
+              "fraction": 0.0662525481749298
+            },
+            {
+              "gt": 52,
+              "points": 4297,
+              "fraction": 0.08263779376129851
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 1,
+          "pred_points": 51998,
+          "iou": 0.5282331729334082,
+          "coverage": 0.582168706408738,
+          "purity": 0.8507827224124005,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "b4",
+          "seed": 1337,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 3445,
+              "fraction": 0.0662525481749298
+            },
+            {
+              "gt": 52,
+              "points": 4297,
+              "fraction": 0.08263779376129851
+            }
+          ],
+          "merged": true
+        },
+        "coverage_change": 0.0,
+        "purity_change": 0.0
+      },
+      {
+        "sample": "scene_000065",
+        "gt": 48,
+        "type": "cylinder",
+        "before": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 3,
+          "pred_points": 65176,
+          "iou": 0.6890091430183501,
+          "coverage": 0.8075235203943611,
+          "purity": 0.824398551614091,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 1337,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 9163,
+              "fraction": 0.14058856020621088
+            },
+            {
+              "gt": 50,
+              "points": 2282,
+              "fraction": 0.03501288817969805
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 3,
+          "pred_points": 65176,
+          "iou": 0.6890091430183501,
+          "coverage": 0.8075235203943611,
+          "purity": 0.824398551614091,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "b4",
+          "seed": 1337,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 9163,
+              "fraction": 0.14058856020621088
+            },
+            {
+              "gt": 50,
+              "points": 2282,
+              "fraction": 0.03501288817969805
+            }
+          ],
+          "merged": true
+        },
+        "coverage_change": 0.0,
+        "purity_change": 0.0
+      }
+    ]
+  },
+  {
+    "method": "b5",
+    "seed": 1337,
+    "large_faces": 26,
+    "typed_detected": 25,
+    "typed_recall_iou_0_5": 0.9615384615384616,
+    "complete_faces": 18,
+    "complete_face_recall": 0.6923076923076923,
+    "point_weighted_coverage": 0.9533598553177083,
+    "fragmented_faces": 3,
+    "gained": 0,
+    "lost": 6,
+    "worst_coverage_change": -0.48318292370711735,
+    "worst_purity_change": -0.13418509669817302,
+    "missed": 1,
+    "merged": 3,
+    "focus": [
+      {
+        "sample": "scene_000065",
+        "gt": 46,
+        "type": "cylinder",
+        "before": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 1,
+          "pred_points": 51998,
+          "iou": 0.5282331729334082,
+          "coverage": 0.582168706408738,
+          "purity": 0.8507827224124005,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 1337,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 3445,
+              "fraction": 0.0662525481749298
+            },
+            {
+              "gt": 52,
+              "points": 4297,
+              "fraction": 0.08263779376129851
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 4,
+          "pred_points": 18054,
+          "iou": 0.1858969508965726,
+          "coverage": 0.193999210422424,
+          "purity": 0.8165503489531406,
+          "correct_type": true,
+          "typed_detected_iou_0_5": false,
+          "complete": false,
+          "substantial_prediction_fragments": 4,
+          "sample": "scene_000065",
+          "method": "b5",
+          "seed": 1337,
+          "no_support": false,
+          "missed": true,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 2531,
+              "fraction": 0.14019053949263321
+            },
+            {
+              "gt": 52,
+              "points": 775,
+              "fraction": 0.04292677522986596
+            }
+          ],
+          "merged": true
+        },
+        "coverage_change": -0.388169495986314,
+        "purity_change": -0.03423237345925989
+      },
+      {
+        "sample": "scene_000065",
+        "gt": 48,
+        "type": "cylinder",
+        "before": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 3,
+          "pred_points": 65176,
+          "iou": 0.6890091430183501,
+          "coverage": 0.8075235203943611,
+          "purity": 0.824398551614091,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 1337,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 9163,
+              "fraction": 0.14058856020621088
+            },
+            {
+              "gt": 50,
+              "points": 2282,
+              "fraction": 0.03501288817969805
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 10,
+          "pred_points": 60793,
+          "iou": 0.7348256740738722,
+          "coverage": 0.8105744086086146,
+          "purity": 0.8871745102232165,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 2,
+          "sample": "scene_000065",
+          "method": "b5",
+          "seed": 1337,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 3081,
+              "fraction": 0.05068017699406182
+            },
+            {
+              "gt": 50,
+              "points": 3778,
+              "fraction": 0.062145312782721694
+            }
+          ],
+          "merged": true
+        },
+        "coverage_change": 0.0030508882142534777,
+        "purity_change": 0.06277595860912544
+      }
+    ]
+  },
+  {
+    "method": "control",
+    "seed": 2027,
+    "large_faces": 26,
+    "typed_detected": 24,
+    "typed_recall_iou_0_5": 0.9230769230769231,
+    "complete_faces": 23,
+    "complete_face_recall": 0.8846153846153846,
+    "point_weighted_coverage": 0.9596969769242448,
+    "fragmented_faces": 0,
+    "gained": 0,
+    "lost": 0,
+    "worst_coverage_change": 0.0,
+    "worst_purity_change": 0.0,
+    "missed": 2,
+    "merged": 1,
+    "focus": [
+      {
+        "sample": "scene_000065",
+        "gt": 46,
+        "type": "cylinder",
+        "before": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": -1,
+          "pred_points": 0,
+          "iou": 0.0,
+          "coverage": 0.0,
+          "purity": 0.0,
+          "correct_type": false,
+          "typed_detected_iou_0_5": false,
+          "complete": false,
+          "substantial_prediction_fragments": 0,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 2027,
+          "no_support": true,
+          "missed": true,
+          "contaminants": [],
+          "merged": false
+        },
+        "after": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": -1,
+          "pred_points": 0,
+          "iou": 0.0,
+          "coverage": 0.0,
+          "purity": 0.0,
+          "correct_type": false,
+          "typed_detected_iou_0_5": false,
+          "complete": false,
+          "substantial_prediction_fragments": 0,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 2027,
+          "no_support": true,
+          "missed": true,
+          "contaminants": [],
+          "merged": false
+        },
+        "coverage_change": 0.0,
+        "purity_change": 0.0
+      },
+      {
+        "sample": "scene_000065",
+        "gt": 48,
+        "type": "cylinder",
+        "before": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 1,
+          "pred_points": 66240,
+          "iou": 0.7007775173244182,
+          "coverage": 0.8222218882443115,
+          "purity": 0.8259208937198068,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 2027,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 9132,
+              "fraction": 0.1378623188405797
+            },
+            {
+              "gt": 50,
+              "points": 2399,
+              "fraction": 0.036216787439613526
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 1,
+          "pred_points": 66240,
+          "iou": 0.7007775173244182,
+          "coverage": 0.8222218882443115,
+          "purity": 0.8259208937198068,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 2027,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 9132,
+              "fraction": 0.1378623188405797
+            },
+            {
+              "gt": 50,
+              "points": 2399,
+              "fraction": 0.036216787439613526
+            }
+          ],
+          "merged": true
+        },
+        "coverage_change": 0.0,
+        "purity_change": 0.0
+      }
+    ]
+  },
+  {
+    "method": "b1",
+    "seed": 2027,
+    "large_faces": 26,
+    "typed_detected": 26,
+    "typed_recall_iou_0_5": 1.0,
+    "complete_faces": 23,
+    "complete_face_recall": 0.8846153846153846,
+    "point_weighted_coverage": 0.9795576347074622,
+    "fragmented_faces": 1,
+    "gained": 1,
+    "lost": 1,
+    "worst_coverage_change": -0.2643477247567442,
+    "worst_purity_change": -0.0005301257677683413,
+    "missed": 0,
+    "merged": 1,
+    "focus": [
+      {
+        "sample": "scene_000065",
+        "gt": 46,
+        "type": "cylinder",
+        "before": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": -1,
+          "pred_points": 0,
+          "iou": 0.0,
+          "coverage": 0.0,
+          "purity": 0.0,
+          "correct_type": false,
+          "typed_detected_iou_0_5": false,
+          "complete": false,
+          "substantial_prediction_fragments": 0,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 2027,
+          "no_support": true,
+          "missed": true,
+          "contaminants": [],
+          "merged": false
+        },
+        "after": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 2,
+          "pred_points": 51924,
+          "iou": 0.6112104799093084,
+          "coverage": 0.6385577049611791,
+          "purity": 0.9345196826130499,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "b1",
+          "seed": 2027,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 1973,
+              "fraction": 0.03799784300130961
+            },
+            {
+              "gt": 52,
+              "points": 1427,
+              "fraction": 0.02748247438564055
+            }
+          ],
+          "merged": false
+        },
+        "coverage_change": 0.6385577049611791,
+        "purity_change": 0.9345196826130499
+      },
+      {
+        "sample": "scene_000065",
+        "gt": 48,
+        "type": "cylinder",
+        "before": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 1,
+          "pred_points": 66240,
+          "iou": 0.7007775173244182,
+          "coverage": 0.8222218882443115,
+          "purity": 0.8259208937198068,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 2027,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 9132,
+              "fraction": 0.1378623188405797
+            },
+            {
+              "gt": 50,
+              "points": 2399,
+              "fraction": 0.036216787439613526
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 4,
+          "pred_points": 55233,
+          "iou": 0.7381703470031545,
+          "coverage": 0.7772100153295861,
+          "purity": 0.9362880886426593,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "b1",
+          "seed": 2027,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 753,
+              "fraction": 0.013633154092661996
+            },
+            {
+              "gt": 50,
+              "points": 2766,
+              "fraction": 0.050078757264678725
+            }
+          ],
+          "merged": true
+        },
+        "coverage_change": -0.045011872914725415,
+        "purity_change": 0.11036719492285252
+      }
+    ]
+  },
+  {
+    "method": "b2_lm",
+    "seed": 2027,
+    "large_faces": 26,
+    "typed_detected": 24,
+    "typed_recall_iou_0_5": 0.9230769230769231,
+    "complete_faces": 23,
+    "complete_face_recall": 0.8846153846153846,
+    "point_weighted_coverage": 0.974423775083955,
+    "fragmented_faces": 1,
+    "gained": 0,
+    "lost": 0,
+    "worst_coverage_change": -0.0014641288433382416,
+    "worst_purity_change": -0.0029697663447815215,
+    "missed": 2,
+    "merged": 1,
+    "focus": [
+      {
+        "sample": "scene_000065",
+        "gt": 46,
+        "type": "cylinder",
+        "before": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": -1,
+          "pred_points": 0,
+          "iou": 0.0,
+          "coverage": 0.0,
+          "purity": 0.0,
+          "correct_type": false,
+          "typed_detected_iou_0_5": false,
+          "complete": false,
+          "substantial_prediction_fragments": 0,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 2027,
+          "no_support": true,
+          "missed": true,
+          "contaminants": [],
+          "merged": false
+        },
+        "after": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 1,
+          "pred_points": 41437,
+          "iou": 0.4952948517146095,
+          "coverage": 0.5118568232662193,
+          "purity": 0.938677993097956,
+          "correct_type": true,
+          "typed_detected_iou_0_5": false,
+          "complete": false,
+          "substantial_prediction_fragments": 3,
+          "sample": "scene_000065",
+          "method": "b2_lm",
+          "seed": 2027,
+          "no_support": false,
+          "missed": true,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 1095,
+              "fraction": 0.026425658228153584
+            },
+            {
+              "gt": 52,
+              "points": 1446,
+              "fraction": 0.034896348673890486
+            }
+          ],
+          "merged": false
+        },
+        "coverage_change": 0.5118568232662193,
+        "purity_change": 0.938677993097956
+      },
+      {
+        "sample": "scene_000065",
+        "gt": 48,
+        "type": "cylinder",
+        "before": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 1,
+          "pred_points": 66240,
+          "iou": 0.7007775173244182,
+          "coverage": 0.8222218882443115,
+          "purity": 0.8259208937198068,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 2027,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 9132,
+              "fraction": 0.1378623188405797
+            },
+            {
+              "gt": 50,
+              "points": 2399,
+              "fraction": 0.036216787439613526
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 3,
+          "pred_points": 77709,
+          "iou": 0.8483963146631812,
+          "coverage": 0.9950404280260904,
+          "purity": 0.8519991249404831,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "b2_lm",
+          "seed": 2027,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 7981,
+              "fraction": 0.10270367653682327
+            },
+            {
+              "gt": 50,
+              "points": 3520,
+              "fraction": 0.04529719852269364
+            }
+          ],
+          "merged": true
+        },
+        "coverage_change": 0.17281853978177886,
+        "purity_change": 0.026078231220676318
+      }
+    ]
+  },
+  {
+    "method": "b2_huber",
+    "seed": 2027,
+    "large_faces": 26,
+    "typed_detected": 25,
+    "typed_recall_iou_0_5": 0.9615384615384616,
+    "complete_faces": 23,
+    "complete_face_recall": 0.8846153846153846,
+    "point_weighted_coverage": 0.9819539787921077,
+    "fragmented_faces": 1,
+    "gained": 0,
+    "lost": 0,
+    "worst_coverage_change": -0.0014641288433382416,
+    "worst_purity_change": -0.0014712236024796432,
+    "missed": 1,
+    "merged": 2,
+    "focus": [
+      {
+        "sample": "scene_000065",
+        "gt": 46,
+        "type": "cylinder",
+        "before": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": -1,
+          "pred_points": 0,
+          "iou": 0.0,
+          "coverage": 0.0,
+          "purity": 0.0,
+          "correct_type": false,
+          "typed_detected_iou_0_5": false,
+          "complete": false,
+          "substantial_prediction_fragments": 0,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 2027,
+          "no_support": true,
+          "missed": true,
+          "contaminants": [],
+          "merged": false
+        },
+        "after": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 0,
+          "pred_points": 72043,
+          "iou": 0.7734874805319276,
+          "coverage": 0.8496249506514015,
+          "purity": 0.8961731188318088,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 2,
+          "sample": "scene_000065",
+          "method": "b2_huber",
+          "seed": 2027,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 2915,
+              "fraction": 0.04046194633760393
+            },
+            {
+              "gt": 52,
+              "points": 4565,
+              "fraction": 0.06336493483058729
+            }
+          ],
+          "merged": true
+        },
+        "coverage_change": 0.8496249506514015,
+        "purity_change": 0.8961731188318088
+      },
+      {
+        "sample": "scene_000065",
+        "gt": 48,
+        "type": "cylinder",
+        "before": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 1,
+          "pred_points": 66240,
+          "iou": 0.7007775173244182,
+          "coverage": 0.8222218882443115,
+          "purity": 0.8259208937198068,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 2027,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 9132,
+              "fraction": 0.1378623188405797
+            },
+            {
+              "gt": 50,
+              "points": 2399,
+              "fraction": 0.036216787439613526
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 2,
+          "pred_points": 78590,
+          "iou": 0.8442535454684085,
+          "coverage": 0.9984670413898825,
+          "purity": 0.8453492810790176,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "b2_huber",
+          "seed": 2027,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 8500,
+              "fraction": 0.10815625397633287
+            },
+            {
+              "gt": 50,
+              "points": 3654,
+              "fraction": 0.04649446494464945
+            }
+          ],
+          "merged": true
+        },
+        "coverage_change": 0.176245153145571,
+        "purity_change": 0.01942838735921082
+      }
+    ]
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 2027,
+    "large_faces": 26,
+    "typed_detected": 25,
+    "typed_recall_iou_0_5": 0.9615384615384616,
+    "complete_faces": 22,
+    "complete_face_recall": 0.8461538461538461,
+    "point_weighted_coverage": 0.9731527441760899,
+    "fragmented_faces": 2,
+    "gained": 0,
+    "lost": 1,
+    "worst_coverage_change": -0.4380451757894336,
+    "worst_purity_change": -1.0,
+    "missed": 1,
+    "merged": 1,
+    "focus": [
+      {
+        "sample": "scene_000065",
+        "gt": 46,
+        "type": "cylinder",
+        "before": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": -1,
+          "pred_points": 0,
+          "iou": 0.0,
+          "coverage": 0.0,
+          "purity": 0.0,
+          "correct_type": false,
+          "typed_detected_iou_0_5": false,
+          "complete": false,
+          "substantial_prediction_fragments": 0,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 2027,
+          "no_support": true,
+          "missed": true,
+          "contaminants": [],
+          "merged": false
+        },
+        "after": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 0,
+          "pred_points": 67762,
+          "iou": 0.7775249777426056,
+          "coverage": 0.8274772996446901,
+          "purity": 0.9279537203742511,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 2,
+          "sample": "scene_000065",
+          "method": "b2_confidence",
+          "seed": 2027,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 2385,
+              "fraction": 0.03519671792450046
+            },
+            {
+              "gt": 52,
+              "points": 2497,
+              "fraction": 0.036849561701248486
+            }
+          ],
+          "merged": false
+        },
+        "coverage_change": 0.8274772996446901,
+        "purity_change": 0.9279537203742511
+      },
+      {
+        "sample": "scene_000065",
+        "gt": 48,
+        "type": "cylinder",
+        "before": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 1,
+          "pred_points": 66240,
+          "iou": 0.7007775173244182,
+          "coverage": 0.8222218882443115,
+          "purity": 0.8259208937198068,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 2027,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 9132,
+              "fraction": 0.1378623188405797
+            },
+            {
+              "gt": 50,
+              "points": 2399,
+              "fraction": 0.036216787439613526
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 3,
+          "pred_points": 77985,
+          "iou": 0.8456184711260951,
+          "coverage": 0.9951756890799243,
+          "purity": 0.8490991857408476,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "b2_confidence",
+          "seed": 2027,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 8166,
+              "fraction": 0.10471244470090402
+            },
+            {
+              "gt": 50,
+              "points": 3602,
+              "fraction": 0.04618836955824838
+            }
+          ],
+          "merged": true
+        },
+        "coverage_change": 0.17295380083561274,
+        "purity_change": 0.023178292021040825
+      }
+    ]
+  },
+  {
+    "method": "b3",
+    "seed": 2027,
+    "large_faces": 26,
+    "typed_detected": 26,
+    "typed_recall_iou_0_5": 1.0,
+    "complete_faces": 24,
+    "complete_face_recall": 0.9230769230769231,
+    "point_weighted_coverage": 0.9947259488667465,
+    "fragmented_faces": 0,
+    "gained": 1,
+    "lost": 0,
+    "worst_coverage_change": -0.0009858648299383432,
+    "worst_purity_change": -0.0024545865384804078,
+    "missed": 0,
+    "merged": 1,
+    "focus": [
+      {
+        "sample": "scene_000065",
+        "gt": 46,
+        "type": "cylinder",
+        "before": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": -1,
+          "pred_points": 0,
+          "iou": 0.0,
+          "coverage": 0.0,
+          "purity": 0.0,
+          "correct_type": false,
+          "typed_detected_iou_0_5": false,
+          "complete": false,
+          "substantial_prediction_fragments": 0,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 2027,
+          "no_support": true,
+          "missed": true,
+          "contaminants": [],
+          "merged": false
+        },
+        "after": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 1,
+          "pred_points": 63733,
+          "iou": 0.7278978024560059,
+          "coverage": 0.7745756020529017,
+          "purity": 0.9235403950857484,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "b3",
+          "seed": 2027,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 2736,
+              "fraction": 0.04292909481744151
+            },
+            {
+              "gt": 52,
+              "points": 2137,
+              "fraction": 0.03353051009681013
+            }
+          ],
+          "merged": false
+        },
+        "coverage_change": 0.7745756020529017,
+        "purity_change": 0.9235403950857484
+      },
+      {
+        "sample": "scene_000065",
+        "gt": 48,
+        "type": "cylinder",
+        "before": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 1,
+          "pred_points": 66240,
+          "iou": 0.7007775173244182,
+          "coverage": 0.8222218882443115,
+          "purity": 0.8259208937198068,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 2027,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 9132,
+              "fraction": 0.1378623188405797
+            },
+            {
+              "gt": 50,
+              "points": 2399,
+              "fraction": 0.036216787439613526
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 3,
+          "pred_points": 74172,
+          "iou": 0.8921026799521293,
+          "coverage": 0.9970693438335988,
+          "purity": 0.8944480396915278,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "b3",
+          "seed": 2027,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 4687,
+              "fraction": 0.06319096154883244
+            },
+            {
+              "gt": 50,
+              "points": 3142,
+              "fraction": 0.04236099875963976
+            }
+          ],
+          "merged": true
+        },
+        "coverage_change": 0.17484745558928727,
+        "purity_change": 0.06852714597172094
+      }
+    ]
+  },
+  {
+    "method": "b4",
+    "seed": 2027,
+    "large_faces": 26,
+    "typed_detected": 24,
+    "typed_recall_iou_0_5": 0.9230769230769231,
+    "complete_faces": 23,
+    "complete_face_recall": 0.8846153846153846,
+    "point_weighted_coverage": 0.9596969769242448,
+    "fragmented_faces": 0,
+    "gained": 0,
+    "lost": 0,
+    "worst_coverage_change": 0.0,
+    "worst_purity_change": 0.0,
+    "missed": 2,
+    "merged": 1,
+    "focus": [
+      {
+        "sample": "scene_000065",
+        "gt": 46,
+        "type": "cylinder",
+        "before": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": -1,
+          "pred_points": 0,
+          "iou": 0.0,
+          "coverage": 0.0,
+          "purity": 0.0,
+          "correct_type": false,
+          "typed_detected_iou_0_5": false,
+          "complete": false,
+          "substantial_prediction_fragments": 0,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 2027,
+          "no_support": true,
+          "missed": true,
+          "contaminants": [],
+          "merged": false
+        },
+        "after": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": -1,
+          "pred_points": 0,
+          "iou": 0.0,
+          "coverage": 0.0,
+          "purity": 0.0,
+          "correct_type": false,
+          "typed_detected_iou_0_5": false,
+          "complete": false,
+          "substantial_prediction_fragments": 0,
+          "sample": "scene_000065",
+          "method": "b4",
+          "seed": 2027,
+          "no_support": true,
+          "missed": true,
+          "contaminants": [],
+          "merged": false
+        },
+        "coverage_change": 0.0,
+        "purity_change": 0.0
+      },
+      {
+        "sample": "scene_000065",
+        "gt": 48,
+        "type": "cylinder",
+        "before": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 1,
+          "pred_points": 66240,
+          "iou": 0.7007775173244182,
+          "coverage": 0.8222218882443115,
+          "purity": 0.8259208937198068,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 2027,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 9132,
+              "fraction": 0.1378623188405797
+            },
+            {
+              "gt": 50,
+              "points": 2399,
+              "fraction": 0.036216787439613526
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 1,
+          "pred_points": 66240,
+          "iou": 0.7007775173244182,
+          "coverage": 0.8222218882443115,
+          "purity": 0.8259208937198068,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "b4",
+          "seed": 2027,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 9132,
+              "fraction": 0.1378623188405797
+            },
+            {
+              "gt": 50,
+              "points": 2399,
+              "fraction": 0.036216787439613526
+            }
+          ],
+          "merged": true
+        },
+        "coverage_change": 0.0,
+        "purity_change": 0.0
+      }
+    ]
+  },
+  {
+    "method": "b5",
+    "seed": 2027,
+    "large_faces": 26,
+    "typed_detected": 23,
+    "typed_recall_iou_0_5": 0.8846153846153846,
+    "complete_faces": 20,
+    "complete_face_recall": 0.7692307692307693,
+    "point_weighted_coverage": 0.9599636898172682,
+    "fragmented_faces": 4,
+    "gained": 0,
+    "lost": 3,
+    "worst_coverage_change": -0.5682207747685979,
+    "worst_purity_change": -0.13418509669817302,
+    "missed": 3,
+    "merged": 3,
+    "focus": [
+      {
+        "sample": "scene_000065",
+        "gt": 46,
+        "type": "cylinder",
+        "before": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": -1,
+          "pred_points": 0,
+          "iou": 0.0,
+          "coverage": 0.0,
+          "purity": 0.0,
+          "correct_type": false,
+          "typed_detected_iou_0_5": false,
+          "complete": false,
+          "substantial_prediction_fragments": 0,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 2027,
+          "no_support": true,
+          "missed": true,
+          "contaminants": [],
+          "merged": false
+        },
+        "after": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 0,
+          "pred_points": 79065,
+          "iou": 0.4726190023933442,
+          "coverage": 0.6548624819055139,
+          "purity": 0.6293935369632581,
+          "correct_type": false,
+          "typed_detected_iou_0_5": false,
+          "complete": false,
+          "substantial_prediction_fragments": 2,
+          "sample": "scene_000065",
+          "method": "b5",
+          "seed": 2027,
+          "no_support": false,
+          "missed": true,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 12047,
+              "fraction": 0.15236830455953962
+            },
+            {
+              "gt": 51,
+              "points": 5240,
+              "fraction": 0.06627458420287105
+            },
+            {
+              "gt": 52,
+              "points": 11977,
+              "fraction": 0.1514829570606463
+            }
+          ],
+          "merged": true
+        },
+        "coverage_change": 0.6548624819055139,
+        "purity_change": 0.6293935369632581
+      },
+      {
+        "sample": "scene_000065",
+        "gt": 48,
+        "type": "cylinder",
+        "before": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 1,
+          "pred_points": 66240,
+          "iou": 0.7007775173244182,
+          "coverage": 0.8222218882443115,
+          "purity": 0.8259208937198068,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 2027,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 9132,
+              "fraction": 0.1378623188405797
+            },
+            {
+              "gt": 50,
+              "points": 2399,
+              "fraction": 0.036216787439613526
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 8,
+          "pred_points": 57412,
+          "iou": 0.7021656435820322,
+          "coverage": 0.7684481048423457,
+          "purity": 0.8905977844353097,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 2,
+          "sample": "scene_000065",
+          "method": "b5",
+          "seed": 2027,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 2974,
+              "fraction": 0.051801017208945865
+            },
+            {
+              "gt": 50,
+              "points": 3307,
+              "fraction": 0.05760119835574445
+            }
+          ],
+          "merged": true
+        },
+        "coverage_change": -0.05377378340196581,
+        "purity_change": 0.06467689071550287
+      }
+    ]
+  },
+  {
+    "method": "control",
+    "seed": 7331,
+    "large_faces": 26,
+    "typed_detected": 24,
+    "typed_recall_iou_0_5": 0.9230769230769231,
+    "complete_faces": 24,
+    "complete_face_recall": 0.9230769230769231,
+    "point_weighted_coverage": 0.967562244157766,
+    "fragmented_faces": 1,
+    "gained": 0,
+    "lost": 0,
+    "worst_coverage_change": 0.0,
+    "worst_purity_change": 0.0,
+    "missed": 2,
+    "merged": 2,
+    "focus": [
+      {
+        "sample": "scene_000065",
+        "gt": 46,
+        "type": "cylinder",
+        "before": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 2,
+          "pred_points": 28649,
+          "iou": 0.30427032956075184,
+          "coverage": 0.32123963679431505,
+          "purity": 0.8520716255366679,
+          "correct_type": true,
+          "typed_detected_iou_0_5": false,
+          "complete": false,
+          "substantial_prediction_fragments": 2,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 7331,
+          "no_support": false,
+          "missed": true,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 1756,
+              "fraction": 0.06129358790882753
+            },
+            {
+              "gt": 52,
+              "points": 2477,
+              "fraction": 0.08646026039303291
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 2,
+          "pred_points": 28649,
+          "iou": 0.30427032956075184,
+          "coverage": 0.32123963679431505,
+          "purity": 0.8520716255366679,
+          "correct_type": true,
+          "typed_detected_iou_0_5": false,
+          "complete": false,
+          "substantial_prediction_fragments": 2,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 7331,
+          "no_support": false,
+          "missed": true,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 1756,
+              "fraction": 0.06129358790882753
+            },
+            {
+              "gt": 52,
+              "points": 2477,
+              "fraction": 0.08646026039303291
+            }
+          ],
+          "merged": true
+        },
+        "coverage_change": 0.0,
+        "purity_change": 0.0
+      },
+      {
+        "sample": "scene_000065",
+        "gt": 48,
+        "type": "cylinder",
+        "before": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 4,
+          "pred_points": 10282,
+          "iou": 0.10897778291059751,
+          "coverage": 0.11345396615467852,
+          "purity": 0.734195681773974,
+          "correct_type": false,
+          "typed_detected_iou_0_5": false,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 7331,
+          "no_support": false,
+          "missed": true,
+          "contaminants": [
+            {
+              "gt": 46,
+              "points": 435,
+              "fraction": 0.04230694417428516
+            },
+            {
+              "gt": 49,
+              "points": 1628,
+              "fraction": 0.1583349542890488
+            },
+            {
+              "gt": 50,
+              "points": 302,
+              "fraction": 0.029371717564676134
+            },
+            {
+              "gt": 51,
+              "points": 115,
+              "fraction": 0.011184594436879984
+            },
+            {
+              "gt": 52,
+              "points": 252,
+              "fraction": 0.024508850418206576
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 4,
+          "pred_points": 10282,
+          "iou": 0.10897778291059751,
+          "coverage": 0.11345396615467852,
+          "purity": 0.734195681773974,
+          "correct_type": false,
+          "typed_detected_iou_0_5": false,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 7331,
+          "no_support": false,
+          "missed": true,
+          "contaminants": [
+            {
+              "gt": 46,
+              "points": 435,
+              "fraction": 0.04230694417428516
+            },
+            {
+              "gt": 49,
+              "points": 1628,
+              "fraction": 0.1583349542890488
+            },
+            {
+              "gt": 50,
+              "points": 302,
+              "fraction": 0.029371717564676134
+            },
+            {
+              "gt": 51,
+              "points": 115,
+              "fraction": 0.011184594436879984
+            },
+            {
+              "gt": 52,
+              "points": 252,
+              "fraction": 0.024508850418206576
+            }
+          ],
+          "merged": true
+        },
+        "coverage_change": 0.0,
+        "purity_change": 0.0
+      }
+    ]
+  },
+  {
+    "method": "b1",
+    "seed": 7331,
+    "large_faces": 26,
+    "typed_detected": 25,
+    "typed_recall_iou_0_5": 0.9615384615384616,
+    "complete_faces": 23,
+    "complete_face_recall": 0.8846153846153846,
+    "point_weighted_coverage": 0.978036760424344,
+    "fragmented_faces": 2,
+    "gained": 0,
+    "lost": 1,
+    "worst_coverage_change": -0.8762688614540466,
+    "worst_purity_change": -0.019351000741890112,
+    "missed": 1,
+    "merged": 1,
+    "focus": [
+      {
+        "sample": "scene_000065",
+        "gt": 46,
+        "type": "cylinder",
+        "before": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 2,
+          "pred_points": 28649,
+          "iou": 0.30427032956075184,
+          "coverage": 0.32123963679431505,
+          "purity": 0.8520716255366679,
+          "correct_type": true,
+          "typed_detected_iou_0_5": false,
+          "complete": false,
+          "substantial_prediction_fragments": 2,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 7331,
+          "no_support": false,
+          "missed": true,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 1756,
+              "fraction": 0.06129358790882753
+            },
+            {
+              "gt": 52,
+              "points": 2477,
+              "fraction": 0.08646026039303291
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 1,
+          "pred_points": 65339,
+          "iou": 0.793264899569857,
+          "coverage": 0.8227135149361758,
+          "purity": 0.9568251733268033,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 2,
+          "sample": "scene_000065",
+          "method": "b1",
+          "seed": 7331,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 1877,
+              "fraction": 0.028727100200492815
+            },
+            {
+              "gt": 52,
+              "points": 944,
+              "fraction": 0.014447726472703898
+            }
+          ],
+          "merged": false
+        },
+        "coverage_change": 0.5014738781418608,
+        "purity_change": 0.10475354779013535
+      },
+      {
+        "sample": "scene_000065",
+        "gt": 48,
+        "type": "cylinder",
+        "before": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 4,
+          "pred_points": 10282,
+          "iou": 0.10897778291059751,
+          "coverage": 0.11345396615467852,
+          "purity": 0.734195681773974,
+          "correct_type": false,
+          "typed_detected_iou_0_5": false,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 7331,
+          "no_support": false,
+          "missed": true,
+          "contaminants": [
+            {
+              "gt": 46,
+              "points": 435,
+              "fraction": 0.04230694417428516
+            },
+            {
+              "gt": 49,
+              "points": 1628,
+              "fraction": 0.1583349542890488
+            },
+            {
+              "gt": 50,
+              "points": 302,
+              "fraction": 0.029371717564676134
+            },
+            {
+              "gt": 51,
+              "points": 115,
+              "fraction": 0.011184594436879984
+            },
+            {
+              "gt": 52,
+              "points": 252,
+              "fraction": 0.024508850418206576
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 3,
+          "pred_points": 76191,
+          "iou": 0.8220103145424836,
+          "coverage": 0.9677627821695873,
+          "purity": 0.8451523145778372,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "b1",
+          "seed": 7331,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 8431,
+              "fraction": 0.1106561142392146
+            },
+            {
+              "gt": 50,
+              "points": 3367,
+              "fraction": 0.044191571182948114
+            }
+          ],
+          "merged": true
+        },
+        "coverage_change": 0.8543088160149088,
+        "purity_change": 0.11095663280386325
+      }
+    ]
+  },
+  {
+    "method": "b2_lm",
+    "seed": 7331,
+    "large_faces": 26,
+    "typed_detected": 26,
+    "typed_recall_iou_0_5": 1.0,
+    "complete_faces": 24,
+    "complete_face_recall": 0.9230769230769231,
+    "point_weighted_coverage": 0.9996271254865257,
+    "fragmented_faces": 0,
+    "gained": 0,
+    "lost": 0,
+    "worst_coverage_change": -0.0014641288433382416,
+    "worst_purity_change": -0.01604996267987313,
+    "missed": 0,
+    "merged": 1,
+    "focus": [
+      {
+        "sample": "scene_000065",
+        "gt": 46,
+        "type": "cylinder",
+        "before": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 2,
+          "pred_points": 28649,
+          "iou": 0.30427032956075184,
+          "coverage": 0.32123963679431505,
+          "purity": 0.8520716255366679,
+          "correct_type": true,
+          "typed_detected_iou_0_5": false,
+          "complete": false,
+          "substantial_prediction_fragments": 2,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 7331,
+          "no_support": false,
+          "missed": true,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 1756,
+              "fraction": 0.06129358790882753
+            },
+            {
+              "gt": 52,
+              "points": 2477,
+              "fraction": 0.08646026039303291
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 1,
+          "pred_points": 81449,
+          "iou": 0.9329764637994328,
+          "coverage": 1.0,
+          "purity": 0.9329764637994328,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "b2_lm",
+          "seed": 7331,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 2859,
+              "fraction": 0.03510172009478324
+            },
+            {
+              "gt": 52,
+              "points": 2600,
+              "fraction": 0.031921816105783984
+            }
+          ],
+          "merged": false
+        },
+        "coverage_change": 0.6787603632056849,
+        "purity_change": 0.08090483826276484
+      },
+      {
+        "sample": "scene_000065",
+        "gt": 48,
+        "type": "cylinder",
+        "before": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 4,
+          "pred_points": 10282,
+          "iou": 0.10897778291059751,
+          "coverage": 0.11345396615467852,
+          "purity": 0.734195681773974,
+          "correct_type": false,
+          "typed_detected_iou_0_5": false,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 7331,
+          "no_support": false,
+          "missed": true,
+          "contaminants": [
+            {
+              "gt": 46,
+              "points": 435,
+              "fraction": 0.04230694417428516
+            },
+            {
+              "gt": 49,
+              "points": 1628,
+              "fraction": 0.1583349542890488
+            },
+            {
+              "gt": 50,
+              "points": 302,
+              "fraction": 0.029371717564676134
+            },
+            {
+              "gt": 51,
+              "points": 115,
+              "fraction": 0.011184594436879984
+            },
+            {
+              "gt": 52,
+              "points": 252,
+              "fraction": 0.024508850418206576
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 2,
+          "pred_points": 78607,
+          "iou": 0.8444461387925228,
+          "coverage": 0.9987075054855872,
+          "purity": 0.8453700052158205,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "b2_lm",
+          "seed": 7331,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 8499,
+              "fraction": 0.108120141972089
+            },
+            {
+              "gt": 50,
+              "points": 3656,
+              "fraction": 0.046509852812090524
+            }
+          ],
+          "merged": true
+        },
+        "coverage_change": 0.8852535393309087,
+        "purity_change": 0.11117432344184652
+      }
+    ]
+  },
+  {
+    "method": "b2_huber",
+    "seed": 7331,
+    "large_faces": 26,
+    "typed_detected": 26,
+    "typed_recall_iou_0_5": 1.0,
+    "complete_faces": 24,
+    "complete_face_recall": 0.9230769230769231,
+    "point_weighted_coverage": 0.9985980849025378,
+    "fragmented_faces": 0,
+    "gained": 0,
+    "lost": 0,
+    "worst_coverage_change": -0.0014641288433382416,
+    "worst_purity_change": -0.036825177900186024,
+    "missed": 0,
+    "merged": 2,
+    "focus": [
+      {
+        "sample": "scene_000065",
+        "gt": 46,
+        "type": "cylinder",
+        "before": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 2,
+          "pred_points": 28649,
+          "iou": 0.30427032956075184,
+          "coverage": 0.32123963679431505,
+          "purity": 0.8520716255366679,
+          "correct_type": true,
+          "typed_detected_iou_0_5": false,
+          "complete": false,
+          "substantial_prediction_fragments": 2,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 7331,
+          "no_support": false,
+          "missed": true,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 1756,
+              "fraction": 0.06129358790882753
+            },
+            {
+              "gt": 52,
+              "points": 2477,
+              "fraction": 0.08646026039303291
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 1,
+          "pred_points": 84836,
+          "iou": 0.8957282285822057,
+          "coverage": 1.0,
+          "purity": 0.8957282285822057,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "b2_huber",
+          "seed": 7331,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 3428,
+              "fraction": 0.04040737422792211
+            },
+            {
+              "gt": 52,
+              "points": 5418,
+              "fraction": 0.06386439718987222
+            }
+          ],
+          "merged": true
+        },
+        "coverage_change": 0.6787603632056849,
+        "purity_change": 0.043656603045537756
+      },
+      {
+        "sample": "scene_000065",
+        "gt": 48,
+        "type": "cylinder",
+        "before": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 4,
+          "pred_points": 10282,
+          "iou": 0.10897778291059751,
+          "coverage": 0.11345396615467852,
+          "purity": 0.734195681773974,
+          "correct_type": false,
+          "typed_detected_iou_0_5": false,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 7331,
+          "no_support": false,
+          "missed": true,
+          "contaminants": [
+            {
+              "gt": 46,
+              "points": 435,
+              "fraction": 0.04230694417428516
+            },
+            {
+              "gt": 49,
+              "points": 1628,
+              "fraction": 0.1583349542890488
+            },
+            {
+              "gt": 50,
+              "points": 302,
+              "fraction": 0.029371717564676134
+            },
+            {
+              "gt": 51,
+              "points": 115,
+              "fraction": 0.011184594436879984
+            },
+            {
+              "gt": 52,
+              "points": 252,
+              "fraction": 0.024508850418206576
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 2,
+          "pred_points": 74856,
+          "iou": 0.802230578038366,
+          "coverage": 0.9459106074724217,
+          "purity": 0.84080100459549,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "b2_huber",
+          "seed": 7331,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 8858,
+              "fraction": 0.11833386769263653
+            },
+            {
+              "gt": 50,
+              "points": 3059,
+              "fraction": 0.040865127711873464
+            }
+          ],
+          "merged": true
+        },
+        "coverage_change": 0.8324566413177432,
+        "purity_change": 0.10660532282151602
+      }
+    ]
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 7331,
+    "large_faces": 26,
+    "typed_detected": 26,
+    "typed_recall_iou_0_5": 1.0,
+    "complete_faces": 24,
+    "complete_face_recall": 0.9230769230769231,
+    "point_weighted_coverage": 0.9994526132337295,
+    "fragmented_faces": 0,
+    "gained": 0,
+    "lost": 0,
+    "worst_coverage_change": -0.0014641288433382416,
+    "worst_purity_change": -0.024870060818570794,
+    "missed": 0,
+    "merged": 1,
+    "focus": [
+      {
+        "sample": "scene_000065",
+        "gt": 46,
+        "type": "cylinder",
+        "before": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 2,
+          "pred_points": 28649,
+          "iou": 0.30427032956075184,
+          "coverage": 0.32123963679431505,
+          "purity": 0.8520716255366679,
+          "correct_type": true,
+          "typed_detected_iou_0_5": false,
+          "complete": false,
+          "substantial_prediction_fragments": 2,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 7331,
+          "no_support": false,
+          "missed": true,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 1756,
+              "fraction": 0.06129358790882753
+            },
+            {
+              "gt": 52,
+              "points": 2477,
+              "fraction": 0.08646026039303291
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 1,
+          "pred_points": 82197,
+          "iou": 0.9187904076854962,
+          "coverage": 0.9967890511909462,
+          "purity": 0.9215178169519569,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "b2_confidence",
+          "seed": 7331,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 3060,
+              "fraction": 0.03722763604511114
+            },
+            {
+              "gt": 52,
+              "points": 3391,
+              "fraction": 0.041254547002931984
+            }
+          ],
+          "merged": false
+        },
+        "coverage_change": 0.6755494143966312,
+        "purity_change": 0.06944619141528896
+      },
+      {
+        "sample": "scene_000065",
+        "gt": 48,
+        "type": "cylinder",
+        "before": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 4,
+          "pred_points": 10282,
+          "iou": 0.10897778291059751,
+          "coverage": 0.11345396615467852,
+          "purity": 0.734195681773974,
+          "correct_type": false,
+          "typed_detected_iou_0_5": false,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 7331,
+          "no_support": false,
+          "missed": true,
+          "contaminants": [
+            {
+              "gt": 46,
+              "points": 435,
+              "fraction": 0.04230694417428516
+            },
+            {
+              "gt": 49,
+              "points": 1628,
+              "fraction": 0.1583349542890488
+            },
+            {
+              "gt": 50,
+              "points": 302,
+              "fraction": 0.029371717564676134
+            },
+            {
+              "gt": 51,
+              "points": 115,
+              "fraction": 0.011184594436879984
+            },
+            {
+              "gt": 52,
+              "points": 252,
+              "fraction": 0.024508850418206576
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 2,
+          "pred_points": 78237,
+          "iou": 0.8402821914325664,
+          "coverage": 0.9934924404099913,
+          "purity": 0.8449327044748648,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "b2_confidence",
+          "seed": 7331,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 8586,
+              "fraction": 0.10974347175888646
+            },
+            {
+              "gt": 50,
+              "points": 3546,
+              "fraction": 0.0453238237662487
+            }
+          ],
+          "merged": true
+        },
+        "coverage_change": 0.8800384742553128,
+        "purity_change": 0.11073702270089081
+      }
+    ]
+  },
+  {
+    "method": "b3",
+    "seed": 7331,
+    "large_faces": 26,
+    "typed_detected": 25,
+    "typed_recall_iou_0_5": 0.9615384615384616,
+    "complete_faces": 23,
+    "complete_face_recall": 0.8846153846153846,
+    "point_weighted_coverage": 0.9845134918331174,
+    "fragmented_faces": 1,
+    "gained": 0,
+    "lost": 1,
+    "worst_coverage_change": -0.8365797896662094,
+    "worst_purity_change": -0.02039996174232306,
+    "missed": 1,
+    "merged": 2,
+    "focus": [
+      {
+        "sample": "scene_000065",
+        "gt": 46,
+        "type": "cylinder",
+        "before": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 2,
+          "pred_points": 28649,
+          "iou": 0.30427032956075184,
+          "coverage": 0.32123963679431505,
+          "purity": 0.8520716255366679,
+          "correct_type": true,
+          "typed_detected_iou_0_5": false,
+          "complete": false,
+          "substantial_prediction_fragments": 2,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 7331,
+          "no_support": false,
+          "missed": true,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 1756,
+              "fraction": 0.06129358790882753
+            },
+            {
+              "gt": 52,
+              "points": 2477,
+              "fraction": 0.08646026039303291
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 1,
+          "pred_points": 77312,
+          "iou": 0.8286593584865148,
+          "coverage": 0.9141860771154099,
+          "purity": 0.8985539114238411,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "b3",
+          "seed": 7331,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 3109,
+              "fraction": 0.04021367963576159
+            },
+            {
+              "gt": 52,
+              "points": 4734,
+              "fraction": 0.06123240894039735
+            }
+          ],
+          "merged": true
+        },
+        "coverage_change": 0.5929464403210949,
+        "purity_change": 0.04648228588717318
+      },
+      {
+        "sample": "scene_000065",
+        "gt": 48,
+        "type": "cylinder",
+        "before": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 4,
+          "pred_points": 10282,
+          "iou": 0.10897778291059751,
+          "coverage": 0.11345396615467852,
+          "purity": 0.734195681773974,
+          "correct_type": false,
+          "typed_detected_iou_0_5": false,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 7331,
+          "no_support": false,
+          "missed": true,
+          "contaminants": [
+            {
+              "gt": 46,
+              "points": 435,
+              "fraction": 0.04230694417428516
+            },
+            {
+              "gt": 49,
+              "points": 1628,
+              "fraction": 0.1583349542890488
+            },
+            {
+              "gt": 50,
+              "points": 302,
+              "fraction": 0.029371717564676134
+            },
+            {
+              "gt": 51,
+              "points": 115,
+              "fraction": 0.011184594436879984
+            },
+            {
+              "gt": 52,
+              "points": 252,
+              "fraction": 0.024508850418206576
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 2,
+          "pred_points": 73991,
+          "iou": 0.8992715330242868,
+          "coverage": 1.0,
+          "purity": 0.8992715330242868,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "b3",
+          "seed": 7331,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 4943,
+              "fraction": 0.06680542228108824
+            },
+            {
+              "gt": 50,
+              "points": 2510,
+              "fraction": 0.033923044694625024
+            }
+          ],
+          "merged": true
+        },
+        "coverage_change": 0.8865460338453215,
+        "purity_change": 0.16507585125031277
+      }
+    ]
+  },
+  {
+    "method": "b4",
+    "seed": 7331,
+    "large_faces": 26,
+    "typed_detected": 24,
+    "typed_recall_iou_0_5": 0.9230769230769231,
+    "complete_faces": 24,
+    "complete_face_recall": 0.9230769230769231,
+    "point_weighted_coverage": 0.967562244157766,
+    "fragmented_faces": 1,
+    "gained": 0,
+    "lost": 0,
+    "worst_coverage_change": 0.0,
+    "worst_purity_change": 0.0,
+    "missed": 2,
+    "merged": 2,
+    "focus": [
+      {
+        "sample": "scene_000065",
+        "gt": 46,
+        "type": "cylinder",
+        "before": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 2,
+          "pred_points": 28649,
+          "iou": 0.30427032956075184,
+          "coverage": 0.32123963679431505,
+          "purity": 0.8520716255366679,
+          "correct_type": true,
+          "typed_detected_iou_0_5": false,
+          "complete": false,
+          "substantial_prediction_fragments": 2,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 7331,
+          "no_support": false,
+          "missed": true,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 1756,
+              "fraction": 0.06129358790882753
+            },
+            {
+              "gt": 52,
+              "points": 2477,
+              "fraction": 0.08646026039303291
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 2,
+          "pred_points": 28649,
+          "iou": 0.30427032956075184,
+          "coverage": 0.32123963679431505,
+          "purity": 0.8520716255366679,
+          "correct_type": true,
+          "typed_detected_iou_0_5": false,
+          "complete": false,
+          "substantial_prediction_fragments": 2,
+          "sample": "scene_000065",
+          "method": "b4",
+          "seed": 7331,
+          "no_support": false,
+          "missed": true,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 1756,
+              "fraction": 0.06129358790882753
+            },
+            {
+              "gt": 52,
+              "points": 2477,
+              "fraction": 0.08646026039303291
+            }
+          ],
+          "merged": true
+        },
+        "coverage_change": 0.0,
+        "purity_change": 0.0
+      },
+      {
+        "sample": "scene_000065",
+        "gt": 48,
+        "type": "cylinder",
+        "before": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 4,
+          "pred_points": 10282,
+          "iou": 0.10897778291059751,
+          "coverage": 0.11345396615467852,
+          "purity": 0.734195681773974,
+          "correct_type": false,
+          "typed_detected_iou_0_5": false,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 7331,
+          "no_support": false,
+          "missed": true,
+          "contaminants": [
+            {
+              "gt": 46,
+              "points": 435,
+              "fraction": 0.04230694417428516
+            },
+            {
+              "gt": 49,
+              "points": 1628,
+              "fraction": 0.1583349542890488
+            },
+            {
+              "gt": 50,
+              "points": 302,
+              "fraction": 0.029371717564676134
+            },
+            {
+              "gt": 51,
+              "points": 115,
+              "fraction": 0.011184594436879984
+            },
+            {
+              "gt": 52,
+              "points": 252,
+              "fraction": 0.024508850418206576
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 4,
+          "pred_points": 10282,
+          "iou": 0.10897778291059751,
+          "coverage": 0.11345396615467852,
+          "purity": 0.734195681773974,
+          "correct_type": false,
+          "typed_detected_iou_0_5": false,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "b4",
+          "seed": 7331,
+          "no_support": false,
+          "missed": true,
+          "contaminants": [
+            {
+              "gt": 46,
+              "points": 435,
+              "fraction": 0.04230694417428516
+            },
+            {
+              "gt": 49,
+              "points": 1628,
+              "fraction": 0.1583349542890488
+            },
+            {
+              "gt": 50,
+              "points": 302,
+              "fraction": 0.029371717564676134
+            },
+            {
+              "gt": 51,
+              "points": 115,
+              "fraction": 0.011184594436879984
+            },
+            {
+              "gt": 52,
+              "points": 252,
+              "fraction": 0.024508850418206576
+            }
+          ],
+          "merged": true
+        },
+        "coverage_change": 0.0,
+        "purity_change": 0.0
+      }
+    ]
+  },
+  {
+    "method": "b5",
+    "seed": 7331,
+    "large_faces": 26,
+    "typed_detected": 25,
+    "typed_recall_iou_0_5": 0.9615384615384616,
+    "complete_faces": 18,
+    "complete_face_recall": 0.6923076923076923,
+    "point_weighted_coverage": 0.9599700885998708,
+    "fragmented_faces": 2,
+    "gained": 0,
+    "lost": 6,
+    "worst_coverage_change": -0.14566072245084594,
+    "worst_purity_change": -0.13418509669817302,
+    "missed": 1,
+    "merged": 3,
+    "focus": [
+      {
+        "sample": "scene_000065",
+        "gt": 46,
+        "type": "cylinder",
+        "before": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 2,
+          "pred_points": 28649,
+          "iou": 0.30427032956075184,
+          "coverage": 0.32123963679431505,
+          "purity": 0.8520716255366679,
+          "correct_type": true,
+          "typed_detected_iou_0_5": false,
+          "complete": false,
+          "substantial_prediction_fragments": 2,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 7331,
+          "no_support": false,
+          "missed": true,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 1756,
+              "fraction": 0.06129358790882753
+            },
+            {
+              "gt": 52,
+              "points": 2477,
+              "fraction": 0.08646026039303291
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 46,
+          "type": "cylinder",
+          "gt_points": 75990,
+          "pred": 8,
+          "pred_points": 23724,
+          "iou": 0.23706966069102414,
+          "coverage": 0.25146729832872744,
+          "purity": 0.8054712527398415,
+          "correct_type": true,
+          "typed_detected_iou_0_5": false,
+          "complete": false,
+          "substantial_prediction_fragments": 3,
+          "sample": "scene_000065",
+          "method": "b5",
+          "seed": 7331,
+          "no_support": false,
+          "missed": true,
+          "contaminants": [
+            {
+              "gt": 51,
+              "points": 2890,
+              "fraction": 0.1218175687067948
+            },
+            {
+              "gt": 52,
+              "points": 1708,
+              "fraction": 0.0719946046197943
+            }
+          ],
+          "merged": true
+        },
+        "coverage_change": -0.06977233846558761,
+        "purity_change": -0.046600372796826384
+      },
+      {
+        "sample": "scene_000065",
+        "gt": 48,
+        "type": "cylinder",
+        "before": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 4,
+          "pred_points": 10282,
+          "iou": 0.10897778291059751,
+          "coverage": 0.11345396615467852,
+          "purity": 0.734195681773974,
+          "correct_type": false,
+          "typed_detected_iou_0_5": false,
+          "complete": false,
+          "substantial_prediction_fragments": 1,
+          "sample": "scene_000065",
+          "method": "control",
+          "seed": 7331,
+          "no_support": false,
+          "missed": true,
+          "contaminants": [
+            {
+              "gt": 46,
+              "points": 435,
+              "fraction": 0.04230694417428516
+            },
+            {
+              "gt": 49,
+              "points": 1628,
+              "fraction": 0.1583349542890488
+            },
+            {
+              "gt": 50,
+              "points": 302,
+              "fraction": 0.029371717564676134
+            },
+            {
+              "gt": 51,
+              "points": 115,
+              "fraction": 0.011184594436879984
+            },
+            {
+              "gt": 52,
+              "points": 252,
+              "fraction": 0.024508850418206576
+            }
+          ],
+          "merged": true
+        },
+        "after": {
+          "gt": 48,
+          "type": "cylinder",
+          "gt_points": 66538,
+          "pred": 10,
+          "pred_points": 62857,
+          "iou": 0.7621784308651895,
+          "coverage": 0.8411133487631128,
+          "purity": 0.8903702053868304,
+          "correct_type": true,
+          "typed_detected_iou_0_5": true,
+          "complete": false,
+          "substantial_prediction_fragments": 2,
+          "sample": "scene_000065",
+          "method": "b5",
+          "seed": 7331,
+          "no_support": false,
+          "missed": false,
+          "contaminants": [
+            {
+              "gt": 49,
+              "points": 2755,
+              "fraction": 0.043829645067375154
+            },
+            {
+              "gt": 50,
+              "points": 4136,
+              "fraction": 0.06580014954579443
+            }
+          ],
+          "merged": true
+        },
+        "coverage_change": 0.7276593826084343,
+        "purity_change": 0.15617452361285644
+      }
+    ]
+  }
+]

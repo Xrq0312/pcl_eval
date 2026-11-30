@@ -132,7 +132,7 @@ void synchronize_surface_models(const Observations& obs, const Config& config,
     std::vector<PrimitiveModel> kept;
     for (std::size_t m = 0; m < models.size(); ++m) {
         if (supports[m].size() < static_cast<std::size_t>(config.min_points)) continue;
-        auto model = models[m]; model.points = std::move(supports[m]);
+        auto model = config.compact_memory?diagnostic_model(models[m],true):models[m]; model.points = std::move(supports[m]);
         double squared = 0;
         for (int i : model.points) { const double r = residual(model, obs.points[i]); squared += r * r; }
         model.rmse = std::sqrt(squared / model.points.size());
@@ -238,6 +238,8 @@ void compete_surface_models(const Observations& obs, const Config& config,
         for(std::size_t m=0;m<models.size();++m) if(active[m]) {
             const auto& model=models[m];
             for(int i:model.points) {
+                if(config.protect_surface_models && model.local_scope &&
+                   (obs.points[i]-model.scope_center).norm()>model.scope_radius)continue;
                 double cost=0;
                 if(config.stage!=PipelineStage::SurfaceSplit) {
                     const double r=residual(model,obs.points[i]);
@@ -406,6 +408,25 @@ void refine_surface_instances(Observations& obs, const Config& config, double th
         for (const auto& patch : patches) {
             if (patch.model.points.size() < seed_minimum) continue;
             PrimitiveModel model;
+            if(config.protect_surface_models) {
+                std::vector<int> train,holdout;const auto sample=surface_subsample(patch.model.points);
+                for(std::size_t j=0;j<sample.size();++j)(j%5==0?holdout:train).push_back(sample[j]);
+                const bool fitted_ok=fit_surface_patch(obs,train,threshold,model,config);
+                const double old_loss=validation_loss(obs,holdout,patch.model,.1*threshold);
+                const double new_loss=fitted_ok?validation_loss(obs,holdout,model,.1*threshold):1.;
+                // Keep both hypotheses when independently credible. Final legal
+                // competition and support connectivity decide actual ownership.
+                if(old_loss<1.) {
+                    auto original=patch.model;original.proposal_source+="+protected_original";
+                    fitted.push_back({std::move(original),patch.component});
+                    audit_event(audit,patch.model,"b5_original_preserved");
+                }
+                if(fitted_ok && new_loss<=old_loss+1e-5) {
+                    model.audit_id=patch.model.audit_id;model.points=patch.model.points;model.proposal_source="b5_validated_patch";
+                    fitted.push_back({std::move(model),patch.component});audit_event(audit,fitted.back().model,"b5_refit_accepted");
+                } else audit_event(audit,patch.model,"b5_refit_rollback");
+                continue;
+            }
             if (fit_surface_patch(obs, patch.model.points, threshold, model,config)) {
                 model.audit_id=patch.model.audit_id;
                 model.proposal_source = "surface_robust_refit";

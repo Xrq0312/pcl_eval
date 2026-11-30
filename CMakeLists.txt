@@ -58,6 +58,17 @@ endif()
 add_executable(native_surface_refine_v4 src/main.cpp)
 target_link_libraries(native_surface_refine_v4 PRIVATE primitive_core_v4)
 
+# Frozen v4 executable remains untouched during v5 ablations.
+add_library(primitive_core_v5 src/primitive_pipeline.cpp)
+target_include_directories(primitive_core_v5 PUBLIC include ${PCL_INCLUDE_DIRS})
+target_link_libraries(primitive_core_v5 PUBLIC Eigen3::Eigen ${PCL_LIBRARIES} nlohmann_json::nlohmann_json PRIVATE robust_candidates)
+target_compile_definitions(primitive_core_v5 PUBLIC ${PCL_DEFINITIONS})
+if(MSVC)
+    target_compile_options(primitive_core_v5 PRIVATE /W4 /permissive- /EHsc /bigobj)
+endif()
+add_executable(native_surface_refine_v5 src/main.cpp)
+target_link_libraries(native_surface_refine_v5 PRIVATE primitive_core_v5)
+
 option(PCL_EVAL_WITH_CGAL "Build independent CGAL Efficient RANSAC comparison" OFF)
 if(PCL_EVAL_WITH_CGAL)
     find_package(CGAL CONFIG REQUIRED)
@@ -119,6 +130,14 @@ target_link_libraries(cylinder_voting_scene_probe PRIVATE
     cylinder_voting nlohmann_json::nlohmann_json)
 
 if(BUILD_TESTING)
+    add_executable(surface_v5_tests tests/test_surface_v5.cpp)
+    target_include_directories(surface_v5_tests PRIVATE include ${PCL_INCLUDE_DIRS})
+    target_link_libraries(surface_v5_tests PRIVATE robust_candidates Eigen3::Eigen ${PCL_LIBRARIES} nlohmann_json::nlohmann_json)
+    target_compile_definitions(surface_v5_tests PRIVATE ${PCL_DEFINITIONS})
+    if(MSVC)
+        target_compile_options(surface_v5_tests PRIVATE /bigobj /permissive- /EHsc)
+    endif()
+    add_test(NAME surface_v5_tests COMMAND surface_v5_tests)
     # Include the implementation in a separate test TU to exercise private
     # support/graph invariants without exposing detector internals as public API.
     add_executable(surface_invariant_tests tests/test_surface_invariants.cpp)

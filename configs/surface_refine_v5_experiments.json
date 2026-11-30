@@ -1,0 +1,30 @@
+{
+  "baseline_commit": "3317486da962ba48ce9c8ceda7f0e3a42a7d3d5a",
+  "seeds": [1337, 2027, 7331],
+  "distance_ratio": 0.005,
+  "min_points": 1000,
+  "threads": 4,
+  "reference": "v4 completeness profile; 24/26,23/26,24/26",
+  "candidates": "Read each scene/seed's exact accepted descriptors from frozen v4 recommended outputs; all variants share this file and its SHA256. Never resample or enlarge it.",
+  "noise_scale": "0.1 * original distance threshold, common across model classes and independent of per-model RMSE",
+  "b1": "8192 deterministic input-only pilot points; common truncated geometric error; add/delete/replace; label cost max(1,.25*min_points*pilot_count/N)",
+  "b2": "All three loss variants apply only at the same joint compact_and_refit stage. Surface patch fitting and accepted generation remain algebraic. 5 DOF cylinder / 4 DOF sphere LM; max 4096 fit samples; 1/5 held out; Huber delta 1.345*noise; normalized Hessian condition <=1e10; independent half-sample prediction/radius stability",
+  "b3": "Anchor B1; four local soft passes, temperatures 1,.5,.25,.125; descriptor reservoir reactivation; <=4096 weighted fit samples per active model; no N*M matrix",
+  "b4": "Shared axis proposals from existing near-coaxial cylinders; 5 degree direction/one base-threshold axis search gates only; two radial modes versus single radius under independent validation and complexity cost; preserve separate instances",
+  "b5": "Keep original and independently fitted patches; compare on common held-out points; final legal competition/connectivity",
+  "variants": {
+    "control": [],
+    "b1": ["b1_quality"],
+    "b2_lm": ["b2_lm"],
+    "b2_huber": ["b2_huber"],
+    "b2_confidence": ["b2_confidence"],
+    "b3": ["b1_quality", "b3_soft"],
+    "b4": ["b4_coaxial"],
+    "b5": ["b5_protect"]
+  },
+  "anchors": {"b1":"control","b2_lm":"control","b2_huber":"control","b2_confidence":"control","b3":"b1","b4":"control","b5":"control"},
+  "numeric_parameter_policy": "Constants fixed from geometry/noise models and synthetic invariants before real GT evaluation. No per-scene parameter search. Existing v4 profiles unchanged.",
+  "promotion": "Require no originally complete large-face losses at every seed; inspect all coverage,purity,fragment,type changes and both GT46/48. Reject improvements obtained by sacrificing the other cylinder. No promotion on average alone.",
+  "expanded_data": "All70 train scenes as a separate development extension (see the extension protocol), with input-independent selection. Freeze method/source/parameters before test15 and never tune after test.",
+  "test_policy": "Run selected frozen method and frozen v4 references on all test15, all seeds; if no experiment passes promotion, selected method remains v4 and report that no new method generalized."
+}

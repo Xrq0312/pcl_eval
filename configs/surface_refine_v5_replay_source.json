@@ -1,0 +1,16 @@
+{
+  "baseline_commit": "3317486da962ba48ce9c8ceda7f0e3a42a7d3d5a",
+  "executable": "build-native/Release/native_primitive_fit.exe",
+  "dataset_manifest": "datasets/abc_geometry_v3_manifest.json",
+  "samples": "results/abc_geometry_v3_algorithm/validation_samples",
+  "split": "validation",
+  "seed": 1337,
+  "threads": 4,
+  "distance_ratio": 0.005,
+  "min_points": 1000,
+  "primary_points": 50000,
+  "complete_coverage": 0.95,
+  "complete_purity": 0.95,
+  "test_policy": "Only regeneration of unchanged v4 accepted candidates and outputs on validation15; no test data.",
+  "variants": [{"name":"v4_reference","anchor":null,"flags":["recommended"]}]
+}

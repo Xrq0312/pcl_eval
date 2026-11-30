@@ -52,6 +52,13 @@ struct Config {
     bool compact_memory = false;
     bool audit_candidates = false;
     bool refit_drift_guard = false;
+    // v5 experiments operate after an optional frozen accepted-candidate input.
+    std::string accepted_candidates_file;
+    bool quality_selection = false;
+    std::string geometric_refit = "algebraic";
+    bool soft_competition = false;
+    bool coaxial_refit = false;
+    bool protect_surface_models = false;
 };
 
 struct OrganizedGrid {

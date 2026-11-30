@@ -1,0 +1,24 @@
+{
+  "split": "test",
+  "ids": [
+    "scene_000005",
+    "scene_000012",
+    "scene_000018",
+    "scene_000025",
+    "scene_000032",
+    "scene_000038",
+    "scene_000045",
+    "scene_000052",
+    "scene_000058",
+    "scene_000067",
+    "scene_000074",
+    "scene_000081",
+    "scene_000088",
+    "scene_000094",
+    "scene_000098"
+  ],
+  "seeds": "1337,2027,7331",
+  "profiles": "recommended,conservative,v3",
+  "exe_sha256": "bdfa6cd86bb59a2aa60bf67aabff1dff462ee6d675ff6fe30a2a8bd3f966c6c8",
+  "test_freeze_sha256": "6663a9b6a13eef656d6932d3a742ac8cd43ac74e8411799dda8083251736f9c9"
+}

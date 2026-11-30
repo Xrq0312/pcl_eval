@@ -1,0 +1,1406 @@
+{
+  "scope": "All GT IDs/types/parameters and point order match original render data; validation15 bytes and evaluator match v4.",
+  "evaluator_sha256": "f94938f6423f4acb279727a4c48a1e74ad5c8f55a0c4eb6c94ec91b4aae489e8",
+  "samples": [
+    {
+      "sample": "scene_000001",
+      "split": "train",
+      "points": 286804,
+      "sha256": {
+        "points.ply": "18ef0332dc33629e48d39c7f6310fb0ac5268bb136a9d6d5f1f41a84f646ba75",
+        "pixel_map.txt": "a2f30347ffea00794b4cf9092d177cde8fc12b8e0282c94739a9bf874d744eb8",
+        "gt_labels.csv": "b6857ceff82ddf6a324a131c13e5aa358d0c8947713952edf27f92d30e01f0f1",
+        "gt_primitives.json": "2f16e33728347011d53a2f9337f73c4067d3a8278a0794ae24db43a95866e00f",
+        "metadata.json": "614e8ce8ec909999064b73e9c3660455944c411d71a5bb44db87f058b1fa31e4"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000002",
+      "split": "train",
+      "points": 392099,
+      "sha256": {
+        "points.ply": "241f2500d102caea802a011a80b26769f325ab14f0889a07f879d98a67074186",
+        "pixel_map.txt": "89438758a37a5025e0b70d556cc943af36fb98db4129a32f5f3d1b066ad3f2bb",
+        "gt_labels.csv": "44349d1c6b505f92faedb6d30bf39212fe5ef889841b29f7d4119fc2de337347",
+        "gt_primitives.json": "4f4359c39e5c2d25ccb61d50a60e0ea327540bd9183e344c5f3ba3099d2cd3ae",
+        "metadata.json": "e7599880931b034eef5d201a2189b30e3adf8c58a2e89461b70505053820b15b"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000003",
+      "split": "train",
+      "points": 359505,
+      "sha256": {
+        "points.ply": "dc8bb464cf6d05ba04046b02963114abd443f58e9e2fda95313ad6d37b56538d",
+        "pixel_map.txt": "139f3f82ce606a8c01e048c241758aa650c0e0faa410384d5c9aab86a9714294",
+        "gt_labels.csv": "632494e3bf2e72c8874526260f50d1e14317053f823783647a2d016ec61034ba",
+        "gt_primitives.json": "253c65ec746932a48727e3eac0aaa124ff52f2158b5f5cd63069e8ba807a538a",
+        "metadata.json": "a0e6b57a3ccb6ea99ffacba78bca7a595212521ca2df8c1edc76f5f3518b8848"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000004",
+      "split": "train",
+      "points": 602311,
+      "sha256": {
+        "points.ply": "826d3236bd2b463cae920ff78029fec28c7a05e76516c32f083885274b6f46de",
+        "pixel_map.txt": "de1554d79eb983e01626747137d0a9c9709f6b5e0f5f2b5b8b1531ca2132aa3d",
+        "gt_labels.csv": "4ea4fc379e62d982d1662429a4ff0f26a2704fd7d077ce6c3d2cd12145c30d56",
+        "gt_primitives.json": "02d428755ad492ec5eefc7da22889edcd07c972f1db28666998b64926b6d92e7",
+        "metadata.json": "f41632de494141bd5caea18196c14b0a553917cd8f586fead8d7c6367ea96fd7"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000005",
+      "split": "test",
+      "points": 674145,
+      "sha256": {
+        "points.ply": "6e60a4322fbf5aa22848c28542f6fa3b1a116e11e90a564a4a33f8027f42f583",
+        "pixel_map.txt": "abedf9e0cd53fa08fe2dcfc34caeeb93d503a8386b4980aeb24dc339fdc36779",
+        "gt_labels.csv": "a6b73be9f488f0a05b041fedf15a564a1c5c79d180cc2f88526e7575cb7ff9f8",
+        "gt_primitives.json": "93ba62c63d5b2749cd464573b6ad75026b427e8ef235cb68b0740973e21b3726",
+        "metadata.json": "70553fa4a6e18a18231dd3a2202205256b6c3616699bb6f5c46915222473123b"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000006",
+      "split": "validation",
+      "points": 335575,
+      "sha256": {
+        "points.ply": "67072f6d7145107e81fd60135cb62b0b2757ca8fce01cefa8887877ca2889794",
+        "pixel_map.txt": "44e1702ca402b06a98b0a96c7ace4e135f595be1212ade0325c4815b5723e0e0",
+        "gt_labels.csv": "983434b2695e484392c8a68064aebb94ce0ef8eb832443e49bcb6cd2a54028ff",
+        "gt_primitives.json": "9a02d83b8e1163b44c3d73c9007a7378e079006a4d36256066135dd252b2c936",
+        "metadata.json": "7642b606589561b9895d520790b3f7c9b263a7db352888b64e29ebe04831cb4c"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": true
+    },
+    {
+      "sample": "scene_000007",
+      "split": "train",
+      "points": 568532,
+      "sha256": {
+        "points.ply": "e25ffea8a82bc95e4a59a5947041a940acfd5b95b1765f63bd267f07726f08ed",
+        "pixel_map.txt": "70ca6ba1a3613db0e81c4ce74443e591fc4170acd542d3c3ba2aa464b7b77564",
+        "gt_labels.csv": "8703baf4d6b221fb5a30579aeed8481595326d8bd18310206d3d37ffc5a26a8b",
+        "gt_primitives.json": "0be6c99ab3101d827bc8c2193f00c107eccb79b63119df48d81e6f23aeff69ec",
+        "metadata.json": "4da09b8b22516f058f93449b7acd836847234885dc4178fb88443908984925f7"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000008",
+      "split": "train",
+      "points": 567747,
+      "sha256": {
+        "points.ply": "39477ed112d7ce9ddc94a2b8e8817e8fcffbab9b7f4993aa707939d49e7099b4",
+        "pixel_map.txt": "385abd87a2c0e13a2525e50110488be9daffae5cc1db4ecf22f8e4570a8c63ce",
+        "gt_labels.csv": "dc0afe1db16b530c8976f9ac366e996a7547ec69e4ca7c23b5f76dee7b5346bc",
+        "gt_primitives.json": "5aebf2e8c8adb19a7ed3df6649f92a9305ff199d230996e265cef08cce7cb7cf",
+        "metadata.json": "dcf4c11acfc82b8ea46ecf54d5d34afbb5130413394e7e6591e9b00882f155e9"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000009",
+      "split": "train",
+      "points": 574191,
+      "sha256": {
+        "points.ply": "46bd2f6569260dbc4e3cf473e83aaf70ada3e3896f97cce47952d6749e120048",
+        "pixel_map.txt": "01f71a80eb40c4301674f7fb2f247cf1b922b25e3c065b7b2e4799e4563b9d64",
+        "gt_labels.csv": "918430f7d5d8fde6accaddb03d118cefec3bd388a487b2583a878668f5e372dd",
+        "gt_primitives.json": "83fc1475b394c2644ac92064c9947bbf384931bc3064a09a3e23ab502e1235f8",
+        "metadata.json": "20489db31bfb464b93e145a04474cae6825951ec50c6b104201047fcf5481287"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000010",
+      "split": "train",
+      "points": 461144,
+      "sha256": {
+        "points.ply": "fc3adda5f44a04aea3cf5dad3fda8611ca1b244a4f6d28ea83cbf76c7e86f18b",
+        "pixel_map.txt": "c6e8719355b8ee3807090d01162560a1e2e30e38dc873a6341b00af6fcb59b6f",
+        "gt_labels.csv": "75f8b16f080a0d5e6f2fbec5633f1824545881ca2ddc72938a7855c4efd3987f",
+        "gt_primitives.json": "5077fd5fd005ed770e9585cf4423815d21e58ea9a62a0b31db8554b1633ed58e",
+        "metadata.json": "0a3a6ab5a69861f08ec2f98c3f146c14eb8a1bc45a34de2320c7efd10b304d89"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000011",
+      "split": "train",
+      "points": 274362,
+      "sha256": {
+        "points.ply": "6fd53db2ed1db952468a2eeba57226e878eb258eab5db14163dceb0870e0e58d",
+        "pixel_map.txt": "28fb013913c084e98bf402d695b8557562d26156eaa7a15bb202db7cac665bc5",
+        "gt_labels.csv": "32babef09d9530852aa3ede076c623f35bab27cda19a4930f9bd2e09a3cb6dd2",
+        "gt_primitives.json": "09b5aff293520135a6996e2b0bc4ace177dad048ecdbbb596d3743d01891d9fc",
+        "metadata.json": "ddb8889e82855f5e78fa1ca609519364e6a352fca704c83a7c3ba3a7fdcf1833"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000012",
+      "split": "test",
+      "points": 277697,
+      "sha256": {
+        "points.ply": "6a9a4e304155a80bf7ae8dac7d677579998f9732344651c08463fb0cc8ee8015",
+        "pixel_map.txt": "fe9c165bd99c8a8d5464ff2721b11afb026d522ba4df686a9819aab73f9dc974",
+        "gt_labels.csv": "22d5fc4bd6d39eae0f687aad1badf584e13346ae9254f3b2aa28ce46e2f32581",
+        "gt_primitives.json": "89b0af643179a1b37e309af831a42286a0d7b7c285eda491657164ccfc419be2",
+        "metadata.json": "d971f50841df49d8b69259dc8bccf559cb2b0d8eb2b8c242b3fe3169ac3797df"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000013",
+      "split": "validation",
+      "points": 336055,
+      "sha256": {
+        "points.ply": "e8f409b03fba62b8e8ad7be97060af96ff0935bdb59666be3109388c08160c9c",
+        "pixel_map.txt": "2cdb6ff597210f87a51488e7734eb5a4db2c02e401a68950406231ed421cc0e7",
+        "gt_labels.csv": "ab9ad35f66707264c08d9df12c88e6125f930bf5922c58cb9cbd4b27bb299886",
+        "gt_primitives.json": "89118d62f6ab3f4fc1635a5fb96fe7671f23c2217648077afeb36112801e913d",
+        "metadata.json": "b4a10b50566e4169e791bcb91f2212ca24167e9019cef2d8b65de241c6f5d204"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": true
+    },
+    {
+      "sample": "scene_000014",
+      "split": "train",
+      "points": 638926,
+      "sha256": {
+        "points.ply": "01823bedc53e5dd0276ab810948987c71c8e8815cc49584945b07a2a57974a63",
+        "pixel_map.txt": "41a70042534df62711453809a2d3f8143961b3d9aa54a50c21b2d1d341c16889",
+        "gt_labels.csv": "843697c4f6027cace5e6787550d8b6f4b4dd3e7889770384520bd74f096b5451",
+        "gt_primitives.json": "e2d2d130cd7e04d6127596055e87ad8a69c9b812a74e09bf167071e318e0b411",
+        "metadata.json": "09f53336c478cdc9eef509f5c75f1b4b13c97b444466b8da1f2f644f90e424dc"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000015",
+      "split": "train",
+      "points": 355597,
+      "sha256": {
+        "points.ply": "0a85d456862e317d882da07dced845abd866f1936039a691b5b94e9658f91ab8",
+        "pixel_map.txt": "6256bfce815a99f3b32514d87d1fa7bb2d98ff10011e1dd77e7ba7b0cac899ee",
+        "gt_labels.csv": "a718837bba4247d697e2d2737c994ad44a7884ca999810959b45d032e13de116",
+        "gt_primitives.json": "2de2189a20d5bfe72f327f81b92fc6cc585b442456fbf51092041af02646c492",
+        "metadata.json": "dd6d5757f41591850756fa9ad776c12026bddec1de15540c7cc8a9a0a680b1b4"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000016",
+      "split": "train",
+      "points": 380747,
+      "sha256": {
+        "points.ply": "a035d130491f3dbc04706ba3a79a1f8179f5cc30c3ecd34caca3063b9ded7a08",
+        "pixel_map.txt": "72a89f09cd54389e9a5065d2892d2af7f705f6fc94b3c85ac124ce3bc40b61bf",
+        "gt_labels.csv": "d96c3236d14578184ac132bf0c4dc2e614576efda5032989d7232eaf7069cce0",
+        "gt_primitives.json": "e5a54cb3c140fce8629addb175a28b21426eae6f264440981f6de14c141d33fa",
+        "metadata.json": "fe5eb7af09767b0abcccd72d3785acdc5cddb1d9decd61abce8d5566bcb9627e"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000017",
+      "split": "train",
+      "points": 358833,
+      "sha256": {
+        "points.ply": "00aaa1cb1a6e9f93fcbb1c152b210991213053d52cb5d5fd0a1ac11f9e7fce04",
+        "pixel_map.txt": "795891bbcae8e22dd6ccc81b961e7e5004bba1cc04e34e08e6a070d2a2c653a5",
+        "gt_labels.csv": "313413a269359581fd6a67df3029f5746937f6975b7941afae94653a3fc59e17",
+        "gt_primitives.json": "295e80d0f641db7aafdaa0c7c3edad873b66a8616588a03a0208506aef592533",
+        "metadata.json": "7d7078765c134b8789c187e2c443fa141f72b3d2d2af3683a33f6f5414a57acd"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000018",
+      "split": "test",
+      "points": 456932,
+      "sha256": {
+        "points.ply": "26c250de3497c1e39c6bab48ba0b5168623aa3397870bdeade20f7c951e022b4",
+        "pixel_map.txt": "254eca4957ac94c3e469e4343967e1a5f02fdc086e9344d8b7d5e68a369d74b0",
+        "gt_labels.csv": "57ab7e92315c6f8e0ad93ac38fd20790521f8dfe4ab935678e8723ab28179555",
+        "gt_primitives.json": "78deed2254069ad01848d39dedc361bb564a4510997e0b694a1ca2672b938d78",
+        "metadata.json": "d762124514c7378704c99ec0fd3bb768db4662014b1070090181575b71271e67"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000019",
+      "split": "train",
+      "points": 555673,
+      "sha256": {
+        "points.ply": "e8db135b209f96c9f0ef862e9662cae686555eef112182eec9ee47dc54c1d9a7",
+        "pixel_map.txt": "aee51ea1ab5f85bdb80f4f72073e520fdf4326ea4a77fecd25b6ede85998b2c9",
+        "gt_labels.csv": "6e617a7cacde013e535f843171256c205039ffe8240618248a724b8438eed922",
+        "gt_primitives.json": "c85dc050ecc3c6d7dff81b371a9bf468dc8fc9482f3f021a34eb80869be5fd18",
+        "metadata.json": "5ba308b43fd5809a556bcc0cd2b50a1e8113d8eeeb094b6f3c9432be77b54d47"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000020",
+      "split": "validation",
+      "points": 283939,
+      "sha256": {
+        "points.ply": "c65dee230255029613d637d21c0a6029144ba911e9245ede4cd5e7489c509a6f",
+        "pixel_map.txt": "9525a61c9276ad3ae61af7dc5e0364d1320e6f03135d063bbb420552ab6727d6",
+        "gt_labels.csv": "44c0debb6690243c6c6aca5eb7ca67532099b8eb2934e85dc560bd53bc86389e",
+        "gt_primitives.json": "c390fd1db874a20e5ceb240176e005344b162564ea39669498ece03d3ea3165f",
+        "metadata.json": "72523cf15a52e4f014442059cb9c1eb51cf2b03cc966a0cf1d33de355b7ee306"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": true
+    },
+    {
+      "sample": "scene_000021",
+      "split": "train",
+      "points": 375142,
+      "sha256": {
+        "points.ply": "a459bef85aa4337ee737c4ffe1d492b54912b3fa81df8de4fc06eaab5069db0d",
+        "pixel_map.txt": "ddfa167cba72b848dfbc9140eee426069d4e72813d7678143b3af822deaac695",
+        "gt_labels.csv": "0ef58f370e74f67d7d21cec282552dd063dae1db23e9529c397bc7cf2080a1b7",
+        "gt_primitives.json": "b0ee4a387851f06ee442dd5de241eefeed713466d942786c3d9f9e4816790ed1",
+        "metadata.json": "57c7f3e6bfbaf587541a663bd57bd79ea913042f8e33c7fcb0a30c1d55c21fc7"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000022",
+      "split": "train",
+      "points": 640826,
+      "sha256": {
+        "points.ply": "cea238e8aa1c62b921edea13d65b12a52f67bc566b63e0c52212be917f8b41b8",
+        "pixel_map.txt": "c15d2af69a89436b8f5a38d433a3f41ec18805311cc33874a3832fa6fda0fe57",
+        "gt_labels.csv": "c620177a6224e6965b9acc07349f365a5ba97a09b06accfed30b0deeaf0db469",
+        "gt_primitives.json": "2399fa1d18b5f3e9a2615100bd34ebb18b59978652dc9df47508002a949cc1b1",
+        "metadata.json": "7a72c69f73c40d07dfec9a83437ac89b122f9775d7e05d7b69508d10e78a98b4"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000023",
+      "split": "train",
+      "points": 553063,
+      "sha256": {
+        "points.ply": "3a2425d556f68e078c996de66774774a7586e2a2e1347fd3e309ff39aee5f662",
+        "pixel_map.txt": "50f3903070a2faded5f691a59c2d08355343363232622d16937b511c09ef4b6b",
+        "gt_labels.csv": "e79a5cf96579cdafbc8175bdf0eb932b946cb96430b7ce982bb5da5507de3d7f",
+        "gt_primitives.json": "b93256ad1949de28c00f6d0a57a9f8d1eab3dc986af76b5cb1e61be08c0652b6",
+        "metadata.json": "62fccfdc2660c934071a88c1429bb67db17634b005e67b2bb8b8c124e425c4c5"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000024",
+      "split": "train",
+      "points": 697234,
+      "sha256": {
+        "points.ply": "72579832e752a57c13453212e104d8a53673a277ff178b9746b3947bc1157c51",
+        "pixel_map.txt": "aa2a78b8177aed3b713c4ab134e0cc826076b207df59bf989e1a6f392e5c1426",
+        "gt_labels.csv": "66fe557d591b0bf5a136fa079cf22cff80f8174e47f85b0299a1b60c2e443f25",
+        "gt_primitives.json": "6b0e4156ae56b26dabdd69528967d1db6061732c140b832f515bcd039fede403",
+        "metadata.json": "1d04ab9d5f227fe0ae290ad977c5ed75740f90536d34981773fd8354975659a7"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000025",
+      "split": "test",
+      "points": 381800,
+      "sha256": {
+        "points.ply": "f4d010514e51678d9c69c280408715ab7fc737258d132e5b358a099ac943c6d8",
+        "pixel_map.txt": "792cd5ebf1d96fcc1227734c318c94b4ebfba68fe042714896fb6e85a61e411c",
+        "gt_labels.csv": "786bf46346d60ae3b8f18d284620a8a7477bf4935149ed55d2cebcb42186098f",
+        "gt_primitives.json": "bb0005a9ddef3edfa41bad67f5153cc0660341785c0c43f8511da45e50630593",
+        "metadata.json": "b0152520d11c0e1e0f04474e5781e5cdb68bb5aca4632909e43348cc09fd095a"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000026",
+      "split": "validation",
+      "points": 398592,
+      "sha256": {
+        "points.ply": "d1e634be93b93cfa83886e9521b8525c0e3e1cb283b938c92400a716d5c7a885",
+        "pixel_map.txt": "c7918d54852acc23868a21989c8ddb4b1fd33e2107c0b0c2c82b4f311784b2f8",
+        "gt_labels.csv": "620bc6028a852f0db6c4aa293957cac0a330527a3db3d77d8edd9b0c87bc59df",
+        "gt_primitives.json": "a3991d2fd181a669f9e8d0f354ded6f89a6a53aece9f69d3b7f87b17a64579a6",
+        "metadata.json": "ab227831dca0e43f05486780b95a37b26247f461680aa9494d3f8002d4b689ae"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": true
+    },
+    {
+      "sample": "scene_000027",
+      "split": "train",
+      "points": 321113,
+      "sha256": {
+        "points.ply": "760920260f523d4d94c980f6ac9db24eb690f4e06110590d222b01d7ad7ae44c",
+        "pixel_map.txt": "343cf74871ceff66f5cad4191722a8c8cb67d89cef2015fe03031942c37dfffb",
+        "gt_labels.csv": "0c04f45e14f70ac4146db21409f3c4fc5663723cd5545afcc6b26b56cb889fde",
+        "gt_primitives.json": "84e656d6848b21fdd99e2b67e8ec47c39d24d57be2026f6ab49241a8c4978f1d",
+        "metadata.json": "08974ec7dd0dea915fc6b980c0ac424c1333a6c3d6faa3ca0f7755d0a4e71ed1"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000028",
+      "split": "train",
+      "points": 618386,
+      "sha256": {
+        "points.ply": "6190f8dfcd7c22b7150270c4905aea08225e495cc400f0c5a75b16a3ecd2aceb",
+        "pixel_map.txt": "1c17fa361fc6acdb11b31604bf72110111a87c8caae45de4fa21bfb019ccb566",
+        "gt_labels.csv": "4e26cee7c3cf0b404ff0ff326dc815eeb864f50dd80579807f22e1447d7f007c",
+        "gt_primitives.json": "bba2efda372ebdcc5dfeade9a2406111a945c5581af6592cf278ac3c2631a8bd",
+        "metadata.json": "e9e012e777bf69f0c3bdd21182b4ab702371276cdf37f0aced97c0c7019b4262"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000029",
+      "split": "train",
+      "points": 434824,
+      "sha256": {
+        "points.ply": "e695f0f7eadbba06eb060308e35b80237d14bd72aff0da6b359a24f7d952abd3",
+        "pixel_map.txt": "deee405f00de3fece606febfc4f38df332cbb35ee36387adf403efc149a91b5d",
+        "gt_labels.csv": "8f95318b45e1b8efb4bde6ab6d0a85caa0a2cde89a8ba719f7ee70cf9b47768e",
+        "gt_primitives.json": "7f717a8464c168f3b51c6f5337f7d8228154bbe2dc053414f598b6577632ef89",
+        "metadata.json": "80ceb371fe6568fa64b3c2e3afb860b8ba767ab3070c96504d7955216c0a28ee"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000030",
+      "split": "train",
+      "points": 356479,
+      "sha256": {
+        "points.ply": "dacd65a8c201efc34d197e756f6097c1e82b22894900ccd5fc870706501240bc",
+        "pixel_map.txt": "7a3cb882f2abe581f0193e0064b259ddf7c1887cfe8d91370a0f96f9457e502c",
+        "gt_labels.csv": "d3b2f6164f632ae0334bf2af59fcafbaef1b809e2880c79f8a68b028b6a1cd70",
+        "gt_primitives.json": "e594597616f796985b015a3299c545090914564d79b3fb25a343ae9195681c41",
+        "metadata.json": "8d4360b94f5b8f59a43ad0c704e78b8e9fc0e919edb5682ea60bcd77ca08f205"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000031",
+      "split": "train",
+      "points": 295499,
+      "sha256": {
+        "points.ply": "0d1cef62e3863950ca67c775c9972bc42017878f097c83a6537bedc984e2801a",
+        "pixel_map.txt": "4d5525320954717352e78ce0e7a911e1af1f2a3aeaf240aee60d17495ce998fd",
+        "gt_labels.csv": "f832be1254b3b30e115f09cc752e0f22a2bba0a292443d4001bfc36b790208d0",
+        "gt_primitives.json": "5ffae525876c3fd557671ceb02e24020b630dd34315fe9cae43276fe6ccd93e6",
+        "metadata.json": "0a824a1c65fc522c51f7a07baa9dc697a0fd8747c16f20bce01f3d3d74f00ba0"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000032",
+      "split": "test",
+      "points": 413298,
+      "sha256": {
+        "points.ply": "e83d5b27ec00277ae37603000d57a45f0c9fd77711509c7228a10ffeb143335d",
+        "pixel_map.txt": "ba076f9a278239c054cdd124dcc1df1c9ffd4b32bbf765c7ca69be5908162d7e",
+        "gt_labels.csv": "cc0c1255f20da25b2476f39d998b90381cc5f285ea431cdb39259e355e9195f0",
+        "gt_primitives.json": "43c6ac4aab408862a48fdb783908e5266cb1f65ce726fd7f8af6bbc7746fa17f",
+        "metadata.json": "e87422c6cf05ca0de020858f995d138f4779cd44da79f6728d76a71724284419"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000033",
+      "split": "validation",
+      "points": 344955,
+      "sha256": {
+        "points.ply": "f84f1820aea1ef08c46b8c09cd1c29f9d5f04d4b1053b1f08e47e2b9a9494a71",
+        "pixel_map.txt": "bc8bb6a8cf9e558a59456d49889f56d131bd2dd3e002d242d0b223f02deca8c1",
+        "gt_labels.csv": "ee7da9528844cde4d797fcd786e5de03bcdf724c7f50ac73655173b39bfa913a",
+        "gt_primitives.json": "d49e62208a8544f790d88db42a40b2d1edae5428c6b9ff50140477bc512a3200",
+        "metadata.json": "3e1862c7ad723b031cb33e22dd85e9c92b4a13d275226a9aeba3a2060d61c1ef"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": true
+    },
+    {
+      "sample": "scene_000034",
+      "split": "train",
+      "points": 334979,
+      "sha256": {
+        "points.ply": "0554b7c1e3e4b81cdca16f411d603455f15a3c694845a3d56be0c3c35d570f25",
+        "pixel_map.txt": "f3a1fc6c8c539e943933465973b4f681f510386fcdece970402c33be1a3a248b",
+        "gt_labels.csv": "e5cccc4cbbaf1e5a62e6d0df1a151da88601323067657f890fa518789e7ac8e9",
+        "gt_primitives.json": "d5b26e3aa7e12b223aac9f0b8bb90808e527a351ad21ded0c9ccfd0ac64c708e",
+        "metadata.json": "a039b227a6a7abc215a38be9d5550b6254c47025a8a043b65979e39b38165070"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000035",
+      "split": "train",
+      "points": 210199,
+      "sha256": {
+        "points.ply": "ad5ea3fbf846174eed648009eb3eb2cbcd2ef7a06cfc31d20813548d766daf94",
+        "pixel_map.txt": "322c07955e9e3b27dab022f9d28bd03ec54f2e70284f2002b8bca3ed0d5be02f",
+        "gt_labels.csv": "925e58f4e77ea9b2752ceb7bcde4397f59beaf4b992fe657368ea6588ac5f8dd",
+        "gt_primitives.json": "e37492892e29f598881ebcc5d3f62d2367b332781f0abb1e8e87564762bbf56f",
+        "metadata.json": "2e0c107ea64a2c6e5e7904c4603002c0efb8f22e027e7f921ab52c42bb0a2c1e"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000036",
+      "split": "train",
+      "points": 392942,
+      "sha256": {
+        "points.ply": "597c0f98e7fa29ede438f10be80bb7d83b37f888df8d98d73c37430e7ada902f",
+        "pixel_map.txt": "aaa6d25c496c41e64229a2f30604eda085bbfb80c17cb7f99b76f4136f7cbc09",
+        "gt_labels.csv": "91ca56eb045c988d3b3bcecd0b858ad1fae516e6d79355502c9212299d89cca8",
+        "gt_primitives.json": "d1ba13a36dd973bdb4c5ac555f9598f63ee40c7440024a45890134214333c7c8",
+        "metadata.json": "aa5c0d621b010a8b49994cdeced0d92e69a710b4819583bbf0debd55830994c3"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000037",
+      "split": "train",
+      "points": 279089,
+      "sha256": {
+        "points.ply": "40736577658b617986528031f2598c86a56d60b57afe40d12eb557523aad1495",
+        "pixel_map.txt": "d1fefe88e907e19d9c572f8bdce1fd902f7378b906e4f2b5d883827fe78f4bcc",
+        "gt_labels.csv": "257e1410342d9ee119e4d09c18d867edf3a195919ff95e12723030dafd0ff9f0",
+        "gt_primitives.json": "96066c46f883154894fa97222c86d736d5faaa0a858a32a0f378a6c8c8e903a0",
+        "metadata.json": "9dcec7a13a3b496deda51013625a5c877bcf9e481911e43a21e4dc4e8b9dc002"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000038",
+      "split": "test",
+      "points": 392561,
+      "sha256": {
+        "points.ply": "2dd662e3e70863fd0752529c690ea0913a17bde2405271403a8e7131da2ee35e",
+        "pixel_map.txt": "af1e5b2cc8b00e379cc6d03f773c7e61f538f78e1fe84a7f90a1ff6ad116ea29",
+        "gt_labels.csv": "fb6c767df52424cfa89fad8e09fb4b699d581b906d18945d436bd2ecc33747f6",
+        "gt_primitives.json": "168341428a1d24bc5ac9360197eaeac29ee74389d9d56fe701f1ab2f13bf3854",
+        "metadata.json": "6d4a0013f4370a833d8e43a8933cca4ae736da14e36d0433f2e4678da5f059e8"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000039",
+      "split": "train",
+      "points": 453422,
+      "sha256": {
+        "points.ply": "9357f12650589cef34d55d62113a0721c8bb706c192c01b24b446c286fde7820",
+        "pixel_map.txt": "ae4756a778143514cc19388c7dd2a8d63460aefae5ad4099aa8d5e16acabae60",
+        "gt_labels.csv": "bf0185eb8509ea0d23d75250ff0d879f32ada854068a6288dfeb7e67191a6069",
+        "gt_primitives.json": "1276107ef65227cd1f3baf3fd52113c3ba0ec9eaf73c36ac7e5025f75f4cd019",
+        "metadata.json": "cc8ba393d32c5c1e812888522aa04311536ccfa50cb88b061267e83cacf864ee"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000040",
+      "split": "validation",
+      "points": 665636,
+      "sha256": {
+        "points.ply": "44aa784d18f4cd36e5ae704306671ba464766232d3ec7464075773d5a44c03e0",
+        "pixel_map.txt": "93e0a7de73fa903a91523b7653b75239dbadb3e42259c02f27d0ee131d0f9015",
+        "gt_labels.csv": "3dd3ce9a1f42eec0ccf65a6d965f6bfe07d763112b37c18238439e9dc180167c",
+        "gt_primitives.json": "967077acf6de92f6e408215ab2d53833fc41077444e445dd0e38dea4c75f859f",
+        "metadata.json": "a905c03a50d96095efbf8dfcca07c7d2b73571f40e4ed7fef2777daa27d0d982"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": true
+    },
+    {
+      "sample": "scene_000041",
+      "split": "train",
+      "points": 321231,
+      "sha256": {
+        "points.ply": "8f43bfe0a37e444961c1767b86b04192fded9c155288a29158839f22dd00e428",
+        "pixel_map.txt": "83c448d411044f0fc46734667aa08c56152c2e7fda2eda24528fd9d4067bac1d",
+        "gt_labels.csv": "1e141d83bc46705a5f3a48a5348b01ddc053071ef5825162fb3e9aa8440f80f1",
+        "gt_primitives.json": "551bb18f396903d8f3da6100c5c5161daebb40d2fc71acd05062d862fa7050f7",
+        "metadata.json": "eb2ae165358c60daa6dd615e923df3d46105e8c21009d0a3ccfbd408613ea369"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000042",
+      "split": "train",
+      "points": 349154,
+      "sha256": {
+        "points.ply": "872d4aa03100ea27a1db1a55fde7fc0a65c05df842bc76dc3aa243d07a05d04f",
+        "pixel_map.txt": "e0f505e88e0315a0fd2f267909adba55d026553575747f414c0d4c8ce33b8316",
+        "gt_labels.csv": "112f2c6c58f6aaa6cf29a0c75891c2e3d1229ae5a37841892c84249f7697b38d",
+        "gt_primitives.json": "c476df37ffc65e701d565d0dbffb3e524dccaac9ae3c7cf30f81a781a4b27e6d",
+        "metadata.json": "996cacdbac56caf11d59b9439c6b53228bc8f2bc81415d5e2b2bc92107f681cd"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000043",
+      "split": "train",
+      "points": 297841,
+      "sha256": {
+        "points.ply": "084ce9d6b2bcca295b3ad8ec9fd7256f472a3fe5a47c9ac5adb7c941dce5c880",
+        "pixel_map.txt": "9545fd92e7a7148de43ea2f1544c12635d19d018852bfa942d0a199de6df25ed",
+        "gt_labels.csv": "efa03b30cda0fdcda0d381d09265ea15fba1fa0a82136fece65ffdd4ec325f50",
+        "gt_primitives.json": "91c169d73db9ed578170b96fb6b904878a22088afc6dac3221713e6ca60c6b16",
+        "metadata.json": "dd0a46c683d3e21e100780626e0abf40db70c6c0509feeedc1553cc8bd5da263"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000044",
+      "split": "train",
+      "points": 380843,
+      "sha256": {
+        "points.ply": "a2254f3ff977cf609d4a701e65513ba75d194a22f983d1e677bfc4c9b159c399",
+        "pixel_map.txt": "cdca33cfb0e9e3a88dbb1be92d40b3e5246487290f0ee0e3156b454dbbe42e92",
+        "gt_labels.csv": "98323646a8087abff130c1f51428123c93adb22d403af9758e47a2d0a89b2c0e",
+        "gt_primitives.json": "e524c53cc7ae09e4e67bab890c94e19fc7370cb0593ed90c7cc577c099f7a39f",
+        "metadata.json": "8027bb30a2ebbd247074dcf01cef55d4275d8b049389784ea81204fd32816ff6"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000045",
+      "split": "test",
+      "points": 324121,
+      "sha256": {
+        "points.ply": "81bcd44f5fd17a4b1543df0f2001332bf361aeda6486b5b97c931632828f14c6",
+        "pixel_map.txt": "ea0b35ba26d7f94a043690c998c9f9a7779ab85ff03be0805b8774d918546733",
+        "gt_labels.csv": "290501378d9eccf395f0603fccecde0add4859b1b69ccfc8220e086bed2f465f",
+        "gt_primitives.json": "bfe6b5d1b53812a5a2e9c2861a3b4ddcc88829d8b51ce885b6fb4dc53aceb49c",
+        "metadata.json": "2861d0dbadecdb51c69592cdfc70cfa1e7198ee4b28c668e4c1a3fdd7f63ad46"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000046",
+      "split": "validation",
+      "points": 234363,
+      "sha256": {
+        "points.ply": "86c98742e71ffe801871155731448877be8a3819f58a56d2fa3c2be84f78c409",
+        "pixel_map.txt": "31a57572f65d005ace6ed74e11d183cbc963fd8f07be4e5d24b4de45ee496465",
+        "gt_labels.csv": "a28f37ff9e1b94cd097f70421781933e2e6490bdb106e72065aaf8066a12980f",
+        "gt_primitives.json": "97f88035d6aa629428b1d0dd988196e46ad3d12665ea144fe1e11f7c5197d46b",
+        "metadata.json": "11a066fd4260d4cfd8ac2192089acaf7355012432edbcded2d4dde5ef6b6a9f5"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": true
+    },
+    {
+      "sample": "scene_000047",
+      "split": "train",
+      "points": 247639,
+      "sha256": {
+        "points.ply": "054aa2f4347a498cb2c053cd02151903489120b1bfe5b72e6d8584a558839749",
+        "pixel_map.txt": "9c1e77b899b65de2ae0af6ed8ad0d84d7b71915b7f928a88e6d9df1cbbc95f19",
+        "gt_labels.csv": "f44e9ebded927c41ea407b022e2c4acf4d4475cfd8f5678f2cc7e995e53d0f6d",
+        "gt_primitives.json": "ac301f454ed1ebc0eb2da8b637f2ff82fc73b7fc75bf1141a116d140b6f27978",
+        "metadata.json": "0be5b2d06073e8d11f890ee21009f45b68b7514927d2399d72f1a3c9217c657a"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000048",
+      "split": "train",
+      "points": 381896,
+      "sha256": {
+        "points.ply": "cb1c50a86f0e6aa0229af673015958848db3a04299066464dcc8805deadecd7e",
+        "pixel_map.txt": "bb356bb76ffa3411a50de0035c708af505fde5729538ad56489f4488841714a4",
+        "gt_labels.csv": "cf831b90f750c932600bcbd61c1ce66d90fff0b9921bc85156a04b15ba77a5f2",
+        "gt_primitives.json": "d7af5cab238603aa78ddfaf11f39c16f7b0d5878fe9770b18a5b50110405dc86",
+        "metadata.json": "ad20a76da4d9336252f99787d50dbf54f55a68b74ef0c4b445ac175d02e4d0f0"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000049",
+      "split": "train",
+      "points": 191275,
+      "sha256": {
+        "points.ply": "597dd7d95ceefa8d058b5c48f04464cb546cf4526c849da38ab01e57c413f93e",
+        "pixel_map.txt": "4b1190f1a9ebd2fc21862f66a95a4a213c3df3bcd6b5db46309ac8b085e1f382",
+        "gt_labels.csv": "5e411d45e65d402376a49004d4b8732200c8f664ea16d06aa5c7f2b3c39072a5",
+        "gt_primitives.json": "59dc0ce0a0ae3274e72d57ab6ac412b2f30471068ac72262196bb747ba5c6f36",
+        "metadata.json": "0c9c20d3d561232c272e18f6bed1cd33abd0eba36c6aabb669b4cb16626fd747"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000050",
+      "split": "train",
+      "points": 398391,
+      "sha256": {
+        "points.ply": "34cfd954c8636ae903da78170915865be29ccaa60c3f5a401e6a305468c8e5a9",
+        "pixel_map.txt": "9ab867721a09e49a07af7ee315996fe5f91ad1c3f4134b17f46117be6fd36308",
+        "gt_labels.csv": "58ac25505f1175e0c5dfd46f25c950e5bdeee09d2fe5c09ff9a710aafaccd43f",
+        "gt_primitives.json": "da1b06365bc5e0f8a8d324649e8f136b77eb304e55516a288910a0a5a37d09b8",
+        "metadata.json": "818029f78a7300eff20d2b1dcbbdc55336acc8e78a0c6352c1ba08a25fca2f3d"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000051",
+      "split": "train",
+      "points": 297106,
+      "sha256": {
+        "points.ply": "4f3c3117e64a6a530c0269b6329f8322a8ec2e6a1ab4b729b7d91cc9f6fb43d9",
+        "pixel_map.txt": "b84c3ce08dfe999426d7fb3d462450e5ace61f6d457fdfd5439c1f6df5b4731e",
+        "gt_labels.csv": "a24046f46f670980e8247a1cbbd18cc4e8f66ce8ec50ac7bdcf25f50c4e38c21",
+        "gt_primitives.json": "7581c64f0235d0749784315e0f88748ef48b3e55e980977d4aff077939d476ef",
+        "metadata.json": "3baca15cae29aa1ed6f978892c1f571bea5c48222e802577fddff509c51fde93"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000052",
+      "split": "test",
+      "points": 292084,
+      "sha256": {
+        "points.ply": "d527332912253ea3ee952cf80a37d390e5104adb482c52936b2bd8cd9e197ae3",
+        "pixel_map.txt": "6770b90157cb0a3d574eb6fcf8d71a4a47c0d0007eb13bbf2b0392f4c6afa3e9",
+        "gt_labels.csv": "be5e92de17ec19c13c5126ceb709fefa006508dec4b0ddde2ff3f121b6ab12fe",
+        "gt_primitives.json": "60496d974941678921fdc12e6d11e9f6220b4c230ae810fcb40833e275df3cbe",
+        "metadata.json": "b920c77c745fcb5586bf88db6dfd53c12c60e9f0bb26755a9cd407b2053cf984"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000053",
+      "split": "validation",
+      "points": 263111,
+      "sha256": {
+        "points.ply": "768eccc5262313aa975d48d24f293bfa4df6002fbcd413b95e92faf4872b3ee1",
+        "pixel_map.txt": "1363a858ce58c836b85de475c225a77635f66cbdc544a374fbc5d089be0ba0d2",
+        "gt_labels.csv": "f02f59b38742b13f10280f423a217b9f1ef98baeb88b0acc67e5438a10fbeb9a",
+        "gt_primitives.json": "feee8a231f46c75d55a49d0fbf9afca3a743ecc1a4036b60f93f7a8699ee4179",
+        "metadata.json": "05da6cfaf5d025c81cf9f1eacfc23f16f37600bb440ba0c387aafe641b662b11"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": true
+    },
+    {
+      "sample": "scene_000054",
+      "split": "train",
+      "points": 385981,
+      "sha256": {
+        "points.ply": "dd9d3686588962a249e05e14e848bd16102e393b6892cb019e3b4d1771566730",
+        "pixel_map.txt": "52ddc2f6bf66b9ab139856c4ad44df79278916da3fca07b4448db74e49d0e052",
+        "gt_labels.csv": "2295815ecbdba5fa0a9a3d4db73c13e1089142018e6799416f07dfac020b462f",
+        "gt_primitives.json": "42e8ceffa86299b288f6bc872fac94056437e8b86fd30aa63da5678f4ed1833b",
+        "metadata.json": "67af13c6f537d4e00ef05f11811f157b6ca8f7a75b73ea7e84de2f0297a8204a"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000055",
+      "split": "train",
+      "points": 287379,
+      "sha256": {
+        "points.ply": "9f1f88f31b240e200812b31a70f3eb1ff6e756efb64bd730dffb72f9da1a85f1",
+        "pixel_map.txt": "5464a85a938250fefe221bd81756429374cbca171f29875fcf2dacc544d90ac9",
+        "gt_labels.csv": "63fd8af62bb2c0ae013675c5e32c70e61eca143c36ddf442870c6b0e885ebd59",
+        "gt_primitives.json": "86a9f9ba7506c44810b2419d80e7ab1ccba0496d73de1a12373bab256f6cd0e1",
+        "metadata.json": "be4cd49155b36b39c4931c67a441d4f039ea83b30dae94749a85f1f485239e57"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000056",
+      "split": "train",
+      "points": 329541,
+      "sha256": {
+        "points.ply": "b94a8a46a4f306d66b5a217448adc5c5c5b0ed09769cfdae475166716d970398",
+        "pixel_map.txt": "2a1dfd7c68391311734257b884f12246834c02ee40928226684a5a329220d182",
+        "gt_labels.csv": "d38892ea1ec8a0338e67ce3b728aa3b0e261aed1b8c1d7b408209f84118af404",
+        "gt_primitives.json": "fc6a3de16030a76a24e80c89e4e3d1c4477d4953f669dba952a807c47b591a79",
+        "metadata.json": "299ed5a6b47d11ee589d1016be76c9142557aee6efec6a22bc2bb2a851eb2703"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000057",
+      "split": "train",
+      "points": 293534,
+      "sha256": {
+        "points.ply": "230c788910f8f93d8b6a6c42a0ef5d7b80ec31f650594268408dd0f66189d27f",
+        "pixel_map.txt": "145034d4e7bcf0861008927f8597be5a61b4e5c4650d0822d0a5e5612993b7e9",
+        "gt_labels.csv": "833c397f80a88027a0af8b1fc222e4715342b872ef489b327d292687c8db9322",
+        "gt_primitives.json": "61498cd03e74264ba85caa0b5245b91a40bf4776724e058810ce48b7ab980eee",
+        "metadata.json": "a4b0dba9e4a86da3a22b1af1f9743f22758287eb6408132b2620d6760a0a38df"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000058",
+      "split": "test",
+      "points": 379661,
+      "sha256": {
+        "points.ply": "2b2597320e1a899e5f6b447825c23334091176b98ac82d9c5d23925eefee14e6",
+        "pixel_map.txt": "94a47d2a328d74143459b7948fb2832d26185aa7f811efadbad758296769d9e7",
+        "gt_labels.csv": "f10bdeb23f8d06a77c1bb0e261c79361cea81e87985d2e302084d20d26c5f107",
+        "gt_primitives.json": "2c6fce090c145c5a4ccf966c7c73cb0b124793d6a01aefad5be368c570178153",
+        "metadata.json": "51959a9a7dfae8b0ac77557f33f467c9157339e5d4807be0d6f7191007292221"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000059",
+      "split": "train",
+      "points": 358775,
+      "sha256": {
+        "points.ply": "b1d726b2c7a02008148e65341fbbe2eeffa4f97f1f90929dfe82a18df9df0ced",
+        "pixel_map.txt": "7a3e4f21861fe52e9196733416dd0569c4876df2366c33320eeb2546cc37b45d",
+        "gt_labels.csv": "1b4e84288f27358b15a93823581cce5b548ab978334d76636a68884881c44d37",
+        "gt_primitives.json": "a2dbdbb4490c210bf30814ab565d78bcea0b349bf32f7ef6ca065f496b114f22",
+        "metadata.json": "273365ceab3b31167c921c4bb49ac60a106079aae426e097ea9b3ae05b6793e0"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000060",
+      "split": "validation",
+      "points": 366258,
+      "sha256": {
+        "points.ply": "668c7fb812a7a8a34cbfbabf38ad9d06fa892f2643ab0825f5422d509948dd3c",
+        "pixel_map.txt": "07887566f5deecb51551f953704de56e4d4cc3e0f8380475e939f1ded9f329eb",
+        "gt_labels.csv": "2b5d1096c28ab53b80729087ae44c661c1176ac3de1aabf7876da898164d8833",
+        "gt_primitives.json": "ed7216b7a56464a3537e437d3cc9d58b8374b9828fdbef9add57bfa989a0d375",
+        "metadata.json": "67c44b940259b9537d00c7bf9137e83237e37cf3253b4ea236f0be6a9857538b"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": true
+    },
+    {
+      "sample": "scene_000061",
+      "split": "train",
+      "points": 717967,
+      "sha256": {
+        "points.ply": "83c2b0a7b33825bf3036419da7b2c52d7fbb10e2cdcb7a87304272d2b1d8cdb9",
+        "pixel_map.txt": "e0deae5d0da586769c897ef8f3d8f70a0549c75cd2cae47628a9603339fddbdd",
+        "gt_labels.csv": "e2968974b6abbd9767ce5798eb05245cf8a457740297f5ef0b5e9202e00e882a",
+        "gt_primitives.json": "f527369841a0c156f42c00984099a82b9e00873e234727c97984fe9b5c2a1743",
+        "metadata.json": "9b4c65b3281e5259aa19bf50e5b302a1df620fe340426a027332b31d12ceb1c2"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000062",
+      "split": "train",
+      "points": 183228,
+      "sha256": {
+        "points.ply": "ad6057b1c2a545eaf0a8200a543cae5a572b199ffcc7f5e11c9cf795b175f693",
+        "pixel_map.txt": "c8a2c507f4af712ce7e3748f3205ea3f7111d64a2b969fd090e5c4b299add649",
+        "gt_labels.csv": "70c2b5b2787391db9dfcd8ad59e2362442608221db1cdf17680e1ea014dc41c1",
+        "gt_primitives.json": "c2306b7bae914765d9e4e2f434aa70b27d068b7f0ae3317c2c88be28e199a410",
+        "metadata.json": "83c877e56243d9deebf1942f3703db121238c407f4edbd3cee42f9b2aa81ecfd"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000063",
+      "split": "train",
+      "points": 404631,
+      "sha256": {
+        "points.ply": "feaa201dd818f68d783d71e74a5da6e7600174f1cb0db252c4e7e6dfa9cf896a",
+        "pixel_map.txt": "c54f593c0db8d102d20cf03eaf0f4c46f7912af34840a0939211dbdab7bf281a",
+        "gt_labels.csv": "27a04a5ebb35362ef293daaf98467a15d07ca4c2c697614abd2b120ac845fe55",
+        "gt_primitives.json": "f74dd51b3b06f5d5aab0f1b5064e409d52ba01ae93954b33077d3c5232a45009",
+        "metadata.json": "f95052e3ec492d8a3e39b2cec4c34c05f7a044cd21af013d9e552927abb0dde2"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000064",
+      "split": "train",
+      "points": 487088,
+      "sha256": {
+        "points.ply": "857a05dc32822da95bef846ce7fe70ddfc237ce4b3f46ad3beabfcf1096c4d6a",
+        "pixel_map.txt": "adac2a3d3e0eddd943dca6db462e7066c45e30ee12172904822d9e29a5c2ff11",
+        "gt_labels.csv": "78cc7785adb351deb2218170acce722af2aa9b2f37f040606bdf07fb52968bcd",
+        "gt_primitives.json": "4288d1435e6dc598a03d568575061e55fc1f0f42a05380bfcdd550e5128dd881",
+        "metadata.json": "e21895ed0092936d18334919216c9d5bd976acabdc81783ac98212e91e6011af"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000065",
+      "split": "validation",
+      "points": 371147,
+      "sha256": {
+        "points.ply": "9ec507e38f40e504706cff86729ffcabfe2100d5d443ac41855c5f27bb852b53",
+        "pixel_map.txt": "967f0d9336e53609494911dd9e0f72ce809310ddec4a4accd43421215c312d9b",
+        "gt_labels.csv": "d45ef7eda02b0f9a00f7a2a81c780b43432f0ba4a158d72838a6b4dd2126e2fa",
+        "gt_primitives.json": "a5d7a918f731a756c1f9536714004524f279399ca68660bfac4fa2004b453785",
+        "metadata.json": "275f48f56f405f7686aafd2edc2bad18c2270afdfb1891942f6847f9ba59f5d3"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": true
+    },
+    {
+      "sample": "scene_000066",
+      "split": "train",
+      "points": 316821,
+      "sha256": {
+        "points.ply": "2930dbc63a465b427c55eea8edd7340b8f077d6f71546b5f5822eef044f0dff6",
+        "pixel_map.txt": "b1b9631ef341e6871d62756ea94d4b276100b570ef6883891be0ca78676c007b",
+        "gt_labels.csv": "54340b62e976b658b685a4f85bdb77fb4b02688aa861acf194f49c957981daba",
+        "gt_primitives.json": "5f07cccb6ae9c87a3806b62ab8818d1588d73376fc17c75306f59e01d8130a05",
+        "metadata.json": "7686260c47de8c0c7aa5b06c7e6fdc29b225475019dddcc9f9825e6ce4d05fee"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000067",
+      "split": "test",
+      "points": 458441,
+      "sha256": {
+        "points.ply": "5194baec95a83b1b39f78fb870e97ea7cc7ce741e61253a6891c2f9f06649b7e",
+        "pixel_map.txt": "502f2e1fb70a77108e5c1fa4f4373ad18c841fc887233496ecc0d931edc61086",
+        "gt_labels.csv": "cff7cc81a1834f80fc09273bc2d5db1f2d6b851c294dfdc964760a6846bf2dc3",
+        "gt_primitives.json": "83f9be529d7f71e66519d1fd20bf3d84b161ebd6085e289387213c4054877990",
+        "metadata.json": "be53ba9dff121f6bd90780c3d2b1be17364e5d6729bb5dd9e35b8184a853e2e6"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000068",
+      "split": "train",
+      "points": 344013,
+      "sha256": {
+        "points.ply": "f07ba0d8117e7e938308244ff25e6fd71ee512d7df1d0b5dc905a2336d2716a2",
+        "pixel_map.txt": "500ac03fc7fa4dc9e02199a487287013e1a02da1d7457dcf8965be70892b809b",
+        "gt_labels.csv": "bc362507dad87f5a8c8d7e2bd8f1ec7debde53d3557f6fa528d17485f7a294e5",
+        "gt_primitives.json": "51807bdc3465aa65f828e9c7124fa7f20e47c40907ecee63ad4c613d108c0d13",
+        "metadata.json": "577c54f4a70fa943ab1e01283dbca975c221a5ae7df0749648bc194cd453ce63"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000069",
+      "split": "train",
+      "points": 271716,
+      "sha256": {
+        "points.ply": "5154b36677379333727ad522591e137cffb8fce5324e1c429314ede0b7d8f869",
+        "pixel_map.txt": "d3e485b730f5442060f9c4a2d482d0b0f70e0203235c5d21aac33977e9433ba9",
+        "gt_labels.csv": "a39c9f84c13df6d3e5e0b3bff3312465e768e3bd62694bb3179897c2969389f3",
+        "gt_primitives.json": "78ace5cf7856b0b1e428c1d94882db6b5c08babd0472737d37798d79a58aacba",
+        "metadata.json": "e5bd96c252a89ad46a42dd7b274c50533bbb09f6bef1537626fecece6a9fcfda"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000070",
+      "split": "train",
+      "points": 352322,
+      "sha256": {
+        "points.ply": "e8c6e774ce87a755d1f67405aa0771a1f7ff3cb246b241072fead09f789f5328",
+        "pixel_map.txt": "a8f42fc2af43873056ff6b020bf0c1002969fc0dbe234e2aebc07a1c8def84d1",
+        "gt_labels.csv": "fef01c3d5dc9ddc60e43260aeff0efd77c0a8c2122dfd2cc32d03567ddff7a0a",
+        "gt_primitives.json": "6a07acbeea2054919ed848dcd3ff835b9c30495ced1aad8e297ac385c2497443",
+        "metadata.json": "9a3c2015a01f96c3d3e84b116b9531f2b1d5a1530d6525d023fd9e5c82da378a"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000071",
+      "split": "validation",
+      "points": 409803,
+      "sha256": {
+        "points.ply": "87a0e8b7f559847a881f9fe88950d5070b794b8fa693249dc2567ab4f4cd5f90",
+        "pixel_map.txt": "37989f567d68d4b1ce5af77f9d54a3389ef9489d538fb985016083a4e7c210a1",
+        "gt_labels.csv": "55cc45290a8c32602c1f48e6c68e89e948ced50ba555c1be8a1b6d74879df2ec",
+        "gt_primitives.json": "6c5f917600da36a48ad92bd259ca1f6e41fb7cbbaa489c3060fd799e4c5ea6e2",
+        "metadata.json": "51ca20bb44e70a205a4a60c845f58788fef6ce9628ad7760de22e794453303bb"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": true
+    },
+    {
+      "sample": "scene_000072",
+      "split": "train",
+      "points": 198232,
+      "sha256": {
+        "points.ply": "40e2ff3b6d9c4cd5e8bbd39acb735b2b782a729a7b4f41aaa2da4a378a4c891f",
+        "pixel_map.txt": "0305dc4aadb52bda42bd9354ecbb2d46b050a8b10ba308b0c42a1c3a274ec8c1",
+        "gt_labels.csv": "76c83198b8339a68505945c3e5cf85382f935fc9fe415de9469ab329a0ce6027",
+        "gt_primitives.json": "b8afcc4d229faf37480854a24f4ff483528f2806bb44da07f4e81d9934fe3df4",
+        "metadata.json": "93ec0718ad7e14e5285ba11b1139590367f069b303ec3b5152cac8e11ff348dc"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000073",
+      "split": "train",
+      "points": 324392,
+      "sha256": {
+        "points.ply": "3f3e2b60d88b7b16c02a3166f1af743e00b97f089468c700ed123fd4f3d2a9d4",
+        "pixel_map.txt": "d14934159cbdff4b0ac837f6a9d883f4c40b6e4ca77db31638019ec59578eafd",
+        "gt_labels.csv": "143480c38ea951d13ed6ba3655ab7184d79e76883fea995bf6c3cff2031fe608",
+        "gt_primitives.json": "e7a5d68f66eee5096d9f8f38c8dddf797e5f71906049ae3f33a83f0884f87f1c",
+        "metadata.json": "3685c56bf0e8bc5df22dee426dd384826e6473e950f75ed46de68f6b7f03c93f"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000074",
+      "split": "test",
+      "points": 413189,
+      "sha256": {
+        "points.ply": "76fc02c3f0cff2e355aebb1710a89b1d3b92edb4a9b146dac8a61bbff700825d",
+        "pixel_map.txt": "196e95d1a19d18409d9ea7a578eea2abb1d7e70f6020444326f5906cd574f8c1",
+        "gt_labels.csv": "6f7842f2e4d9c4c3a2d9fd20f203e1d1c1e997a312fe3b38a39118f65be9ce09",
+        "gt_primitives.json": "d010d78f35883a23e7ad9f9e4f197451f4a74c5e7252ef11859a86c4f1579cde",
+        "metadata.json": "97e195505ed1439ccde30a762cfa006594b9c8940ae5c2d1a253bcd3121352a6"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000075",
+      "split": "train",
+      "points": 186614,
+      "sha256": {
+        "points.ply": "676c33defa5f484d86046d0c39816233b0018d8697380ccdaf914a8442588633",
+        "pixel_map.txt": "63a0b7d31b9615ae70a997a55e51bed08bb0f483d97d316d26e7708c0d7fdd4f",
+        "gt_labels.csv": "8266bb003e2235ef6d421bd0b6189045c0af884a168681560e729a5299cddd6e",
+        "gt_primitives.json": "7000c4ae2f39523f332e604d8f4b1b80b65103e44f81d95e5fa13cabbc5af579",
+        "metadata.json": "7bd46df41d787fab666e23662ec5214044aa5d1e1c454df9c376abf882510840"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000076",
+      "split": "train",
+      "points": 510159,
+      "sha256": {
+        "points.ply": "e66dfef2b6656424bac81f6a19fd2cc97cb4a94055b61c5eda816d491fec70dc",
+        "pixel_map.txt": "a26f244f24c18726c51087b419415f301014670fa202e024efd1c4a43483658e",
+        "gt_labels.csv": "7e7ce70059272a49029c44831626bacad0352ee5b34dac21e5d42e470312e4d0",
+        "gt_primitives.json": "279150b2dbdd04ef54582d1873010eaf62c886dd4a7dab1044f7cf4793cdfd51",
+        "metadata.json": "143462869f9d510cdf6378b054562be3003573c6079f22cac1270e889c62720f"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000077",
+      "split": "validation",
+      "points": 224925,
+      "sha256": {
+        "points.ply": "e4953410c560318da52484f795a524264127af91d850954c446880d7f425de2d",
+        "pixel_map.txt": "3506c7873a7a82fb4392273d73ae5e9336d4962ddc9a1cfca4165bd2ca91c7bf",
+        "gt_labels.csv": "5a0fb8c43a122189c587cbf92da249d3d17cdb63fcafcd0040c6fe24e2a62e58",
+        "gt_primitives.json": "2371995aa69c107cc04e987e29bb07c7d40ae602b89599f809ed4cfa3f646ba4",
+        "metadata.json": "317a2bd9c5ab71c470cf59388fbcba82ea84d6d0e43864b9a03a366b14b760d8"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": true
+    },
+    {
+      "sample": "scene_000078",
+      "split": "train",
+      "points": 228023,
+      "sha256": {
+        "points.ply": "d998a0bac9b75101cc3ff4f39e0482fb1ffef55b7d80ef0e99e4aa3d07a317ed",
+        "pixel_map.txt": "3108081c5013c83f6c2868ca546f1c8c26e36ecd93a2f3a931eef2014318e526",
+        "gt_labels.csv": "865011b81ffb45f4c5f7280b25d64fc31e2da4ae01527f98494574371bffb89b",
+        "gt_primitives.json": "26086333237cd4b77355caeac437a5aaf0374d84b888ce569380b4bb4f397222",
+        "metadata.json": "484c8745d26eb3ce62252c28f47c79da059701b29823675e6ae5fd287e9def42"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000079",
+      "split": "train",
+      "points": 389287,
+      "sha256": {
+        "points.ply": "d296656b77278ee34a7c9a38b726716275e51a7b0b7f12d012e8172c45955442",
+        "pixel_map.txt": "e26de78edeb5c1fd7990988413e4382031dd9c5b18a1e0d51d0782da5c0905a4",
+        "gt_labels.csv": "356ac4181d5e10745b6ce008e145d754ce55c04624c5a1c3cd6f34540e11d768",
+        "gt_primitives.json": "ebb60c31a97462622e0f155c70c217315ec30da8c10d38da171a07194d6230f6",
+        "metadata.json": "39f97b5fa7b4a5f511b12d2d20a51758a5eaaf6c5ad41e0afa28271c311b6122"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000080",
+      "split": "train",
+      "points": 242178,
+      "sha256": {
+        "points.ply": "11a799aca79f811ad5e02cf47c96762500a319a1739c4ad766ecc5912da38530",
+        "pixel_map.txt": "63af4fdb5ddefa257d0220f13f5b79decba22641657f2a926dd11c88788a0ddd",
+        "gt_labels.csv": "6db83d6945e51690f3d6090daa7523a5744c5318f0cc32a7a0728e08e267beaf",
+        "gt_primitives.json": "5389f73712cfc8d88796bee24dfccc052d016bdb8f098b50c6b001c24e786c73",
+        "metadata.json": "21023953281fa6d74bbbbc91782a9dc20ce75a41bdcd5a428c81d68567f7597f"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000081",
+      "split": "test",
+      "points": 407760,
+      "sha256": {
+        "points.ply": "56b3875bebfc06ff22478fb9ec81f9663bade1f6f264b7e342cbe8b4aa759a6a",
+        "pixel_map.txt": "bce62bae1fe21de89c56eee148e799f8a898d85075ca0cf4ac8cbcad043693ad",
+        "gt_labels.csv": "fc269840774cff8383bbcf8a0fb9373111856131bd279671615580bb6a327e73",
+        "gt_primitives.json": "607a3240c2484469c8b72652f4e5cf178747909747e5801f8b8ffc150e655cec",
+        "metadata.json": "9473fedea7d152f5fa523b1e5e4bb605b96bb4e3b990bdbb60f42dccfa467cf2"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000082",
+      "split": "train",
+      "points": 249302,
+      "sha256": {
+        "points.ply": "5b0159b531cae4237effe5bb618dd5d16cb8fa5833ce31be7276c01ab79cd764",
+        "pixel_map.txt": "4024b65ae14306ca1aa4139d9512c3302802214859d0738ad5f67e4535d529bb",
+        "gt_labels.csv": "7c9b13b6fad7051227b548a936dc23abc1254fa63546f03e70258e09628b6629",
+        "gt_primitives.json": "5543e35285d4347a1c8194c3373a976db1bcb5da267cebd621a1cd77da6c2806",
+        "metadata.json": "f5e287d69274d5c4ac320f038a480bc194d36feb3369bed573e35fd22b4e7774"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000083",
+      "split": "validation",
+      "points": 366795,
+      "sha256": {
+        "points.ply": "8908ce98b526e40ef0676899e70f651b619d0b5e3527ec3445cde44ad56cfe11",
+        "pixel_map.txt": "a03cc1f350bd1525b9d1345af6587fd33b984baf69fe42de195c2bdedc017aab",
+        "gt_labels.csv": "2d7c478099af1a4595c93f5b89aeebf3c517d595df10788b1841a8f7a221820c",
+        "gt_primitives.json": "a8834a9d1b97cc0d38b1f76eccc3fecc2e949bb0624543508b264c3bed98249c",
+        "metadata.json": "7927ed6973130ecf59e9d8cc08df182b048b0d3242cf3dcbc5ee5c87c8ce632f"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": true
+    },
+    {
+      "sample": "scene_000084",
+      "split": "train",
+      "points": 244913,
+      "sha256": {
+        "points.ply": "8f472eb2ce4cb8054cfc1417da314f8d4f50d4c101238a6c185311b5f10197af",
+        "pixel_map.txt": "888d9dd546ff7ef0aed36e7045bcc35ba5b9083da2e63cc281d8e735ff8bcac9",
+        "gt_labels.csv": "fab707e3d4dae85df1faaabddf3b718f7862a903da2cf7adc12177fc95693255",
+        "gt_primitives.json": "5174347f23d3481bbbebcbf6781503453a6ffb13a1db4deb371fe81aa761a718",
+        "metadata.json": "4f58bf14755dd43d03cb7bb9457af8822e16f0530afd78586136e1ebb81e6ae0"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000085",
+      "split": "train",
+      "points": 331504,
+      "sha256": {
+        "points.ply": "a1317d606f8d1a2a43ca85edf1a97ce4ffe2e3db3b3b12a646d01f9e97af3788",
+        "pixel_map.txt": "4dfc26b38371c56b890570e4330979cb09dd51896e5583ccc99bd9c0c238b5f6",
+        "gt_labels.csv": "eb020caf8a56b9b93e836df405133d85f0d0290a689b0eb3671b7e61e02894ca",
+        "gt_primitives.json": "1893352bc8b2dfaeaf2f4333f2f07b41ee5a20062bb3fabb68040182dc57a886",
+        "metadata.json": "67019b4f630bd4434f6801aa89984859ca694781f189beb4fa69479a37289f35"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000086",
+      "split": "train",
+      "points": 355460,
+      "sha256": {
+        "points.ply": "fa752f061a3499476033b9774c86aaece35f70faf703f3024aa9f48685d8308d",
+        "pixel_map.txt": "ae1f470f84d4579655deb9023606a1f94f5896b4bf8b79187c8575ba7fe1d9cb",
+        "gt_labels.csv": "ad948f6235c13eb945d0cd24329135aaea1f4e387a8b315ab5551570eeb9fc55",
+        "gt_primitives.json": "5612fa67ec2423c7976832b8f9da2a6be5ef37cb3d8ff4e4680f95d17e6128fc",
+        "metadata.json": "01e5ff33ddd63e8bf86c259888a0e5d7df5834b4e57932926b1e34a842133d2f"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000087",
+      "split": "train",
+      "points": 355619,
+      "sha256": {
+        "points.ply": "b8ccbf40709249325f8610cc01e3c38a3741595936683745ccaaff320cd76d4a",
+        "pixel_map.txt": "9f5e548d6ca28ced4a6578d20ae11ef28ca0b34a7f1afe6a2b96f06d712f9b95",
+        "gt_labels.csv": "15541da09c18cc767b6bfd1c94323f5b6c99c655800611e70758bd712a9d0c99",
+        "gt_primitives.json": "a634422fc9d87ace227e54fce2d349ce2632a6eb1f2f4848a98d6f53c0753d5b",
+        "metadata.json": "76aa090c96d3f10ebefb58ba44f11e9ea89ddfb6d3b80f66df24b3c48b97cdc9"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000088",
+      "split": "test",
+      "points": 329398,
+      "sha256": {
+        "points.ply": "02a83b1642544be16588458e479275e7332e1f9d88ff2e480070719c27fef2b0",
+        "pixel_map.txt": "7962e1a7e012230dfdef1497d7c953dfb851ec055ff10f7b25f7f881f0668f23",
+        "gt_labels.csv": "957ca3a7b008eaf4fa35c10e976f1bd7ccd336cd996bed78d2cc969382d8526e",
+        "gt_primitives.json": "0db72f4bfab58a5117ae0b092221dde1783f945e1ea6fa8fbb491c70f85e4452",
+        "metadata.json": "df3592909cca1743f88487bf599920c100c3dadb66c78988c66d6c4292eeaba6"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000089",
+      "split": "train",
+      "points": 284378,
+      "sha256": {
+        "points.ply": "5797b9d0d60643f0d362b517c6ab83ec592cfd1b6d404a2743819b2ea0058d97",
+        "pixel_map.txt": "468d61449704de30e4b27065968c9a6b4eaafeb8c618eeb8ef762847f9dd283f",
+        "gt_labels.csv": "56b46b6792b3a49dbff93b52ce57419ae4eeac62ceff31ba0fc5b0dba8bf9b65",
+        "gt_primitives.json": "061ca9daa07b659a73510f3451e3583e1a366483748fada49de6599dec5b3d1b",
+        "metadata.json": "99dcebaa2719c86828f13dfe96ba54de62fa00d7265fd072feadbd1fbd197b35"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000090",
+      "split": "validation",
+      "points": 302071,
+      "sha256": {
+        "points.ply": "22bf20ec5f74b109cd0decabcda863a5c9a022fb97563f4b555b819cb6fcf755",
+        "pixel_map.txt": "c6badb0984af5a452be44c50ed59cb1fdbd07fa7f50cad40ad0422e50c5b9ead",
+        "gt_labels.csv": "c407927cb8439edc8a787612b9fbe8f18d6a3ab63705ef479d8ac696b4c04bda",
+        "gt_primitives.json": "9316d3176a4b52271f65dd9c36ce39a5eaac7f0be01156ccbe072933f9c90145",
+        "metadata.json": "3174f3a35143f42668bdc9acad31ef1449953abc1036c89cb838cc2215bbb27a"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": true
+    },
+    {
+      "sample": "scene_000091",
+      "split": "train",
+      "points": 452261,
+      "sha256": {
+        "points.ply": "4a0ece967ec69da37eb11ce3b1577ec9bb6737e2ab13cab0ce3a25c6c6d715b1",
+        "pixel_map.txt": "ad6b09f9d038bc5d55ed20d85ec177c5986303926a98938c33e56f502274e0d3",
+        "gt_labels.csv": "0ee21096dfd7bd98df2d8a552a0d8fbc8fdea4e0b8704d7bcb4a4ae9e85a9366",
+        "gt_primitives.json": "460567d4eba6141b0a6a033d34a7b409456642e3819cbb3fecd7dfbe42ae0879",
+        "metadata.json": "42c2fc301dcef157a7d7b9c92bfb76fc6f510083592b7e504c9d65f4cb58db6e"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000092",
+      "split": "train",
+      "points": 221328,
+      "sha256": {
+        "points.ply": "5566e423d1793e81a0c73b0394cbc71f0a39a1a199bcd9395ae7b6b09596ad43",
+        "pixel_map.txt": "c02b8de32c53dbf30e407ddb72c0ad29d4fc0d35adafe70509772e2a480e9d22",
+        "gt_labels.csv": "d4a5ea1a97b466bbccb1e6eb6b1de3cd7dfbd6eec2f415b9f03c4e855f87175e",
+        "gt_primitives.json": "1d2318ade2b8de5604d5b2503dcae0a9f6c4703a2e5d796f6b3e6dc740fad789",
+        "metadata.json": "d7827b67a5a84c8ddadb989f69b5043584b0ce3dae410e200e3f7830184c42d8"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000093",
+      "split": "train",
+      "points": 253951,
+      "sha256": {
+        "points.ply": "32af46f0584eebc74fe47f5cca8228269cc82e86d58b4d1a00f4d8045a3ecfcb",
+        "pixel_map.txt": "1d5e22bee80f946b2382cd2eedafd29be729c4c7bd6d2c0d9c0a79a0b75722dc",
+        "gt_labels.csv": "0b0115b820e78024c4604b74e560101cdc9ad77a15df976063d97f952e8a7a9f",
+        "gt_primitives.json": "3b1510615f8062779f5e85433a906fd3321ac4fe1fdd7eac24032c45817043ef",
+        "metadata.json": "ffdf5ba45c974ffe818114ce23776d3ff689a5524aca774c6188e9be4de80d01"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000094",
+      "split": "test",
+      "points": 391184,
+      "sha256": {
+        "points.ply": "296f0cab443e5331d230a9e4a7994f28b41c598f5417b1a70c5afec3558ed294",
+        "pixel_map.txt": "316ab0302760cd021986530166e2a7ada3f4a95cecb26ee7f66e9bd63b0a3603",
+        "gt_labels.csv": "b035eb2e9d3b7d2bfb4102c4e6c495344b9f2e02327919af86a04cc88931e87e",
+        "gt_primitives.json": "5e61f6951ca66ce721a4bc0c42410d0f48adac2752c98e614f545962cb75152a",
+        "metadata.json": "63edef215855543196ee26e13491f333c8ec60de0e335101f0aadcabfebf4f0c"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000095",
+      "split": "train",
+      "points": 348293,
+      "sha256": {
+        "points.ply": "00a4c52ff18f4d2e0262a51b3effe737b166e04b05c84b5d1431c7d84e49a9f3",
+        "pixel_map.txt": "3721b731b798f890b04471f71bb9bd9fd78fa3efa5a5522d41af89ce5f062cc2",
+        "gt_labels.csv": "316caa9f93c1c6a91d2f0aad082add4ec866993ada2aede895b58bc56f9be811",
+        "gt_primitives.json": "366c6a0521914f07f23fd9694c2f73b8e949ce370d93b10d2eb6d6cc4fa15176",
+        "metadata.json": "729c7546c21aebf072c79c44ef54dac93cc272f1dd371db32c6a7a14718c549f"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000096",
+      "split": "train",
+      "points": 300909,
+      "sha256": {
+        "points.ply": "89dda35164b82b6dfdc3ac69e7d659aa58eba4ab110057efe010ae7d130702f9",
+        "pixel_map.txt": "e7e0a8434aec0027e8bfa80de8390bb198ef98be54319ab6d9104248b5ee360a",
+        "gt_labels.csv": "a98f41169cde16e1bea835cb3190513347f52e3a8dc9273c276de157d47b1645",
+        "gt_primitives.json": "0896dfa52911d0b5bdfd6068caefcd011fee2659696d4cc6539a83cc3932aa55",
+        "metadata.json": "9d6f1e37c5924e6bf63ba9df21ab34b714e90d02d4743a7f483fb2b2787878d5"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000097",
+      "split": "train",
+      "points": 283205,
+      "sha256": {
+        "points.ply": "2a482690992dc834f042ed2b7c63d6da3244cd6fdf194a9f02ad15e249a4b923",
+        "pixel_map.txt": "7b9808bfefaf28d95708ab772f585e1d12bc29138028e3d5c2ea0d3d4191056c",
+        "gt_labels.csv": "9a22eedad8a7c6a40e2d9910586af2184b231d0c40060d8f0b255684bdffea81",
+        "gt_primitives.json": "be0561fc74f46991beb0d5f46eeed73ac6aa1a8277b59b633a2fa3b62aba4035",
+        "metadata.json": "8ccc46c7a11bcba4cd5f7e6020380c762a33cd5afdd7d2b36dc0f17696086e24"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000098",
+      "split": "test",
+      "points": 300092,
+      "sha256": {
+        "points.ply": "fe850de8cf892929bcb7c589e1b9750e53a486201d7d7630c00026f9eb077a4a",
+        "pixel_map.txt": "167c975de0086be5907b5696a2415ef66369165f23b58a326e222b1294567f64",
+        "gt_labels.csv": "aed2fad4a2811791436f872d7a7ed975a710c7e4b607b392cbc2084079d999b7",
+        "gt_primitives.json": "fe33195f5c8578e10fcdff77a50540bfc4dd290cf85ec08c4da1e39be62abdd0",
+        "metadata.json": "6d3704780d926f229deb29c0ddeaceb3357ec3e763db45b9956e0af3b731b0d2"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000099",
+      "split": "train",
+      "points": 281666,
+      "sha256": {
+        "points.ply": "246eee7a2d544bf4459771172b46f866777d9302fc35dda5de72c3046c7dc61f",
+        "pixel_map.txt": "e91d398bd2bbce27ada67ed3d55cab10e6969c38d8ad619067ce5119fa0835f1",
+        "gt_labels.csv": "ca12d0d6433e841b72dc314714372656442b089ba158e8db09d569ae2b970c76",
+        "gt_primitives.json": "974adbe5aae87ce570040d64eb080293f6567eb7ffc5e867f6da434c30b62612",
+        "metadata.json": "fcbba705c8975804d7ad66048b1b8e5f9972c33416816cb481caccdf3ca2ae7a"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": null
+    },
+    {
+      "sample": "scene_000100",
+      "split": "validation",
+      "points": 379782,
+      "sha256": {
+        "points.ply": "0c8a45d99ab019f2355d5a231583a934728c85b69e582915d1025e6137c3f3c7",
+        "pixel_map.txt": "ecc3ab61d3b7412faf42874f97fc47357db8c31d3dc0da03e4da1660a408f2f4",
+        "gt_labels.csv": "644b279a26fc4a1d2dd5cbd4942f7045a8bcca0080155a660e0aadb56c58b549",
+        "gt_primitives.json": "e4b3ce4b2a71eed93be40ecf85ee0ffde37f7aded690a9e978e184d0eb522f5d",
+        "metadata.json": "2b7db2901191237b3a1ea9ff23f9665e150819b8178b5ad8ad3006903dc9937d"
+      },
+      "original_render_matches": true,
+      "v4_fingerprint_matches": true
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "repository": "PointCloudLibrary/pcl",
+  "commit": "fd39f32af932d50e033dba17b29e6d5fa4f64255",
+  "files": [
+    {
+      "path": "sample_consensus/src/sac_model_cylinder.cpp",
+      "sha256": "61f2b051436d71a8629529b0b3d2bf82df39f0337be0b327b5a3c09cb649869f"
+    },
+    {
+      "path": "sample_consensus/include/pcl/sample_consensus/impl/sac_model_cylinder.hpp",
+      "sha256": "5242925ee881b6f68fb586168e52d97eea9c32ace6d6124a34128e01c8de49f6"
+    },
+    {
+      "path": "sample_consensus/include/pcl/sample_consensus/sac_model_cylinder.h",
+      "sha256": "6ce72afe20673142a1fc3cfb51f630b99f42c8d4d19a3e916cc110320b5050c1"
+    },
+    {
+      "path": "LICENSE.txt",
+      "sha256": "303429f6701ee55a5f53106ea337e9ce4653f1dcda66d190054643bf94e947ae"
+    }
+  ]
+}

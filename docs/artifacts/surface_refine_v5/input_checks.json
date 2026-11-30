@@ -1,0 +1,2162 @@
+[
+  {
+    "method": "control",
+    "seed": 1337,
+    "sample": "scene_000006",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 1337,
+    "sample": "scene_000013",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 1337,
+    "sample": "scene_000020",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 1337,
+    "sample": "scene_000026",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 1337,
+    "sample": "scene_000033",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 1337,
+    "sample": "scene_000040",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 1337,
+    "sample": "scene_000046",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 1337,
+    "sample": "scene_000053",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 1337,
+    "sample": "scene_000060",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 1337,
+    "sample": "scene_000065",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 1337,
+    "sample": "scene_000071",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 1337,
+    "sample": "scene_000077",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 1337,
+    "sample": "scene_000083",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 1337,
+    "sample": "scene_000090",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 1337,
+    "sample": "scene_000100",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 1337,
+    "sample": "scene_000006",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 1337,
+    "sample": "scene_000013",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 1337,
+    "sample": "scene_000020",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 1337,
+    "sample": "scene_000026",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 1337,
+    "sample": "scene_000033",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 1337,
+    "sample": "scene_000040",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 1337,
+    "sample": "scene_000046",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 1337,
+    "sample": "scene_000053",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 1337,
+    "sample": "scene_000060",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 1337,
+    "sample": "scene_000065",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 1337,
+    "sample": "scene_000071",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 1337,
+    "sample": "scene_000077",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 1337,
+    "sample": "scene_000083",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 1337,
+    "sample": "scene_000090",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 1337,
+    "sample": "scene_000100",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 1337,
+    "sample": "scene_000006",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 1337,
+    "sample": "scene_000013",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 1337,
+    "sample": "scene_000020",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 1337,
+    "sample": "scene_000026",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 1337,
+    "sample": "scene_000033",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 1337,
+    "sample": "scene_000040",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 1337,
+    "sample": "scene_000046",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 1337,
+    "sample": "scene_000053",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 1337,
+    "sample": "scene_000060",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 1337,
+    "sample": "scene_000065",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 1337,
+    "sample": "scene_000071",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 1337,
+    "sample": "scene_000077",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 1337,
+    "sample": "scene_000083",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 1337,
+    "sample": "scene_000090",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 1337,
+    "sample": "scene_000100",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 1337,
+    "sample": "scene_000006",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 1337,
+    "sample": "scene_000013",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 1337,
+    "sample": "scene_000020",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 1337,
+    "sample": "scene_000026",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 1337,
+    "sample": "scene_000033",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 1337,
+    "sample": "scene_000040",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 1337,
+    "sample": "scene_000046",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 1337,
+    "sample": "scene_000053",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 1337,
+    "sample": "scene_000060",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 1337,
+    "sample": "scene_000065",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 1337,
+    "sample": "scene_000071",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 1337,
+    "sample": "scene_000077",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 1337,
+    "sample": "scene_000083",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 1337,
+    "sample": "scene_000090",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 1337,
+    "sample": "scene_000100",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 1337,
+    "sample": "scene_000006",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 1337,
+    "sample": "scene_000013",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 1337,
+    "sample": "scene_000020",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 1337,
+    "sample": "scene_000026",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 1337,
+    "sample": "scene_000033",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 1337,
+    "sample": "scene_000040",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 1337,
+    "sample": "scene_000046",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 1337,
+    "sample": "scene_000053",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 1337,
+    "sample": "scene_000060",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 1337,
+    "sample": "scene_000065",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 1337,
+    "sample": "scene_000071",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 1337,
+    "sample": "scene_000077",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 1337,
+    "sample": "scene_000083",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 1337,
+    "sample": "scene_000090",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 1337,
+    "sample": "scene_000100",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 1337,
+    "sample": "scene_000006",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 1337,
+    "sample": "scene_000013",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 1337,
+    "sample": "scene_000020",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 1337,
+    "sample": "scene_000026",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 1337,
+    "sample": "scene_000033",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 1337,
+    "sample": "scene_000040",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 1337,
+    "sample": "scene_000046",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 1337,
+    "sample": "scene_000053",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 1337,
+    "sample": "scene_000060",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 1337,
+    "sample": "scene_000065",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 1337,
+    "sample": "scene_000071",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 1337,
+    "sample": "scene_000077",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 1337,
+    "sample": "scene_000083",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 1337,
+    "sample": "scene_000090",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 1337,
+    "sample": "scene_000100",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 1337,
+    "sample": "scene_000006",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 1337,
+    "sample": "scene_000013",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 1337,
+    "sample": "scene_000020",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 1337,
+    "sample": "scene_000026",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 1337,
+    "sample": "scene_000033",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 1337,
+    "sample": "scene_000040",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 1337,
+    "sample": "scene_000046",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 1337,
+    "sample": "scene_000053",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 1337,
+    "sample": "scene_000060",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 1337,
+    "sample": "scene_000065",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 1337,
+    "sample": "scene_000071",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 1337,
+    "sample": "scene_000077",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 1337,
+    "sample": "scene_000083",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 1337,
+    "sample": "scene_000090",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 1337,
+    "sample": "scene_000100",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 1337,
+    "sample": "scene_000006",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 1337,
+    "sample": "scene_000013",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 1337,
+    "sample": "scene_000020",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 1337,
+    "sample": "scene_000026",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 1337,
+    "sample": "scene_000033",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 1337,
+    "sample": "scene_000040",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 1337,
+    "sample": "scene_000046",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 1337,
+    "sample": "scene_000053",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 1337,
+    "sample": "scene_000060",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 1337,
+    "sample": "scene_000065",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 1337,
+    "sample": "scene_000071",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 1337,
+    "sample": "scene_000077",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 1337,
+    "sample": "scene_000083",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 1337,
+    "sample": "scene_000090",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 1337,
+    "sample": "scene_000100",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 2027,
+    "sample": "scene_000006",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 2027,
+    "sample": "scene_000013",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 2027,
+    "sample": "scene_000020",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 2027,
+    "sample": "scene_000026",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 2027,
+    "sample": "scene_000033",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 2027,
+    "sample": "scene_000040",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 2027,
+    "sample": "scene_000046",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 2027,
+    "sample": "scene_000053",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 2027,
+    "sample": "scene_000060",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 2027,
+    "sample": "scene_000065",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 2027,
+    "sample": "scene_000071",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 2027,
+    "sample": "scene_000077",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 2027,
+    "sample": "scene_000083",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 2027,
+    "sample": "scene_000090",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 2027,
+    "sample": "scene_000100",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 2027,
+    "sample": "scene_000006",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 2027,
+    "sample": "scene_000013",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 2027,
+    "sample": "scene_000020",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 2027,
+    "sample": "scene_000026",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 2027,
+    "sample": "scene_000033",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 2027,
+    "sample": "scene_000040",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 2027,
+    "sample": "scene_000046",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 2027,
+    "sample": "scene_000053",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 2027,
+    "sample": "scene_000060",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 2027,
+    "sample": "scene_000065",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 2027,
+    "sample": "scene_000071",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 2027,
+    "sample": "scene_000077",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 2027,
+    "sample": "scene_000083",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 2027,
+    "sample": "scene_000090",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 2027,
+    "sample": "scene_000100",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 2027,
+    "sample": "scene_000006",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 2027,
+    "sample": "scene_000013",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 2027,
+    "sample": "scene_000020",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 2027,
+    "sample": "scene_000026",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 2027,
+    "sample": "scene_000033",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 2027,
+    "sample": "scene_000040",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 2027,
+    "sample": "scene_000046",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 2027,
+    "sample": "scene_000053",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 2027,
+    "sample": "scene_000060",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 2027,
+    "sample": "scene_000065",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 2027,
+    "sample": "scene_000071",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 2027,
+    "sample": "scene_000077",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 2027,
+    "sample": "scene_000083",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 2027,
+    "sample": "scene_000090",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 2027,
+    "sample": "scene_000100",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 2027,
+    "sample": "scene_000006",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 2027,
+    "sample": "scene_000013",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 2027,
+    "sample": "scene_000020",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 2027,
+    "sample": "scene_000026",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 2027,
+    "sample": "scene_000033",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 2027,
+    "sample": "scene_000040",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 2027,
+    "sample": "scene_000046",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 2027,
+    "sample": "scene_000053",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 2027,
+    "sample": "scene_000060",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 2027,
+    "sample": "scene_000065",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 2027,
+    "sample": "scene_000071",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 2027,
+    "sample": "scene_000077",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 2027,
+    "sample": "scene_000083",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 2027,
+    "sample": "scene_000090",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 2027,
+    "sample": "scene_000100",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 2027,
+    "sample": "scene_000006",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 2027,
+    "sample": "scene_000013",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 2027,
+    "sample": "scene_000020",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 2027,
+    "sample": "scene_000026",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 2027,
+    "sample": "scene_000033",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 2027,
+    "sample": "scene_000040",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 2027,
+    "sample": "scene_000046",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 2027,
+    "sample": "scene_000053",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 2027,
+    "sample": "scene_000060",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 2027,
+    "sample": "scene_000065",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 2027,
+    "sample": "scene_000071",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 2027,
+    "sample": "scene_000077",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 2027,
+    "sample": "scene_000083",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 2027,
+    "sample": "scene_000090",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 2027,
+    "sample": "scene_000100",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 2027,
+    "sample": "scene_000006",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 2027,
+    "sample": "scene_000013",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 2027,
+    "sample": "scene_000020",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 2027,
+    "sample": "scene_000026",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 2027,
+    "sample": "scene_000033",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 2027,
+    "sample": "scene_000040",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 2027,
+    "sample": "scene_000046",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 2027,
+    "sample": "scene_000053",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 2027,
+    "sample": "scene_000060",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 2027,
+    "sample": "scene_000065",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 2027,
+    "sample": "scene_000071",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 2027,
+    "sample": "scene_000077",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 2027,
+    "sample": "scene_000083",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 2027,
+    "sample": "scene_000090",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 2027,
+    "sample": "scene_000100",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 2027,
+    "sample": "scene_000006",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 2027,
+    "sample": "scene_000013",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 2027,
+    "sample": "scene_000020",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 2027,
+    "sample": "scene_000026",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 2027,
+    "sample": "scene_000033",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 2027,
+    "sample": "scene_000040",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 2027,
+    "sample": "scene_000046",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 2027,
+    "sample": "scene_000053",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 2027,
+    "sample": "scene_000060",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 2027,
+    "sample": "scene_000065",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 2027,
+    "sample": "scene_000071",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 2027,
+    "sample": "scene_000077",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 2027,
+    "sample": "scene_000083",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 2027,
+    "sample": "scene_000090",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 2027,
+    "sample": "scene_000100",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 2027,
+    "sample": "scene_000006",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 2027,
+    "sample": "scene_000013",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 2027,
+    "sample": "scene_000020",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 2027,
+    "sample": "scene_000026",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 2027,
+    "sample": "scene_000033",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 2027,
+    "sample": "scene_000040",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 2027,
+    "sample": "scene_000046",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 2027,
+    "sample": "scene_000053",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 2027,
+    "sample": "scene_000060",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 2027,
+    "sample": "scene_000065",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 2027,
+    "sample": "scene_000071",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 2027,
+    "sample": "scene_000077",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 2027,
+    "sample": "scene_000083",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 2027,
+    "sample": "scene_000090",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 2027,
+    "sample": "scene_000100",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 7331,
+    "sample": "scene_000006",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 7331,
+    "sample": "scene_000013",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 7331,
+    "sample": "scene_000020",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 7331,
+    "sample": "scene_000026",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 7331,
+    "sample": "scene_000033",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 7331,
+    "sample": "scene_000040",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 7331,
+    "sample": "scene_000046",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 7331,
+    "sample": "scene_000053",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 7331,
+    "sample": "scene_000060",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 7331,
+    "sample": "scene_000065",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 7331,
+    "sample": "scene_000071",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 7331,
+    "sample": "scene_000077",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 7331,
+    "sample": "scene_000083",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 7331,
+    "sample": "scene_000090",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "control",
+    "seed": 7331,
+    "sample": "scene_000100",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 7331,
+    "sample": "scene_000006",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 7331,
+    "sample": "scene_000013",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 7331,
+    "sample": "scene_000020",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 7331,
+    "sample": "scene_000026",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 7331,
+    "sample": "scene_000033",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 7331,
+    "sample": "scene_000040",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 7331,
+    "sample": "scene_000046",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 7331,
+    "sample": "scene_000053",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 7331,
+    "sample": "scene_000060",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 7331,
+    "sample": "scene_000065",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 7331,
+    "sample": "scene_000071",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 7331,
+    "sample": "scene_000077",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 7331,
+    "sample": "scene_000083",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 7331,
+    "sample": "scene_000090",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b1",
+    "seed": 7331,
+    "sample": "scene_000100",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 7331,
+    "sample": "scene_000006",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 7331,
+    "sample": "scene_000013",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 7331,
+    "sample": "scene_000020",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 7331,
+    "sample": "scene_000026",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 7331,
+    "sample": "scene_000033",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 7331,
+    "sample": "scene_000040",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 7331,
+    "sample": "scene_000046",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 7331,
+    "sample": "scene_000053",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 7331,
+    "sample": "scene_000060",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 7331,
+    "sample": "scene_000065",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 7331,
+    "sample": "scene_000071",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 7331,
+    "sample": "scene_000077",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 7331,
+    "sample": "scene_000083",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 7331,
+    "sample": "scene_000090",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_lm",
+    "seed": 7331,
+    "sample": "scene_000100",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 7331,
+    "sample": "scene_000006",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 7331,
+    "sample": "scene_000013",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 7331,
+    "sample": "scene_000020",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 7331,
+    "sample": "scene_000026",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 7331,
+    "sample": "scene_000033",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 7331,
+    "sample": "scene_000040",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 7331,
+    "sample": "scene_000046",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 7331,
+    "sample": "scene_000053",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 7331,
+    "sample": "scene_000060",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 7331,
+    "sample": "scene_000065",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 7331,
+    "sample": "scene_000071",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 7331,
+    "sample": "scene_000077",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 7331,
+    "sample": "scene_000083",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 7331,
+    "sample": "scene_000090",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_huber",
+    "seed": 7331,
+    "sample": "scene_000100",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 7331,
+    "sample": "scene_000006",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 7331,
+    "sample": "scene_000013",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 7331,
+    "sample": "scene_000020",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 7331,
+    "sample": "scene_000026",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 7331,
+    "sample": "scene_000033",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 7331,
+    "sample": "scene_000040",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 7331,
+    "sample": "scene_000046",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 7331,
+    "sample": "scene_000053",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 7331,
+    "sample": "scene_000060",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 7331,
+    "sample": "scene_000065",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 7331,
+    "sample": "scene_000071",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 7331,
+    "sample": "scene_000077",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 7331,
+    "sample": "scene_000083",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 7331,
+    "sample": "scene_000090",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b2_confidence",
+    "seed": 7331,
+    "sample": "scene_000100",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 7331,
+    "sample": "scene_000006",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 7331,
+    "sample": "scene_000013",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 7331,
+    "sample": "scene_000020",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 7331,
+    "sample": "scene_000026",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 7331,
+    "sample": "scene_000033",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 7331,
+    "sample": "scene_000040",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 7331,
+    "sample": "scene_000046",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 7331,
+    "sample": "scene_000053",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 7331,
+    "sample": "scene_000060",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 7331,
+    "sample": "scene_000065",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 7331,
+    "sample": "scene_000071",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 7331,
+    "sample": "scene_000077",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 7331,
+    "sample": "scene_000083",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 7331,
+    "sample": "scene_000090",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b3",
+    "seed": 7331,
+    "sample": "scene_000100",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 7331,
+    "sample": "scene_000006",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 7331,
+    "sample": "scene_000013",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 7331,
+    "sample": "scene_000020",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 7331,
+    "sample": "scene_000026",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 7331,
+    "sample": "scene_000033",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 7331,
+    "sample": "scene_000040",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 7331,
+    "sample": "scene_000046",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 7331,
+    "sample": "scene_000053",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 7331,
+    "sample": "scene_000060",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 7331,
+    "sample": "scene_000065",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 7331,
+    "sample": "scene_000071",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 7331,
+    "sample": "scene_000077",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 7331,
+    "sample": "scene_000083",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 7331,
+    "sample": "scene_000090",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b4",
+    "seed": 7331,
+    "sample": "scene_000100",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 7331,
+    "sample": "scene_000006",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 7331,
+    "sample": "scene_000013",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 7331,
+    "sample": "scene_000020",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 7331,
+    "sample": "scene_000026",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 7331,
+    "sample": "scene_000033",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 7331,
+    "sample": "scene_000040",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 7331,
+    "sample": "scene_000046",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 7331,
+    "sample": "scene_000053",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 7331,
+    "sample": "scene_000060",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 7331,
+    "sample": "scene_000065",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 7331,
+    "sample": "scene_000071",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 7331,
+    "sample": "scene_000077",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 7331,
+    "sample": "scene_000083",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 7331,
+    "sample": "scene_000090",
+    "same_input_and_candidates": true
+  },
+  {
+    "method": "b5",
+    "seed": 7331,
+    "sample": "scene_000100",
+    "same_input_and_candidates": true
+  }
+]

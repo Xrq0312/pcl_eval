@@ -192,6 +192,10 @@ inline void write_outputs(const fs::path& prefix,
     metadata["config"]["repair_invalid_normals"] = config.repair_invalid_normals;
     metadata["config"]["threads"] = config.threads;
     metadata["config"]["joint_support_prior"] = config.joint_support_prior;
+    metadata["config"]["v5"]={{"accepted_candidates",config.accepted_candidates_file},
+        {"quality_selection",config.quality_selection},{"geometric_refit",config.geometric_refit},
+        {"soft_competition",config.soft_competition},{"coaxial_refit",config.coaxial_refit},
+        {"protect_surface_models",config.protect_surface_models}};
     metadata["config"]["surface_experiments"]={
         {"legal_support",config.surface_legal_support},{"redistribute",config.surface_redistribute},
         {"knn_union",config.surface_knn_union},{"transactional",config.transactional_refit},{"refit_drift_guard",config.refit_drift_guard},

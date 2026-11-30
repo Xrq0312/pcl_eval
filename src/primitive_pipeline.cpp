@@ -22,6 +22,8 @@
 #include <stdexcept>
 #include <unordered_set>
 #include <utility>
+#include <fstream>
+#include <nlohmann/json.hpp>
 
 namespace pcl_eval {
 namespace {
@@ -447,6 +449,8 @@ bool geometry_is_observable(const PrimitiveModel& model, const Observations& obs
     // Requiring measurable normal variation rejects that ill-conditioned fit.
     return eigenvalues[1] / largest >= 0.012;
 }
+
+#include "surface_geometric_v5.inc"
 
 bool refit_transaction(const Observations& obs, const Config& config,
                        const std::vector<int>& support, double threshold, PrimitiveModel& model) {
@@ -1042,7 +1046,8 @@ double support_iou(const std::vector<int>& a, const std::vector<int>& b) {
 }
 
 std::vector<PrimitiveModel> select_models(std::vector<Candidate> candidates,
-                                          const Config& config, int point_count,const Observations* obs=nullptr) {
+                                          const Config& config, int point_count,const Observations* obs=nullptr,
+                                          std::vector<CandidateAuditEntry>* audit=nullptr) {
     auto support_size=[](const PrimitiveModel& m){return m.points.empty()?m.diagnostic_support_points:m.points.size();};
     const bool balanced = config.stage == PipelineStage::BalancedSelection;
     auto quality = [&](const PrimitiveModel& model) {
@@ -1064,8 +1069,12 @@ std::vector<PrimitiveModel> select_models(std::vector<Candidate> candidates,
     std::vector<int> all;
     if(config.compact_memory){all.resize(point_count);std::iota(all.begin(),all.end(),0);}
     std::vector<PrimitiveModel> selected;
+    int rank=0;
     for (auto& candidate : candidates) {
-        if (static_cast<int>(selected.size()) >= config.max_models) break;
+        audit_event(audit,candidate.model,"selection_rank_"+std::to_string(rank++));
+        if (static_cast<int>(selected.size()) >= config.max_models) {
+            audit_event(audit,candidate.model,"selection_model_limit");continue;
+        }
         if (balanced) {
             const double count = static_cast<double>(
                 std::max<std::size_t>(1, support_size(candidate.model)));
@@ -1090,6 +1099,7 @@ std::vector<PrimitiveModel> select_models(std::vector<Candidate> candidates,
             if ((existing.type == candidate.model.type || balanced) &&
                 overlap > duplicate_threshold) {
                 duplicate = true;
+                audit_event(audit,candidate.model,"selection_duplicate_of_"+std::to_string(existing.audit_id));
                 break;
             }
         }
@@ -1101,6 +1111,7 @@ std::vector<PrimitiveModel> select_models(std::vector<Candidate> candidates,
             candidate.model.points.begin(), candidate.model.points.end(),
             [&](int index) { return !covered[index]; }));
         if (novel < std::max(8, effective_min_points(config) / 2)) {
+            audit_event(audit,candidate.model,"selection_novelty_rejected",{},novel);
             if(config.compact_memory)std::vector<int>().swap(candidate.model.points);
             continue;
         }
@@ -1111,9 +1122,12 @@ std::vector<PrimitiveModel> select_models(std::vector<Candidate> candidates,
         }
         for (int index : candidate.model.points) covered[index] = 1;
         selected.push_back(std::move(candidate.model));
+        audit_event(audit,selected.back(),"selection_kept",{},novel);
     }
     return selected;
 }
+
+#include "surface_competition_v5.inc"
 
 std::vector<int> assign_points(const Observations& obs,
                                const std::vector<PrimitiveModel>& models,
@@ -1166,6 +1180,20 @@ void compact_and_refit(Observations& obs, const Config& config, double threshold
         audit_event(audit,model,"joint_refit_attempt");
         if (!refit_transaction(obs,config,support,previous_threshold,model)) {
             audit_event(audit,model,"joint_refit_failed");continue;
+        }
+        if(config.geometric_refit!="algebraic" && model.type!=PrimitiveType::Plane) {
+            const auto sampled=geometric_sample(support);std::vector<double> confidence;
+            const double alignment=std::cos(config.normal_angle_deg*kPi/180.);
+            if(config.geometric_refit=="confidence")for(int i:sampled) {
+                double own=std::exp(-common_model_cost(obs,models[model_id],i,.1*threshold,alignment)),total=std::exp(-1.);
+                for(const auto& other:models)total+=std::exp(-common_model_cost(obs,other,i,.1*threshold,alignment));
+                confidence.push_back(own/total);
+            }
+            auto trial=diagnostic_model(model,true);
+            if(geometric_refit_validated(obs,support,threshold,config.geometric_refit,model,trial,
+                config.geometric_refit=="confidence"?&confidence:nullptr)) {
+                model.coefficients=std::move(trial.coefficients);audit_event(audit,model,"b2_"+config.geometric_refit+"_refit");
+            } else audit_event(audit,model,"b2_"+config.geometric_refit+"_rollback");
         }
         audit_event(audit,model,"joint_refit_pass");
         model.points = std::move(support);
@@ -1371,7 +1399,14 @@ PipelineStage parse_stage(const std::string& value) {
 
 void enable_surface_experiment(Config& config,const std::string& name) {
     if(name=="baseline")return;
-    if(name=="legal_support")config.surface_legal_support=true;
+    if(name=="b1_quality")config.quality_selection=true;
+    else if(name=="b2_lm")config.geometric_refit="lm";
+    else if(name=="b2_huber")config.geometric_refit="huber";
+    else if(name=="b2_confidence")config.geometric_refit="confidence";
+    else if(name=="b3_soft")config.soft_competition=true;
+    else if(name=="b4_coaxial")config.coaxial_refit=true;
+    else if(name=="b5_protect")config.protect_surface_models=true;
+    else if(name=="legal_support")config.surface_legal_support=true;
     else if(name=="redistribute")config.surface_redistribute=true;
     else if(name=="knn_union")config.surface_knn_union=true;
     else if(name=="transactional"){config.transactional_refit=true;config.refit_drift_guard=true;}
@@ -1439,17 +1474,23 @@ FitResult fit_primitives(const std::vector<Eigen::Vector3d>& points,
     result.timing.normals = seconds(normals_begin, Clock::now());
 
     const auto proposal_begin = Clock::now();
-    auto candidates = generate_proposals(
-        obs, config, result.distance_threshold, result.spacing,
+    // The same generation path and constants feed every downstream ablation.
+    auto generation_config=config;generation_config.geometric_refit="algebraic";
+    auto candidates = config.accepted_candidates_file.empty()?generate_proposals(
+        obs, generation_config, result.distance_threshold, result.spacing,
         &result.screened_proposals, &result.refit_failed_proposals,
         &result.filtered_proposals, &result.proposal_counts,
-        config.audit_candidates?&result.candidate_audit:nullptr);
+        config.audit_candidates?&result.candidate_audit:nullptr):read_frozen_candidates(obs,config,result.distance_threshold);
     result.proposals.reserve(candidates.size());
     for (const auto& candidate : candidates) result.proposals.push_back(diagnostic_model(candidate.model,config.compact_memory));
     result.timing.proposals = seconds(proposal_begin, Clock::now());
 
     const auto selection_begin = Clock::now();
-    auto models = select_models(std::move(candidates), config, static_cast<int>(points.size()),&obs);
+    std::vector<PrimitiveModel> reservoir;
+    if(config.soft_competition)for(const auto& c:candidates)reservoir.push_back(diagnostic_model(c.model,true));
+    auto models = config.quality_selection?select_quality_models(candidates,obs,config,result.distance_threshold,config.audit_candidates?&result.candidate_audit:nullptr):
+        select_models(std::move(candidates), config, static_cast<int>(points.size()),&obs,config.audit_candidates?&result.candidate_audit:nullptr);
+    if(config.coaxial_refit)refine_coaxial_models(obs,config,result.distance_threshold,models,config.audit_candidates?&result.candidate_audit:nullptr);
     std::uint64_t selected_bytes=0;for(const auto& model:models)selected_bytes+=sizeof(int)*model.points.capacity();
     result.proposal_counts["memory:selected_support_capacity_bytes"]=selected_bytes;
     for(const auto& model:models) {
@@ -1466,12 +1507,16 @@ FitResult fit_primitives(const std::vector<Eigen::Vector3d>& points,
     result.timing.selection = seconds(selection_begin, Clock::now());
 
     const auto refinement_begin = Clock::now();
+    if(config.soft_competition) {
+        soft_refine_models(obs,config,result.distance_threshold,reservoir,models,labels,config.audit_candidates?&result.candidate_audit:nullptr);
+    } else {
     for (int pass = 0; pass < config.refinement_iterations; ++pass) {
         compact_and_refit(obs, config, result.distance_threshold, support_prior_weight,
                           models, labels,config.audit_candidates?&result.candidate_audit:nullptr);
     }
     compact_and_refit(obs, config, result.distance_threshold, support_prior_weight,
                       models, labels,config.audit_candidates?&result.candidate_audit:nullptr);
+    }
     for(const auto& model:models) {
         result.premerge_models.push_back(diagnostic_model(model,config.compact_memory));
         audit_event(config.audit_candidates?&result.candidate_audit:nullptr,model,"premerge");

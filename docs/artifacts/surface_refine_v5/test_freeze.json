@@ -1,0 +1,48 @@
+{
+  "frozen_utc": "2026-11-29T16:38:08.591297Z",
+  "purpose": "Freeze all algorithm variants and numeric parameters before any test15 run. No edits justified by holdout scores.",
+  "predeclared_reference_profiles": [
+    "v3",
+    "conservative",
+    "recommended"
+  ],
+  "predeclared_new_holdout_diagnostic": "b2_lm",
+  "diagnostic_policy": "B2-LM is a fixed geometric-fitting hypothesis, not a declaration of promotion; report its failures even if validation does not pass promotion.",
+  "additional_holdout_rule": "Only methods passing the recorded validation/dev no-sacrifice rule may be added; choice cannot use test scores.",
+  "source_sha256": {
+    "configs/surface_refine_v5_experiments.json": "0e92bc96dfd3c6128f68a3bd6a61de34b2c35f6de61d8425fe02b5052c486a9b",
+    "configs/surface_refine_v5_data_extension.json": "8ad6473500b89b87a28b638a952ba23df5feec77875c4d4d638b2aeefdea7aa4",
+    "src/primitive_pipeline.cpp": "c72cb2371538fad797cbff49d8f6035c791a9381556e28047c3bfeb69b2ae18c",
+    "src/surface_competition_v5.inc": "1514a38f11e1362564e597adbf5c26f1b7479417a5247973641aa1355ec20bfd",
+    "src/surface_geometric_v5.inc": "b92611cf3e462f508cc8422a608581c5da1b69ab871220e278751a3ebaec3f08",
+    "src/surface_refinement.inc": "6c16569439ae71a1c89c1cdea2321583cbc66684cadc7bd85023615d5130edfd",
+    "include/pcl_eval/primitive_pipeline.hpp": "9d8c455e384ca1bef120e6c80cb208836b63234c9c5f19785785b34993985d34",
+    "include/pcl_eval/cloud_io.hpp": "ef62c7b9dfce00fea5cc1b09fa7369d96eee9d9dbd3f2c4c02c03a3a8beb6399",
+    "tools/run_surface_v5.py": "e5ca9bee8542a8b63e8c4258a9820d4bd0e5305645ee47e5d4ddab9406b221a7",
+    "tools/run_surface_v5_reference.py": "cdf7736d8f3ce41c61dcabb4b4cae281a92d5e6d571dd0159e529ac6431fcfcc",
+    "build-native/Release/native_surface_refine_v5.exe": "b4a73fe4da99386aedd546ebd1392f8848aefc22710d08d3d583e4ca463cff06",
+    "results/surface_refine_v5/frozen/native_v4.exe": "bdfa6cd86bb59a2aa60bf67aabff1dff462ee6d675ff6fe30a2a8bd3f966c6c8"
+  },
+  "test_ids": [
+    "scene_000005",
+    "scene_000012",
+    "scene_000018",
+    "scene_000025",
+    "scene_000032",
+    "scene_000038",
+    "scene_000045",
+    "scene_000052",
+    "scene_000058",
+    "scene_000067",
+    "scene_000074",
+    "scene_000081",
+    "scene_000088",
+    "scene_000094",
+    "scene_000098"
+  ],
+  "seeds": [
+    1337,
+    2027,
+    7331
+  ]
+}

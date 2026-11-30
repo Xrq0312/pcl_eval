@@ -1,0 +1,13 @@
+{
+  "out_labels.csv": {
+    "expected": "b7efbbdc798fbbf286c5cbd03d74b71e0546b10643fa0a2d593622074ba57a29",
+    "actual": "b7efbbdc798fbbf286c5cbd03d74b71e0546b10643fa0a2d593622074ba57a29",
+    "identical": true
+  },
+  "out_models.csv": {
+    "expected": "2c218764194b4774ab35d46318325266632334c3977becfb5688ff35e0c9239d",
+    "actual": "2c218764194b4774ab35d46318325266632334c3977becfb5688ff35e0c9239d",
+    "identical": true
+  },
+  "accepted_candidates_identical": true
+}

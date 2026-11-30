@@ -17,6 +17,13 @@ v3 与 CGAL 的同输入比较、已解决问题和剩余失败案例。
 GT46 仍不完整，GT48 以及另一种子下的 GT46 存在覆盖退化；文档保留更稳妥的 23/20/23 配置，
 旧基线和失败实验均保留，未把总分提高解释为逐面均改善。
 
+下一轮固定候选、多模型竞争和几何拟合研究见
+[`docs/SURFACE_REFINE_V5_REVIEW.md`](docs/SURFACE_REFINE_V5_REVIEW.md)，
+论文数学与许可证核查见 [`docs/SURFACE_REFINE_V5_REFERENCES.md`](docs/SURFACE_REFINE_V5_REFERENCES.md)。
+本轮覆盖 **100 个 ABC 场景、167 个 >=50k 可见面实例**，另有 54 份合成拟合点云。
+B2-LM 在新增开发70场景从 103/118 提高到 107/118，但在独立 test15 的部分种子发生完整面交换损失，
+**尚无稳定替代 v4 的新推荐流水线**；所有 v5 机制保持显式研究开关，原 `recommended` 行为不变。
+
 独立传统几何特征实验（ASO、法向补偿低秩、点对不变量及真实数据反例）见
 [`docs/GEOMETRIC_FEATURE_LAB.md`](docs/GEOMETRIC_FEATURE_LAB.md)。该实验模块不链接
 生产检测核心，现有算法仍作为基线保留。

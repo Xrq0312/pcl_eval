@@ -1,0 +1,154 @@
+{
+  "control": {
+    "completed_seeds": [
+      1337,
+      2027,
+      7331
+    ],
+    "complete_counts": [
+      24,
+      23,
+      24
+    ],
+    "complete_losses": [
+      0,
+      0,
+      0
+    ],
+    "focus_pair_no_sacrifice": true,
+    "eligible_for_promotion": false
+  },
+  "b1": {
+    "completed_seeds": [
+      1337,
+      2027,
+      7331
+    ],
+    "complete_counts": [
+      23,
+      23,
+      23
+    ],
+    "complete_losses": [
+      1,
+      1,
+      1
+    ],
+    "focus_pair_no_sacrifice": false,
+    "eligible_for_promotion": false
+  },
+  "b2_lm": {
+    "completed_seeds": [
+      1337,
+      2027,
+      7331
+    ],
+    "complete_counts": [
+      24,
+      23,
+      24
+    ],
+    "complete_losses": [
+      0,
+      0,
+      0
+    ],
+    "focus_pair_no_sacrifice": false,
+    "eligible_for_promotion": false
+  },
+  "b2_huber": {
+    "completed_seeds": [
+      1337,
+      2027,
+      7331
+    ],
+    "complete_counts": [
+      23,
+      23,
+      24
+    ],
+    "complete_losses": [
+      1,
+      0,
+      0
+    ],
+    "focus_pair_no_sacrifice": false,
+    "eligible_for_promotion": false
+  },
+  "b2_confidence": {
+    "completed_seeds": [
+      1337,
+      2027,
+      7331
+    ],
+    "complete_counts": [
+      23,
+      22,
+      24
+    ],
+    "complete_losses": [
+      1,
+      1,
+      0
+    ],
+    "focus_pair_no_sacrifice": false,
+    "eligible_for_promotion": false
+  },
+  "b3": {
+    "completed_seeds": [
+      1337,
+      2027,
+      7331
+    ],
+    "complete_counts": [
+      23,
+      24,
+      23
+    ],
+    "complete_losses": [
+      1,
+      0,
+      1
+    ],
+    "focus_pair_no_sacrifice": false,
+    "eligible_for_promotion": false
+  },
+  "b4": {
+    "completed_seeds": [
+      1337,
+      2027,
+      7331
+    ],
+    "complete_counts": [
+      24,
+      23,
+      24
+    ],
+    "complete_losses": [
+      0,
+      0,
+      0
+    ],
+    "focus_pair_no_sacrifice": true,
+    "eligible_for_promotion": false
+  },
+  "b5": {
+    "completed_seeds": [
+      1337,
+      2027,
+      7331
+    ],
+    "complete_counts": [
+      18,
+      20,
+      18
+    ],
+    "complete_losses": [
+      6,
+      3,
+      6
+    ],
+    "focus_pair_no_sacrifice": false,
+    "eligible_for_promotion": false
+  }
+}

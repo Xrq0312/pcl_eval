@@ -1,0 +1,75 @@
+{
+  "completed_utc": "2026-11-29T16:54:12.280331Z",
+  "validation": [
+    {
+      "method": "control",
+      "counts": [
+        24,
+        23,
+        24
+      ]
+    },
+    {
+      "method": "b1",
+      "counts": [
+        23,
+        23,
+        23
+      ]
+    },
+    {
+      "method": "b2_lm",
+      "counts": [
+        24,
+        23,
+        24
+      ]
+    },
+    {
+      "method": "b2_huber",
+      "counts": [
+        23,
+        23,
+        24
+      ]
+    },
+    {
+      "method": "b2_confidence",
+      "counts": [
+        23,
+        22,
+        24
+      ]
+    },
+    {
+      "method": "b3",
+      "counts": [
+        23,
+        24,
+        23
+      ]
+    },
+    {
+      "method": "b4",
+      "counts": [
+        24,
+        23,
+        24
+      ]
+    },
+    {
+      "method": "b5",
+      "counts": [
+        18,
+        20,
+        18
+      ]
+    }
+  ],
+  "formal_validation_cases": 360,
+  "extra_train_cases": 140,
+  "production_recommendation": "Retain the unchanged v4 completeness and conservative profiles. No additional full-pipeline promotion.",
+  "retained_new_research_branch": "B2-LM: preserves all original complete validation faces and improves both focus cylinders; train70 adds four complete faces without losses. Fragmentation and remaining purity failures prevent an unqualified promotion.",
+  "interaction_decision": "Do not stack B1/B3/B5 regressions or B4 no-op with the one retained fitting branch; no pair of independently stable full-pipeline gains supports an interaction experiment.",
+  "holdout_diagnostic": "Run predeclared B2-LM against frozen v4; source and numeric parameter freeze verified before allowing this diagnostic."
+}

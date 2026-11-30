@@ -1,0 +1,238 @@
+{
+  "repository": "danini/multi-x",
+  "commit": "60f71708a0e02a2a9192f59b6509556137b1fa61",
+  "files": [
+    {
+      "path": ".vs/MultiX/v15/.suo",
+      "sha256": "abf18cce71f0cfc0f1e3604474d960add3fec73b786e4775b3809f58cfbc8e62"
+    },
+    {
+      "path": ".vs/MultiX/v15/Browse.VC.db",
+      "sha256": "cb84600f5598fb1497b6c51aaae63568ac42938f251a6b02f77792b2da77039a"
+    },
+    {
+      "path": ".vs/MultiX/v15/Solution.VC.db",
+      "sha256": "9c6b27f85d76d379b8c4df6ee3d28d69d67797400d817285c104fd683ef4a259"
+    },
+    {
+      "path": ".vs/MultiX/v15/ipch/AutoPCH/9fb8da9a67f48187/GCOPTIMIZATION.ipch",
+      "sha256": "8f4bbd0c318750d72baf11e37683a0b9ac1a788fb6b1cf0aea3200f50e6a0e27"
+    },
+    {
+      "path": ".vs/MultiX/v15/ipch/ed92be1599c3971a.ipch",
+      "sha256": "0c60a775c1833d948d04782119b0c5beaa9661fd92b1540298abcb98ea0a794e"
+    },
+    {
+      "path": "CMakeLists.txt",
+      "sha256": "b8d1aab6b213816c9e3e3dcff3ad4cd8d604acaf20495e566dd3a223aefaee34"
+    },
+    {
+      "path": "MultiX.sln",
+      "sha256": "f3dc423374b766afb07d084ca81070ede3631acb5f4a7c4f43392e2bac4de976"
+    },
+    {
+      "path": "README.md",
+      "sha256": "5f4bb1378959e65d223e316ba71771af2fbe7829af35458aec6315910664c023"
+    },
+    {
+      "path": "data/fundamental_matrix/biscuitbookbox/biscuitbookbox.txt",
+      "sha256": "1b02ffc1c31ffe5b0c0f061ab4cc1a69b914ef42378c67a8b5187477ae0e2672"
+    },
+    {
+      "path": "data/fundamental_matrix/biscuitbookbox/biscuitbookbox1.png",
+      "sha256": "02e8218bc6a6f9e7665e4b3172c85ee424fb48cf4f57a00bb8adc3ec6d2f63b5"
+    },
+    {
+      "path": "data/fundamental_matrix/biscuitbookbox/biscuitbookbox2.png",
+      "sha256": "d05755ac53d4585430254bfc44a3dbaf54b8e11025d256e259ccccc9a0c6cb6e"
+    },
+    {
+      "path": "data/fundamental_matrix/cubechips/cubechips.txt",
+      "sha256": "67fd0ca15b609d4e7bd9b92a94beb295b52086b3bd9699b57266aa4d17bf5257"
+    },
+    {
+      "path": "data/fundamental_matrix/cubechips/cubechips1.png",
+      "sha256": "13d9faeb22f5c9182f151f556607b1552239e09f237fe8c9301d72e546ca1a93"
+    },
+    {
+      "path": "data/fundamental_matrix/cubechips/cubechips2.png",
+      "sha256": "cbe7e89df59aebaa432cf817f65b0e63542dd8aa84165ba3c00092bd4c3eeb2b"
+    },
+    {
+      "path": "data/fundamental_matrix/gamebiscuit/gamebiscuit.txt",
+      "sha256": "8364a8c4005cc4d2963f745077d08234c8984e2aa2eecf7687a1468a8440e187"
+    },
+    {
+      "path": "data/fundamental_matrix/gamebiscuit/gamebiscuit1.png",
+      "sha256": "79af1a64c5fd2869cc7426657a880b79970f4ec943263818b7ab6caa634718b7"
+    },
+    {
+      "path": "data/fundamental_matrix/gamebiscuit/gamebiscuit2.png",
+      "sha256": "e12397c52e042f5f7bf92db3879d21384e3a16dd1661db236b5ea6dafeac73c1"
+    },
+    {
+      "path": "data/homography/johnssona/johnssona.txt",
+      "sha256": "cf30a38e9efd66b6565f1eb6b1ef5ce0e8e5200cb321f385934ef6f05ce5f7ce"
+    },
+    {
+      "path": "data/homography/johnssona/johnssona1.png",
+      "sha256": "0633c17f05535618b5bee6a87ffeac800eb86d0c4c22962c35976e9db37acf86"
+    },
+    {
+      "path": "data/homography/johnssona/johnssona2.png",
+      "sha256": "fb233dbaf32328c96530b327a02bff97590ac5a22aa5942c403ae49a9350c9c4"
+    },
+    {
+      "path": "data/homography/oldclassicswing/oldclassicswing.txt",
+      "sha256": "cdb6b016cb4d5d87485e49ce505c1e5cdf9b7d9016da47c3162d6236ab12ecba"
+    },
+    {
+      "path": "data/homography/oldclassicswing/oldclassicswing1.png",
+      "sha256": "0cb340c783a8f58ca51771453e0e24df3ee139b3a09016b537de7641458b0eeb"
+    },
+    {
+      "path": "data/homography/oldclassicswing/oldclassicswing2.png",
+      "sha256": "eaf031d46c0d421d9bf9dcf36d2d5f79be8929d4c734bccd0f72ae4bceb2c8ca"
+    },
+    {
+      "path": "data/homography/sene/sene.txt",
+      "sha256": "e48cacc1e018942342c4d2a6d40421fbfbc6399e636a73d876a2b411944671ad"
+    },
+    {
+      "path": "data/homography/sene/sene1.png",
+      "sha256": "937cbe55f838feb1ea527051a95a595f3a81753cdfde91036f3a20c03ffd221f"
+    },
+    {
+      "path": "data/homography/sene/sene2.png",
+      "sha256": "525f732cf5b6180d778701ffa2477abc81f5087ed6cc951a498a9e2ec6016fe4"
+    },
+    {
+      "path": "data/motion/articulated/articulated.avi",
+      "sha256": "bdab222b6aa3593b5139433b9f57bc2ad75e5eb6c2af268e54595664dad52daa"
+    },
+    {
+      "path": "data/motion/articulated/articulated.txt",
+      "sha256": "b3f76757c44be2f608a98c32008c473b2b339c94301612bd1f0f069c5d194ac1"
+    },
+    {
+      "path": "data/motion/cars10/cars10.avi",
+      "sha256": "39c7aa5a6f87bbd48c93f25c01d0427d20435824fb94addaee7264dfe12fbcb7"
+    },
+    {
+      "path": "data/motion/cars10/cars10.txt",
+      "sha256": "e80ec5f5441c3d136d6fe186ec746d083517b89f2689c2a2df953dfb1143e247"
+    },
+    {
+      "path": "data/motion/cars2/cars2.avi",
+      "sha256": "242070700be24885a54878e8272ad068d77b089fdb428518f5683e9e4403f92d"
+    },
+    {
+      "path": "data/motion/cars2/cars2.txt",
+      "sha256": "d704f71d613028014cc981c24134808cc4dba8542e5a217778a2e055b2be3234"
+    },
+    {
+      "path": "include/GCoptimization.cpp",
+      "sha256": "4fa1ca3f0cd9e493ab2dbd562445009f52ff3c8bc08baf5c9dc712db93d4fa03"
+    },
+    {
+      "path": "include/GCoptimization.h",
+      "sha256": "b3800bda7bcb21d56e8af9e4b0573600a8ede03dc08ddbce404b28aeb246727b"
+    },
+    {
+      "path": "include/LinkedBlockList.cpp",
+      "sha256": "a80cc1396553aa27f30cb94455aa31fe5ad943ac94672ecf7c51f8a988a2e68f"
+    },
+    {
+      "path": "include/LinkedBlockList.h",
+      "sha256": "857fe97174457d23f74d626c7877eac84cb3b41287200334cf4442bc568d56e2"
+    },
+    {
+      "path": "include/MultiX.h",
+      "sha256": "7ebdcc980b4986a5ffbd6a093306cc715e45a2902116818766c7d4d6588c4221"
+    },
+    {
+      "path": "include/block.h",
+      "sha256": "fbd89761dd94bfa0c7542237748dfdd65c44c4ff9754f320cbf2a2e55a5984a8"
+    },
+    {
+      "path": "include/energy.h",
+      "sha256": "a59a8c7c4d3aca13487e13522a223e3598ebb2a134955b6b8bb8efda9c6b9186"
+    },
+    {
+      "path": "include/estimator.h",
+      "sha256": "6c861433498b77baab80c8d2cf6dfecfc73a799dae0d7d879692aebca2e77a73"
+    },
+    {
+      "path": "include/fundamental_estimator.cpp",
+      "sha256": "7369215a4f571072807650c1d6250de5fc745725c2c08cf5696625724db776da"
+    },
+    {
+      "path": "include/graph.cpp",
+      "sha256": "d627696e821b4fd1d6ec38ae7a104a90e1528804fa6cf9d04258f5105cd5dcdd"
+    },
+    {
+      "path": "include/graph.h",
+      "sha256": "a2ce4153764032abcca4ddcd60453d523071abda3780bfeb7a229dbf02e9a716"
+    },
+    {
+      "path": "include/helpers.h",
+      "sha256": "49648601a49c6ee12e284ae74d726cd4a6f4b2e36f9f6db905f851d7a9b44717"
+    },
+    {
+      "path": "include/homography_estimator.cpp",
+      "sha256": "898e1b7f0803485b3f38212a73c90b125d9b1aea1d470e055b48a6dfddf6f74f"
+    },
+    {
+      "path": "include/line_estimator.cpp",
+      "sha256": "253e165f19b5d7e1b252044668dce08c289008d1cc47e9b71556b3d7b9b4f107"
+    },
+    {
+      "path": "include/line_segment_estimator.cpp",
+      "sha256": "44a84b7319cf2b98dd89c0580d7f177b3a341e17024bcc9d62677140a335c7bd"
+    },
+    {
+      "path": "include/maxflow.cpp",
+      "sha256": "757c651eb4872e4eb5837240382d89870ed5bf4334cd0cf5361b5029f0c02603"
+    },
+    {
+      "path": "include/mean_shift.cpp",
+      "sha256": "99876e45d14c661a56c3622c3fa1c1ee56afad40d651c42fea6091ba3cf1ca8e"
+    },
+    {
+      "path": "include/mean_shift.h",
+      "sha256": "7239d5e6c85e57d0d7d1a229faa8fafa85f447bf234d26f1eb4914b751d9920a"
+    },
+    {
+      "path": "include/model.h",
+      "sha256": "501cc30fe3c473162be1378888a7088c42806773f527ff464b3addb8ecaa0ac1"
+    },
+    {
+      "path": "include/motion_estimator.cpp",
+      "sha256": "7d74b8c3207336f45dfb5f635cf4361ae3f625b58c2a23d08a2e3c4066adb318"
+    },
+    {
+      "path": "include/napsac_sampler.h",
+      "sha256": "46061b53479932efd4759291d225ac77b9bb147d1dcdbf6939cee651b4e43738"
+    },
+    {
+      "path": "include/quality_measurement.h",
+      "sha256": "c7001e92beacf995ff124cc6b9beaf707cfedc5ee22e2223241e9ff975a11412"
+    },
+    {
+      "path": "include/random.h",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "include/sampler.h",
+      "sha256": "ec97e5fe21961a46475c66f1572d8babcc5219b0ecfa7bdc3eede0405d4f0cf4"
+    },
+    {
+      "path": "include/uniform_sampler.h",
+      "sha256": "b12930207c942585387c5da9898733bfbdf637db7d93ade3591d69c51835240e"
+    },
+    {
+      "path": "src/main.cpp",
+      "sha256": "fe67cc7f1548b82c9d230442261bd14e41ee1d1e05c1caadceb1bc700b5f3d21"
+    }
+  ]
+}

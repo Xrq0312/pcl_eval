@@ -1,0 +1,2522 @@
+[
+  {
+    "case": "seed_1337\\b1\\scene_000006",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 3.3881317890172014e-20
+  },
+  {
+    "case": "seed_1337\\b1\\scene_000013",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.726387298974779e-20
+  },
+  {
+    "case": "seed_1337\\b1\\scene_000020",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 3.6531604572791914e-20
+  },
+  {
+    "case": "seed_1337\\b1\\scene_000026",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 5.590417451878382e-20
+  },
+  {
+    "case": "seed_1337\\b1\\scene_000033",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.3820401325637978e-18
+  },
+  {
+    "case": "seed_1337\\b1\\scene_000040",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.439454888092385e-19
+  },
+  {
+    "case": "seed_1337\\b1\\scene_000046",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.0164395367051604e-20
+  },
+  {
+    "case": "seed_1337\\b1\\scene_000053",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 8.966690779634023e-18
+  },
+  {
+    "case": "seed_1337\\b1\\scene_000060",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.1858461261560205e-19
+  },
+  {
+    "case": "seed_1337\\b1\\scene_000065",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 6.437450399132683e-20
+  },
+  {
+    "case": "seed_1337\\b1\\scene_000071",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 3.8285889215894375e-19
+  },
+  {
+    "case": "seed_1337\\b1\\scene_000077",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.202285662861181e-20
+  },
+  {
+    "case": "seed_1337\\b1\\scene_000083",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.1843374979300053e-18
+  },
+  {
+    "case": "seed_1337\\b1\\scene_000090",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 7.388244882425635e-19
+  },
+  {
+    "case": "seed_1337\\b1\\scene_000100",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.1384122811097797e-18
+  },
+  {
+    "case": "seed_1337\\b2_confidence\\scene_000006",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.0328790734103208e-20
+  },
+  {
+    "case": "seed_1337\\b2_confidence\\scene_000013",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 7.623296525288703e-20
+  },
+  {
+    "case": "seed_1337\\b2_confidence\\scene_000020",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 4.736229392325498e-20
+  },
+  {
+    "case": "seed_1337\\b2_confidence\\scene_000026",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.1175823681357508e-20
+  },
+  {
+    "case": "seed_1337\\b2_confidence\\scene_000033",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.3820401325637978e-18
+  },
+  {
+    "case": "seed_1337\\b2_confidence\\scene_000040",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 4.607859233063394e-19
+  },
+  {
+    "case": "seed_1337\\b2_confidence\\scene_000046",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.3552527156068805e-20
+  },
+  {
+    "case": "seed_1337\\b2_confidence\\scene_000053",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 6.545870616381233e-18
+  },
+  {
+    "case": "seed_1337\\b2_confidence\\scene_000060",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.1858461261560205e-19
+  },
+  {
+    "case": "seed_1337\\b2_confidence\\scene_000065",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.6940658945086007e-19
+  },
+  {
+    "case": "seed_1337\\b2_confidence\\scene_000071",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 4.37069000783219e-19
+  },
+  {
+    "case": "seed_1337\\b2_confidence\\scene_000077",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 6.3527471044072525e-21
+  },
+  {
+    "case": "seed_1337\\b2_confidence\\scene_000083",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.1843374979300053e-18
+  },
+  {
+    "case": "seed_1337\\b2_confidence\\scene_000090",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 7.453889935837843e-20
+  },
+  {
+    "case": "seed_1337\\b2_confidence\\scene_000100",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 7.024020715106286e-19
+  },
+  {
+    "case": "seed_1337\\b2_huber\\scene_000006",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.0328790734103208e-20
+  },
+  {
+    "case": "seed_1337\\b2_huber\\scene_000013",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 7.612708613448024e-20
+  },
+  {
+    "case": "seed_1337\\b2_huber\\scene_000020",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.1566880095635262e-20
+  },
+  {
+    "case": "seed_1337\\b2_huber\\scene_000026",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.1175823681357508e-20
+  },
+  {
+    "case": "seed_1337\\b2_huber\\scene_000033",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.3820401325637978e-18
+  },
+  {
+    "case": "seed_1337\\b2_huber\\scene_000040",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 8.843023969334896e-19
+  },
+  {
+    "case": "seed_1337\\b2_huber\\scene_000046",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.164670302474663e-20
+  },
+  {
+    "case": "seed_1337\\b2_huber\\scene_000053",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.0415964152386131e-17
+  },
+  {
+    "case": "seed_1337\\b2_huber\\scene_000060",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.1858461261560205e-19
+  },
+  {
+    "case": "seed_1337\\b2_huber\\scene_000065",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.303929616531697e-19
+  },
+  {
+    "case": "seed_1337\\b2_huber\\scene_000071",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 3.4897757426877174e-19
+  },
+  {
+    "case": "seed_1337\\b2_huber\\scene_000077",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 8.470329472543003e-21
+  },
+  {
+    "case": "seed_1337\\b2_huber\\scene_000083",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.355280988958989e-19
+  },
+  {
+    "case": "seed_1337\\b2_huber\\scene_000090",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.6835062560200303e-19
+  },
+  {
+    "case": "seed_1337\\b2_huber\\scene_000100",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.490276864927643e-19
+  },
+  {
+    "case": "seed_1337\\b2_lm\\scene_000006",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.0328790734103208e-20
+  },
+  {
+    "case": "seed_1337\\b2_lm\\scene_000013",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 8.433271781100628e-20
+  },
+  {
+    "case": "seed_1337\\b2_lm\\scene_000020",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.5144436244927107e-20
+  },
+  {
+    "case": "seed_1337\\b2_lm\\scene_000026",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.3552527156068805e-20
+  },
+  {
+    "case": "seed_1337\\b2_lm\\scene_000033",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.3820401325637978e-18
+  },
+  {
+    "case": "seed_1337\\b2_lm\\scene_000040",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.071207314273578e-18
+  },
+  {
+    "case": "seed_1337\\b2_lm\\scene_000046",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.376428539288238e-20
+  },
+  {
+    "case": "seed_1337\\b2_lm\\scene_000053",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 3.130633773051894e-18
+  },
+  {
+    "case": "seed_1337\\b2_lm\\scene_000060",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.1858461261560205e-19
+  },
+  {
+    "case": "seed_1337\\b2_lm\\scene_000065",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 6.183340514956392e-19
+  },
+  {
+    "case": "seed_1337\\b2_lm\\scene_000071",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.0842021724855044e-19
+  },
+  {
+    "case": "seed_1337\\b2_lm\\scene_000077",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.0117032497289633e-21
+  },
+  {
+    "case": "seed_1337\\b2_lm\\scene_000083",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.1843374979300053e-18
+  },
+  {
+    "case": "seed_1337\\b2_lm\\scene_000090",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 9.698527246061739e-20
+  },
+  {
+    "case": "seed_1337\\b2_lm\\scene_000100",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 7.024020715106286e-19
+  },
+  {
+    "case": "seed_1337\\b3\\scene_000006",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 5.082197683525802e-20
+  },
+  {
+    "case": "seed_1337\\b3\\scene_000013",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.0376153603865179e-20
+  },
+  {
+    "case": "seed_1337\\b3\\scene_000020",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.766257404499835e-20
+  },
+  {
+    "case": "seed_1337\\b3\\scene_000026",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 6.619512851955604e-20
+  },
+  {
+    "case": "seed_1337\\b3\\scene_000033",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.3820401325637978e-18
+  },
+  {
+    "case": "seed_1337\\b3\\scene_000040",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.7618285302889447e-19
+  },
+  {
+    "case": "seed_1337\\b3\\scene_000046",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.4823076576950256e-20
+  },
+  {
+    "case": "seed_1337\\b3\\scene_000053",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.9989977555201488e-18
+  },
+  {
+    "case": "seed_1337\\b3\\scene_000060",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.8986772908297176e-19
+  },
+  {
+    "case": "seed_1337\\b3\\scene_000065",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 7.623296525288703e-20
+  },
+  {
+    "case": "seed_1337\\b3\\scene_000071",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 5.293955920339377e-19
+  },
+  {
+    "case": "seed_1337\\b3\\scene_000077",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 3.3881317890172014e-20
+  },
+  {
+    "case": "seed_1337\\b3\\scene_000083",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.1843374979300053e-18
+  },
+  {
+    "case": "seed_1337\\b3\\scene_000090",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 9.486769009248164e-20
+  },
+  {
+    "case": "seed_1337\\b3\\scene_000100",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 9.893344823930228e-19
+  },
+  {
+    "case": "seed_1337\\b4\\scene_000006",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.1434944787933055e-19
+  },
+  {
+    "case": "seed_1337\\b4\\scene_000013",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.0376153603865179e-20
+  },
+  {
+    "case": "seed_1337\\b4\\scene_000020",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 4.743384504624082e-20
+  },
+  {
+    "case": "seed_1337\\b4\\scene_000026",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 5.590417451878382e-20
+  },
+  {
+    "case": "seed_1337\\b4\\scene_000033",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.3820401325637978e-18
+  },
+  {
+    "case": "seed_1337\\b4\\scene_000040",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 4.092863201132779e-18
+  },
+  {
+    "case": "seed_1337\\b4\\scene_000046",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.0164395367051604e-20
+  },
+  {
+    "case": "seed_1337\\b4\\scene_000053",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 7.724940478959219e-18
+  },
+  {
+    "case": "seed_1337\\b4\\scene_000060",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.1858461261560205e-19
+  },
+  {
+    "case": "seed_1337\\b4\\scene_000065",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.3552527156068805e-19
+  },
+  {
+    "case": "seed_1337\\b4\\scene_000071",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.1819568721270777e-18
+  },
+  {
+    "case": "seed_1337\\b4\\scene_000077",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 8.470329472543003e-21
+  },
+  {
+    "case": "seed_1337\\b4\\scene_000083",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.3513105220187343e-19
+  },
+  {
+    "case": "seed_1337\\b4\\scene_000090",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.0328790734103208e-19
+  },
+  {
+    "case": "seed_1337\\b4\\scene_000100",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 7.024020715106286e-19
+  },
+  {
+    "case": "seed_1337\\b5\\scene_000006",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 6.945670167485263e-20
+  },
+  {
+    "case": "seed_1337\\b5\\scene_000013",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.3552527156068805e-19
+  },
+  {
+    "case": "seed_1337\\b5\\scene_000020",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 5.421010862427522e-19
+  },
+  {
+    "case": "seed_1337\\b5\\scene_000026",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.584894597263852e-19
+  },
+  {
+    "case": "seed_1337\\b5\\scene_000033",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 7.908111353802962e-19
+  },
+  {
+    "case": "seed_1337\\b5\\scene_000040",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.5549160667149868e-18
+  },
+  {
+    "case": "seed_1337\\b5\\scene_000046",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 6.2341624917916505e-19
+  },
+  {
+    "case": "seed_1337\\b5\\scene_000053",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 3.4330245352216793e-18
+  },
+  {
+    "case": "seed_1337\\b5\\scene_000060",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 8.673617379884035e-19
+  },
+  {
+    "case": "seed_1337\\b5\\scene_000065",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 6.505213034913027e-19
+  },
+  {
+    "case": "seed_1337\\b5\\scene_000071",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 5.800481622797449e-18
+  },
+  {
+    "case": "seed_1337\\b5\\scene_000077",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 5.421010862427522e-19
+  },
+  {
+    "case": "seed_1337\\b5\\scene_000083",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 3.2526065174565133e-19
+  },
+  {
+    "case": "seed_1337\\b5\\scene_000090",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 8.673617379884035e-19
+  },
+  {
+    "case": "seed_1337\\b5\\scene_000100",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.1189058571158357e-18
+  },
+  {
+    "case": "seed_1337\\control\\scene_000006",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.1434944787933055e-19
+  },
+  {
+    "case": "seed_1337\\control\\scene_000013",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.0376153603865179e-20
+  },
+  {
+    "case": "seed_1337\\control\\scene_000020",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 4.743384504624082e-20
+  },
+  {
+    "case": "seed_1337\\control\\scene_000026",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 5.590417451878382e-20
+  },
+  {
+    "case": "seed_1337\\control\\scene_000033",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.3820401325637978e-18
+  },
+  {
+    "case": "seed_1337\\control\\scene_000040",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 4.092863201132779e-18
+  },
+  {
+    "case": "seed_1337\\control\\scene_000046",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.0164395367051604e-20
+  },
+  {
+    "case": "seed_1337\\control\\scene_000053",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 7.724940478959219e-18
+  },
+  {
+    "case": "seed_1337\\control\\scene_000060",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.1858461261560205e-19
+  },
+  {
+    "case": "seed_1337\\control\\scene_000065",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.3552527156068805e-19
+  },
+  {
+    "case": "seed_1337\\control\\scene_000071",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.1819568721270777e-18
+  },
+  {
+    "case": "seed_1337\\control\\scene_000077",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 8.470329472543003e-21
+  },
+  {
+    "case": "seed_1337\\control\\scene_000083",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.3513105220187343e-19
+  },
+  {
+    "case": "seed_1337\\control\\scene_000090",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.0328790734103208e-19
+  },
+  {
+    "case": "seed_1337\\control\\scene_000100",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 7.024020715106286e-19
+  },
+  {
+    "case": "seed_2027\\b1\\scene_000006",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 4.489274620447792e-20
+  },
+  {
+    "case": "seed_2027\\b1\\scene_000013",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.0376153603865179e-20
+  },
+  {
+    "case": "seed_2027\\b1\\scene_000020",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 6.776263578034403e-20
+  },
+  {
+    "case": "seed_2027\\b1\\scene_000026",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 4.206213414832146e-21
+  },
+  {
+    "case": "seed_2027\\b1\\scene_000033",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.3820401325637978e-18
+  },
+  {
+    "case": "seed_2027\\b1\\scene_000040",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.7545511444709847e-18
+  },
+  {
+    "case": "seed_2027\\b1\\scene_000046",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.0164395367051604e-20
+  },
+  {
+    "case": "seed_2027\\b1\\scene_000053",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.0164395367051604e-18
+  },
+  {
+    "case": "seed_2027\\b1\\scene_000060",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.1858461261560205e-19
+  },
+  {
+    "case": "seed_2027\\b1\\scene_000065",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.2112571145736495e-19
+  },
+  {
+    "case": "seed_2027\\b1\\scene_000071",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.439454888092385e-19
+  },
+  {
+    "case": "seed_2027\\b1\\scene_000077",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 3.049318610115481e-20
+  },
+  {
+    "case": "seed_2027\\b1\\scene_000083",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 4.055964328368014e-19
+  },
+  {
+    "case": "seed_2027\\b1\\scene_000090",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 6.786851489875081e-20
+  },
+  {
+    "case": "seed_2027\\b1\\scene_000100",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 7.024020715106286e-19
+  },
+  {
+    "case": "seed_2027\\b2_confidence\\scene_000006",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.0328790734103208e-20
+  },
+  {
+    "case": "seed_2027\\b2_confidence\\scene_000013",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 8.004461351553138e-20
+  },
+  {
+    "case": "seed_2027\\b2_confidence\\scene_000020",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.0328790734103208e-20
+  },
+  {
+    "case": "seed_2027\\b2_confidence\\scene_000026",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.1858461261560205e-20
+  },
+  {
+    "case": "seed_2027\\b2_confidence\\scene_000033",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 8.816554189733199e-19
+  },
+  {
+    "case": "seed_2027\\b2_confidence\\scene_000040",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.81603863891322e-18
+  },
+  {
+    "case": "seed_2027\\b2_confidence\\scene_000046",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.3552527156068805e-20
+  },
+  {
+    "case": "seed_2027\\b2_confidence\\scene_000053",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.6127507315721878e-18
+  },
+  {
+    "case": "seed_2027\\b2_confidence\\scene_000060",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.028086239729907e-19
+  },
+  {
+    "case": "seed_2027\\b2_confidence\\scene_000065",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.168404344971009e-19
+  },
+  {
+    "case": "seed_2027\\b2_confidence\\scene_000071",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.4907779871675686e-19
+  },
+  {
+    "case": "seed_2027\\b2_confidence\\scene_000077",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 5.421010862427522e-20
+  },
+  {
+    "case": "seed_2027\\b2_confidence\\scene_000083",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.1843374979300053e-18
+  },
+  {
+    "case": "seed_2027\\b2_confidence\\scene_000090",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 3.5914196963582334e-19
+  },
+  {
+    "case": "seed_2027\\b2_confidence\\scene_000100",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 4.1589317710186147e-19
+  },
+  {
+    "case": "seed_2027\\b2_huber\\scene_000006",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.0328790734103208e-20
+  },
+  {
+    "case": "seed_2027\\b2_huber\\scene_000013",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 7.948874814389575e-20
+  },
+  {
+    "case": "seed_2027\\b2_huber\\scene_000020",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.8683528495735236e-20
+  },
+  {
+    "case": "seed_2027\\b2_huber\\scene_000026",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.1175823681357508e-20
+  },
+  {
+    "case": "seed_2027\\b2_huber\\scene_000033",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 5.320425699941074e-20
+  },
+  {
+    "case": "seed_2027\\b2_huber\\scene_000040",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 7.047314121155779e-19
+  },
+  {
+    "case": "seed_2027\\b2_huber\\scene_000046",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.164670302474663e-20
+  },
+  {
+    "case": "seed_2027\\b2_huber\\scene_000053",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.3738874404464751e-18
+  },
+  {
+    "case": "seed_2027\\b2_huber\\scene_000060",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.1578940388966286e-18
+  },
+  {
+    "case": "seed_2027\\b2_huber\\scene_000065",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 6.776263578034403e-20
+  },
+  {
+    "case": "seed_2027\\b2_huber\\scene_000071",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 3.2526065174565133e-19
+  },
+  {
+    "case": "seed_2027\\b2_huber\\scene_000077",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.1858461261560205e-20
+  },
+  {
+    "case": "seed_2027\\b2_huber\\scene_000083",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.1843374979300053e-18
+  },
+  {
+    "case": "seed_2027\\b2_huber\\scene_000090",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 4.828087799349512e-20
+  },
+  {
+    "case": "seed_2027\\b2_huber\\scene_000100",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 4.142838145020783e-18
+  },
+  {
+    "case": "seed_2027\\b2_lm\\scene_000006",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.0328790734103208e-20
+  },
+  {
+    "case": "seed_2027\\b2_lm\\scene_000013",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 7.948874814389575e-20
+  },
+  {
+    "case": "seed_2027\\b2_lm\\scene_000020",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 5.0094057896211356e-21
+  },
+  {
+    "case": "seed_2027\\b2_lm\\scene_000026",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.3552527156068805e-20
+  },
+  {
+    "case": "seed_2027\\b2_lm\\scene_000033",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.3820401325637978e-18
+  },
+  {
+    "case": "seed_2027\\b2_lm\\scene_000040",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.618390598199856e-18
+  },
+  {
+    "case": "seed_2027\\b2_lm\\scene_000046",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.376428539288238e-20
+  },
+  {
+    "case": "seed_2027\\b2_lm\\scene_000053",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.4530074152484538e-18
+  },
+  {
+    "case": "seed_2027\\b2_lm\\scene_000060",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 6.511565782017434e-20
+  },
+  {
+    "case": "seed_2027\\b2_lm\\scene_000065",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 6.098637220230962e-20
+  },
+  {
+    "case": "seed_2027\\b2_lm\\scene_000071",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.20003392802253e-18
+  },
+  {
+    "case": "seed_2027\\b2_lm\\scene_000077",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 3.1763735522036263e-21
+  },
+  {
+    "case": "seed_2027\\b2_lm\\scene_000083",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.1843374979300053e-18
+  },
+  {
+    "case": "seed_2027\\b2_lm\\scene_000090",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.7597392212729173e-19
+  },
+  {
+    "case": "seed_2027\\b2_lm\\scene_000100",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 4.87890977618477e-19
+  },
+  {
+    "case": "seed_2027\\b3\\scene_000006",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 4.0657581468206416e-20
+  },
+  {
+    "case": "seed_2027\\b3\\scene_000013",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 8.017696241353987e-20
+  },
+  {
+    "case": "seed_2027\\b3\\scene_000020",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 3.599972743892032e-20
+  },
+  {
+    "case": "seed_2027\\b3\\scene_000026",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 6.340008522973936e-20
+  },
+  {
+    "case": "seed_2027\\b3\\scene_000033",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.3820401325637978e-18
+  },
+  {
+    "case": "seed_2027\\b3\\scene_000040",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.2281977735187355e-18
+  },
+  {
+    "case": "seed_2027\\b3\\scene_000046",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.4823076576950256e-20
+  },
+  {
+    "case": "seed_2027\\b3\\scene_000053",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 8.199278929421627e-18
+  },
+  {
+    "case": "seed_2027\\b3\\scene_000060",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.9164120431628545e-19
+  },
+  {
+    "case": "seed_2027\\b3\\scene_000065",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 4.2351647362715017e-20
+  },
+  {
+    "case": "seed_2027\\b3\\scene_000071",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.168404344971009e-19
+  },
+  {
+    "case": "seed_2027\\b3\\scene_000077",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.371692252312041e-20
+  },
+  {
+    "case": "seed_2027\\b3\\scene_000083",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.1843374979300053e-18
+  },
+  {
+    "case": "seed_2027\\b3\\scene_000090",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 3.3881317890172014e-20
+  },
+  {
+    "case": "seed_2027\\b3\\scene_000100",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.4836064804680154e-18
+  },
+  {
+    "case": "seed_2027\\b4\\scene_000006",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 3.049318610115481e-20
+  },
+  {
+    "case": "seed_2027\\b4\\scene_000013",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.4869398691253225e-20
+  },
+  {
+    "case": "seed_2027\\b4\\scene_000020",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 3.3881317890172014e-20
+  },
+  {
+    "case": "seed_2027\\b4\\scene_000026",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 4.206213414832146e-21
+  },
+  {
+    "case": "seed_2027\\b4\\scene_000033",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.9309704219437878e-19
+  },
+  {
+    "case": "seed_2027\\b4\\scene_000040",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.4301375256725877e-18
+  },
+  {
+    "case": "seed_2027\\b4\\scene_000046",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.0164395367051604e-20
+  },
+  {
+    "case": "seed_2027\\b4\\scene_000053",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 9.865180978434022e-18
+  },
+  {
+    "case": "seed_2027\\b4\\scene_000060",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.965938804370136e-20
+  },
+  {
+    "case": "seed_2027\\b4\\scene_000065",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.031290886634219e-19
+  },
+  {
+    "case": "seed_2027\\b4\\scene_000071",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 8.809142651444724e-20
+  },
+  {
+    "case": "seed_2027\\b4\\scene_000077",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 6.3527471044072525e-21
+  },
+  {
+    "case": "seed_2027\\b4\\scene_000083",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.1843374979300053e-18
+  },
+  {
+    "case": "seed_2027\\b4\\scene_000090",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.6559776852342655e-19
+  },
+  {
+    "case": "seed_2027\\b4\\scene_000100",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.329340604949326e-18
+  },
+  {
+    "case": "seed_2027\\b5\\scene_000006",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.0328790734103208e-19
+  },
+  {
+    "case": "seed_2027\\b5\\scene_000013",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.6263032587282567e-19
+  },
+  {
+    "case": "seed_2027\\b5\\scene_000020",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 4.0657581468206416e-19
+  },
+  {
+    "case": "seed_2027\\b5\\scene_000026",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 7.819255612402515e-20
+  },
+  {
+    "case": "seed_2027\\b5\\scene_000033",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 6.505213034913027e-19
+  },
+  {
+    "case": "seed_2027\\b5\\scene_000040",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 7.589415207398531e-19
+  },
+  {
+    "case": "seed_2027\\b5\\scene_000046",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 6.2341624917916505e-19
+  },
+  {
+    "case": "seed_2027\\b5\\scene_000053",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 7.860465750519907e-19
+  },
+  {
+    "case": "seed_2027\\b5\\scene_000060",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.1113254247711182e-18
+  },
+  {
+    "case": "seed_2027\\b5\\scene_000065",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 7.589415207398531e-19
+  },
+  {
+    "case": "seed_2027\\b5\\scene_000071",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.0842021724855044e-18
+  },
+  {
+    "case": "seed_2027\\b5\\scene_000077",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.927345865710862e-18
+  },
+  {
+    "case": "seed_2027\\b5\\scene_000083",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.1843374979300053e-18
+  },
+  {
+    "case": "seed_2027\\b5\\scene_000090",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 4.336808689942018e-19
+  },
+  {
+    "case": "seed_2027\\b5\\scene_000100",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.194238849862265e-18
+  },
+  {
+    "case": "seed_2027\\control\\scene_000006",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 3.049318610115481e-20
+  },
+  {
+    "case": "seed_2027\\control\\scene_000013",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.4869398691253225e-20
+  },
+  {
+    "case": "seed_2027\\control\\scene_000020",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 3.3881317890172014e-20
+  },
+  {
+    "case": "seed_2027\\control\\scene_000026",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 4.206213414832146e-21
+  },
+  {
+    "case": "seed_2027\\control\\scene_000033",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.9309704219437878e-19
+  },
+  {
+    "case": "seed_2027\\control\\scene_000040",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.4301375256725877e-18
+  },
+  {
+    "case": "seed_2027\\control\\scene_000046",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.0164395367051604e-20
+  },
+  {
+    "case": "seed_2027\\control\\scene_000053",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 9.865180978434022e-18
+  },
+  {
+    "case": "seed_2027\\control\\scene_000060",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.965938804370136e-20
+  },
+  {
+    "case": "seed_2027\\control\\scene_000065",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.031290886634219e-19
+  },
+  {
+    "case": "seed_2027\\control\\scene_000071",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 8.809142651444724e-20
+  },
+  {
+    "case": "seed_2027\\control\\scene_000077",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 6.3527471044072525e-21
+  },
+  {
+    "case": "seed_2027\\control\\scene_000083",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.1843374979300053e-18
+  },
+  {
+    "case": "seed_2027\\control\\scene_000090",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.6559776852342655e-19
+  },
+  {
+    "case": "seed_2027\\control\\scene_000100",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.329340604949326e-18
+  },
+  {
+    "case": "seed_7331\\b1\\scene_000006",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 5.929230630780102e-20
+  },
+  {
+    "case": "seed_7331\\b1\\scene_000013",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.0376153603865179e-20
+  },
+  {
+    "case": "seed_7331\\b1\\scene_000020",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.8403941448692313e-20
+  },
+  {
+    "case": "seed_7331\\b1\\scene_000026",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.1175823681357508e-20
+  },
+  {
+    "case": "seed_7331\\b1\\scene_000033",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.3820401325637978e-18
+  },
+  {
+    "case": "seed_7331\\b1\\scene_000040",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 4.7366082410460475e-18
+  },
+  {
+    "case": "seed_7331\\b1\\scene_000046",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.0164395367051604e-20
+  },
+  {
+    "case": "seed_7331\\b1\\scene_000053",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 6.027486452661601e-18
+  },
+  {
+    "case": "seed_7331\\b1\\scene_000060",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.2988191454960628e-18
+  },
+  {
+    "case": "seed_7331\\b1\\scene_000065",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.2874900798265365e-19
+  },
+  {
+    "case": "seed_7331\\b1\\scene_000071",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 4.472333961502706e-19
+  },
+  {
+    "case": "seed_7331\\b1\\scene_000077",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.3552527156068805e-20
+  },
+  {
+    "case": "seed_7331\\b1\\scene_000083",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 3.3688088499079626e-19
+  },
+  {
+    "case": "seed_7331\\b1\\scene_000090",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.7734752333136913e-19
+  },
+  {
+    "case": "seed_7331\\b1\\scene_000100",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.927345865710862e-18
+  },
+  {
+    "case": "seed_7331\\b2_confidence\\scene_000006",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.0328790734103208e-20
+  },
+  {
+    "case": "seed_7331\\b2_confidence\\scene_000013",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 7.948874814389575e-20
+  },
+  {
+    "case": "seed_7331\\b2_confidence\\scene_000020",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 6.226105752625384e-20
+  },
+  {
+    "case": "seed_7331\\b2_confidence\\scene_000026",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.879912020664621e-20
+  },
+  {
+    "case": "seed_7331\\b2_confidence\\scene_000033",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.3820401325637978e-18
+  },
+  {
+    "case": "seed_7331\\b2_confidence\\scene_000040",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 4.143685177968037e-18
+  },
+  {
+    "case": "seed_7331\\b2_confidence\\scene_000046",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.3552527156068805e-20
+  },
+  {
+    "case": "seed_7331\\b2_confidence\\scene_000053",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.2971533529536625e-18
+  },
+  {
+    "case": "seed_7331\\b2_confidence\\scene_000060",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.056038326989299e-18
+  },
+  {
+    "case": "seed_7331\\b2_confidence\\scene_000065",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.8737956980041225e-19
+  },
+  {
+    "case": "seed_7331\\b2_confidence\\scene_000071",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 4.336808689942018e-19
+  },
+  {
+    "case": "seed_7331\\b2_confidence\\scene_000077",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 6.776263578034403e-21
+  },
+  {
+    "case": "seed_7331\\b2_confidence\\scene_000083",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.328017115969241e-19
+  },
+  {
+    "case": "seed_7331\\b2_confidence\\scene_000090",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 6.844026213814747e-19
+  },
+  {
+    "case": "seed_7331\\b2_confidence\\scene_000100",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 3.841717932271879e-18
+  },
+  {
+    "case": "seed_7331\\b2_huber\\scene_000006",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.0328790734103208e-20
+  },
+  {
+    "case": "seed_7331\\b2_huber\\scene_000013",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 7.948874814389575e-20
+  },
+  {
+    "case": "seed_7331\\b2_huber\\scene_000020",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 8.662235374655306e-21
+  },
+  {
+    "case": "seed_7331\\b2_huber\\scene_000026",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.1175823681357508e-20
+  },
+  {
+    "case": "seed_7331\\b2_huber\\scene_000033",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 9.856287132487852e-19
+  },
+  {
+    "case": "seed_7331\\b2_huber\\scene_000040",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.4592683615297086e-17
+  },
+  {
+    "case": "seed_7331\\b2_huber\\scene_000046",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.164670302474663e-20
+  },
+  {
+    "case": "seed_7331\\b2_huber\\scene_000053",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 3.984442983884229e-18
+  },
+  {
+    "case": "seed_7331\\b2_huber\\scene_000060",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.7237120476625012e-19
+  },
+  {
+    "case": "seed_7331\\b2_huber\\scene_000065",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.8737956980041225e-19
+  },
+  {
+    "case": "seed_7331\\b2_huber\\scene_000071",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.7618285302889447e-19
+  },
+  {
+    "case": "seed_7331\\b2_huber\\scene_000077",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 6.268043809681823e-20
+  },
+  {
+    "case": "seed_7331\\b2_huber\\scene_000083",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.328546511561275e-19
+  },
+  {
+    "case": "seed_7331\\b2_huber\\scene_000090",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 8.735027268559972e-20
+  },
+  {
+    "case": "seed_7331\\b2_huber\\scene_000100",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 7.024020715106286e-19
+  },
+  {
+    "case": "seed_7331\\b2_lm\\scene_000006",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.0328790734103208e-20
+  },
+  {
+    "case": "seed_7331\\b2_lm\\scene_000013",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.4229491769382203e-19
+  },
+  {
+    "case": "seed_7331\\b2_lm\\scene_000020",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.0085813208859066e-20
+  },
+  {
+    "case": "seed_7331\\b2_lm\\scene_000026",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.3552527156068805e-20
+  },
+  {
+    "case": "seed_7331\\b2_lm\\scene_000033",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 9.856287132487852e-19
+  },
+  {
+    "case": "seed_7331\\b2_lm\\scene_000040",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 8.443224418230866e-18
+  },
+  {
+    "case": "seed_7331\\b2_lm\\scene_000046",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.376428539288238e-20
+  },
+  {
+    "case": "seed_7331\\b2_lm\\scene_000053",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.1819568721270777e-18
+  },
+  {
+    "case": "seed_7331\\b2_lm\\scene_000060",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 7.498359165568694e-19
+  },
+  {
+    "case": "seed_7331\\b2_lm\\scene_000065",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 5.421010862427522e-20
+  },
+  {
+    "case": "seed_7331\\b2_lm\\scene_000071",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.0988134908256411e-18
+  },
+  {
+    "case": "seed_7331\\b2_lm\\scene_000077",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.202285662861181e-20
+  },
+  {
+    "case": "seed_7331\\b2_lm\\scene_000083",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.330134698337377e-19
+  },
+  {
+    "case": "seed_7331\\b2_lm\\scene_000090",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.846030702774449e-19
+  },
+  {
+    "case": "seed_7331\\b2_lm\\scene_000100",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.4432665363550293e-18
+  },
+  {
+    "case": "seed_7331\\b3\\scene_000006",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 4.0657581468206416e-20
+  },
+  {
+    "case": "seed_7331\\b3\\scene_000013",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 8.50209320806504e-20
+  },
+  {
+    "case": "seed_7331\\b3\\scene_000020",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.5994150749478895e-20
+  },
+  {
+    "case": "seed_7331\\b3\\scene_000026",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 7.812720885563346e-20
+  },
+  {
+    "case": "seed_7331\\b3\\scene_000033",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.3820401325637978e-18
+  },
+  {
+    "case": "seed_7331\\b3\\scene_000040",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 8.212831456577696e-18
+  },
+  {
+    "case": "seed_7331\\b3\\scene_000046",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.4823076576950256e-20
+  },
+  {
+    "case": "seed_7331\\b3\\scene_000053",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 3.2017845406212553e-18
+  },
+  {
+    "case": "seed_7331\\b3\\scene_000060",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.1858461261560205e-19
+  },
+  {
+    "case": "seed_7331\\b3\\scene_000065",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 5.421010862427522e-20
+  },
+  {
+    "case": "seed_7331\\b3\\scene_000071",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.3552527156068805e-20
+  },
+  {
+    "case": "seed_7331\\b3\\scene_000077",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.371692252312041e-20
+  },
+  {
+    "case": "seed_7331\\b3\\scene_000083",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.101089891871387e-18
+  },
+  {
+    "case": "seed_7331\\b3\\scene_000090",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 4.743384504624082e-20
+  },
+  {
+    "case": "seed_7331\\b3\\scene_000100",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 3.3093577249225514e-18
+  },
+  {
+    "case": "seed_7331\\b4\\scene_000006",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 8.470329472543003e-20
+  },
+  {
+    "case": "seed_7331\\b4\\scene_000013",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 8.946785505373547e-21
+  },
+  {
+    "case": "seed_7331\\b4\\scene_000020",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 9.196594050364562e-21
+  },
+  {
+    "case": "seed_7331\\b4\\scene_000026",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 5.082197683525802e-21
+  },
+  {
+    "case": "seed_7331\\b4\\scene_000033",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.3820401325637978e-18
+  },
+  {
+    "case": "seed_7331\\b4\\scene_000040",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.3545750892490771e-17
+  },
+  {
+    "case": "seed_7331\\b4\\scene_000046",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.0164395367051604e-20
+  },
+  {
+    "case": "seed_7331\\b4\\scene_000053",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 3.1712913545201005e-18
+  },
+  {
+    "case": "seed_7331\\b4\\scene_000060",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 9.899697571034635e-20
+  },
+  {
+    "case": "seed_7331\\b4\\scene_000065",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 8.809142651444724e-20
+  },
+  {
+    "case": "seed_7331\\b4\\scene_000071",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.9915862172316737e-19
+  },
+  {
+    "case": "seed_7331\\b4\\scene_000077",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 7.623296525288703e-21
+  },
+  {
+    "case": "seed_7331\\b4\\scene_000083",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.188067933281338e-18
+  },
+  {
+    "case": "seed_7331\\b4\\scene_000090",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.0503208545953324e-19
+  },
+  {
+    "case": "seed_7331\\b4\\scene_000100",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 7.024020715106286e-19
+  },
+  {
+    "case": "seed_7331\\b5\\scene_000006",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 3.5236570605778894e-19
+  },
+  {
+    "case": "seed_7331\\b5\\scene_000013",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.168404344971009e-19
+  },
+  {
+    "case": "seed_7331\\b5\\scene_000020",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.168404344971009e-19
+  },
+  {
+    "case": "seed_7331\\b5\\scene_000026",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.6876697204220344e-19
+  },
+  {
+    "case": "seed_7331\\b5\\scene_000033",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 8.673617379884035e-19
+  },
+  {
+    "case": "seed_7331\\b5\\scene_000040",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 9.914785345407602e-19
+  },
+  {
+    "case": "seed_7331\\b5\\scene_000046",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 6.2341624917916505e-19
+  },
+  {
+    "case": "seed_7331\\b5\\scene_000053",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 4.132673749653731e-18
+  },
+  {
+    "case": "seed_7331\\b5\\scene_000060",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.3852447794681098e-18
+  },
+  {
+    "case": "seed_7331\\b5\\scene_000065",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 4.391018798566293e-18
+  },
+  {
+    "case": "seed_7331\\b5\\scene_000071",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.734723475976807e-18
+  },
+  {
+    "case": "seed_7331\\b5\\scene_000077",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 4.336808689942018e-19
+  },
+  {
+    "case": "seed_7331\\b5\\scene_000083",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.8973538018496328e-19
+  },
+  {
+    "case": "seed_7331\\b5\\scene_000090",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 4.607859233063394e-19
+  },
+  {
+    "case": "seed_7331\\b5\\scene_000100",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 2.2164734647276904e-18
+  },
+  {
+    "case": "seed_7331\\control\\scene_000006",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 8.470329472543003e-20
+  },
+  {
+    "case": "seed_7331\\control\\scene_000013",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 8.946785505373547e-21
+  },
+  {
+    "case": "seed_7331\\control\\scene_000020",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 9.196594050364562e-21
+  },
+  {
+    "case": "seed_7331\\control\\scene_000026",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 5.082197683525802e-21
+  },
+  {
+    "case": "seed_7331\\control\\scene_000033",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.3820401325637978e-18
+  },
+  {
+    "case": "seed_7331\\control\\scene_000040",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.3545750892490771e-17
+  },
+  {
+    "case": "seed_7331\\control\\scene_000046",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.0164395367051604e-20
+  },
+  {
+    "case": "seed_7331\\control\\scene_000053",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 3.1712913545201005e-18
+  },
+  {
+    "case": "seed_7331\\control\\scene_000060",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 9.899697571034635e-20
+  },
+  {
+    "case": "seed_7331\\control\\scene_000065",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 8.809142651444724e-20
+  },
+  {
+    "case": "seed_7331\\control\\scene_000071",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.9915862172316737e-19
+  },
+  {
+    "case": "seed_7331\\control\\scene_000077",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 7.623296525288703e-21
+  },
+  {
+    "case": "seed_7331\\control\\scene_000083",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.188067933281338e-18
+  },
+  {
+    "case": "seed_7331\\control\\scene_000090",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 1.0503208545953324e-19
+  },
+  {
+    "case": "seed_7331\\control\\scene_000100",
+    "illegal_support": 0,
+    "illegal_domain": 0,
+    "count_errors": 0,
+    "rmse_error": 7.024020715106286e-19
+  }
+]

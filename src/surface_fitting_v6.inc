@@ -13,7 +13,11 @@ std::vector<int> v6_spatial_sample(const Observations& obs,const std::vector<int
     for(std::size_t j=0;j<std::min<std::size_t>(4096,order.size());++j)sample.push_back(order[j].second);return sample;
 }
 #include "surface_fit_controls_v6.inc"
-struct V6FitEvidence {double arc=0,span=0,normal_reliability=0,contamination=0;};
+struct V6FitEvidence {
+    double arc=0,span=0,normal_reliability=0,contamination=0;
+    // Measurement evidence, not an existence or support-deletion predicate.
+    double sagitta=0,curvature_snr=0;
+};
 V6FitEvidence v6_fit_evidence(const Observations& obs,const std::vector<int>& sample,const PrimitiveModel& model,double noise) {
     V6FitEvidence e;if(sample.empty())return e;Eigen::Matrix3d scatter=Eigen::Matrix3d::Zero();std::vector<double> angles;
     const auto axis=model.type==PrimitiveType::Cylinder?vec3(model.coefficients,3):Eigen::Vector3d::UnitZ();const auto frame=perpendicular_frame(axis);
@@ -25,6 +29,7 @@ V6FitEvidence v6_fit_evidence(const Observations& obs,const std::vector<int>& sa
     }
     e.span=high-low;e.contamination/=sample.size();std::sort(angles.begin(),angles.end());double gap=2*kPi+angles.front()-angles.back();
     for(std::size_t j=1;j<angles.size();++j)gap=std::max(gap,angles[j]-angles[j-1]);e.arc=2*kPi-gap;
+    if(model.type==PrimitiveType::Cylinder){e.sagitta=model.coefficients[6]*(1-std::cos(.5*std::min(e.arc,kPi)));e.curvature_snr=e.sagitta/std::max(noise,std::numeric_limits<double>::min());}
     Eigen::SelfAdjointEigenSolver<Eigen::Matrix3d> eig(scatter);if(eig.info()==Eigen::Success)e.normal_reliability=eig.eigenvalues()[0]/std::max(kEps,eig.eigenvalues()[1]);return e;
 }
 bool v6_fit_validated(const Observations& obs,const std::vector<int>& support,double threshold,const Config& config,

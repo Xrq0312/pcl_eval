@@ -1,3 +1,6 @@
+int v6_core_recipient(const std::vector<int>& votes){
+    int best=-1;for(std::size_t j=0;j<votes.size();++j)if(votes[j]>0 && (best<0 || votes[j]>votes[best]))best=static_cast<int>(j);return best;
+}
 // Two complete local states share immutable input geometry and one adjacency
 // graph. A model node owns one entire support, so group commit cannot mix its
 // parameters with labels or a finite domain from the other state.
@@ -35,9 +38,7 @@ void v6_commit_surface_transaction(const Observations& obs,const Config& config,
             target.push_back(explained?next:-1);
         }
         if(core.size()<static_cast<std::size_t>(std::max(24,config.min_points/4)))continue;
-        std::vector<int> votes(t,0);for(int next:target)if(next>=0)++votes[next];int best=-1;
-        for(int j=0;j<t;++j)if(best<0 || votes[j]>votes[best])best=j;
-        if(config.v7_transaction_dependency && best>=0 && votes[best]==0)best=-1;
+        std::vector<int> votes(t,0);for(int next:target)if(next>=0)++votes[next];const int best=v6_core_recipient(votes);
         destination[o]=best;for(std::size_t j=0;j<core.size();++j)if(best>=0 && target[j]==best)preserved.push_back(core[j]);
         if(preserved.size()<.98*core.size())rejected[group].insert("core");
         const int minimum=std::max(24,config.min_points/8);const auto c0=v6_connectivity(graph,core,mark,seen,++epoch,minimum),c1=v6_connectivity(graph,preserved,mark,seen,++epoch,minimum);

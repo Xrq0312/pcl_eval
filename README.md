@@ -1,6 +1,7 @@
 # pcl_eval
 
-当前仿真数据集方向为**大可见面完整检出**：ABC Geometry v3 以 1–3 个大物体为主，
+项目核心是**工业高密度点云中的平面、球面、圆柱面检测与高精度几何拟合**。
+现有大可见面数据用于开发回归：ABC Geometry v3 以 1–3 个大物体为主，
 保留少量 4–6 物体场景，沿用 1024×1024 / 2048×2048 / 4000×5000 分辨率。
 配置、完整性指标与重建命令见 [`docs/ABC_GEOMETRY_V3_LARGE_SURFACES.md`](docs/ABC_GEOMETRY_V3_LARGE_SURFACES.md)。
 
@@ -8,7 +9,9 @@
 [`docs/PROJECT_ALGORITHM_SUMMARY.md`](docs/PROJECT_ALGORITHM_SUMMARY.md)，包含流程图、
 v3 与 CGAL 的同输入比较、已解决问题和剩余失败案例。
 当前是无需模型训练的传统几何算法；`train` 分组用于开发集选参，不涉及学习权重。
-优化取舍以大面完整性、误合并和碎片表现为依据，耗时只作为记录。
+优化同时评价完整检出、支持域质量、真实几何残差和参数测量可信度；运行时间及内存作为工程约束记录。
+
+v8 基于 `b443a69`，新增可选的固定支持几何测量接口 `v8_measurement`，保留 v4 recommended 默认和 B2-LM 分割路径。见[算法流程](docs/SURFACE_REFINE_V8_ALGORITHM.md)、[实验报告](docs/SURFACE_REFINE_V8_EXPERIMENTS.md)、[失败归因](docs/SURFACE_REFINE_V8_FAILURE_ATTRIBUTION.md)及[证据归档](docs/artifacts/surface_refine_v8/README.md)。
 
 v7 基于 `aaa4ce4` 的独立实验见[算法流程](docs/SURFACE_REFINE_V7_ALGORITHM.md)、[实验报告](docs/SURFACE_REFINE_V7_EXPERIMENTS.md)和[参考实现与许可](docs/SURFACE_REFINE_V7_REFERENCES.md)。新增开关默认关闭，晋级结论以逐面回归和冻结验证记录为准。
 

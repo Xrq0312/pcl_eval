@@ -1,0 +1,1082 @@
+[
+  {
+    "method": "axis",
+    "seed": 1337,
+    "scenes": 100,
+    "faces": 167,
+    "complete": 153,
+    "gains": 3,
+    "losses": 3,
+    "worst_coverage_delta": -1.0,
+    "worst_purity_delta": -0.9995971138702706,
+    "parameter_error_delta": {
+      "normal_rad": {
+        "median": 0.0,
+        "worst": 1.3157817573430017e-05,
+        "improved": 27,
+        "worsened": 18
+      },
+      "offset_mm": {
+        "median": 0.0,
+        "worst": 0.0002888077832025049,
+        "improved": 26,
+        "worsened": 26
+      },
+      "radius_mm": {
+        "median": 0.0,
+        "worst": 0.061064702874778776,
+        "improved": 33,
+        "worsened": 28
+      },
+      "axis_rad": {
+        "median": -0.0015133869138258137,
+        "worst": 1.3885063064135348e-05,
+        "improved": 45,
+        "worsened": 1
+      },
+      "axis_offset_mm": {
+        "median": -0.025060354970393918,
+        "worst": 0.05645143688662512,
+        "improved": 43,
+        "worsened": 3
+      },
+      "center_mm": {
+        "median": 0.0,
+        "worst": 0.0006520958876919483,
+        "improved": 6,
+        "worsened": 9
+      }
+    },
+    "parameter_error_delta_on_complete_faces": {
+      "normal_rad": {
+        "median": 0.0,
+        "worst": 1.3157817573430017e-05,
+        "improved": 25,
+        "worsened": 18
+      },
+      "offset_mm": {
+        "median": 0.0,
+        "worst": 0.0002888077832025049,
+        "improved": 25,
+        "worsened": 25
+      },
+      "radius_mm": {
+        "median": 0.0,
+        "worst": 0.061064702874778776,
+        "improved": 29,
+        "worsened": 24
+      },
+      "axis_rad": {
+        "median": -0.0014246877101822427,
+        "worst": 1.3885063064135348e-05,
+        "improved": 38,
+        "worsened": 1
+      },
+      "axis_offset_mm": {
+        "median": -0.015515030324910516,
+        "worst": 0.05645143688662512,
+        "improved": 36,
+        "worsened": 3
+      },
+      "center_mm": {
+        "median": 0.0,
+        "worst": 0.0006520958876919483,
+        "improved": 5,
+        "worsened": 9
+      }
+    },
+    "geometry_rmse_delta_median": -4.018802057363984e-09,
+    "native_seconds_median": 4.56900755,
+    "peak_rss_bytes": 304746496
+  },
+  {
+    "method": "axis",
+    "seed": 2027,
+    "scenes": 100,
+    "faces": 167,
+    "complete": 153,
+    "gains": 2,
+    "losses": 3,
+    "worst_coverage_delta": -1.0,
+    "worst_purity_delta": -1.0,
+    "parameter_error_delta": {
+      "normal_rad": {
+        "median": 0.0,
+        "worst": 0.0022813357607259065,
+        "improved": 24,
+        "worsened": 23
+      },
+      "offset_mm": {
+        "median": 0.0,
+        "worst": 0.6116107280329519,
+        "improved": 27,
+        "worsened": 24
+      },
+      "radius_mm": {
+        "median": -7.108148273975157e-06,
+        "worst": 0.061064702874778776,
+        "improved": 37,
+        "worsened": 24
+      },
+      "axis_rad": {
+        "median": -0.001561191435271513,
+        "worst": 1.3885063064135348e-05,
+        "improved": 46,
+        "worsened": 1
+      },
+      "axis_offset_mm": {
+        "median": -0.015515030324910516,
+        "worst": 0.05645143688662512,
+        "improved": 43,
+        "worsened": 4
+      },
+      "center_mm": {
+        "median": 0.0,
+        "worst": 0.0007728945500174396,
+        "improved": 8,
+        "worsened": 6
+      }
+    },
+    "parameter_error_delta_on_complete_faces": {
+      "normal_rad": {
+        "median": 0.0,
+        "worst": 5.4410978575749e-06,
+        "improved": 22,
+        "worsened": 21
+      },
+      "offset_mm": {
+        "median": 0.0,
+        "worst": 4.792946478593407e-05,
+        "improved": 25,
+        "worsened": 22
+      },
+      "radius_mm": {
+        "median": 0.0,
+        "worst": 0.061064702874778776,
+        "improved": 32,
+        "worsened": 23
+      },
+      "axis_rad": {
+        "median": -0.00134596579140691,
+        "worst": 1.3885063064135348e-05,
+        "improved": 40,
+        "worsened": 1
+      },
+      "axis_offset_mm": {
+        "median": -0.015012715425694791,
+        "worst": 0.05645143688662512,
+        "improved": 38,
+        "worsened": 3
+      },
+      "center_mm": {
+        "median": 0.0,
+        "worst": 0.0007728945500174396,
+        "improved": 8,
+        "worsened": 6
+      }
+    },
+    "geometry_rmse_delta_median": -2.1123418894023084e-12,
+    "native_seconds_median": 4.62251285,
+    "peak_rss_bytes": 304726016
+  },
+  {
+    "method": "axis",
+    "seed": 7331,
+    "scenes": 100,
+    "faces": 167,
+    "complete": 154,
+    "gains": 3,
+    "losses": 2,
+    "worst_coverage_delta": -0.5802858880778589,
+    "worst_purity_delta": -0.005620125819697952,
+    "parameter_error_delta": {
+      "normal_rad": {
+        "median": 0.0,
+        "worst": 3.6266610665759836e-06,
+        "improved": 23,
+        "worsened": 23
+      },
+      "offset_mm": {
+        "median": 0.0,
+        "worst": 6.635321359027557e-05,
+        "improved": 25,
+        "worsened": 29
+      },
+      "radius_mm": {
+        "median": -1.6889736708606412e-05,
+        "worst": 0.061064702874778776,
+        "improved": 37,
+        "worsened": 26
+      },
+      "axis_rad": {
+        "median": -0.0016610521981549728,
+        "worst": 1.3885063064135348e-05,
+        "improved": 47,
+        "worsened": 1
+      },
+      "axis_offset_mm": {
+        "median": -0.023579286951837815,
+        "worst": 0.05645143688662512,
+        "improved": 45,
+        "worsened": 3
+      },
+      "center_mm": {
+        "median": 0.0,
+        "worst": 0.0008666774519597452,
+        "improved": 4,
+        "worsened": 11
+      }
+    },
+    "parameter_error_delta_on_complete_faces": {
+      "normal_rad": {
+        "median": 0.0,
+        "worst": 3.6266610665759836e-06,
+        "improved": 22,
+        "worsened": 23
+      },
+      "offset_mm": {
+        "median": 0.0,
+        "worst": 6.635321359027557e-05,
+        "improved": 24,
+        "worsened": 28
+      },
+      "radius_mm": {
+        "median": 0.0,
+        "worst": 0.061064702874778776,
+        "improved": 30,
+        "worsened": 23
+      },
+      "axis_rad": {
+        "median": -0.0014964285915160967,
+        "worst": 1.3885063064135348e-05,
+        "improved": 37,
+        "worsened": 1
+      },
+      "axis_offset_mm": {
+        "median": -0.019274347537478975,
+        "worst": 0.05645143688662512,
+        "improved": 35,
+        "worsened": 3
+      },
+      "center_mm": {
+        "median": 0.0,
+        "worst": 0.0008666774519597452,
+        "improved": 4,
+        "worsened": 11
+      }
+    },
+    "geometry_rmse_delta_median": -1.4507251665828588e-09,
+    "native_seconds_median": 4.513138,
+    "peak_rss_bytes": 300695552
+  },
+  {
+    "method": "faithful",
+    "seed": 1337,
+    "scenes": 28,
+    "faces": 41,
+    "complete": 38,
+    "gains": 0,
+    "losses": 0,
+    "worst_coverage_delta": 0.0,
+    "worst_purity_delta": 0.0,
+    "parameter_error_delta": {
+      "normal_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "radius_mm": {
+        "median": 0.0,
+        "worst": 0.00022244500365829756,
+        "improved": 4,
+        "worsened": 1
+      },
+      "axis_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 3,
+        "worsened": 0
+      },
+      "axis_offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 3,
+        "worsened": 0
+      },
+      "center_mm": {
+        "median": 0.0,
+        "worst": 8.610271406698806e-05,
+        "improved": 1,
+        "worsened": 1
+      }
+    },
+    "parameter_error_delta_on_complete_faces": {
+      "normal_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "radius_mm": {
+        "median": 0.0,
+        "worst": 0.00022244500365829756,
+        "improved": 4,
+        "worsened": 1
+      },
+      "axis_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 3,
+        "worsened": 0
+      },
+      "axis_offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 3,
+        "worsened": 0
+      },
+      "center_mm": {
+        "median": 0.0,
+        "worst": 8.610271406698806e-05,
+        "improved": 1,
+        "worsened": 1
+      }
+    },
+    "geometry_rmse_delta_median": 0.0,
+    "native_seconds_median": 3.2325661500000002,
+    "peak_rss_bytes": 301047808
+  },
+  {
+    "method": "faithful",
+    "seed": 2027,
+    "scenes": 28,
+    "faces": 41,
+    "complete": 38,
+    "gains": 0,
+    "losses": 0,
+    "worst_coverage_delta": 0.0,
+    "worst_purity_delta": 0.0,
+    "parameter_error_delta": {
+      "normal_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "radius_mm": {
+        "median": 0.0,
+        "worst": 0.000611947390241098,
+        "improved": 4,
+        "worsened": 2
+      },
+      "axis_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 4,
+        "worsened": 0
+      },
+      "axis_offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 4,
+        "worsened": 0
+      },
+      "center_mm": {
+        "median": -0.0001876889042088459,
+        "worst": 0.0,
+        "improved": 2,
+        "worsened": 0
+      }
+    },
+    "parameter_error_delta_on_complete_faces": {
+      "normal_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "radius_mm": {
+        "median": 0.0,
+        "worst": 0.000611947390241098,
+        "improved": 4,
+        "worsened": 2
+      },
+      "axis_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 4,
+        "worsened": 0
+      },
+      "axis_offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 4,
+        "worsened": 0
+      },
+      "center_mm": {
+        "median": -0.0001876889042088459,
+        "worst": 0.0,
+        "improved": 2,
+        "worsened": 0
+      }
+    },
+    "geometry_rmse_delta_median": 0.0,
+    "native_seconds_median": 3.5799091499999998,
+    "peak_rss_bytes": 301043712
+  },
+  {
+    "method": "faithful",
+    "seed": 7331,
+    "scenes": 27,
+    "faces": 40,
+    "complete": 37,
+    "gains": 0,
+    "losses": 0,
+    "worst_coverage_delta": 0.0,
+    "worst_purity_delta": 0.0,
+    "parameter_error_delta": {
+      "normal_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "radius_mm": {
+        "median": 0.0,
+        "worst": 0.0003254515345621489,
+        "improved": 3,
+        "worsened": 1
+      },
+      "axis_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 2,
+        "worsened": 0
+      },
+      "axis_offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 2,
+        "worsened": 0
+      },
+      "center_mm": {
+        "median": -0.00035334177500665875,
+        "worst": 0.0,
+        "improved": 2,
+        "worsened": 0
+      }
+    },
+    "parameter_error_delta_on_complete_faces": {
+      "normal_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "radius_mm": {
+        "median": 0.0,
+        "worst": 0.0003254515345621489,
+        "improved": 3,
+        "worsened": 1
+      },
+      "axis_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 2,
+        "worsened": 0
+      },
+      "axis_offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 2,
+        "worsened": 0
+      },
+      "center_mm": {
+        "median": -0.00035334177500665875,
+        "worst": 0.0,
+        "improved": 2,
+        "worsened": 0
+      }
+    },
+    "geometry_rmse_delta_median": 0.0,
+    "native_seconds_median": 3.3346084,
+    "peak_rss_bytes": 301023232
+  },
+  {
+    "method": "lm",
+    "seed": 1337,
+    "scenes": 100,
+    "faces": 167,
+    "complete": 153,
+    "gains": 0,
+    "losses": 0,
+    "worst_coverage_delta": 0.0,
+    "worst_purity_delta": 0.0,
+    "parameter_error_delta": {
+      "radius_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "axis_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "axis_offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "normal_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "center_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      }
+    },
+    "parameter_error_delta_on_complete_faces": {
+      "radius_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "axis_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "axis_offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "normal_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "center_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      }
+    },
+    "geometry_rmse_delta_median": 0.0,
+    "native_seconds_median": 3.1745727,
+    "peak_rss_bytes": 0
+  },
+  {
+    "method": "lm",
+    "seed": 2027,
+    "scenes": 100,
+    "faces": 167,
+    "complete": 154,
+    "gains": 0,
+    "losses": 0,
+    "worst_coverage_delta": 0.0,
+    "worst_purity_delta": 0.0,
+    "parameter_error_delta": {
+      "radius_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "axis_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "axis_offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "normal_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "center_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      }
+    },
+    "parameter_error_delta_on_complete_faces": {
+      "radius_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "axis_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "axis_offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "normal_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "center_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      }
+    },
+    "geometry_rmse_delta_median": 0.0,
+    "native_seconds_median": 3.13395505,
+    "peak_rss_bytes": 0
+  },
+  {
+    "method": "lm",
+    "seed": 7331,
+    "scenes": 100,
+    "faces": 167,
+    "complete": 153,
+    "gains": 0,
+    "losses": 0,
+    "worst_coverage_delta": 0.0,
+    "worst_purity_delta": 0.0,
+    "parameter_error_delta": {
+      "radius_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "axis_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "axis_offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "normal_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "center_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      }
+    },
+    "parameter_error_delta_on_complete_faces": {
+      "radius_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "axis_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "axis_offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "normal_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "center_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      }
+    },
+    "geometry_rmse_delta_median": 0.0,
+    "native_seconds_median": 3.0193795000000003,
+    "peak_rss_bytes": 0
+  },
+  {
+    "method": "v4",
+    "seed": 1337,
+    "scenes": 90,
+    "faces": 167,
+    "complete": 149,
+    "gains": 1,
+    "losses": 5,
+    "worst_coverage_delta": -0.7819368461464632,
+    "worst_purity_delta": -1.0,
+    "parameter_error_delta": {
+      "radius_mm": {
+        "median": 0.0,
+        "worst": 0.9684276699706701,
+        "improved": 25,
+        "worsened": 31
+      },
+      "axis_rad": {
+        "median": 0.0,
+        "worst": 0.012630651138494844,
+        "improved": 17,
+        "worsened": 19
+      },
+      "axis_offset_mm": {
+        "median": 0.0,
+        "worst": 0.9526723911425047,
+        "improved": 16,
+        "worsened": 20
+      },
+      "normal_rad": {
+        "median": 0.0,
+        "worst": 1.246590593195397e-06,
+        "improved": 23,
+        "worsened": 19
+      },
+      "offset_mm": {
+        "median": 0.0,
+        "worst": 1.022683450337819e-05,
+        "improved": 24,
+        "worsened": 26
+      },
+      "center_mm": {
+        "median": 0.0,
+        "worst": 0.00052221721217137,
+        "improved": 10,
+        "worsened": 10
+      }
+    },
+    "parameter_error_delta_on_complete_faces": {
+      "radius_mm": {
+        "median": 0.0,
+        "worst": 0.007956415455923072,
+        "improved": 23,
+        "worsened": 23
+      },
+      "axis_rad": {
+        "median": 0.0,
+        "worst": 0.0016736795692356837,
+        "improved": 14,
+        "worsened": 13
+      },
+      "axis_offset_mm": {
+        "median": 0.0,
+        "worst": 0.08802573378318698,
+        "improved": 14,
+        "worsened": 13
+      },
+      "normal_rad": {
+        "median": 0.0,
+        "worst": 2.9622696889597765e-07,
+        "improved": 22,
+        "worsened": 18
+      },
+      "offset_mm": {
+        "median": 0.0,
+        "worst": 3.978868595710949e-06,
+        "improved": 24,
+        "worsened": 24
+      },
+      "center_mm": {
+        "median": 0.0,
+        "worst": 0.00052221721217137,
+        "improved": 9,
+        "worsened": 10
+      }
+    },
+    "geometry_rmse_delta_median": null,
+    "native_seconds_median": null,
+    "peak_rss_bytes": 0
+  },
+  {
+    "method": "v4",
+    "seed": 2027,
+    "scenes": 90,
+    "faces": 167,
+    "complete": 148,
+    "gains": 0,
+    "losses": 6,
+    "worst_coverage_delta": -0.9974067927212377,
+    "worst_purity_delta": -0.9993170514438423,
+    "parameter_error_delta": {
+      "radius_mm": {
+        "median": 0.0,
+        "worst": 0.08675607687975462,
+        "improved": 34,
+        "worsened": 21
+      },
+      "axis_rad": {
+        "median": 0.00015239661576328493,
+        "worst": 0.01287140285571276,
+        "improved": 12,
+        "worsened": 25
+      },
+      "axis_offset_mm": {
+        "median": 0.0004564490095144044,
+        "worst": 0.5351731393883625,
+        "improved": 14,
+        "worsened": 23
+      },
+      "normal_rad": {
+        "median": 0.0,
+        "worst": 0.0007106297248782892,
+        "improved": 26,
+        "worsened": 18
+      },
+      "offset_mm": {
+        "median": 0.0,
+        "worst": 0.19158838769192665,
+        "improved": 27,
+        "worsened": 25
+      },
+      "center_mm": {
+        "median": 0.0,
+        "worst": 0.0009838010597969988,
+        "improved": 10,
+        "worsened": 8
+      }
+    },
+    "parameter_error_delta_on_complete_faces": {
+      "radius_mm": {
+        "median": -5.904620665455815e-06,
+        "worst": 0.027782657575560477,
+        "improved": 31,
+        "worsened": 16
+      },
+      "axis_rad": {
+        "median": 2.926515069572475e-06,
+        "worst": 0.0032960165264662757,
+        "improved": 11,
+        "worsened": 18
+      },
+      "axis_offset_mm": {
+        "median": 0.0,
+        "worst": 0.44945493260108643,
+        "improved": 13,
+        "worsened": 16
+      },
+      "normal_rad": {
+        "median": 0.0,
+        "worst": 0.0007106297248782892,
+        "improved": 25,
+        "worsened": 18
+      },
+      "offset_mm": {
+        "median": 0.0,
+        "worst": 0.19158838769192665,
+        "improved": 26,
+        "worsened": 25
+      },
+      "center_mm": {
+        "median": 0.0,
+        "worst": 0.0009838010597969988,
+        "improved": 10,
+        "worsened": 8
+      }
+    },
+    "geometry_rmse_delta_median": null,
+    "native_seconds_median": null,
+    "peak_rss_bytes": 0
+  },
+  {
+    "method": "v4",
+    "seed": 7331,
+    "scenes": 90,
+    "faces": 167,
+    "complete": 149,
+    "gains": 2,
+    "losses": 6,
+    "worst_coverage_delta": -0.8852535393309087,
+    "worst_purity_delta": -0.947857835586742,
+    "parameter_error_delta": {
+      "radius_mm": {
+        "median": 0.0,
+        "worst": 0.9942947624666209,
+        "improved": 30,
+        "worsened": 25
+      },
+      "axis_rad": {
+        "median": 0.0,
+        "worst": 0.007154615377971729,
+        "improved": 16,
+        "worsened": 20
+      },
+      "axis_offset_mm": {
+        "median": 0.0,
+        "worst": 0.9886759907162412,
+        "improved": 14,
+        "worsened": 22
+      },
+      "normal_rad": {
+        "median": 0.0,
+        "worst": 1.7253668380218368e-05,
+        "improved": 20,
+        "worsened": 18
+      },
+      "offset_mm": {
+        "median": 0.0,
+        "worst": 2.939721874262169e-05,
+        "improved": 25,
+        "worsened": 26
+      },
+      "center_mm": {
+        "median": 0.0,
+        "worst": 0.0004493362783852676,
+        "improved": 9,
+        "worsened": 10
+      }
+    },
+    "parameter_error_delta_on_complete_faces": {
+      "radius_mm": {
+        "median": 0.0,
+        "worst": 0.005268702241219281,
+        "improved": 25,
+        "worsened": 19
+      },
+      "axis_rad": {
+        "median": 0.0,
+        "worst": 0.004486155471236952,
+        "improved": 12,
+        "worsened": 14
+      },
+      "axis_offset_mm": {
+        "median": 0.0,
+        "worst": 0.07190707155162274,
+        "improved": 12,
+        "worsened": 14
+      },
+      "normal_rad": {
+        "median": 0.0,
+        "worst": 1.7253668380218368e-05,
+        "improved": 18,
+        "worsened": 18
+      },
+      "offset_mm": {
+        "median": 0.0,
+        "worst": 2.939721874262169e-05,
+        "improved": 24,
+        "worsened": 25
+      },
+      "center_mm": {
+        "median": 0.0,
+        "worst": 0.0004493362783852676,
+        "improved": 9,
+        "worsened": 9
+      }
+    },
+    "geometry_rmse_delta_median": null,
+    "native_seconds_median": null,
+    "peak_rss_bytes": 0
+  }
+]

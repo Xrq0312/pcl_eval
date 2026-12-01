@@ -1,0 +1,66 @@
+{
+  "base_commit": "b443a69",
+  "seeds": [
+    1337,
+    2027,
+    7331
+  ],
+  "distance_ratio": 0.005,
+  "min_points": 1000,
+  "threads": 4,
+  "variants": {
+    "v4": [
+      "recommended"
+    ],
+    "lm": [
+      "recommended",
+      "b2_lm"
+    ],
+    "sphere": [
+      "recommended",
+      "b2_lm",
+      "v8_sphere"
+    ],
+    "taubin": [
+      "recommended",
+      "b2_lm",
+      "v8_taubin"
+    ],
+    "axis": [
+      "recommended",
+      "b2_lm",
+      "v8_axis"
+    ],
+    "final": [
+      "recommended",
+      "b2_lm",
+      "v8_final"
+    ],
+    "types": [
+      "recommended",
+      "b2_lm",
+      "v8_types"
+    ],
+    "support": [
+      "recommended",
+      "b2_lm",
+      "v8_support"
+    ],
+    "joint": [
+      "recommended",
+      "b2_lm",
+      "v8_joint"
+    ],
+    "faithful": [
+      "recommended",
+      "b2_lm",
+      "v8_faithful"
+    ],
+    "measurement": [
+      "recommended",
+      "b2_lm",
+      "v8_measurement"
+    ]
+  },
+  "rule": "Frozen accepted pools, identical initial selection, fitting flags activate only after initial labels. GT is offline only. Plane PCA unchanged."
+}

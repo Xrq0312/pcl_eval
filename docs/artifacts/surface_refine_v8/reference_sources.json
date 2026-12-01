@@ -1,0 +1,30 @@
+{
+  "ApprCylinder3.h": {
+    "sha256": "1f12782761733a7c5c768acc0d15014ec3807ad964f00a53a65cb6ee85c21640",
+    "bytes": 30579
+  },
+  "chernov.pdf": {
+    "sha256": "dadcec1b1a7e8ac65d0d06f794bca8983e09194a2a469e6b6a50fec4050b646e",
+    "bytes": 293913
+  },
+  "download_status.json": {
+    "sha256": "66c615f75e2b384e8461956ba8b59b24b325c532f2989c8cdb8cbfe64ef95d3e",
+    "bytes": 1206
+  },
+  "LICENSE-BOOST": {
+    "sha256": "c9bff75738922193e67fa726fa225535870d2aa1059f91452c411736284ad566",
+    "bytes": 1338
+  },
+  "nist.zip": {
+    "sha256": "6c32df8f2b1ea1b94e170b8afdaa9e89e4ab08734e334737dd4829209d40c55c",
+    "bytes": 449422
+  },
+  "nist_instructions.pdf": {
+    "sha256": "e64f69c4beca61697ad03a02506280fea6e712390d33403616f4a8db958e8b05",
+    "bytes": 13915
+  },
+  "urls.json": {
+    "sha256": "64dffdd288e2ca3b4fbeb026a21427213e7d3aa12ef253814ed2e5e70209deee",
+    "bytes": 503
+  }
+}

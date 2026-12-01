@@ -1,0 +1,470 @@
+[
+  {
+    "method": "lm",
+    "seed": 1337,
+    "scenes": 6,
+    "faces": 7,
+    "complete": 7,
+    "gains": 0,
+    "losses": 0,
+    "worst_coverage_delta": 0.0,
+    "worst_purity_delta": 0.0,
+    "parameter_error_delta": {
+      "radius_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "center_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "axis_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "axis_offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "normal_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      }
+    },
+    "geometry_rmse_delta_median": 0.0,
+    "native_seconds_median": 4.929482999999999,
+    "peak_rss_bytes": 315842560
+  },
+  {
+    "method": "lm",
+    "seed": 2027,
+    "scenes": 6,
+    "faces": 7,
+    "complete": 7,
+    "gains": 0,
+    "losses": 0,
+    "worst_coverage_delta": 0.0,
+    "worst_purity_delta": 0.0,
+    "parameter_error_delta": {
+      "radius_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "center_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "axis_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "axis_offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "normal_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      }
+    },
+    "geometry_rmse_delta_median": 0.0,
+    "native_seconds_median": 6.6136069,
+    "peak_rss_bytes": 315858944
+  },
+  {
+    "method": "lm",
+    "seed": 7331,
+    "scenes": 6,
+    "faces": 7,
+    "complete": 7,
+    "gains": 0,
+    "losses": 0,
+    "worst_coverage_delta": 0.0,
+    "worst_purity_delta": 0.0,
+    "parameter_error_delta": {
+      "radius_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "center_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "axis_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "axis_offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "normal_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      }
+    },
+    "geometry_rmse_delta_median": 0.0,
+    "native_seconds_median": 5.0528053,
+    "peak_rss_bytes": 315871232
+  },
+  {
+    "method": "measurement",
+    "seed": 1337,
+    "scenes": 6,
+    "faces": 7,
+    "complete": 7,
+    "gains": 0,
+    "losses": 0,
+    "worst_coverage_delta": 0.0,
+    "worst_purity_delta": 0.0,
+    "parameter_error_delta": {
+      "radius_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 1,
+        "worsened": 0
+      },
+      "center_mm": {
+        "median": -7.902609941596477e-05,
+        "worst": 0.0,
+        "improved": 1,
+        "worsened": 0
+      },
+      "axis_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "axis_offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "normal_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      }
+    },
+    "geometry_rmse_delta_median": 0.0,
+    "native_seconds_median": 5.1858661999999995,
+    "peak_rss_bytes": 315838464
+  },
+  {
+    "method": "measurement",
+    "seed": 2027,
+    "scenes": 6,
+    "faces": 7,
+    "complete": 7,
+    "gains": 0,
+    "losses": 0,
+    "worst_coverage_delta": 0.0,
+    "worst_purity_delta": 0.0,
+    "parameter_error_delta": {
+      "radius_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 1,
+        "worsened": 0
+      },
+      "center_mm": {
+        "median": -7.902609941596477e-05,
+        "worst": 0.0,
+        "improved": 1,
+        "worsened": 0
+      },
+      "axis_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "axis_offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "normal_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      }
+    },
+    "geometry_rmse_delta_median": 0.0,
+    "native_seconds_median": 7.643008,
+    "peak_rss_bytes": 315854848
+  },
+  {
+    "method": "measurement",
+    "seed": 7331,
+    "scenes": 6,
+    "faces": 7,
+    "complete": 7,
+    "gains": 0,
+    "losses": 0,
+    "worst_coverage_delta": 0.0,
+    "worst_purity_delta": 0.0,
+    "parameter_error_delta": {
+      "radius_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 1,
+        "worsened": 0
+      },
+      "center_mm": {
+        "median": -7.902609941596477e-05,
+        "worst": 0.0,
+        "improved": 1,
+        "worsened": 0
+      },
+      "axis_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "axis_offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "normal_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      }
+    },
+    "geometry_rmse_delta_median": 0.0,
+    "native_seconds_median": 4.6021647,
+    "peak_rss_bytes": 315854848
+  },
+  {
+    "method": "v4",
+    "seed": 1337,
+    "scenes": 6,
+    "faces": 7,
+    "complete": 7,
+    "gains": 0,
+    "losses": 0,
+    "worst_coverage_delta": 0.0,
+    "worst_purity_delta": 0.0,
+    "parameter_error_delta": {
+      "radius_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 1,
+        "worsened": 0
+      },
+      "center_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "axis_rad": {
+        "median": -1.231634516972983e-05,
+        "worst": 0.0,
+        "improved": 1,
+        "worsened": 0
+      },
+      "axis_offset_mm": {
+        "median": 6.47165440947825e-05,
+        "worst": 0.000129433088189565,
+        "improved": 0,
+        "worsened": 1
+      },
+      "normal_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      }
+    },
+    "geometry_rmse_delta_median": 0.0,
+    "native_seconds_median": 4.85417135,
+    "peak_rss_bytes": 315850752
+  },
+  {
+    "method": "v4",
+    "seed": 2027,
+    "scenes": 6,
+    "faces": 7,
+    "complete": 7,
+    "gains": 0,
+    "losses": 0,
+    "worst_coverage_delta": -0.0001230810015006023,
+    "worst_purity_delta": 0.0,
+    "parameter_error_delta": {
+      "radius_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 1,
+        "worsened": 0
+      },
+      "center_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "axis_rad": {
+        "median": -1.231634516972983e-05,
+        "worst": 0.0,
+        "improved": 1,
+        "worsened": 0
+      },
+      "axis_offset_mm": {
+        "median": 6.47165440947825e-05,
+        "worst": 0.000129433088189565,
+        "improved": 0,
+        "worsened": 1
+      },
+      "normal_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      }
+    },
+    "geometry_rmse_delta_median": 0.0,
+    "native_seconds_median": 7.27488615,
+    "peak_rss_bytes": 315850752
+  },
+  {
+    "method": "v4",
+    "seed": 7331,
+    "scenes": 6,
+    "faces": 7,
+    "complete": 7,
+    "gains": 0,
+    "losses": 0,
+    "worst_coverage_delta": 0.0,
+    "worst_purity_delta": 0.0,
+    "parameter_error_delta": {
+      "radius_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 1,
+        "worsened": 0
+      },
+      "center_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "axis_rad": {
+        "median": -1.231634516972983e-05,
+        "worst": 0.0,
+        "improved": 1,
+        "worsened": 0
+      },
+      "axis_offset_mm": {
+        "median": 6.47165440947825e-05,
+        "worst": 0.000129433088189565,
+        "improved": 0,
+        "worsened": 1
+      },
+      "normal_rad": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      },
+      "offset_mm": {
+        "median": 0.0,
+        "worst": 0.0,
+        "improved": 0,
+        "worsened": 0
+      }
+    },
+    "geometry_rmse_delta_median": 0.0,
+    "native_seconds_median": 4.46557155,
+    "peak_rss_bytes": 315486208
+  }
+]

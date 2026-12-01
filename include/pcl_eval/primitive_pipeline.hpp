@@ -82,6 +82,8 @@ struct Config {
     bool surface_soft_normal_gate = false;
     bool surface_transaction = false;
     bool surface_state_sweep = false;
+    bool v8_final_fit = false;
+    bool v8_measurement=false;
     bool v7_full_normal = false;
     bool v7_anisotropic = false;
     bool v7_reliability = false;

@@ -404,6 +404,7 @@ void rescue_surface_regions(Observations& obs,const Config& config,const Surface
     compete_surface_models(obs,config,models,labels,counts);
 }
 
+#include "surface_final_fit_v8.inc"
 void refine_surface_instances_unchecked(Observations& obs, const Config& config, double threshold,
                               double spacing, std::vector<PrimitiveModel>& models,
                               std::vector<int>& labels, std::map<std::string, std::uint64_t>& counts,
@@ -541,6 +542,7 @@ void refine_surface_instances_unchecked(Observations& obs, const Config& config,
     v6_trace_state(obs,config,"surface_competed",models,labels);
     if(config.surface_connectivity)split_surface_support(obs,config,graph,models,labels,counts);
     if(config.surface_rescue)rescue_surface_regions(obs,config,graph,threshold,models,labels,counts);
+    if(config.v8_final_fit)v8_final_fit(obs,config,threshold,models,counts);
     for(const auto& model:models)audit_event(audit,model,"final");
     counts["surface:final_models"] = models.size();
 }

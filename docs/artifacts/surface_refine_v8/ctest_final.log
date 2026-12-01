@@ -1,0 +1,22 @@
+Internal ctest changing into directory: C:/Users/13437/Desktop/past/sx/pcl_eval/build-native
+Test project C:/Users/13437/Desktop/past/sx/pcl_eval/build-native
+    Start 1: surface_v8_tests
+1/8 Test #1: surface_v8_tests .................   Passed    0.28 sec
+    Start 2: surface_v6_tests
+2/8 Test #2: surface_v6_tests .................   Passed    0.78 sec
+    Start 3: surface_v5_tests
+3/8 Test #3: surface_v5_tests .................   Passed    3.34 sec
+    Start 4: surface_invariant_tests
+4/8 Test #4: surface_invariant_tests ..........   Passed    0.14 sec
+    Start 5: primitive_core_tests
+5/8 Test #5: primitive_core_tests .............   Passed    3.06 sec
+    Start 6: geometric_features_tests
+6/8 Test #6: geometric_features_tests .........   Passed    0.04 sec
+    Start 7: robust_candidates_tests
+7/8 Test #7: robust_candidates_tests ..........   Passed    0.06 sec
+    Start 8: cylinder_voting_tests
+8/8 Test #8: cylinder_voting_tests ............   Passed    1.00 sec
+
+100% tests passed, 0 tests failed out of 8
+
+Total Test time (real) =   8.75 sec

@@ -30,6 +30,16 @@ add_executable(native_surface_refine_v7 src/main.cpp)
 target_link_libraries(native_surface_refine_v7 PRIVATE primitive_core)
 add_executable(native_surface_refine_v7_r2 src/main.cpp)
 target_link_libraries(native_surface_refine_v7_r2 PRIVATE primitive_core)
+add_executable(native_surface_refine_v8_final src/main.cpp)
+target_link_libraries(native_surface_refine_v8_final PRIVATE primitive_core)
+add_executable(surface_v8_tests tests/test_surface_v8.cpp)
+add_test(NAME surface_v8_tests COMMAND surface_v8_tests)
+target_include_directories(surface_v8_tests PRIVATE include ${PCL_INCLUDE_DIRS})
+target_link_libraries(surface_v8_tests PRIVATE robust_candidates Eigen3::Eigen ${PCL_LIBRARIES} nlohmann_json::nlohmann_json)
+target_compile_definitions(surface_v8_tests PRIVATE ${PCL_DEFINITIONS})
+if(MSVC)
+    target_compile_options(surface_v8_tests PRIVATE /bigobj /permissive- /EHsc)
+endif()
 
 # Separate driver for the root-cause prior ablation; leaves the frozen runner's
 # executable untouched while independent experiments are in progress.

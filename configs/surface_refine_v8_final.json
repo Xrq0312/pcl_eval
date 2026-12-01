@@ -1,0 +1,31 @@
+{
+  "base_commit": "b443a69",
+  "seeds": [
+    1337,
+    2027,
+    7331
+  ],
+  "distance_ratio": 0.005,
+  "min_points": 1000,
+  "threads": 4,
+  "variants": {
+    "v4": [
+      "recommended"
+    ],
+    "lm": [
+      "recommended",
+      "b2_lm"
+    ],
+    "final": [
+      "recommended",
+      "b2_lm",
+      "v8_final"
+    ],
+    "measurement": [
+      "recommended",
+      "b2_lm",
+      "v8_measurement"
+    ]
+  },
+  "scope": "Final fixed-support geometric parameter measurement only. Default v4 and B2-LM segmentation unchanged. Rejected experimental aliases were removed."
+}

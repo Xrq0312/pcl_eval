@@ -1,0 +1,81 @@
+{
+  "matrices": [
+    {
+      "matrix": "r1_regression",
+      "completed": 979,
+      "method_counts": {
+        "axis": 126,
+        "final": 300,
+        "lm": 300,
+        "sphere": 127,
+        "taubin": 126
+      },
+      "required_complete_profiles": {
+        "lm": 300,
+        "final": 300
+      },
+      "source_snapshot_verified": true
+    },
+    {
+      "matrix": "r2_regression",
+      "completed": 383,
+      "method_counts": {
+        "axis": 300,
+        "faithful": 83
+      },
+      "required_complete_profiles": {
+        "axis": 300
+      },
+      "source_snapshot_verified": true
+    },
+    {
+      "matrix": "r2_focus",
+      "completed": 108,
+      "method_counts": {
+        "axis": 18,
+        "faithful": 18,
+        "joint": 18,
+        "lm": 18,
+        "support": 18,
+        "types": 18
+      },
+      "required_complete_profiles": {
+        "lm": 18,
+        "types": 18,
+        "support": 18,
+        "joint": 18,
+        "faithful": 18,
+        "axis": 18
+      },
+      "source_snapshot_verified": true
+    },
+    {
+      "matrix": "measurement_regression",
+      "completed": 300,
+      "method_counts": {
+        "measurement": 300
+      },
+      "required_complete_profiles": {
+        "measurement": 300
+      },
+      "source_snapshot_verified": true
+    },
+    {
+      "matrix": "independent/predictions",
+      "completed": 54,
+      "method_counts": {
+        "lm": 18,
+        "measurement": 18,
+        "v4": 18
+      },
+      "required_complete_profiles": {
+        "v4": 18,
+        "lm": 18,
+        "measurement": 18
+      },
+      "source_snapshot_verified": true
+    }
+  ],
+  "identical_input_seed_groups": 318,
+  "baseline_byte_identical": 318
+}

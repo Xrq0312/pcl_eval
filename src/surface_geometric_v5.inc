@@ -75,7 +75,7 @@ bool geometric_lm(const Observations& obs,const std::vector<int>& support,
         if(model.type==PrimitiveType::Cylinder) {
             auto direction=(axis+step[2]*frame.first+step[3]*frame.second).normalized().eval();
             auto center=(origin+scale*(step[0]*frame.first+step[1]*frame.second)).eval();
-            center-=direction*direction.dot(center);
+            if(!obs.v8_fit_mode)center-=direction*direction.dot(center);
             const double radius=model.coefficients[6]+scale*step[4];if(radius<=noise*.01){lambda*=10;continue;}
             trial.coefficients={center.x(),center.y(),center.z(),direction.x(),direction.y(),direction.z(),radius};
         } else if(model.type==PrimitiveType::Sphere) {

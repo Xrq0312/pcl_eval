@@ -57,6 +57,7 @@ int effective_min_points(const Config& config) {
 
 struct SurfaceGraph;
 struct Observations {
+    int v8_fit_mode=0;
     std::shared_ptr<SurfaceGraph> transaction_graph;
     std::vector<float> input_noise;
     double energy_threshold=0;
@@ -411,8 +412,14 @@ bool refit_cylinder(const Observations& obs, const std::vector<int>& indices,
     return finite_coefficients(model);
 }
 
+#ifdef PCL_EVAL_V8_LAB
+bool v8_refit(const Observations&,const std::vector<int>&,PrimitiveModel&);
+#endif
 bool refit_model(const Observations& obs, const std::vector<int>& indices,
                  PrimitiveModel& model) {
+    #ifdef PCL_EVAL_V8_LAB
+    if(obs.v8_fit_mode && model.type!=PrimitiveType::Plane)return v8_refit(obs,indices,model);
+    #endif
     if (model.type == PrimitiveType::Plane) return refit_plane(obs, indices, model);
     if (model.type == PrimitiveType::Sphere) return refit_sphere(obs, indices, model);
     return refit_cylinder(obs, indices, model);
@@ -461,6 +468,7 @@ bool geometry_is_observable(const PrimitiveModel& model, const Observations& obs
 }
 
 #include "surface_geometric_v5.inc"
+#include "surface_initialization_v8.inc"
 #include "surface_energy_v6.inc"
 #include "surface_fitting_v6.inc"
 
@@ -1417,6 +1425,8 @@ PipelineStage parse_stage(const std::string& value) {
 
 void enable_surface_experiment(Config& config,const std::string& name) {
     if(name=="baseline")return;
+    if(name=="v8_measurement"){config.v8_final_fit=true;config.v8_measurement=true;return;}
+    if(name=="v8_final"){config.v8_final_fit=true;return;}
     if(name=="d1_normals"){config.cylinder_boundary=true;config.v7_full_normal=true;return;}
     if(name=="d1_sampling"){config.cylinder_boundary=true;config.v7_anisotropic=true;return;}
     if(name=="d1_reliability"){config.cylinder_boundary=true;config.v7_reliability=true;return;}

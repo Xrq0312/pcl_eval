@@ -199,12 +199,16 @@ bool fit_surface_type(const Observations& obs, const std::vector<int>& points,
     return true;
 }
 
+#include "surface_types_v7.inc"
 bool fit_surface_patch(const Observations& obs, const std::vector<int>& points,
                        double threshold, PrimitiveModel& best, const Config& config) {
     double best_cost = std::numeric_limits<double>::infinity();
+    bool plane_available=false;
     for (PrimitiveType type : {PrimitiveType::Plane, PrimitiveType::Sphere, PrimitiveType::Cylinder}) {
         PrimitiveModel model;
         if (!fit_surface_type(obs, points, type, threshold, model,config)) continue;
+        if(type==PrimitiveType::Plane)plane_available=true;
+        if(config.v7_type_validation && plane_available && !v7_observable_curvature(obs,points,threshold,model,config))continue;
         const double dof = type == PrimitiveType::Plane ? 3 : type == PrimitiveType::Sphere ? 4 : 5;
         const double cost = std::log(std::max(model.rmse, 0.01 * threshold)) + 0.02 * dof;
         if (cost < best_cost) { best_cost = cost; best = std::move(model); }
@@ -213,6 +217,7 @@ bool fit_surface_patch(const Observations& obs, const std::vector<int>& points,
 }
 
 #include "surface_domains_v6.inc"
+#include "surface_equivalence_v7.inc"
 struct SurfacePatch { PrimitiveModel model; int component = -1; };
 
 void grow_surface_patch(const Observations& obs, const SurfaceGraph& graph,
@@ -251,7 +256,7 @@ void compete_surface_models(const Observations& obs, const Config& config,
     std::vector<unsigned char> active(models.size(),1);
     std::vector<double> best(obs.points.size());
     std::vector<V6CylinderBoundary> boundaries;
-    if(config.cylinder_boundary)for(const auto& model:models)boundaries.push_back(v6_cylinder_profile(obs,model,spacing,config.cylinder_geometric_boundary));
+    if(config.cylinder_boundary)for(const auto& model:models)boundaries.push_back(v6_cylinder_profile(obs,model,spacing,config.cylinder_geometric_boundary,&config));
     std::vector<unsigned char> ambiguous(config.cylinder_boundary?obs.points.size():0,0);
     for(;;) {
         labels.assign(obs.points.size(),-1);std::fill(best.begin(),best.end(),curvature || config.unified_outlier?1.0:std::numeric_limits<double>::infinity());
@@ -528,6 +533,7 @@ void refine_surface_instances_unchecked(Observations& obs, const Config& config,
         if (patch.model.points.size() < static_cast<std::size_t>(config.min_points)) continue;
         models.push_back(std::move(patch.model));
     }
+    if(config.v7_equivalence)v7_equivalent_models(obs,config,threshold,graph,models,counts,audit);
     std::vector<Eigen::Vector2d> curvature;
     if(config.surface_soft_boundary)curvature=surface_curvatures(obs,graph);
     if(!config.stage_trace_prefix.empty()){std::vector<const PrimitiveModel*> ptr;for(const auto& model:models)ptr.push_back(&model);v6_trace_models(config,"surface_merged",ptr);}

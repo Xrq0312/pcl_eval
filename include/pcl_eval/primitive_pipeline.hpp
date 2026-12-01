@@ -82,6 +82,14 @@ struct Config {
     bool surface_soft_normal_gate = false;
     bool surface_transaction = false;
     bool surface_state_sweep = false;
+    bool v7_full_normal = false;
+    bool v7_anisotropic = false;
+    bool v7_reliability = false;
+    bool v7_fusion = false;
+    bool v7_local_competition = false;
+    int v7_equivalence = 0; // 1: exclusive representative, 2: validated union refit
+    bool v7_type_validation = false;
+    int v7_transaction_dependency = 0; // 0: adjacency, 1: transfers, 2: legal overlap
     std::string stage_trace_prefix;
 };
 

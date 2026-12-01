@@ -26,6 +26,10 @@ endif()
 
 add_executable(native_primitive_fit src/main.cpp)
 target_link_libraries(native_primitive_fit PRIVATE primitive_core)
+add_executable(native_surface_refine_v7 src/main.cpp)
+target_link_libraries(native_surface_refine_v7 PRIVATE primitive_core)
+add_executable(native_surface_refine_v7_r2 src/main.cpp)
+target_link_libraries(native_surface_refine_v7_r2 PRIVATE primitive_core)
 
 # Separate driver for the root-cause prior ablation; leaves the frozen runner's
 # executable untouched while independent experiments are in progress.

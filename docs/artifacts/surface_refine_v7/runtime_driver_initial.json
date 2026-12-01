@@ -1,0 +1,14 @@
+{
+  "driver": "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\tools\\python_v7_cached.py",
+  "sha256": "08824bbf4a3c23f3d4c3713e54533ddf2f077cca6d9209b8ddcf9a13026dc9fa",
+  "cache": "At most two immutable results from the original evaluate.load_gt, keyed by paths, sizes and modification times; no evaluator formulas changed.",
+  "command": [
+    "tools/python_v7_cached.py",
+    "--variants",
+    "c5",
+    "--workers",
+    "3",
+    "--output",
+    "results/surface_refine_v7/c5_regression_r2"
+  ]
+}

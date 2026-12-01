@@ -1,0 +1,182 @@
+{
+  "summary": [
+    {
+      "method": "d3_types",
+      "seed": 1337,
+      "scenes": 6,
+      "faces": 9,
+      "complete": 7,
+      "complete_losses_vs_lm": 0,
+      "complete_gains_vs_lm": 0,
+      "worst_coverage_delta_vs_lm": 0.0,
+      "worst_purity_delta_vs_lm": 0.0
+    },
+    {
+      "method": "d3_types",
+      "seed": 2027,
+      "scenes": 6,
+      "faces": 9,
+      "complete": 7,
+      "complete_losses_vs_lm": 0,
+      "complete_gains_vs_lm": 0,
+      "worst_coverage_delta_vs_lm": 0.0,
+      "worst_purity_delta_vs_lm": 0.0
+    },
+    {
+      "method": "d3_types",
+      "seed": 7331,
+      "scenes": 6,
+      "faces": 9,
+      "complete": 8,
+      "complete_losses_vs_lm": 0,
+      "complete_gains_vs_lm": 0,
+      "worst_coverage_delta_vs_lm": 0.0,
+      "worst_purity_delta_vs_lm": -0.0014949068202289029
+    },
+    {
+      "method": "lm",
+      "seed": 1337,
+      "scenes": 6,
+      "faces": 9,
+      "complete": 7,
+      "complete_losses_vs_lm": 0,
+      "complete_gains_vs_lm": 0,
+      "worst_coverage_delta_vs_lm": 0.0,
+      "worst_purity_delta_vs_lm": 0.0
+    },
+    {
+      "method": "lm",
+      "seed": 2027,
+      "scenes": 6,
+      "faces": 9,
+      "complete": 7,
+      "complete_losses_vs_lm": 0,
+      "complete_gains_vs_lm": 0,
+      "worst_coverage_delta_vs_lm": 0.0,
+      "worst_purity_delta_vs_lm": 0.0
+    },
+    {
+      "method": "lm",
+      "seed": 7331,
+      "scenes": 6,
+      "faces": 9,
+      "complete": 8,
+      "complete_losses_vs_lm": 0,
+      "complete_gains_vs_lm": 0,
+      "worst_coverage_delta_vs_lm": 0.0,
+      "worst_purity_delta_vs_lm": 0.0
+    },
+    {
+      "method": "v4",
+      "seed": 1337,
+      "scenes": 6,
+      "faces": 9,
+      "complete": 7,
+      "complete_losses_vs_lm": 0,
+      "complete_gains_vs_lm": 0,
+      "worst_coverage_delta_vs_lm": -8.49783730041409e-05,
+      "worst_purity_delta_vs_lm": -0.0013172910425048867
+    },
+    {
+      "method": "v4",
+      "seed": 2027,
+      "scenes": 6,
+      "faces": 9,
+      "complete": 7,
+      "complete_losses_vs_lm": 0,
+      "complete_gains_vs_lm": 0,
+      "worst_coverage_delta_vs_lm": -0.4224594811117274,
+      "worst_purity_delta_vs_lm": -0.004905357188006665
+    },
+    {
+      "method": "v4",
+      "seed": 7331,
+      "scenes": 6,
+      "faces": 9,
+      "complete": 7,
+      "complete_losses_vs_lm": 1,
+      "complete_gains_vs_lm": 0,
+      "worst_coverage_delta_vs_lm": -0.20068404511000182,
+      "worst_purity_delta_vs_lm": -0.004480038922367702
+    }
+  ],
+  "losses": [
+    {
+      "sample": "scene_200002",
+      "seed": 7331,
+      "gt": 19,
+      "method": "v4",
+      "anchor": "lm",
+      "coverage_delta": -0.20068404511000182,
+      "purity_delta": -0.004480038922367702,
+      "before": {
+        "gt": 19,
+        "type": "cylinder",
+        "gt_points": 64908,
+        "pred": 1,
+        "pred_points": 64736,
+        "iou": 0.9492993324111385,
+        "coverage": 0.9726998212855118,
+        "purity": 0.9752842313395946,
+        "correct_type": true,
+        "typed_detected_iou_0_5": true,
+        "complete": true,
+        "substantial_prediction_fragments": 1,
+        "sample": "scene_200002",
+        "method": "lm",
+        "seed": 7331,
+        "no_support": false,
+        "missed": false,
+        "contaminants": [
+          {
+            "gt": 5,
+            "points": 775,
+            "fraction": 0.011971700444883836
+          }
+        ],
+        "parameter_error": {
+          "radius_mm": 0.007573567024616798,
+          "axis_rad": 0.0022147059844208573,
+          "axis_offset_mm": 0.008299718377519272
+        },
+        "merged": false
+      },
+      "after": {
+        "gt": 19,
+        "type": "cylinder",
+        "gt_points": 64908,
+        "pred": 3,
+        "pred_points": 51617,
+        "iou": 0.7544982308213506,
+        "coverage": 0.77201577617551,
+        "purity": 0.9708041924172269,
+        "correct_type": true,
+        "typed_detected_iou_0_5": true,
+        "complete": false,
+        "substantial_prediction_fragments": 2,
+        "sample": "scene_200002",
+        "method": "v4",
+        "seed": 7331,
+        "no_support": false,
+        "missed": false,
+        "contaminants": [
+          {
+            "gt": 6,
+            "points": 772,
+            "fraction": 0.014956312842668113
+          }
+        ],
+        "parameter_error": {
+          "radius_mm": 0.028588180249108572,
+          "axis_rad": 0.0027832299348827215,
+          "axis_offset_mm": 0.03248829455233028
+        },
+        "merged": false
+      }
+    }
+  ],
+  "gains": [],
+  "completed_runs": 54,
+  "baseline_identity_checks": 0,
+  "status": "Development evidence only; incomplete matrices must not be presented as full regression."
+}

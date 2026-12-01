@@ -1,0 +1,46 @@
+{
+  "source_sha256": {
+    "CMakeLists.txt": "332eabc45759c8a2dbc9096a873344d94f4530fdeb92d6adb814ea81ead94e78",
+    "src\\main.cpp": "a237b29771192108721c8285b0755a1c5d68aecadd1cd938539894d0b3267e5c",
+    "configs\\surface_refine_v7_experiments.json": "43f47f3527fc476c7500e3bccf081b1565fac0f02b2ed19b6c2aef1ebbd1f4ea",
+    "src\\surface_competition_v5.inc": "9aeb5f853305103aa4d945eecfcfe10577d35823dd7ce30289364f32ccf3dc8d",
+    "src\\surface_domains_v6.inc": "0838552f7f2e4606327fcb16b151f8bed0e27dbdb80ea72c5495a6c15f493580",
+    "src\\surface_energy_v6.inc": "6340c1fb1ed9901bbf7cc033d66023a99c2161968ede91e286c7d11963a5655e",
+    "src\\surface_equivalence_v7.inc": "791b8fa5a12362d7827ccc20367d522e409f663c1e34fbe9bc57cd9e7dd68f68",
+    "src\\surface_fit_controls_v6.inc": "31175fa71c39682235f91e065fe1f2fd4d85ed669aa7c4109e091100bf18d429",
+    "src\\surface_fitting_v6.inc": "9aa9464f5a8297670eca77370e16f817b4ffa7c3a90166e01e9e072dadcbbc9b",
+    "src\\surface_geometric_v5.inc": "ad83ab6543e612bd575555c206ae5162cf1510063256383e93cafcd8af86da95",
+    "src\\surface_refinement.inc": "c37f170e18b4c83fe2dc4c306fe9b34486e2291077885b31da0b412a8027e493",
+    "src\\surface_state_sweep_v6.inc": "8da922ad56a92e12fdf52f96d685d2c56858476708e077ff28fdc45b587bd077",
+    "src\\surface_transactions_final_v6.inc": "699dffd9cd7fffd3541eb63386202eb49505bf936292df355c395ee84e92c425",
+    "src\\surface_transactions_v6.inc": "1b5119a6ffa84edc56b9e95d340018dc20a06a89e620d1742699962450b7579c",
+    "src\\surface_types_v7.inc": "13fbbbf1367f6d994758e6cd2ad69c94942509ca9e54c436ceba7d879b01abe9",
+    "src\\primitive_pipeline.cpp": "648beddc36fb5aceef4bebe6cc28c26c8154572c1b2630ee28bb639b4171168f",
+    "include\\pcl_eval\\cloud_io.hpp": "9350376f5b449eadddac0ca26e94e368c56a1a9afdf3f2faa0c7a170bba3fa7a",
+    "include\\pcl_eval\\cylinder_voting.hpp": "960f2c681fc008039bf354907490608e7e2c1aec1f6af9373f6806db247bf483",
+    "include\\pcl_eval\\geometric_features.hpp": "22ce36ba9f6314a67744ee2256b8d326f09b72e469f993ffa5433b6baf1defa0",
+    "include\\pcl_eval\\primitive_pipeline.hpp": "8ae0e8f15fd255941b9f05c8baf27f8ace3cbd5944ae0dca8a266679e8f98195",
+    "include\\pcl_eval\\robust_candidates.hpp": "8c7d65cdcab98dffceef31b23a7daad772c27b49325c4df47238a73499c8a88b",
+    "tools\\run_surface_v7_r2.py": "ec78c8acdf0995828a4481f4aac66ef2adf366ffb69e4c6706527e2e46151aca",
+    "tools\\evaluate_large_surfaces.py": "f94938f6423f4acb279727a4c48a1e74ad5c8f55a0c4eb6c94ec91b4aae489e8",
+    "tools\\evaluate.py": "df54b2aa9c79e6256665f61fea02410ce436ef05f140adf525842692d9c5cef4",
+    "build-native\\Release\\native_surface_refine_v7_r2.exe": "c6fb8bfd6736e98f28b0bc3f99ec88f8c62720a75b78f0e9a0d0cffd9cc881b9"
+  },
+  "utc": "2026-11-30T16:32:24.021624+00:00",
+  "decision": "No new mechanism promoted. Retain v4 recommended as stable recommendation and B2-LM as experimental baseline. All v7 switches remain opt-in.",
+  "independent_variants": [
+    "v4",
+    "lm",
+    "d3_types"
+  ],
+  "independent_role": "Fresh source-disjoint final verification plus frozen D3 diagnostic; no score-based revision.",
+  "development_matrices_completed_at_freeze": {
+    "focus_r1": 165,
+    "regression_r1": 300,
+    "focus_r2": 120,
+    "former_holdout_r2": 126,
+    "regression_r2": 568,
+    "c5_regression_r2": 54
+  },
+  "runtime_driver_sha256": "f3a51281244ae09304275ea1da043e2f6ff4d5d936758f80a18f793c23d0067f"
+}

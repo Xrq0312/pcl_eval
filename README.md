@@ -10,6 +10,8 @@ v3 与 CGAL 的同输入比较、已解决问题和剩余失败案例。
 当前是无需模型训练的传统几何算法；`train` 分组用于开发集选参，不涉及学习权重。
 优化取舍以大面完整性、误合并和碎片表现为依据，耗时只作为记录。
 
+v7 基于 `aaa4ce4` 的独立实验见[算法流程](docs/SURFACE_REFINE_V7_ALGORITHM.md)、[实验报告](docs/SURFACE_REFINE_V7_EXPERIMENTS.md)和[参考实现与许可](docs/SURFACE_REFINE_V7_REFERENCES.md)。新增开关默认关闭，晋级结论以逐面回归和冻结验证记录为准。
+
 v6 的算法、参数、独立消融及逐面归因见
 [实验报告](docs/SURFACE_REFINE_V6_EXPERIMENTS.md)、
 [算法流程](docs/SURFACE_REFINE_V6_ALGORITHM.md)和

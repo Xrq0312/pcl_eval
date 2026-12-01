@@ -1417,6 +1417,16 @@ PipelineStage parse_stage(const std::string& value) {
 
 void enable_surface_experiment(Config& config,const std::string& name) {
     if(name=="baseline")return;
+    if(name=="d1_normals"){config.cylinder_boundary=true;config.v7_full_normal=true;return;}
+    if(name=="d1_sampling"){config.cylinder_boundary=true;config.v7_anisotropic=true;return;}
+    if(name=="d1_reliability"){config.cylinder_boundary=true;config.v7_reliability=true;return;}
+    if(name=="d1_fusion"){config.cylinder_boundary=true;config.v7_fusion=true;return;}
+    if(name=="d1_local"){config.cylinder_boundary=true;config.v7_local_competition=true;return;}
+    if(name=="d2_exclusive"){config.v7_equivalence=1;return;}
+    if(name=="d2_joint"){config.v7_equivalence=2;return;}
+    if(name=="d3_types"){config.v7_type_validation=true;return;}
+    if(name=="d4_transfers"){config.v7_transaction_dependency=1;return;}
+    if(name=="d4_overlap"){config.v7_transaction_dependency=2;return;}
     if(name=="c1_transaction")config.joint_transaction=true;
     else if(name=="c2_exclusive")config.exclusive_parameters=true;
     else if(name=="c3_scale")config.unified_scale=true;

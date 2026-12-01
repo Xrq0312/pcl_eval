@@ -1,0 +1,128 @@
+{
+  "base_commit": "aaa4ce4",
+  "seeds": [
+    1337,
+    2027,
+    7331
+  ],
+  "candidate_rule": "Reuse each input/seed's frozen v4 accepted collection; never use GT in detection or parameter rules.",
+  "input_rule": "Existing100 and all 14 previously used CAD sources are development data. New independent sources may be evaluated only after a final freeze.",
+  "distance_ratio": 0.005,
+  "min_points": 1000,
+  "threads": 4,
+  "constants": "Declared from physical residual units and numerical/support invariants before real-scene evaluation; no scene-specific tuning.",
+  "c1": "2% reliable-core retention/connectivity budget; core residual<=min(.25*search,.5*legal); normal within one third of original tolerance; two-to-one residual margin. Conflict groups from adjacency, assignment changes and alternate legal recipients. Common clipped energy, outlier cost1. Parameter/labels/domains commit together.",
+  "c2": "One parameter version per parent/physical component; original, robust algebraic and geometric alternatives; common held-out domain; q80<=.2*search; legal gate bounded by original v4 surface limits .025-.2*search. No duplicate independent instances.",
+  "c3": "Uniform r/search squared scale; separately ablate outlier cost1, input-only local normal-distance noise with robust loss normalized at search tolerance, and model complexity. First freeze parameters, then compare full pipeline.",
+  "c4": "32^3 spatial cells; max4096 representative points; spatial block holdout. Arc<.3rad or axial span<3noise or normal reliability>.05 is unobservable. Condition cap1e8 for adaptive LM; radius stability max(3noise,.05radius). Trust interpolation steps1,.5,.25,.125, radius step<=max(3noise,.02radius), axis step<=min(.05rad,3noise/axial_span).",
+  "c5": "Sparse periodic angular/axial grid, pitch max(4spacing,.02radius), interior radial/axial-normal evidence. Boundary-only axial-normal penalty calibrated from core quantiles; no global principal-curvature penalty.",
+  "variants": {
+    "v4": [
+      "recommended"
+    ],
+    "lm": [
+      "recommended",
+      "b2_lm"
+    ],
+    "c5": [
+      "recommended",
+      "b2_lm",
+      "c5_boundary"
+    ],
+    "final_v6": [
+      "recommended",
+      "b2_lm",
+      "c1_state_sweep"
+    ],
+    "d1_normals": [
+      "recommended",
+      "b2_lm",
+      "d1_normals"
+    ],
+    "d1_sampling": [
+      "recommended",
+      "b2_lm",
+      "d1_sampling"
+    ],
+    "d1_reliability": [
+      "recommended",
+      "b2_lm",
+      "d1_reliability"
+    ],
+    "d1_fusion": [
+      "recommended",
+      "b2_lm",
+      "d1_fusion"
+    ],
+    "d1_local": [
+      "recommended",
+      "b2_lm",
+      "d1_local"
+    ],
+    "d2_exclusive": [
+      "recommended",
+      "b2_lm",
+      "d2_exclusive"
+    ],
+    "d2_joint": [
+      "recommended",
+      "b2_lm",
+      "d2_joint"
+    ],
+    "d3_types": [
+      "recommended",
+      "b2_lm",
+      "d3_types"
+    ],
+    "c2_control": [
+      "recommended",
+      "b2_lm",
+      "c2_exclusive",
+      "observed_domains",
+      "c2_curved_versions"
+    ],
+    "d3_c2": [
+      "recommended",
+      "b2_lm",
+      "c2_exclusive",
+      "observed_domains",
+      "c2_curved_versions",
+      "d3_types"
+    ],
+    "d4_control": [
+      "recommended",
+      "b2_lm",
+      "c1_surface"
+    ],
+    "d4_transfers": [
+      "recommended",
+      "b2_lm",
+      "c1_surface",
+      "d4_transfers"
+    ],
+    "d4_overlap": [
+      "recommended",
+      "b2_lm",
+      "c1_surface",
+      "d4_overlap"
+    ]
+  },
+  "anchors": {},
+  "promotion": "No complete-face exchange losses against v4 or v5-LM at every matched seed; inspect all per-face coverage/purity/fragment/parameter regressions and focus-pair simultaneous behavior. Only independently stable mechanisms may be combined; freeze before new source-disjoint holdout.",
+  "revision": "v7 independent mechanisms; no promoted combination",
+  "r2_rules": {
+    "stage_scope": "Final-only common energy keeps initial selection and all parameter fitting as B2-LM; compare with all-stage common energy.",
+    "linear_loss": "Replace only geometric square by absolute normalized residual; normal coefficient and legal gates unchanged; outlier cost1 separate.",
+    "sampling_controls": "Uniform retains every v5 acceptance test; block changes only holdout partition; neither silently changes fitter acceptance.",
+    "covariance": "Noise-scaled physical 5-DOF/4-DOF Hessian covariance; rank-deficient directions stay unobservable, never treated as zero uncertainty. Reject radius sigma above max(3noise,.05R), axis sigma above .05rad (sphere center analog).",
+    "boundary": "Require both axial-normal anomaly and observed local radial-residual discrepancy; 3x3 periodic core-cell plane predicts smooth parameter drift. Three sigma discrepancy, no evidence => no penalty.",
+    "full_support": "Add significant support-fragment count and largest-component ratio to the existing core/energy transaction; exclude zero competing-residual ties.",
+    "domain": "Reconstruct actual finite support bounds after final ownership and connectivity; never revive the seed proposal scope as a wide support entitlement."
+  },
+  "r3_rules": {
+    "curved_versions": "The new cylinder/sphere type inferred from an old plane must receive its own existing validated LM/Huber versions; all versions use the same outer holdout and yield one physical instance. Final gate calibration remains unchanged.",
+    "final_normal_legality": "Keep normal evidence soft in final surface competition; distance and finite support legality stay mandatory. Initial selection and parameter fitting are unchanged in final-only variants. This isolates a newly added final global normal cutoff that otherwise removes valid boundaries."
+  },
+  "surface_transaction_rule": "Same input, accepted pool, joint LM, geometric versions and random seed. Build legacy LM surface state and C2 curved-version state using one immutable graph and shared observations. Conflict components include owner changes plus before/after cross-state adjacency. Compare common physical energy; require reliable-core recipient concentration and connectivity, full-support connectivity, and no coalescing of distinguishable cores. Core ownership needs a two-to-one residual margin AND an absolute .1T noise margin; old labels with sub-noise alternatives are not protected. Recipients are matched by actual supports, never by audit ID. Roll back complete parameters/labels/finite domains by conflict group. All thresholds remain those of the two original states.",
+  "sweep_rule": "Capture the identical selected initial descriptors/labels once. Refit an algebraic v4 shadow without regenerating proposals or normals. Final surface states share a single immutable graph: v4, original B2-LM, and C2 curved versions. Apply the same complete local transaction v4->LM then current->C2. Recipients use geometry, not audit IDs; unused states are released before the next transaction. No numeric parameter changes from r4. All development analysis uses existing100 only; independent new-CAD scores remain unopened until the development decision is finalized."
+}

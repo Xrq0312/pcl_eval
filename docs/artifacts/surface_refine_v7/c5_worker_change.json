@@ -1,0 +1,19 @@
+{
+  "reason": "Increase independent case concurrency; input, seeds, detector threads and all scientific parameters unchanged.",
+  "old_workers": 3,
+  "new_workers": 8,
+  "completed_before_restart": [
+    "seed_1337\\c5\\scene_000001\\run.json",
+    "seed_1337\\c5\\scene_000002\\run.json",
+    "seed_1337\\c5\\scene_000003\\run.json",
+    "seed_1337\\c5\\scene_000004\\run.json",
+    "seed_2027\\c5\\scene_000001\\run.json",
+    "seed_2027\\c5\\scene_000002\\run.json",
+    "seed_2027\\c5\\scene_000003\\run.json",
+    "seed_2027\\c5\\scene_000004\\run.json",
+    "seed_7331\\c5\\scene_000001\\run.json",
+    "seed_7331\\c5\\scene_000002\\run.json",
+    "seed_7331\\c5\\scene_000003\\run.json",
+    "seed_7331\\c5\\scene_000004\\run.json"
+  ]
+}

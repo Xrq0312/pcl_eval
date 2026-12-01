@@ -4,6 +4,7 @@ struct GeometricFitInfo {
     double condition=std::numeric_limits<double>::infinity();
     double initial_loss=0,final_loss=0;
     int steps=0;
+    int observable_rank=0;
     bool observable=false;
 };
 
@@ -20,7 +21,7 @@ double huber_value(double e,double delta) {
 
 bool geometric_lm(const Observations& obs,const std::vector<int>& support,
                   const std::vector<double>* confidence,double noise,bool robust,
-                  PrimitiveModel& model,GeometricFitInfo& info) {
+                  PrimitiveModel& model,GeometricFitInfo& info,bool observable_subspace=false) {
     if(support.size()<12 || !finite_coefficients(model))return false;
     const int d=model.type==PrimitiveType::Cylinder?5:model.type==PrimitiveType::Sphere?4:3;
     Eigen::Vector3d pivot=Eigen::Vector3d::Zero();
@@ -59,9 +60,17 @@ bool geometric_lm(const Observations& obs,const std::vector<int>& support,
         if(es.info()!=Eigen::Success || es.eigenvalues()[d-1]<=kEps)return false;
         info.condition=es.eigenvalues()[d-1]/std::max(es.eigenvalues()[0],kEps);
         info.observable=es.eigenvalues()[0]>1e-10*es.eigenvalues()[d-1];
-        if(!info.observable)return false;
+        info.observable_rank=0;for(int k=0;k<d;++k)if(es.eigenvalues()[k]>(observable_subspace?1e-6:1e-10)*es.eigenvalues()[d-1])++info.observable_rank;
+        if(!info.observable && !observable_subspace)return false;
         Eigen::MatrixXd damped=h;damped.diagonal().array()+=lambda*(h.diagonal().array()+1e-9);
-        Eigen::VectorXd step=damped.ldlt().solve(-g);if(!step.allFinite())return false;
+        Eigen::VectorXd step;
+        if(observable_subspace){
+            step=Eigen::VectorXd::Zero(d);
+            for(int k=0;k<d;++k)if(es.eigenvalues()[k]>1e-6*es.eigenvalues()[d-1]){
+                const auto direction=es.eigenvectors().col(k);step-=direction*(direction.dot(g)/(es.eigenvalues()[k]+lambda*es.eigenvalues()[d-1]));}
+            if(step.norm()>.1)step*=.1/step.norm();
+        }else step=damped.ldlt().solve(-g);
+        if(!step.allFinite())return false;
         auto trial=diagnostic_model(model,true);
         if(model.type==PrimitiveType::Cylinder) {
             auto direction=(axis+step[2]*frame.first+step[3]*frame.second).normalized().eval();
@@ -83,7 +92,7 @@ bool geometric_lm(const Observations& obs,const std::vector<int>& support,
             if(step.norm()<1e-9)break;
         } else {lambda*=10;if(lambda>1e12)break;}
     }
-    info.final_loss=loss;return info.observable && std::isfinite(loss);
+    info.final_loss=loss;return (info.observable || (observable_subspace && info.observable_rank>0)) && std::isfinite(loss);
 }
 
 std::vector<int> geometric_sample(const std::vector<int>& support) {

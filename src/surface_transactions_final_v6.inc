@@ -9,7 +9,13 @@ void v6_commit_surface_transaction(const Observations& obs,const Config& config,
     auto root=[&](int a){while(parent[a]!=a){parent[a]=parent[parent[a]];a=parent[a];}return a;};
     auto unite=[&](int a,int c){if(a<0 || c<0)return;int x=root(a),y=root(c);if(x!=y)parent[std::max(x,y)]=std::min(x,y);};
     for(int i=0;i<n;++i){const int old=labels[i],next=trial_labels[i]<0?-1:b+trial_labels[i];unite(old,next);
-        for(int e=graph.offsets[i];e<graph.offsets[i+1];++e){const int j=graph.neighbors[e],other_next=trial_labels[j]<0?-1:b+trial_labels[j];unite(old,labels[j]);unite(next,other_next);unite(old,other_next);unite(next,labels[j]);}}
+        if(config.v7_transaction_dependency==1)continue;
+        for(int e=graph.offsets[i];e<graph.offsets[i+1];++e){const int j=graph.neighbors[e],other_next=trial_labels[j]<0?-1:b+trial_labels[j];
+            if(config.v7_transaction_dependency==2){
+                if(old>=0 && labels[j]>=0 && residual(baseline[old],obs.points[j])<=baseline[old].fit_threshold && residual(baseline[labels[j]],obs.points[i])<=baseline[labels[j]].fit_threshold)unite(old,labels[j]);
+                if(next>=0 && other_next>=0 && residual(trial[next-b],obs.points[j])<=trial[next-b].fit_threshold && residual(trial[other_next-b],obs.points[i])<=trial[other_next-b].fit_threshold)unite(next,other_next);
+            }else{unite(old,labels[j]);unite(next,other_next);unite(old,other_next);unite(next,labels[j]);}}}
+    std::vector<int> group_models(b+t,0);for(int j=0;j<b+t;++j)++group_models[root(j)];
     std::vector<double> before(b+t,0),after(b+t,0);std::vector<int> region_size(b+t,0);
     for(int i=0;i<n;++i){const int old=labels[i],next=trial_labels[i];if(old<0 && next<0)continue;const int group=root(old>=0?old:b+next);
         before[group]+=old<0?1.:std::min(1.,v6_energy_cost(obs,baseline[old],i,threshold,-1.));
@@ -31,6 +37,7 @@ void v6_commit_surface_transaction(const Observations& obs,const Config& config,
         if(core.size()<static_cast<std::size_t>(std::max(24,config.min_points/4)))continue;
         std::vector<int> votes(t,0);for(int next:target)if(next>=0)++votes[next];int best=-1;
         for(int j=0;j<t;++j)if(best<0 || votes[j]>votes[best])best=j;
+        if(config.v7_transaction_dependency && best>=0 && votes[best]==0)best=-1;
         destination[o]=best;for(std::size_t j=0;j<core.size();++j)if(best>=0 && target[j]==best)preserved.push_back(core[j]);
         if(preserved.size()<.98*core.size())rejected[group].insert("core");
         const int minimum=std::max(24,config.min_points/8);const auto c0=v6_connectivity(graph,core,mark,seen,++epoch,minimum),c1=v6_connectivity(graph,preserved,mark,seen,++epoch,minimum);
@@ -54,7 +61,8 @@ void v6_commit_surface_transaction(const Observations& obs,const Config& config,
     for(int i=0;i<n;++i){const int old=labels[i],next=trial_labels[i];if(old<0 && next<0)continue;const int group=root(old>=0?old:b+next);
         labels[i]=!rejected[group].empty()?(old>=0?old_remap[old]:-1):(next>=0?new_remap[next]:-1);}
     for(int g=0;g<b+t;++g)if(root(g)==g){++counts[rejected[g].empty()?"c1_surface:committed_groups":"c1_surface:rollback_groups"];for(const auto& reason:rejected[g])++counts["c1_surface:rejected_"+reason];
-        if(!config.stage_trace_prefix.empty()){std::ofstream stream(config.stage_trace_prefix+"_surface_transactions.jsonl",std::ios::app);stream<<nlohmann::json({{"group",g},{"points",region_size[g]},{"before_energy",before[g]},{"after_energy",after[g]},{"reasons",rejected[g]}}).dump()<<'\n';}}
+        counts["d4:max_group_models"]=std::max<std::uint64_t>(counts["d4:max_group_models"],group_models[g]);
+        if(!config.stage_trace_prefix.empty()){std::ofstream stream(config.stage_trace_prefix+"_surface_transactions.jsonl",std::ios::app);stream<<nlohmann::json({{"group",g},{"models",group_models[g]},{"points",region_size[g]},{"before_energy",before[g]},{"after_energy",after[g]},{"reasons",rejected[g]}}).dump()<<'\n';}}
     baseline=std::move(committed);v6_sync(obs,baseline,labels);
     for(auto& model:baseline){if(!model.local_scope){Eigen::AlignedBox3d bounds;for(int i:model.points)bounds.extend(obs.points[i]);model.scope_center=bounds.center();model.scope_radius=0;
         for(int i:model.points)model.scope_radius=std::max(model.scope_radius,(obs.points[i]-model.scope_center).norm());model.scope_radius+=1e-12;model.local_scope=true;}audit_event(audit,model,"final");}

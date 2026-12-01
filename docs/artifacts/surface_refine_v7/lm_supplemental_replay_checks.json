@@ -1,0 +1,152 @@
+[
+  {
+    "path": "results\\surface_refine_v7\\focus_r1\\seed_1337\\lm\\scene_000039\\run.json",
+    "reference": "results\\surface_refine_v5\\train_b2_lm\\seed_1337\\b2_lm\\scene_000039\\run.json",
+    "byte_identical": true
+  },
+  {
+    "path": "results\\surface_refine_v7\\focus_r1\\seed_1337\\lm\\scene_000045\\run.json",
+    "reference": "results\\surface_refine_v6\\r5_final_root\\seed_1337\\lm\\scene_000045\\run.json",
+    "byte_identical": true
+  },
+  {
+    "path": "results\\surface_refine_v7\\focus_r1\\seed_1337\\lm\\scene_000065\\run.json",
+    "reference": "results\\surface_refine_v6\\r5_final_root\\seed_1337\\lm\\scene_000065\\run.json",
+    "byte_identical": true
+  },
+  {
+    "path": "results\\surface_refine_v7\\focus_r1\\seed_1337\\lm\\scene_000067\\run.json",
+    "reference": "results\\surface_refine_v6\\r5_final_root\\seed_1337\\lm\\scene_000067\\run.json",
+    "byte_identical": true
+  },
+  {
+    "path": "results\\surface_refine_v7\\focus_r1\\seed_1337\\lm\\scene_000082\\run.json",
+    "reference": "results\\surface_refine_v5\\train_b2_lm\\seed_1337\\b2_lm\\scene_000082\\run.json",
+    "byte_identical": true
+  },
+  {
+    "path": "results\\surface_refine_v7\\focus_r1\\seed_2027\\lm\\scene_000039\\run.json",
+    "reference": "results\\surface_refine_v6\\extended_lm\\seed_2027\\lm\\scene_000039\\run.json",
+    "byte_identical": true
+  },
+  {
+    "path": "results\\surface_refine_v7\\focus_r1\\seed_2027\\lm\\scene_000045\\run.json",
+    "reference": "results\\surface_refine_v6\\r5_final_root\\seed_2027\\lm\\scene_000045\\run.json",
+    "byte_identical": true
+  },
+  {
+    "path": "results\\surface_refine_v7\\focus_r1\\seed_2027\\lm\\scene_000065\\run.json",
+    "reference": "results\\surface_refine_v6\\r5_final_root\\seed_2027\\lm\\scene_000065\\run.json",
+    "byte_identical": true
+  },
+  {
+    "path": "results\\surface_refine_v7\\focus_r1\\seed_2027\\lm\\scene_000067\\run.json",
+    "reference": "results\\surface_refine_v6\\r5_final_root\\seed_2027\\lm\\scene_000067\\run.json",
+    "byte_identical": true
+  },
+  {
+    "path": "results\\surface_refine_v7\\focus_r1\\seed_2027\\lm\\scene_000082\\run.json",
+    "reference": "results\\surface_refine_v6\\extended_lm\\seed_2027\\lm\\scene_000082\\run.json",
+    "byte_identical": true
+  },
+  {
+    "path": "results\\surface_refine_v7\\focus_r1\\seed_7331\\lm\\scene_000039\\run.json",
+    "reference": "results\\surface_refine_v6\\extended_lm\\seed_7331\\lm\\scene_000039\\run.json",
+    "byte_identical": true
+  },
+  {
+    "path": "results\\surface_refine_v7\\focus_r1\\seed_7331\\lm\\scene_000045\\run.json",
+    "reference": "results\\surface_refine_v6\\r5_final_root\\seed_7331\\lm\\scene_000045\\run.json",
+    "byte_identical": true
+  },
+  {
+    "path": "results\\surface_refine_v7\\focus_r1\\seed_7331\\lm\\scene_000065\\run.json",
+    "reference": "results\\surface_refine_v6\\r5_final_root\\seed_7331\\lm\\scene_000065\\run.json",
+    "byte_identical": true
+  },
+  {
+    "path": "results\\surface_refine_v7\\focus_r1\\seed_7331\\lm\\scene_000067\\run.json",
+    "reference": "results\\surface_refine_v6\\r5_final_root\\seed_7331\\lm\\scene_000067\\run.json",
+    "byte_identical": true
+  },
+  {
+    "path": "results\\surface_refine_v7\\focus_r1\\seed_7331\\lm\\scene_000082\\run.json",
+    "reference": "results\\surface_refine_v6\\extended_lm\\seed_7331\\lm\\scene_000082\\run.json",
+    "byte_identical": true
+  },
+  {
+    "path": "results\\surface_refine_v7\\focus_r2\\seed_1337\\lm\\scene_000015\\run.json",
+    "reference": "results\\surface_refine_v5\\train_b2_lm\\seed_1337\\b2_lm\\scene_000015\\run.json",
+    "byte_identical": true
+  },
+  {
+    "path": "results\\surface_refine_v7\\focus_r2\\seed_1337\\lm\\scene_000039\\run.json",
+    "reference": "results\\surface_refine_v5\\train_b2_lm\\seed_1337\\b2_lm\\scene_000039\\run.json",
+    "byte_identical": true
+  },
+  {
+    "path": "results\\surface_refine_v7\\focus_r2\\seed_1337\\lm\\scene_000065\\run.json",
+    "reference": "results\\surface_refine_v6\\r5_final_root\\seed_1337\\lm\\scene_000065\\run.json",
+    "byte_identical": true
+  },
+  {
+    "path": "results\\surface_refine_v7\\focus_r2\\seed_1337\\lm\\scene_000067\\run.json",
+    "reference": "results\\surface_refine_v6\\r5_final_root\\seed_1337\\lm\\scene_000067\\run.json",
+    "byte_identical": true
+  },
+  {
+    "path": "results\\surface_refine_v7\\focus_r2\\seed_1337\\lm\\scene_000082\\run.json",
+    "reference": "results\\surface_refine_v5\\train_b2_lm\\seed_1337\\b2_lm\\scene_000082\\run.json",
+    "byte_identical": true
+  },
+  {
+    "path": "results\\surface_refine_v7\\focus_r2\\seed_2027\\lm\\scene_000015\\run.json",
+    "reference": "results\\surface_refine_v6\\extended_lm\\seed_2027\\lm\\scene_000015\\run.json",
+    "byte_identical": true
+  },
+  {
+    "path": "results\\surface_refine_v7\\focus_r2\\seed_2027\\lm\\scene_000039\\run.json",
+    "reference": "results\\surface_refine_v6\\extended_lm\\seed_2027\\lm\\scene_000039\\run.json",
+    "byte_identical": true
+  },
+  {
+    "path": "results\\surface_refine_v7\\focus_r2\\seed_2027\\lm\\scene_000065\\run.json",
+    "reference": "results\\surface_refine_v6\\r5_final_root\\seed_2027\\lm\\scene_000065\\run.json",
+    "byte_identical": true
+  },
+  {
+    "path": "results\\surface_refine_v7\\focus_r2\\seed_2027\\lm\\scene_000067\\run.json",
+    "reference": "results\\surface_refine_v6\\r5_final_root\\seed_2027\\lm\\scene_000067\\run.json",
+    "byte_identical": true
+  },
+  {
+    "path": "results\\surface_refine_v7\\focus_r2\\seed_2027\\lm\\scene_000082\\run.json",
+    "reference": "results\\surface_refine_v6\\extended_lm\\seed_2027\\lm\\scene_000082\\run.json",
+    "byte_identical": true
+  },
+  {
+    "path": "results\\surface_refine_v7\\focus_r2\\seed_7331\\lm\\scene_000015\\run.json",
+    "reference": "results\\surface_refine_v6\\extended_lm\\seed_7331\\lm\\scene_000015\\run.json",
+    "byte_identical": true
+  },
+  {
+    "path": "results\\surface_refine_v7\\focus_r2\\seed_7331\\lm\\scene_000039\\run.json",
+    "reference": "results\\surface_refine_v6\\extended_lm\\seed_7331\\lm\\scene_000039\\run.json",
+    "byte_identical": true
+  },
+  {
+    "path": "results\\surface_refine_v7\\focus_r2\\seed_7331\\lm\\scene_000065\\run.json",
+    "reference": "results\\surface_refine_v6\\r5_final_root\\seed_7331\\lm\\scene_000065\\run.json",
+    "byte_identical": true
+  },
+  {
+    "path": "results\\surface_refine_v7\\focus_r2\\seed_7331\\lm\\scene_000067\\run.json",
+    "reference": "results\\surface_refine_v6\\r5_final_root\\seed_7331\\lm\\scene_000067\\run.json",
+    "byte_identical": true
+  },
+  {
+    "path": "results\\surface_refine_v7\\focus_r2\\seed_7331\\lm\\scene_000082\\run.json",
+    "reference": "results\\surface_refine_v6\\extended_lm\\seed_7331\\lm\\scene_000082\\run.json",
+    "byte_identical": true
+  }
+]

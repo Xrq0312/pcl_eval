@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pcl-eval.invalid/schemas/round03/diagnostic_schema.json",
+  "title": "Offline per-face evidence attribution, round03/1",
+  "description": "GT appears only in this offline format. Null means unknown/unavailable, never zero. First observed deficit is not first causal failure. Cohorts/configurations/commits may not be silently joined.",
+  "type": "object",
+  "required": ["schema_version", "records", "summary"],
+  "properties": {
+    "schema_version": {"const": "round03/1"},
+    "records": {"type": "array", "items": {"$ref": "#/$defs/record"}},
+    "summary": {"type": "object"}
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "nullableNumber": {"type": ["number", "null"]},
+    "nullableString": {"type": ["string", "null"]},
+    "coverage": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+    "model": {
+      "type": ["object", "null"],
+      "required": ["type", "coverage", "purity"],
+      "properties": {
+        "audit_id": {"type": ["integer", "null"], "description": "Not globally unique; split/merge can inherit it. Never treat -1 as a common parent."},
+        "type": {"type": "string"},
+        "coverage": {"$ref": "#/$defs/coverage"},
+        "purity": {"$ref": "#/$defs/coverage"},
+        "iou": {"$ref": "#/$defs/coverage"},
+        "geometry_rmse": {"$ref": "#/$defs/nullableNumber", "description": "True geometric RMSE on this recorded support, when coordinates are available. Historical patch reported_rmse can be a quantile, not RMS."},
+        "parameter_error": {"type": ["object", "null"], "description": "Native adapter reuses evaluate.parameter_errors: lengths in input units, angles degrees. Historical units are retained verbatim per provenance."},
+        "coefficients": {"type": "array", "items": {"type": "number"}},
+        "proposal_source": {"$ref": "#/$defs/nullableString"},
+        "parent_model": {"type": ["integer", "null"]}
+      }
+    },
+    "stage": {
+      "type": "object",
+      "required": ["stage", "ownership", "best_same_type", "adequate_same_type_support", "enumeration", "evidence"],
+      "properties": {
+        "stage": {"type": "string"},
+        "ownership": {"enum": ["potential", "exclusive"]},
+        "gt_points": {"type": ["integer", "null"], "minimum": 0},
+        "best_same_type": {"$ref": "#/$defs/model"},
+        "best_any_type": {"$ref": "#/$defs/model"},
+        "adequate_same_type_support": {"type": ["boolean", "null"], "description": "At least one same-type explanation with coverage>=.95 and purity>=.95. Diagnostic existence, not official one-to-one Hungarian completeness."},
+        "exclusive_fragment_count": {"type": ["integer", "null"], "minimum": 0},
+        "potential_explanation_count": {"type": ["integer", "null"], "minimum": 0},
+        "fragment_count_kind": {"enum": ["exact", "lower_bound", "not_applicable"]},
+        "high_coverage_same_type_explanations": {"type": "integer", "minimum": 0},
+        "enumeration": {"enum": ["exhaustive", "top8_by_coverage", "partial_invalid_or_missing_geometry"]},
+        "explanations": {"type": "array", "items": {"$ref": "#/$defs/model"}},
+        "evidence": {"type": "string"}
+      },
+      "allOf": [
+        {"if": {"properties": {"ownership": {"const": "potential"}}}, "then": {"properties": {"exclusive_fragment_count": {"type": "null"}, "fragment_count_kind": {"const": "not_applicable"}}}},
+        {"if": {"properties": {"ownership": {"const": "exclusive"}}}, "then": {"properties": {"potential_explanation_count": {"type": "null"}}}}
+      ]
+    },
+    "event": {
+      "type": "object",
+      "required": ["kind", "from", "to", "ownership"],
+      "properties": {
+        "kind": {"enum": ["best_support_delta", "recovery", "failure_or_refailure", "potential_witness_then_exclusive_failure", "selected_best_support_transfer"]},
+        "from": {"type": "string"},
+        "to": {"type": "string"},
+        "ownership": {"enum": ["potential", "exclusive", "cross_semantics"]},
+        "gt_points_entered": {"type": "integer", "minimum": 0},
+        "gt_points_left": {"type": "integer", "minimum": 0}
+      }
+    },
+    "record": {
+      "type": "object",
+      "required": ["cohort", "scene", "gt", "gt_type", "gt_points", "seed", "config_id", "source_commit", "effective_config_sha256", "first_observed_failure_stage", "first_causal_failure_stage", "causal_status", "stages", "events", "official_final", "provenance", "missing_evidence", "candidate_lifecycle", "secondary_reasons", "type_conversion", "wrong_merge", "duplicate_competition"],
+      "properties": {
+        "cohort": {"enum": ["historical_v8_diagnosis_from_v6_lm", "historical_v8_r2_focus", "completed_native_outputs"]},
+        "scene": {"type": "string"},
+        "gt": {"type": "integer"},
+        "gt_type": {"enum": ["plane", "sphere", "cylinder"]},
+        "gt_points": {"type": "integer", "minimum": 1},
+        "seed": {"type": "integer"},
+        "config_id": {"type": "string"},
+        "source_commit": {"type": ["string", "null"], "pattern": "^[0-9a-f]{40}$"},
+        "effective_config_sha256": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$", "description": "Hash of exported config, not a claim that unexported defaults are known."},
+        "first_observed_failure_stage": {"$ref": "#/$defs/nullableString"},
+        "first_observed_failure_class": {"$ref": "#/$defs/nullableString"},
+        "first_causal_failure_stage": {"$ref": "#/$defs/nullableString"},
+        "causal_status": {"type": "string"},
+        "stages": {"type": "array", "items": {"$ref": "#/$defs/stage"}},
+        "candidate_snapshots": {"type": "array", "items": {"$ref": "#/$defs/stage"}, "description": "Separate generation collections; rejected collections are branches, not a chronological stage chain."},
+        "events": {"type": "array", "items": {"$ref": "#/$defs/event"}},
+        "candidate_lifecycle": {"type": "array", "description": "Original ID/event/rejection evidence, or historical coarse-screen summary. Global winning_support must never be relabeled as GT support."},
+        "secondary_reasons": {"type": "array", "items": {"type": "string"}},
+        "type_conversion": {"type": ["boolean", "null"], "description": "Requires lineage/type-version evidence; best model type change alone does not prove conversion."},
+        "wrong_merge": {"type": ["boolean", "null"], "description": "Requires actual merge operation and instance evidence. Final contamination is a separate proxy."},
+        "duplicate_competition": {"type": ["boolean", "null"], "description": "Requires competing lineage evidence. Multiple high potential coverages alone are only a duplicate-explanation witness."},
+        "official_final": {"type": "object", "required": ["coverage", "purity", "iou", "complete", "substantial_prediction_fragments"], "description": "All visible GT and predictions participate in Hungarian assignment before primary-large-face filtering. All target faces retained by native adapter."},
+        "provenance": {"type": "object"},
+        "state_consistency_issues": {"type": "array", "description": "Recorded producer metadata/support disagreements. Actual legal labels remain authoritative for exclusive ownership; original files are not modified."},
+        "missing_evidence": {"type": "array", "items": {"type": "string"}}
+      }
+    }
+  },
+  "x-future-producer-log-contract": {
+    "status": "design only; production detector unchanged",
+    "run": ["run_uuid", "source_commit", "dirty_source_hash", "binary_sha256", "build_config_hash", "all_expanded_config", "input/pixel/accepted_sha256", "coordinate_units", "filtered_index_map", "atomic_completion_manifest"],
+    "normal": ["point_index", "estimator_path", "valid_or_repaired", "physical_neighborhood_radius", "local_spacing"],
+    "model": ["hypothesis_uuid", "parameter_version_uuid", "parent_uuid_list", "split_merge_edges", "event_sequence", "iteration", "sample/validation_hash", "rejection_predicate_values", "support/parameter/domain_version"],
+    "competition": ["best/second_model_uuid", "physical_residual", "own_threshold", "normal_cost", "prior_cost", "outlier_cost", "winning_margin", "ambiguity_reason", "retirement_round", "point_transfer"],
+    "snapshots": ["post_physical_split", "post_retirement", "post_connectivity", "pre_measurement", "post_measurement"],
+    "forbidden_in_producer": ["GT IDs", "GT types", "GT parameter errors", "GT-dependent acceptance"]
+  }
+}

@@ -472,18 +472,33 @@ bool geometry_is_observable(const PrimitiveModel& model, const Observations& obs
 #include "surface_energy_v6.inc"
 #include "surface_fitting_v6.inc"
 
+enum class RefitOutcome { Fitted, Fallback, Invalid };
+bool legal_refit_point(const Observations& obs,const PrimitiveModel& model,int i,double threshold) {
+    if(!finite_coefficients(model) || !(threshold>0))return false;
+    const double r=residual(model,obs.points[i]);
+    return std::isfinite(r) && r<=threshold && (!model.local_scope ||
+        (obs.points[i]-model.scope_center).norm()<=model.scope_radius);
+}
 bool refit_transaction(const Observations& obs, const Config& config,
-                       const std::vector<int>& support, double threshold, PrimitiveModel& model) {
-    if (!config.transactional_refit) return refit_model(obs,support,model);
+                       const std::vector<int>& support, double threshold, PrimitiveModel& model,
+                       RefitOutcome* outcome=nullptr) {
+    if(outcome)*outcome=RefitOutcome::Invalid;
     const bool old_valid=finite_coefficients(model);
     auto trial=diagnostic_model(model,true);
-    if (!refit_model(obs,support,trial) || !finite_coefficients(trial)) return old_valid;
-    if(config.refit_drift_guard) {
+    bool fitted=refit_model(obs,support,trial) && finite_coefficients(trial);
+    if(fitted && config.transactional_refit && config.refit_drift_guard && old_valid) {
         const double before=sampled_residual_quantile(obs,support,model,.8);
         const double after=sampled_residual_quantile(obs,support,trial,.8);
-        if (!std::isfinite(after) || after>std::max(1.05*before,.1*threshold)) return old_valid;
+        if (!std::isfinite(after) || after>std::max(1.05*before,.1*threshold)) fitted=false;
+    }
+    if(!fitted){
+        const double gate=model.fit_threshold>0?std::min(threshold,model.fit_threshold):threshold;
+        if(!config.transactional_refit || !old_valid || support.empty() ||
+           !std::all_of(support.begin(),support.end(),[&](int i){return legal_refit_point(obs,model,i,gate);}))return false;
+        if(outcome)*outcome=RefitOutcome::Fallback;return true;
     }
     model.type=trial.type; model.coefficients=std::move(trial.coefficients);
+    if(outcome)*outcome=RefitOutcome::Fitted;
     return true;
 }
 
@@ -728,6 +743,16 @@ std::vector<int> sample_distinct(const std::vector<int>& source, int count,
     return static_cast<int>(result.size()) == count ? result : std::vector<int>{};
 }
 
+std::vector<int> sample_for_model(PrimitiveType type,const Observations& obs,
+                                 const std::vector<int>& source,std::mt19937_64& rng) {
+    auto sample=sample_distinct(source,type==PrimitiveType::Plane?1:type==PrimitiveType::Sphere?4:3,rng);
+    if(type!=PrimitiveType::Plane || sample.empty() || obs.normal_valid[sample.front()])return sample;
+    if(source.size()<3)return {};
+    for(int attempts=0;sample.size()<3 && attempts<60;++attempts){const auto extra=sample_distinct(source,1,rng);
+        if(!extra.empty() && std::find(sample.begin(),sample.end(),extra.front())==sample.end())sample.push_back(extra.front());}
+    return sample.size()==3?sample:std::vector<int>{};
+}
+
 void trim_pool(std::vector<Candidate>& pool, int limit, bool deduplicate=false) {
     std::sort(pool.begin(), pool.end(), [](const Candidate& a, const Candidate& b) {
         if (a.model.score != b.model.score) return a.model.score > b.model.score;
@@ -888,9 +913,7 @@ std::vector<Candidate> generate_proposals(
                        const std::string& origin, int local_scale = -1) {
         auto count = [&](const char* event) { ++(*counts)[origin + ":" + event]; };
         count("attempted");
-        int sample_count = type == PrimitiveType::Plane ? 1
-                         : type == PrimitiveType::Sphere ? 4 : 3;
-        auto sample = sample_distinct(source, sample_count, rng);
+        auto sample = sample_for_model(type,obs,source,rng);
         if (sample.empty()) { count("invalid_sample"); return; }
         PrimitiveModel model;
         const int id=audit_id++;
@@ -1164,7 +1187,7 @@ std::vector<int> assign_points(const Observations& obs,
             const double model_threshold = models[m].fit_threshold > 0.0
                 ? models[m].fit_threshold : threshold;
             const double distance = residual(models[m], obs.points[i]);
-            if (distance > model_threshold) continue;
+            if (!std::isfinite(distance) || distance > model_threshold) continue;
             double alignment = 1.0;
             if (obs.normal_valid[i]) {
                 alignment = normal_alignment(models[m], obs.points[i], obs.normals[i]);
@@ -1198,10 +1221,17 @@ void compact_and_refit_unchecked(Observations& obs, const Config& config, double
         const double previous_threshold = model.fit_threshold > 0.0
             ? model.fit_threshold : threshold;
         audit_event(audit,model,"joint_refit_attempt");
-        if (!refit_transaction(obs,config,support,previous_threshold,model)) {
-            audit_event(audit,model,"joint_refit_failed");continue;
+        RefitOutcome outcome;
+        if (!refit_transaction(obs,config,support,previous_threshold,model,&outcome)) {
+            audit_event(audit,model,"joint_refit_failed");
+            if(!config.transactional_refit || !finite_coefficients(models[model_id]))continue;
+            model=diagnostic_model(models[model_id],true);
+            support.erase(std::remove_if(support.begin(),support.end(),[&](int i){return !legal_refit_point(obs,model,i,previous_threshold);}),support.end());
+            if(static_cast<int>(support.size())<minimum_points)continue;
+            outcome=RefitOutcome::Fallback;
         }
-        if(config.geometric_refit!="algebraic" && model.type!=PrimitiveType::Plane) {
+        if(outcome==RefitOutcome::Fallback)audit_event(audit,model,"joint_refit_fallback");
+        if(outcome==RefitOutcome::Fitted && config.geometric_refit!="algebraic" && model.type!=PrimitiveType::Plane) {
             const auto sampled=geometric_sample(support);std::vector<double> confidence;
             const double alignment=std::cos(config.normal_angle_deg*kPi/180.);
             if(config.geometric_refit=="confidence")for(int i:sampled) {
@@ -1219,7 +1249,7 @@ void compact_and_refit_unchecked(Observations& obs, const Config& config, double
                 model.coefficients=std::move(trial.coefficients);audit_event(audit,model,"b2_"+config.geometric_refit+"_refit");
             } else audit_event(audit,model,"b2_"+config.geometric_refit+"_rollback");
         }
-        audit_event(audit,model,"joint_refit_pass");
+        if(outcome==RefitOutcome::Fitted)audit_event(audit,model,"joint_refit_pass");
         model.points = std::move(support);
         double squared = 0.0;
         for (int index : model.points) { const double r = residual(model, obs.points[index]); squared += r * r; }
@@ -1231,7 +1261,8 @@ void compact_and_refit_unchecked(Observations& obs, const Config& config, double
             model.rmse > config.max_refit_rmse_factor * previous_threshold) continue;
         if (config.stage == PipelineStage::BalancedSelection &&
             model.rmse > 0.45 * previous_threshold) continue;
-        if (uses_joint_assignment(config.stage)) {
+        if(outcome==RefitOutcome::Fallback)model.fit_threshold=previous_threshold;
+        else if (uses_joint_assignment(config.stage)) {
             model.fit_threshold = joint_threshold(obs,config,model,threshold);
         } else {
             model.fit_threshold = threshold;
@@ -1244,6 +1275,7 @@ void compact_and_refit_unchecked(Observations& obs, const Config& config, double
     const double minimum_alignment = std::cos(config.normal_angle_deg * kPi / 180.0);
     labels = assign_points(obs, models, threshold, minimum_alignment,
                            support_prior_weight,&config);
+    v6_sync(obs,models,labels);
     audit_assignment(audit,models,labels,"joint_assignment");
 }
 
@@ -1567,6 +1599,7 @@ FitResult fit_primitives(const std::vector<Eigen::Vector3d>& points,
         ? 0.0 : (joint_stage ? config.joint_support_prior : 0.0);
     auto labels = assign_points(obs, models, result.distance_threshold, minimum_alignment,
                                 support_prior_weight,&config);
+    v6_sync(obs,models,labels);
     v6_trace_state(obs,config,"initial",models,labels);
     audit_assignment(config.audit_candidates?&result.candidate_audit:nullptr,models,labels,"initial_assignment");
     if(config.surface_state_sweep){for(const auto& m:models)obs.algebraic_shadow_models.push_back(diagnostic_model(m,true));obs.algebraic_shadow_labels=labels;obs.algebraic_shadow_ready=true;}
@@ -1625,6 +1658,7 @@ FitResult fit_primitives(const std::vector<Eigen::Vector3d>& points,
         result.models = std::move(models);
         result.labels = std::move(labels);
     }
+    v6_sync(obs,result.models,result.labels);
     result.timing.connectivity = seconds(connectivity_begin, Clock::now());
     result.timing.total = seconds(total_begin, Clock::now());
     v6_trace_state(obs,config,"final",result.models,result.labels);

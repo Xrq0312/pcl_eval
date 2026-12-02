@@ -1,0 +1,25 @@
+[pcl::PLYReader] C:\Users\13437\AppData\Local\Temp\pcl_eval_code_correctness\partial.ply:26: property 'float32 focal' of element 'camera' is not handled
+[pcl::PLYReader] C:\Users\13437\AppData\Local\Temp\pcl_eval_code_correctness\partial.ply:27: property 'float32 scalex' of element 'camera' is not handled
+[pcl::PLYReader] C:\Users\13437\AppData\Local\Temp\pcl_eval_code_correctness\partial.ply:28: property 'float32 scaley' of element 'camera' is not handled
+[pcl::PLYReader] C:\Users\13437\AppData\Local\Temp\pcl_eval_code_correctness\partial.ply:29: property 'float32 centerx' of element 'camera' is not handled
+[pcl::PLYReader] C:\Users\13437\AppData\Local\Temp\pcl_eval_code_correctness\partial.ply:30: property 'float32 centery' of element 'camera' is not handled
+[pcl::PLYReader] C:\Users\13437\AppData\Local\Temp\pcl_eval_code_correctness\partial.ply:33: property 'float32 k1' of element 'camera' is not handled
+[pcl::PLYReader] C:\Users\13437\AppData\Local\Temp\pcl_eval_code_correctness\partial.ply:34: property 'float32 k2' of element 'camera' is not handled
+[pcl::PLYReader] C:\Users\13437\AppData\Local\Temp\pcl_eval_code_correctness\output_segmented.ply:25: property 'float32 focal' of element 'camera' is not handled
+[pcl::PLYReader] C:\Users\13437\AppData\Local\Temp\pcl_eval_code_correctness\output_segmented.ply:26: property 'float32 scalex' of element 'camera' is not handled
+[pcl::PLYReader] C:\Users\13437\AppData\Local\Temp\pcl_eval_code_correctness\output_segmented.ply:27: property 'float32 scaley' of element 'camera' is not handled
+[pcl::PLYReader] C:\Users\13437\AppData\Local\Temp\pcl_eval_code_correctness\output_segmented.ply:28: property 'float32 centerx' of element 'camera' is not handled
+[pcl::PLYReader] C:\Users\13437\AppData\Local\Temp\pcl_eval_code_correctness\output_segmented.ply:29: property 'float32 centery' of element 'camera' is not handled
+[pcl::PLYReader] C:\Users\13437\AppData\Local\Temp\pcl_eval_code_correctness\output_segmented.ply:32: property 'float32 k1' of element 'camera' is not handled
+[pcl::PLYReader] C:\Users\13437\AppData\Local\Temp\pcl_eval_code_correctness\output_segmented.ply:33: property 'float32 k2' of element 'camera' is not handled
+PASS assignment state
+PASS sync statistics
+PASS transaction outcomes
+PASS fallback support
+PASS plane sampling
+PASS PLY partial normals
+PASS asymmetric KNN equivalence
+PASS competition reset
+PASS output consistency
+PASS output failure reporting
+FAILED 0 / 10

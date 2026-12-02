@@ -26,7 +26,7 @@ void v6_sync(const Observations& obs,std::vector<PrimitiveModel>& models,const s
     for(auto& model:models)model.points.clear();
     for(std::size_t i=0;i<labels.size();++i)if(labels[i]>=0)models[labels[i]].points.push_back(static_cast<int>(i));
     for(auto& model:models){double sum=0;for(int i:model.points){const double r=residual(model,obs.points[i]);sum+=r*r;}
-        model.rmse=model.points.empty()?0:std::sqrt(sum/model.points.size());model.diagnostic_support_points=model.points.size();}
+        model.rmse=model.points.empty()?0:std::sqrt(sum/model.points.size());model.diagnostic_support_points=model.points.size();model.score=static_cast<double>(model.points.size());}
 }
 void v6_trace_models(const Config& config,const std::string& stage,const std::vector<const PrimitiveModel*>& models) {
     if(config.stage_trace_prefix.empty())return;

@@ -45,13 +45,13 @@ void transaction_tests(){
     for(int i=0;i<8;++i)p.emplace_back(.1*i,.5,100);
     auto obs=observations(p);std::vector<int> support(p.size());std::iota(support.begin(),support.end(),0);
     auto model=plane(0,support);auto original=model.coefficients;Config cfg;cfg.transactional_refit=true;cfg.refit_drift_guard=true;
-    check(refit_transaction(obs,cfg,support,.01,model),"valid old model must be available for rollback");
+    check(!refit_transaction(obs,cfg,support,.01,model),"old parameters cannot validate a contaminated new support on rollback");
     check(model.coefficients==original,"a drifted least-squares update must not overwrite the reliable model");
     auto failed=plane(0,support);failed.type=PrimitiveType::Cylinder;failed.coefficients={0,0,0,0,0,1,1};
     const auto saved=failed.coefficients;auto invalid_normals=obs;invalid_normals.normal_valid.assign(p.size(),0);
     cfg.refit_drift_guard=false;
-    check(refit_transaction(invalid_normals,cfg,support,.01,failed) && failed.coefficients==saved,
-          "finite-only transactions must preserve a valid old model when cylinder refitting fails");
+    check(!refit_transaction(invalid_normals,cfg,support,.01,failed) && failed.coefficients==saved,
+          "failed transactions must preserve old parameters while rejecting illegal new support");
     auto compact=diagnostic_model(model,true);check(compact.points.capacity()==0 && compact.diagnostic_support_points==support.size(),"diagnostic snapshots must not retain support arrays");
     check(diagnostic_model(compact,true).diagnostic_support_points==support.size(),"nested compact snapshots must preserve their logical support count");
     model.rmse=100;cfg.joint_threshold_policy="fixed";check(joint_threshold(obs,cfg,model,.01)==.01,"fixed policy must never inflate threshold");

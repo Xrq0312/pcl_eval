@@ -153,6 +153,7 @@ void synchronize_surface_models(const Observations& obs, const Config& config,
             model.scope_radius+=1e-12;model.local_scope=true;
         }
         model.score = static_cast<double>(model.points.size());
+        model.diagnostic_support_points=model.points.size();
         remap[m] = static_cast<int>(kept.size()); kept.push_back(std::move(model));
     }
     for (int& label : labels) if (label >= 0) label = remap[label];
@@ -259,6 +260,7 @@ void compete_surface_models(const Observations& obs, const Config& config,
     if(config.cylinder_boundary)for(const auto& model:models)boundaries.push_back(v6_cylinder_profile(obs,model,spacing,config.cylinder_geometric_boundary,&config));
     std::vector<unsigned char> ambiguous(config.cylinder_boundary?obs.points.size():0,0);
     for(;;) {
+        std::fill(ambiguous.begin(),ambiguous.end(),0);
         labels.assign(obs.points.size(),-1);std::fill(best.begin(),best.end(),curvature || config.unified_outlier?1.0:std::numeric_limits<double>::infinity());
         for(std::size_t m=0;m<models.size();++m) if(active[m]) {
             const auto& model=models[m];
@@ -380,8 +382,7 @@ void rescue_surface_regions(Observations& obs,const Config& config,const Surface
         const double radius_bound=2.0*bounds.diagonal().norm();
         for(int attempt=0;attempt<600;++attempt) {
             const auto type=attempt%3==0?PrimitiveType::Plane:attempt%3==1?PrimitiveType::Sphere:PrimitiveType::Cylinder;
-            const int size=type==PrimitiveType::Plane?1:type==PrimitiveType::Sphere?4:3;
-            const auto sample=sample_distinct(train,size,rng);PrimitiveModel candidate;
+            const auto sample=sample_for_model(type,obs,train,rng);PrimitiveModel candidate;
             if(!model_from_sample(type,obs,sample,radius_bound,candidate))continue;
             evaluate_model(candidate,obs,train,.20*threshold,alignment);
             if(candidate.points.size()<static_cast<std::size_t>(.75*config.min_points))continue;

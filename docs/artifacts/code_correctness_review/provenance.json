@@ -1,0 +1,62 @@
+{
+  "base_commit": "34c22ba",
+  "baseline_sources": {
+    "commit": "34c22ba",
+    "sources": {
+      "include/pcl_eval/cloud_io.hpp": "9d1060585e249ded80f353f11ffb338154d4c67729f98fc744259fcde9420245",
+      "include/pcl_eval/cylinder_voting.hpp": "24df908a4b816bf896f97779a08817bbddf1ef0f43bdc7c6f2e15f5df5e3b249",
+      "include/pcl_eval/geometric_features.hpp": "da056bdb3748325280f6cb5146697b157490558696b0d506966b93319bdcfc1c",
+      "include/pcl_eval/primitive_pipeline.hpp": "29b1aeff19bf986045baa376256f833b4f8492f5e44fdb570982ff21cadc0680",
+      "include/pcl_eval/robust_candidates.hpp": "3d770321b927303a502ad022264eb9e39a3ce93eedbf8b0914d20455ef407ae6",
+      "src/primitive_pipeline.cpp": "85809860705a511f3fd74594001b8e6b39f79d30e4785f423fedb820bdb602b7",
+      "src/surface_competition_v5.inc": "9aeb5f853305103aa4d945eecfcfe10577d35823dd7ce30289364f32ccf3dc8d",
+      "src/surface_domains_v6.inc": "0838552f7f2e4606327fcb16b151f8bed0e27dbdb80ea72c5495a6c15f493580",
+      "src/surface_energy_v6.inc": "6340c1fb1ed9901bbf7cc033d66023a99c2161968ede91e286c7d11963a5655e",
+      "src/surface_equivalence_v7.inc": "791b8fa5a12362d7827ccc20367d522e409f663c1e34fbe9bc57cd9e7dd68f68",
+      "src/surface_final_fit_v8.inc": "751700263e6cc63b75a10b096524514f57a753e74a7ebd0e1be1728c0aa5f65f",
+      "src/surface_fit_controls_v6.inc": "de3aa4cc1127f9d4f4998b3476a8f5849c432da037a4830fbc89a077a82cb016",
+      "src/surface_fitting_v6.inc": "fd039e517404fc0bfe808f54087e3f7d202c1aa830cd169e57b70f3dd9fd9461",
+      "src/surface_geometric_v5.inc": "3c5985c3a410b6ac0ea2c23cfa3d86f87f4cac41de51d92a5625e5fc72f799dc",
+      "src/surface_initialization_v8.inc": "36250848d91da1b373a6ba3880d179267f98cda015f1abd6438f5945e18b1f1e",
+      "src/surface_refinement.inc": "a5dbdeebfa4df1a0fa87bd1566be315ab95ad70ecbed8bcaf7d8dd8af3e6c911",
+      "src/surface_state_sweep_v6.inc": "c7c8d572829cd9919b11e9b977fab507848381c3d9ae2fc3f3c72fd94bef9cf1",
+      "src/surface_transactions_final_v6.inc": "364b41b65d447f3f36bb5f13ba493acbac62f7db686832bfe851d3d7516caac7",
+      "src/surface_transactions_v6.inc": "1b5119a6ffa84edc56b9e95d340018dc20a06a89e620d1742699962450b7579c",
+      "src/surface_types_v7.inc": "13fbbbf1367f6d994758e6cd2ad69c94942509ca9e54c436ceba7d879b01abe9"
+    }
+  },
+  "fixed_sources": {
+    "CMakeLists.txt": "2c0246d13f1c5ff0f135baa2b4097fc4c146452cc9077bf3a267a864edde6681",
+    "tests/test_code_correctness.cpp": "d87c2260f2c355e3e54c8e02704600ae11feef86585397119a5a2e689a56f8ab",
+    "tests/test_surface_invariants.cpp": "0ea73c4999f5d2fa6b63ebda2bf3673cd23fa7381e3cc9c5f8e81482a67cd786",
+    "include/pcl_eval/cloud_io.hpp": "5b2736e7c4ea8b9ff751d3241990390a6af7af4c07536c71644a2a3316633d82",
+    "include/pcl_eval/cylinder_voting.hpp": "960f2c681fc008039bf354907490608e7e2c1aec1f6af9373f6806db247bf483",
+    "include/pcl_eval/geometric_features.hpp": "22ce36ba9f6314a67744ee2256b8d326f09b72e469f993ffa5433b6baf1defa0",
+    "include/pcl_eval/primitive_pipeline.hpp": "c9d75cbfbcd7fe5ae17f0017048838a061a0740aa51cf25cc8aed8ecaaafc1f9",
+    "include/pcl_eval/robust_candidates.hpp": "8c7d65cdcab98dffceef31b23a7daad772c27b49325c4df47238a73499c8a88b",
+    "src/primitive_pipeline.cpp": "1a556835c35d92ab0026f3b4de5f0568044d5a6fa2b38553580f35619bee32ef",
+    "src/surface_competition_v5.inc": "9aeb5f853305103aa4d945eecfcfe10577d35823dd7ce30289364f32ccf3dc8d",
+    "src/surface_domains_v6.inc": "0838552f7f2e4606327fcb16b151f8bed0e27dbdb80ea72c5495a6c15f493580",
+    "src/surface_energy_v6.inc": "d7881d62f553e9ad3521f574dcaa0a0bd717d91b5ea12471eb3580cde9e68cad",
+    "src/surface_equivalence_v7.inc": "791b8fa5a12362d7827ccc20367d522e409f663c1e34fbe9bc57cd9e7dd68f68",
+    "src/surface_final_fit_v8.inc": "450396b8b2f68ed1e3c67218f78ba20d36177c698f466476f7a2532439ce2bab",
+    "src/surface_fitting_v6.inc": "fd039e517404fc0bfe808f54087e3f7d202c1aa830cd169e57b70f3dd9fd9461",
+    "src/surface_fit_controls_v6.inc": "31175fa71c39682235f91e065fe1f2fd4d85ed669aa7c4109e091100bf18d429",
+    "src/surface_geometric_v5.inc": "e1d464ef73f721587bb2353ede6bb5090f2c34797e2bad10a7ca92853244ff32",
+    "src/surface_initialization_v8.inc": "44d248b84f224d800744bce3dc0dde662c73d6c3e6fae1c74aa15222099ba2ec",
+    "src/surface_refinement.inc": "202d78a21f9b1a5b2613c0cbbdef0dafb4aee7847c9f5dc70983138459ca8d43",
+    "src/surface_state_sweep_v6.inc": "8da922ad56a92e12fdf52f96d685d2c56858476708e077ff28fdc45b587bd077",
+    "src/surface_transactions_final_v6.inc": "0cbb7fa44614d9dea6371af659ca6c4be7f3f332571e985bb7d114eea82902c1",
+    "src/surface_transactions_v6.inc": "1b5119a6ffa84edc56b9e95d340018dc20a06a89e620d1742699962450b7579c",
+    "src/surface_types_v7.inc": "13fbbbf1367f6d994758e6cd2ad69c94942509ca9e54c436ceba7d879b01abe9",
+    "tools/check_code_correctness_scenes.py": "789202fa3a089e9a8f6aa6304a3bcd0c393c9bdfb42b2e7cab00b67d4740b420",
+    "tools/package_code_correctness_review.py": "9e6c33ae8fb7d999c2b9c74f5e80317db6c9c2dcd0af48e5d160edd481767dc4",
+    "tools/prepare_code_correctness_baseline.py": "64b61a7bd2baad9faa554617b4d99649e075a361113c56bf97c8703f7e267618"
+  },
+  "executables": {
+    "code_correctness_baseline.exe": "4799e79a1577070dbb586cb6901f4af9bfeb34334be97cee2e108bdb56ab04df",
+    "code_correctness_tests.exe": "43f1a304fe78319676a52b98e67e875a9f7f6aa93eefdf44fb96ca2da7d6ec56",
+    "native_primitive_fit.exe": "e53a3744faf6d565a407c2837c44730ecf06d8f5d5ce357c7cc62dc37d467994"
+  },
+  "scope": "10 before/after cases, full CTest, 24 input-only scene/seed/profile output checks; no GT or segmentation score selection"
+}

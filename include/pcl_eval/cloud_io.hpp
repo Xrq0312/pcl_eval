@@ -61,16 +61,16 @@ inline LoadedCloud load_cloud(const fs::path& path) {
         }
         result.points.reserve(cloud.size());
         result.normals.reserve(cloud.size());
-        bool all_normals_valid = true;
+        bool any_normals_valid = false;
         for (const auto& point : cloud) {
             const Eigen::Vector3d p(point.x, point.y, point.z);
             if (!p.allFinite()) continue;
             const Eigen::Vector3d n(point.normal_x, point.normal_y, point.normal_z);
             result.points.push_back(p);
             result.normals.push_back(n);
-            all_normals_valid = all_normals_valid && n.allFinite() && n.norm() > 1e-12;
+            any_normals_valid = any_normals_valid || (n.allFinite() && n.norm() > 1e-12);
         }
-        result.has_normals = all_normals_valid &&
+        result.has_normals = any_normals_valid &&
             result.normals.size() == result.points.size();
     } else if (extension == ".pcd") {
         pcl::PointCloud<pcl::PointXYZ> cloud;
@@ -123,16 +123,39 @@ inline json model_array_json(const std::vector<pcl_eval::PrimitiveModel>& models
     return output;
 }
 
+// Validate before opening any output: inconsistent state must not produce a
+// mixture of CSV/JSON ownership claims or index outside the per-point arrays.
+inline void validate_output_state(std::size_t n,const pcl_eval::FitResult& result) {
+    if(result.labels.size()!=n || result.premerge_labels.size()!=n || result.normals.size()!=n)
+        throw std::runtime_error("output point/label/normal count mismatch");
+    auto validate=[&](const auto& models,const auto& labels,bool diagnostic){
+        std::vector<std::size_t> counts(models.size(),0);std::vector<unsigned char> seen(n,0);
+        for(int label:labels){if(label< -1 || label>=static_cast<int>(models.size()))throw std::runtime_error("output label out of range");if(label>=0)++counts[label];}
+        for(std::size_t m=0;m<models.size();++m){const auto& model=models[m];
+            if(diagnostic && model.points.empty()){
+                if(model.diagnostic_support_points!=counts[m])throw std::runtime_error("output diagnostic support mismatch");continue;
+            }
+            if(!diagnostic && model.points.empty() && model.diagnostic_support_points!=0)
+                throw std::runtime_error("output empty model has stale diagnostic support");
+            if(model.points.size()!=counts[m])throw std::runtime_error("output model support count mismatch");
+            for(int i:model.points){if(i<0 || i>=static_cast<int>(n) || labels[i]!=static_cast<int>(m) || seen[i])throw std::runtime_error("output model ownership mismatch");seen[i]=1;}
+        }
+    };
+    validate(result.models,result.labels,false);validate(result.premerge_models,result.premerge_labels,true);
+}
+
 inline void write_outputs(const fs::path& prefix,
                    const std::vector<Eigen::Vector3d>& points,
                    const pcl_eval::Config& config,
                    const pcl_eval::FitResult& result,
                    const std::string& implementation = "independent-stage1-global-local",
                    const json& extra_config = json::object()) {
+    validate_output_state(points.size(),result);
     if (!prefix.parent_path().empty()) fs::create_directories(prefix.parent_path());
     std::vector<int> region(points.size(), -1);
 
     std::ofstream labels(prefix.string() + "_labels.csv");
+    if(!labels)throw std::runtime_error("cannot open labels CSV");
     labels << "point_index,x,y,z,normal_x,normal_y,normal_z,region_id,premerge_primitive_id,primitive_id\n";
     labels << std::setprecision(12);
     for (std::size_t i = 0; i < points.size(); ++i) {
@@ -144,6 +167,7 @@ inline void write_outputs(const fs::path& prefix,
     }
 
     std::ofstream models(prefix.string() + "_models.csv");
+    if(!models)throw std::runtime_error("cannot open models CSV");
     models << "primitive_id,type,points,merged_regions,rmse,coefficients\n";
     models << std::setprecision(12);
     for (std::size_t i = 0; i < result.models.size(); ++i) {
@@ -225,7 +249,10 @@ inline void write_outputs(const fs::path& prefix,
     metadata["diagnostics"]["candidate_audit"]=std::move(events);
     metadata["config"].update(extra_config);
     std::ofstream primitives(prefix.string() + "_primitives.json");
+    if(!primitives)throw std::runtime_error("cannot open primitives JSON");
     primitives << std::setw(2) << metadata << '\n';
+    labels.flush();models.flush();primitives.flush();
+    if(!labels || !models || !primitives)throw std::runtime_error("cannot finish CSV/JSON output");
 
     pcl::PointCloud<pcl::PointXYZRGB> segmented;
     segmented.reserve(points.size());

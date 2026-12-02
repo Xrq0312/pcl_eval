@@ -1,0 +1,40 @@
+{
+  "baseline_commit": "0f64efe4803278e8bec1e8a68d5df2bb59ce2a21",
+  "scope": "offline round03 only; no detector/build/live round02 output accessed",
+  "unit_tests": {
+    "command": "python tools/python_v7.py tools/test_round03_diagnostics.py",
+    "tests": 26,
+    "passed": 26,
+    "result": "OK"
+  },
+  "source_hash_normalization": "UTF-8 source bytes with CRLF normalized to LF, matching Git text blobs",
+  "source_sha256": {
+    "tools/round03_diagnostics.py": "4962b2b2aa23e4614c7364c6b7551185caa9799b9af4da13310dd7358104803b",
+    "tools/round03_native_outputs.py": "944bf9ff7def2d9e9df70aeccfdc00b22ae72731b51d0c259a5b6a75cc5948f9",
+    "tools/test_round03_diagnostics.py": "ecfcdc7c817119019ff3b72ab0c7f85777ec987f006dbf4cdc949048bf388236"
+  },
+  "matrix_cli": {
+    "coverage": "A-I",
+    "strategies": 9
+  },
+  "history_reproducibility": {
+    "failure_attribution.csv": true,
+    "stage_metrics.csv": true,
+    "normalized_attribution.json.gz": true,
+    "summary.json": true,
+    "historical_inventory.json": true,
+    "paired_faces.csv": true,
+    "attribution_report.md": true
+  },
+  "native_cli_fixture": {
+    "seal": {
+      "runs": 1,
+      "sealed_files": 6
+    },
+    "records": 1,
+    "generated_report": true,
+    "result": "passed; synthetic native output only"
+  },
+  "new_python_syntax": "passed",
+  "historical_checksum_exception": "v7/runtime_driver_cache2.py: raw mismatch; LF-normalized match"
+}

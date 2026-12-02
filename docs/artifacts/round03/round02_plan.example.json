@@ -1,0 +1,30 @@
+{
+  "producer_finished": false,
+  "instructions": "Copy into this worktree, replace all paths with the producer's completed output paths, and set producer_finished/status only after round02 finishes. No discovery of live results. Distinct config_id for before/after. Source commits must come from producer fingerprints.",
+  "runs": [
+    {
+      "status": "pending",
+      "role": "baseline",
+      "source_commit": "34c22bad7a70525405bd0dc95a388203f9adfc28",
+      "scene": "scene_000065",
+      "seed": 1337,
+      "config_id": "before_lm",
+      "comparison_group": "lm",
+      "sample": "C:/REPLACE_WITH_COMPLETED_SAMPLE/scene_000065",
+      "prefix": "C:/REPLACE_WITH_COMPLETED_ROUND02/before/seed_1337/lm/scene_000065/out",
+      "run_file": "C:/REPLACE_WITH_COMPLETED_ROUND02/before/seed_1337/lm/scene_000065/run.json"
+    },
+    {
+      "status": "pending",
+      "role": "current_fixed",
+      "source_commit": "0f64efe4803278e8bec1e8a68d5df2bb59ce2a21",
+      "scene": "scene_000065",
+      "seed": 1337,
+      "config_id": "after_lm",
+      "comparison_group": "lm",
+      "sample": "C:/REPLACE_WITH_COMPLETED_SAMPLE/scene_000065",
+      "prefix": "C:/REPLACE_WITH_COMPLETED_ROUND02/after/seed_1337/lm/scene_000065/out",
+      "run_file": "C:/REPLACE_WITH_COMPLETED_ROUND02/after/seed_1337/lm/scene_000065/run.json"
+    }
+  ]
+}

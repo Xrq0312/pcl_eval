@@ -1,0 +1,150 @@
+{
+  "historical_failure_occurrences": 41,
+  "historical_distinct_scene_gt_faces": 17,
+  "failure_types": {
+    "cylinder": 29,
+    "plane": 10,
+    "sphere": 2
+  },
+  "historical_reason_counts_nonexclusive": {
+    "accepted candidate support missing or polluted": 12,
+    "final ownership contamination": 13,
+    "support lost after accepted pool": 17
+  },
+  "focus_run_cases": 54,
+  "focus_face_run_records": 108,
+  "focus_distinct_scene_gt_faces": 12,
+  "current_fixed_version_formal_attribution": "pending round02; no current results read",
+  "archive_hash_mismatches": [
+    "docs/artifacts/surface_refine_v7/runtime_driver_cache2.py"
+  ],
+  "archive_lf_only_mismatches": [
+    "docs/artifacts/surface_refine_v7/runtime_driver_cache2.py"
+  ],
+  "archive_zip_crc_errors": [],
+  "records": 149,
+  "first_observed_failure_counts": {
+    "final": 41,
+    "initial": 72,
+    "None": 33,
+    "surface_grow_0": 3
+  },
+  "causal_unknown_records": 149,
+  "event_counts": {
+    "best_support_delta": 779,
+    "recovery": 47,
+    "potential_witness_then_exclusive_failure": 32,
+    "failure_or_refailure": 6
+  },
+  "by_cohort_config_seed": [
+    {
+      "cohort": "historical_v8_diagnosis_from_v6_lm",
+      "config_id": "lm",
+      "seed": 1337,
+      "face_records": 14,
+      "primary_large_face_records": 14,
+      "complete": 0,
+      "incomplete": 14
+    },
+    {
+      "cohort": "historical_v8_diagnosis_from_v6_lm",
+      "config_id": "lm",
+      "seed": 2027,
+      "face_records": 13,
+      "primary_large_face_records": 13,
+      "complete": 0,
+      "incomplete": 13
+    },
+    {
+      "cohort": "historical_v8_diagnosis_from_v6_lm",
+      "config_id": "lm",
+      "seed": 7331,
+      "face_records": 14,
+      "primary_large_face_records": 14,
+      "complete": 0,
+      "incomplete": 14
+    },
+    {
+      "cohort": "historical_v8_r2_focus",
+      "config_id": "joint",
+      "seed": 1337,
+      "face_records": 12,
+      "primary_large_face_records": 12,
+      "complete": 6,
+      "incomplete": 6
+    },
+    {
+      "cohort": "historical_v8_r2_focus",
+      "config_id": "joint",
+      "seed": 2027,
+      "face_records": 12,
+      "primary_large_face_records": 12,
+      "complete": 6,
+      "incomplete": 6
+    },
+    {
+      "cohort": "historical_v8_r2_focus",
+      "config_id": "joint",
+      "seed": 7331,
+      "face_records": 12,
+      "primary_large_face_records": 12,
+      "complete": 5,
+      "incomplete": 7
+    },
+    {
+      "cohort": "historical_v8_r2_focus",
+      "config_id": "lm",
+      "seed": 1337,
+      "face_records": 12,
+      "primary_large_face_records": 12,
+      "complete": 6,
+      "incomplete": 6
+    },
+    {
+      "cohort": "historical_v8_r2_focus",
+      "config_id": "lm",
+      "seed": 2027,
+      "face_records": 12,
+      "primary_large_face_records": 12,
+      "complete": 8,
+      "incomplete": 4
+    },
+    {
+      "cohort": "historical_v8_r2_focus",
+      "config_id": "lm",
+      "seed": 7331,
+      "face_records": 12,
+      "primary_large_face_records": 12,
+      "complete": 6,
+      "incomplete": 6
+    },
+    {
+      "cohort": "historical_v8_r2_focus",
+      "config_id": "types",
+      "seed": 1337,
+      "face_records": 12,
+      "primary_large_face_records": 12,
+      "complete": 5,
+      "incomplete": 7
+    },
+    {
+      "cohort": "historical_v8_r2_focus",
+      "config_id": "types",
+      "seed": 2027,
+      "face_records": 12,
+      "primary_large_face_records": 12,
+      "complete": 6,
+      "incomplete": 6
+    },
+    {
+      "cohort": "historical_v8_r2_focus",
+      "config_id": "types",
+      "seed": 7331,
+      "face_records": 12,
+      "primary_large_face_records": 12,
+      "complete": 5,
+      "incomplete": 7
+    }
+  ],
+  "explicitly_paired_faces": 0
+}

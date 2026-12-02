@@ -1,0 +1,1987 @@
+[
+  {
+    "path": "docs/artifacts/surface_refine_v4/all_paired_faces.json.gz",
+    "bytes": 47734,
+    "sha256": "22011c2b1383ce13c1a82fbabc1104818987d2dfe3a403192b2ec02e770780fc"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v4/axis_regressions.json",
+    "bytes": 110470,
+    "sha256": "48c5a0b92ddadb403fabbd238bfd247d0fc1455e34b56acabcfe5fb69f32b0e2"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v4/candidate_competition.json",
+    "bytes": 5794,
+    "sha256": "ed4a802def48d642681c49273199ecd0f74f72cba09b3b8712aa537d12315fa5"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v4/candidate_lifecycle.json",
+    "bytes": 43750,
+    "sha256": "5d7054634f78b168ba57d9f57f8f96ded0f44e2765a69d7c4d2c098bb27c9f4f"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v4/cases.png",
+    "bytes": 320889,
+    "sha256": "76ab39f081270ebb145447227419adbe39bc94e838ed629e0561890588ae21bb"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v4/completeness_paired_faces.csv",
+    "bytes": 19747,
+    "sha256": "7c6c63b20f464eacb89b5783f7457c0f93519cccc75ec54230af5f12d57ff1cf"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v4/conservative_paired_faces.csv",
+    "bytes": 17956,
+    "sha256": "2b67d01533b0967e02460d994429867c7bbd00a1bb9e076fee722daa8ed91720"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v4/ctest.log",
+    "bytes": 688,
+    "sha256": "8ad510dcba38421614900c6fedfe3f8f08614a62eec3dd2bf9f676a859436e34"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v4/frozen_source_checks.json",
+    "bytes": 28965,
+    "sha256": "3761a86ebecb7d660d2732a450cc4e8762d8cd8d593a524d1f05b4eede0149bb"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v4/input_equivalence.json",
+    "bytes": 978,
+    "sha256": "1e62099dec0c12e476d178b92f4072719868d2c50b8ea773e9e3915f5069a0b2"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v4/manifest.json",
+    "bytes": 4240,
+    "sha256": "99178983bcbef9707bea3ca09be3a2642d7eefb1faa818a2576b68d4380fc3fa"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v4/memory.json",
+    "bytes": 943,
+    "sha256": "1209dcd3e9fe6d295fef19b0628ac25a505fdbb139fbf07b7dfbdcaebfbc65c1"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v4/python_tests.log",
+    "bytes": 123,
+    "sha256": "1167597b8016255a9626d7d6f572b3d35bcd1ee1d71a4650164cbee234feea39"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v4/remaining_failures.json",
+    "bytes": 2857,
+    "sha256": "4714af38a1652a8103d2f5631140aad831196ce49a64a45239a8bdfbe9fea8e9"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v4/stability.json",
+    "bytes": 8846,
+    "sha256": "c8322b30e6bf9a50883f3d45d6a411c45906d34b8fe2cb2459b807515e203f3e"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v4/storage_verification.json",
+    "bytes": 89539,
+    "sha256": "f40cf80b259c0380740581941a847e27e92f8f0f239891558f395cdc440dc4b6"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v4/summary.csv",
+    "bytes": 6771,
+    "sha256": "2c9fad32219ddd33a2c429e82130d10c71e4955c2884f67f24854408158b91ec"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v4/summary.json",
+    "bytes": 26427,
+    "sha256": "d963a5e521890c95295952cd82d7d865bfea3b4728ce6fb4dd8be391b7d479f0"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v4/support_legality.json",
+    "bytes": 3171,
+    "sha256": "f4d5f454ca0db87dd3ab3d09987a2843bfb34bc7a305cbec2eb363c5571a4ad6"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/alias_attribution.json",
+    "bytes": 30960,
+    "sha256": "cb3c1a0aad01e34967ede6ab319e50e7c4dd345c886bc824ddf542b535281e85"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/decisions.json",
+    "bytes": 2378,
+    "sha256": "3a6abe944e1762fb9a196cd4b2e9f682ca6689f7c5e69989791a20d9610523be"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/development_done.json",
+    "bytes": 1742,
+    "sha256": "5ce6011827359cb2f86796d1fc4bc2a953c66e3c431b681529fd94a7b0a6c956"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/extended_paired_faces.csv",
+    "bytes": 20426,
+    "sha256": "f159407e563d7088a939a24fef3923d0dc60515f7cc8ab63b76662b3a17da7ea"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/extended_paired_faces.json",
+    "bytes": 252566,
+    "sha256": "86c3bff56cec0a04394c875be7218e7e5d4c9718c4a2c52f84d0342b4aebfdcb"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/extended_summary.json",
+    "bytes": 12633,
+    "sha256": "8468ec84b596cf11632135e7e292ac49f0eec1335e09f49ca09d0345e19c43e1"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/final_ctest.log",
+    "bytes": 789,
+    "sha256": "87609f55236cfea48218d4f42633f90bc11ee2a6a08e22c00674eb9b01ab1e41"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/focus.png",
+    "bytes": 85076,
+    "sha256": "4fc674f08587e1b30d010cdb5167b96c178b80983af680077f15a7ed297069ca"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/focus_candidate_traces.json.gz",
+    "bytes": 1179602,
+    "sha256": "68b4b47969645ad9ca3f57803e65bc5e5fa722a71a2d9215462afbd7b17f3d0c"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/formal_cases.csv",
+    "bytes": 235230,
+    "sha256": "4615f6def9b39caa148a5c6f74368d8d16bc3d38bfcd95732d0a828605fade0a"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/frozen_sources.json",
+    "bytes": 1090,
+    "sha256": "836320318769cffc131a2eed4299f292ede208b3296e53b547c3e0cffe0db222"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/generation_invariance.json",
+    "bytes": 485,
+    "sha256": "ff6f30df5f5d985e28e7df853fc12b371b294fc979d8422b8778f347f6ad8bd0"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/geometry.json.gz",
+    "bytes": 372896,
+    "sha256": "4abaa4ca54da5aa26ae98b7505a297fa0576d3fc54c44a199912afb6760fd929"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/gt_sources_verified.json",
+    "bytes": 67905,
+    "sha256": "b0179ff0a6ed43c48e7fc4d4054d410596a9e6fb23635c9bfa27e11d41a3b73e"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/input_checks.json",
+    "bytes": 44688,
+    "sha256": "dc68326306344b0e481c2da167b67fcfa64cd4dc8405d2f5a7d2f5aa8dcd58c0"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/lifecycle_and_ownership.json",
+    "bytes": 324754,
+    "sha256": "166f989a1026244e995d6d4d257a85fbdc2decab71e15f5814b77e6a7784fc59"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/manifest.json",
+    "bytes": 7380,
+    "sha256": "6d16e048dd5f4c5e70fcc0411ca612cfb0412b80e73e1a21f9a0ea6a773ca64d"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/paired_faces.csv",
+    "bytes": 73966,
+    "sha256": "7b93b010adac8f592f78617a4f5eb6bf66b1bbe8c109fce6da9478fd8fceba9e"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/paired_faces.json.gz",
+    "bytes": 30597,
+    "sha256": "83b670926b30d8636f35abf2e6342281d18d3a6b175fbb269b2fcd79bedf96e3"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/python_tests.log",
+    "bytes": 123,
+    "sha256": "06a2f75248c95fda26fc902b8f1a1a42ec2db8b52a54c3651d3f53783011add5"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/reference_danini_multi-x_manifest.json",
+    "bytes": 8764,
+    "sha256": "8e96178b2b5ac3d1f5de1e0c8af6ac363df9d4668e5c6c28417f62d51540d4c5"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/reference_magrilu_multilink_manifest.json",
+    "bytes": 13662,
+    "sha256": "7cfd07714ff93113741bd66b540d39befb048a6a1efa064d7f5aecc29208d6c3"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/reference_pcl_source_manifest.json",
+    "bytes": 786,
+    "sha256": "91a164d6c7ec185287e5b8539dd34011fc74a24aa600bed8eb336d0e1e0c10a3"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/reference_yangyanli_globfit_manifest.json",
+    "bytes": 6278,
+    "sha256": "32b34fec0d08d4696c3f1005f360629da2e381d46e1417af12e6bb8a73c236d0"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/selection_root_cause.json",
+    "bytes": 153118,
+    "sha256": "2b171e0f76b07cd262412b9587e62c02222602a7579d737095acea2f419dcb17"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/summary.csv",
+    "bytes": 1693,
+    "sha256": "ae72541fcbe971c6007ee1f062416aa4f8f1973e50326a2a373883a12a599ac2"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/summary.json",
+    "bytes": 111535,
+    "sha256": "d9f31ed93bc5b7e4d394e4ad265a1f6070f9906594491d5eeb969cebd61da523"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/synthetic_fit_cases.json",
+    "bytes": 60001,
+    "sha256": "865ad0868113e3a29f5b92d8c0b3e4fcec0c0a41089009e5760aa4f5609c1ba6"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/test_b2_lm_frozen_sources.json",
+    "bytes": 1090,
+    "sha256": "836320318769cffc131a2eed4299f292ede208b3296e53b547c3e0cffe0db222"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/test_freeze.json",
+    "bytes": 2399,
+    "sha256": "6663a9b6a13eef656d6932d3a742ac8cd43ac74e8411799dda8083251736f9c9"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/test_geometry.json.gz",
+    "bytes": 73326,
+    "sha256": "5120da108b7a3d2eccc4d5cf6f4a71fe05c8bbabb62af95aa2e42c2c45fafc04"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/test_legality.json",
+    "bytes": 15960,
+    "sha256": "db9ad6c5f59ec4debb661e680d80be3dd253d2c3a83d6f6aa185d0f5137a7d56"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/test_reference_dataset_plan.json",
+    "bytes": 609,
+    "sha256": "c441c22041a83a82bb902f2c59c4a9e3daa5e10c02af5a6981123f57580a44a2"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/train_b2_lm_frozen_sources.json",
+    "bytes": 1090,
+    "sha256": "836320318769cffc131a2eed4299f292ede208b3296e53b547c3e0cffe0db222"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/train_legality.json",
+    "bytes": 24835,
+    "sha256": "8ec5150a82342428dc5fa873667b4e6089c3b7ddce4372625fc6d7d2e8db155d"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/train_reference_dataset_plan.json",
+    "bytes": 1677,
+    "sha256": "fe565b070c65164c5edc5228170ab335892dfc228731569ebfc8bbee0b5de48f"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v5/validation_legality.json",
+    "bytes": 63586,
+    "sha256": "6a9219459b8a2e9a5ea4279accf704670ceea5b6b25ab3dcfe861ff7c0ee104f"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/.gitattributes",
+    "bytes": 20,
+    "sha256": "e97602ab9cac70102245345c5ab0fc9830df8b17f1072b188265a662a3a547ae",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/ablation_summary.csv",
+    "bytes": 31549,
+    "sha256": "cd8f51c21f8adff7b11ffc9d87783d529bb58106efca74d25287fa71f5c5f98c",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/all_faces.json.gz",
+    "bytes": 508241,
+    "sha256": "4dbade05c38c63b35b28e00db77f9e84784802769ed14fdeb299266c5d23266d",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/artifact_sha256.json",
+    "bytes": 5360,
+    "sha256": "ad72b8a61fe3fba607a107097aef4435a3021f2cffc3ac368d74681b90deac3e"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/c5_freeze.json",
+    "bytes": 2337,
+    "sha256": "078be0df3ccafb88e66fd1d6489c27757462ab90144cf9c599822908e52b5317",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/checks/build_main_final.log",
+    "bytes": 535,
+    "sha256": "356968bfab9bbee815eca91399b6323f304a42a8972fe3ae34755c015a07849a",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/checks/build_release_checks.log",
+    "bytes": 3472,
+    "sha256": "876dcbe78c6d2825d4300e3ea479d2b27254c5913088041aab67d5307e8b462d",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/checks/build_tests_verified.log",
+    "bytes": 429,
+    "sha256": "6a1fafd1d6b4ba2f45e9cdb0d5f65d703ec841a028af4e93bafe5f5209c07dcb",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/checks/ctest_verified.log",
+    "bytes": 984,
+    "sha256": "e679a989ce8545347b51d5030a482676f8e9122b1e5971e8784a473afbb5b175",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/checks/data_verified.log",
+    "bytes": 117,
+    "sha256": "0b9a10cd7c80884832ee87a95a2a8036401004f2b1083789a451a4e1f00e5485",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/checks/final_root_attribution.log",
+    "bytes": 73,
+    "sha256": "e26e8481133ea95d32f890c6f76881530491adfe2851d925f2b9038fce91f5b5",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/checks/invariants_final.log",
+    "bytes": 57,
+    "sha256": "a41bd752e104b38f7a54216ed71fff5d9cb394b92c1554acb0fec8a5d306ea6a",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/checks/main_smoke.log",
+    "bytes": 73,
+    "sha256": "e8bbec9ff97d1eb93677a196108fadb83be3bd1d28296b94c56a3338583f847d",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/checks/memory_probe_final.log",
+    "bytes": 477,
+    "sha256": "c87a595d77696b14807ece9020ee25848980b3f40430dc5161c421aeb7f0d891",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/checks/python_compile_final.log",
+    "bytes": 29,
+    "sha256": "a061dac4611025a6f4c5a5c9ba90086ae9620e74145827ea24e5c1efe6f1cca8",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/checks/python_dataset_tests_final.log",
+    "bytes": 123,
+    "sha256": "d2d3a72e066b6bffd048b2c4b21f9bbb8fcab4d0c0d3ba7e1aada4b9013df037",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/checks/python_tests_final.log",
+    "bytes": 106,
+    "sha256": "fc3da5da3c444f62534ad1c9b2bca776e91fc51bb5ffa2220c470d155616ba35",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/checks/synthetic_verified.log",
+    "bytes": 36,
+    "sha256": "b8a5f194ff82790a940281edf55fcff5ac58cf13eca276b72eca8ee54f4b80d8",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/coaxial_reservoir.json.gz",
+    "bytes": 45930,
+    "sha256": "8fe60d66cb4f247a9981173e80766856ca3ec036cc352f0d99e7d6277ac79b2f",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/comparisons.json",
+    "bytes": 4824645,
+    "sha256": "6fa9ce2f3911304481ba0655503ab938e1956282d140397e85a83a8a10d29e71",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/complete_faces.png",
+    "bytes": 37732,
+    "sha256": "7e76788dd30cf0f4bd20c47e7c9e35a1a65cd04460515ed4c11a0606c3405aa9",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/core_attribution.json.gz",
+    "bytes": 1784,
+    "sha256": "4d59a19ac4d55dc4637390e2acfca90a8147753b5c551d2f22e93567ffb32c2c",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/data_verified.json.gz",
+    "bytes": 45450,
+    "sha256": "1792cb3e3af6bb96b0fd13fbfcdb5e6348c964c9f646c52d54e942f7bbc34484",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/final_losses_vs_lm.csv",
+    "bytes": 1583,
+    "sha256": "caecb3921113bdf09284e8fac189f6da87d7953eb7f3394c5dbee44cdd7b1428",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/final_root_attribution.json.gz",
+    "bytes": 103824,
+    "sha256": "3582ec7800f5f7876633170327d69b9125c7a3b1ad53fcab0898cf4d8a797dc1",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/focus_coverage_purity.png",
+    "bytes": 71600,
+    "sha256": "71f0826ed44474955c98373592452cad2905aa86f1a3b1b608e21be93eb61b37",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/focus_faces.csv",
+    "bytes": 8139,
+    "sha256": "f6122466abe1e396babafd7aa9b6b79ac0ca03ddc4ac2bb2cee91aa2541c6dfe",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/holdout.json",
+    "bytes": 460551,
+    "sha256": "046418ed7f4530853175e40b519c9ba80a3a71cdd9483b41880d35a92ab2e498",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/holdout_faces.json.gz",
+    "bytes": 24339,
+    "sha256": "07525628b27dbfa0e9cbdf9a417efa0caf2af9f61a228f6f7f798af69ffced0e",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/holdout_generation.json",
+    "bytes": 276,
+    "sha256": "7eef7fb84480f0a9cc93c13e75303a9b8b53bb85bb602f5bbd638af4f419817b",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/holdout_input_geometry_audit.json.gz",
+    "bytes": 1736,
+    "sha256": "0cb40b656ee27ce0e83441b8a9185627fa251b718411fd9d061ca6e204ba0aa0",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/holdout_manifest.json",
+    "bytes": 75425,
+    "sha256": "fb11fd3a793caa0090a1a6dc12f138ef060fdf3ea6fb931c64bd350966923035",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/holdout_paired_faces.json.gz",
+    "bytes": 77350,
+    "sha256": "fe7bcc8b1fb7a8498084c15a3e09f5430cf09e43c20211c950c904c641e1f3e5",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/input_geometry_audit.json.gz",
+    "bytes": 10723,
+    "sha256": "d4375d676655bd94293a94dace6c4bf3d4cb7baa45c77f415cac8b053645b06f",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/invariants_final.json.gz",
+    "bytes": 16292,
+    "sha256": "ea40e5be97f95893deb1993178ff3357b50be25619168a0db032f634f51d69ae",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/main_smoke.json",
+    "bytes": 327,
+    "sha256": "3456d7c414f482b806bbd47a173eed343aa31ec5e10cce2771ee129a659a96e0",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/memory_probe.json",
+    "bytes": 527,
+    "sha256": "8951fd8126f7f560370bcf0841ac4fff03675acc2fc9feadbbd34491ec28dfba",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/paired_faces.json.gz",
+    "bytes": 2822333,
+    "sha256": "cb54862a2573fbc34beee258be23cba0a74c30d8daa22c8899a4f034e5c6556c",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/prototype_sources.zip",
+    "bytes": 70191,
+    "sha256": "2e82afabca6837cf52ffd37d2f678015a8f135a01a215654baee688caa0585a5",
+    "archived_sha256_match": true,
+    "zip_crc_error": null,
+    "members": [
+      "CMakeLists.txt",
+      "src/main.cpp",
+      "configs/surface_refine_v6_experiments.json",
+      "src/surface_competition_v5.inc",
+      "src/surface_domains_v6.inc",
+      "src/surface_energy_v6.inc",
+      "src/surface_fitting_v6.inc",
+      "src/surface_geometric_v5.inc",
+      "src/surface_refinement.inc",
+      "src/surface_transactions_v6.inc",
+      "src/primitive_pipeline.cpp",
+      "include/pcl_eval/cloud_io.hpp",
+      "include/pcl_eval/cylinder_voting.hpp",
+      "include/pcl_eval/geometric_features.hpp",
+      "include/pcl_eval/primitive_pipeline.hpp",
+      "include/pcl_eval/robust_candidates.hpp",
+      "tools/run_surface_v6.py",
+      "tools/evaluate_large_surfaces.py",
+      "tools/evaluate.py",
+      "source_manifest.json"
+    ]
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/r2_sources.zip",
+    "bytes": 74173,
+    "sha256": "38f77d9dc2b0d193edd13d2206620edd25865360e419d2877f58d2c641df022b",
+    "archived_sha256_match": true,
+    "zip_crc_error": null,
+    "members": [
+      "CMakeLists.txt",
+      "src/main.cpp",
+      "configs/surface_refine_v6_r2_experiments.json",
+      "src/surface_competition_v5.inc",
+      "src/surface_domains_v6.inc",
+      "src/surface_energy_v6.inc",
+      "src/surface_fit_controls_v6.inc",
+      "src/surface_fitting_v6.inc",
+      "src/surface_geometric_v5.inc",
+      "src/surface_refinement.inc",
+      "src/surface_transactions_v6.inc",
+      "src/primitive_pipeline.cpp",
+      "include/pcl_eval/cloud_io.hpp",
+      "include/pcl_eval/cylinder_voting.hpp",
+      "include/pcl_eval/geometric_features.hpp",
+      "include/pcl_eval/primitive_pipeline.hpp",
+      "include/pcl_eval/robust_candidates.hpp",
+      "tools/run_surface_v6_r2.py",
+      "tools/evaluate_large_surfaces.py",
+      "tools/evaluate.py",
+      "source_manifest.json"
+    ]
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/r3_sources.zip",
+    "bytes": 74753,
+    "sha256": "c4a4b4042dbacbf200173e18b04015009da404059bb8edd736617fea5dbda2d4",
+    "archived_sha256_match": true,
+    "zip_crc_error": null,
+    "members": [
+      "CMakeLists.txt",
+      "src/main.cpp",
+      "configs/surface_refine_v6_r3_experiments.json",
+      "src/surface_competition_v5.inc",
+      "src/surface_domains_v6.inc",
+      "src/surface_energy_v6.inc",
+      "src/surface_fit_controls_v6.inc",
+      "src/surface_fitting_v6.inc",
+      "src/surface_geometric_v5.inc",
+      "src/surface_refinement.inc",
+      "src/surface_transactions_v6.inc",
+      "src/primitive_pipeline.cpp",
+      "include/pcl_eval/cloud_io.hpp",
+      "include/pcl_eval/cylinder_voting.hpp",
+      "include/pcl_eval/geometric_features.hpp",
+      "include/pcl_eval/primitive_pipeline.hpp",
+      "include/pcl_eval/robust_candidates.hpp",
+      "tools/run_surface_v6_r3.py",
+      "tools/evaluate_large_surfaces.py",
+      "tools/evaluate.py",
+      "source_manifest.json"
+    ]
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/r4_freeze.json",
+    "bytes": 3518,
+    "sha256": "7c059932eb74d5aeff40db2f61ca48741c3d4aa79b6c8ffa0c96a9db07b54db4",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/r4_sources.zip",
+    "bytes": 78292,
+    "sha256": "aaf2966e8b710cee447641cf4ed3b07b098b6ed4d872956d499d59c73c607034",
+    "archived_sha256_match": true,
+    "zip_crc_error": null,
+    "members": [
+      "CMakeLists.txt",
+      "src/main.cpp",
+      "configs/surface_refine_v6_r4_experiments.json",
+      "src/surface_competition_v5.inc",
+      "src/surface_domains_v6.inc",
+      "src/surface_energy_v6.inc",
+      "src/surface_fit_controls_v6.inc",
+      "src/surface_fitting_v6.inc",
+      "src/surface_geometric_v5.inc",
+      "src/surface_refinement.inc",
+      "src/surface_transactions_final_v6.inc",
+      "src/surface_transactions_v6.inc",
+      "src/primitive_pipeline.cpp",
+      "include/pcl_eval/cloud_io.hpp",
+      "include/pcl_eval/cylinder_voting.hpp",
+      "include/pcl_eval/geometric_features.hpp",
+      "include/pcl_eval/primitive_pipeline.hpp",
+      "include/pcl_eval/robust_candidates.hpp",
+      "tools/run_surface_v6_r4.py",
+      "tools/evaluate_large_surfaces.py",
+      "tools/evaluate.py",
+      "source_manifest.json"
+    ]
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/r5_final_sources.zip",
+    "bytes": 80403,
+    "sha256": "36b9f1b606e28fa4db6e235cab4eae471d44fc9c20211af063e48cf3c0c7c09d",
+    "archived_sha256_match": true,
+    "zip_crc_error": null,
+    "members": [
+      "CMakeLists.txt",
+      "src/main.cpp",
+      "configs/surface_refine_v6_r5_experiments.json",
+      "src/surface_competition_v5.inc",
+      "src/surface_domains_v6.inc",
+      "src/surface_energy_v6.inc",
+      "src/surface_fit_controls_v6.inc",
+      "src/surface_fitting_v6.inc",
+      "src/surface_geometric_v5.inc",
+      "src/surface_refinement.inc",
+      "src/surface_state_sweep_v6.inc",
+      "src/surface_transactions_final_v6.inc",
+      "src/surface_transactions_v6.inc",
+      "src/primitive_pipeline.cpp",
+      "include/pcl_eval/cloud_io.hpp",
+      "include/pcl_eval/cylinder_voting.hpp",
+      "include/pcl_eval/geometric_features.hpp",
+      "include/pcl_eval/primitive_pipeline.hpp",
+      "include/pcl_eval/robust_candidates.hpp",
+      "tools/run_surface_v6_r5.py",
+      "tools/evaluate_large_surfaces.py",
+      "tools/evaluate.py",
+      "source_manifest.json"
+    ]
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/r5_freeze.json",
+    "bytes": 3651,
+    "sha256": "c98c23126d07f8d06f39bd50207ed9a4d1e366052973f809a3a9a00210a9a06a",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/README.md",
+    "bytes": 2320,
+    "sha256": "f93678cbbe3963a117b23a0fcaefece16edd71103ef68080183196bfeb1d6ce7",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/reference_sources.json",
+    "bytes": 2811,
+    "sha256": "66be69f70c29c30d611a4b7193d2d5fa4ade4d06c748196cbb9d122ac90581da",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/root_attribution.json.gz",
+    "bytes": 82038,
+    "sha256": "4535c38a9d7454d4cda2b7a8dd6690c70ac5d61e2f5fc4a1a020c96fec4677d8",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/run_fingerprints.json.gz",
+    "bytes": 1055836,
+    "sha256": "3cb1591f62e7e160d542d834e61e4dbb555ea620ebe7e5cbf8a847a502fa6205",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/status.json",
+    "bytes": 2787,
+    "sha256": "678b79f7328ff6bca9cab11c01952acda04270428c36eb19ea12f234ccfb26eb",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/summary.json",
+    "bytes": 702253,
+    "sha256": "68582e807df35627c62ddb82a633be337d50a09e3c5b405f9f997adb02acacfa",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/synthetic_fit_summary.csv",
+    "bytes": 2207,
+    "sha256": "e6d54417ce0ceb2a4ec458a54bdfefe9a5af0c7fc9c13616a7219b4082df96e8",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/synthetic_fits.json.gz",
+    "bytes": 140789,
+    "sha256": "9fd546f0753cc91e119d0b2bb6fda4439122e85ffd642da89739668b2d7a7360",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/synthetic_recipes.json",
+    "bytes": 68061,
+    "sha256": "dbfab211d304d0f7330449b03aca022793b9f0d50cf59aa23bf30f0daff8d825",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/synthetic_segmentation_faces.json.gz",
+    "bytes": 5944,
+    "sha256": "5416b1ad7fa646cfc0a369d75efd98abae7a3a19b4ad94d4a2ca70d2f2160187",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v6/synthetic_segmentation_summary.csv",
+    "bytes": 1360,
+    "sha256": "9a02288ee554d78a2ffde00108c6aa3c127b0703e05f8305f663a08516ec1fe5",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/boundary_attribution.json.gz",
+    "bytes": 146312,
+    "sha256": "9b325e22acabdcf98dc483ccc12ce0bd72dd41529aa6c786d4303ff640ed4e94",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/c5_historical_replay_checks.json",
+    "bytes": 12997,
+    "sha256": "aa22000d07210a50ab79a696a470b050833093296c20f5d1485206dd300adf35",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/c5_runtime_driver.json",
+    "bytes": 515,
+    "sha256": "039c899cdf019f67586a3d1820554c265ff7268452dedce402f413b691956e12",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/c5_uncertainty.json.gz",
+    "bytes": 145580,
+    "sha256": "2b17d6b2c67d7fe85ffe7abe329eba4fa3a6bc8f4f125fbd4f6a7b0778f8c4e1",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/c5_worker_change.json",
+    "bytes": 762,
+    "sha256": "2297b15ca81c6d32cffa43ffc71c16acfcfa93949a5e1ab79504804669c14b13",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/checks.json",
+    "bytes": 1152,
+    "sha256": "073498690dc7a65db38577286e834f8cdea15f976a4161e332bbff25bea5727c",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/ctest_final.log",
+    "bytes": 984,
+    "sha256": "9f70653b1e42bea0bcb5381fb7ebcd157b845039c67a0ed27f592eca53ec089f",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/equivalence_attribution.json.gz",
+    "bytes": 403,
+    "sha256": "8e1b45709def30b272a1f1cfaa1728c0fd92a801ad627b5a507615ce57085840",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/final_freeze.json",
+    "bytes": 3436,
+    "sha256": "761f2971ecfdd694a3b2b45cfb6e85db6cea36dd5a98cba1a21a937c0ec7cb1c",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/focus_uncertainty.json.gz",
+    "bytes": 48220,
+    "sha256": "c33fa539f19140415f8d2b561cb25b096bd2107be74ff55519fd60951cdfb510",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/former_holdout_report_faces.json.gz",
+    "bytes": 8702,
+    "sha256": "69fa7e7731915da57fc77029a8a8d0452315fd04a3c8dd1f8670e714d4dbd1da",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/former_holdout_summary.json.gz",
+    "bytes": 470,
+    "sha256": "7de784d802b851c5d3cbf149c625b83639d4096dd05df2bf4811634a967673c5",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/independent_faces.json.gz",
+    "bytes": 5907,
+    "sha256": "4df157fe92eb9cf91ab7e0a4267c471587342291edbfdf1c68217feeb4aa85f4",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/independent_generation.json",
+    "bytes": 123,
+    "sha256": "8f3173937571e3e8441524eeead2d315621ad2e5cdfa1e1c156f26d3913b9467",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/independent_manifest.json.gz",
+    "bytes": 23306,
+    "sha256": "67db09cbe7555f5397745d67768dd953e9ead4ef92c12ce18ae025dea71df3cf",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/independent_replay_checks.json",
+    "bytes": 1731,
+    "sha256": "aad1d112e80ef94e13f6cb66dff6adebb87c2bb0e25629ff9c169c551f20a757",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/independent_summary.json",
+    "bytes": 4876,
+    "sha256": "6b3fd1b7afe7a2772f3fada08de65cf668ce8ac4208f58f8c215e32ac17cdf70",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/independent_uncertainty.json.gz",
+    "bytes": 15350,
+    "sha256": "5ddb5a150b35b780f31114a8860f085a9a847a2438f19287d35afcd60cb88e8a",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/lm_supplemental_replay_checks.json",
+    "bytes": 6978,
+    "sha256": "fd4c1eae8aa2d93f5fc057e5a422173e36f16cc4c62da09023b75f407bd0eb90",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/memory_probe.json.gz",
+    "bytes": 346,
+    "sha256": "c95bdc78756aaf616742a9cce3d1d4a7e212ee23528c80c168537f9b5cfaba12",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/observability.json.gz",
+    "bytes": 1088,
+    "sha256": "383aa5b1a6730fd6ee6ef7194819ed76493ee1d2598ec9b3211f4af4f7055d3a",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/paired_summary_r1.json.gz",
+    "bytes": 24033,
+    "sha256": "3db3f0168a38c2d87e83d60103fea2cd3a090f02eb75579ef51209f24eef3f5f",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/paired_summary_r2.json.gz",
+    "bytes": 20963,
+    "sha256": "33686de11ce6546c516c1d8b51447d89ffc1ef79c769bc3f3ba832bb168f3ea5",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/README.md",
+    "bytes": 2309,
+    "sha256": "be1c5f66954381bc3fb003718aa486c2f381e0c7550e8ef0745d530b765326e0",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/regression_uncertainty.json.gz",
+    "bytes": 297534,
+    "sha256": "11b2eaefb48a944c7e5540c4298d8ed8d61252f70a1ffe0576d75c37e0b07b6d",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/report_r1_faces.json.gz",
+    "bytes": 298110,
+    "sha256": "c9608e9d14ee65db7d434790358870c4d3f23b28051e1b76d62bb850fea2f4af",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/report_r2_faces.json.gz",
+    "bytes": 458451,
+    "sha256": "2ac83d265c25c669ce89ae677f5ea3aa388dcd8738f7ae96e5cc129d81644ab5",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/run_fingerprints.json.gz",
+    "bytes": 420477,
+    "sha256": "54fa895d7f232494c079f7cd734732e094c33daa48a3324ea9f04aaf4c90b97f",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/runtime_driver_cache2.json",
+    "bytes": 1890,
+    "sha256": "fad908f1821e6007ba84689a82b4e94429c828418fe9dccbebee4659fbbf5b60",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/runtime_driver_cache2.py",
+    "bytes": 1399,
+    "sha256": "a7965deb25358185c1479e6ad488b07b8063c7d6c191ac1c906abfc0f8a19404",
+    "archived_sha256_match": false,
+    "lf_normalized_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/runtime_driver_initial.json",
+    "bytes": 513,
+    "sha256": "ad21f0f22cb1ac9e6a944625c7086da222204aa2759b7e0028b1bb7b2c7f7d71",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/sha256.json",
+    "bytes": 3601,
+    "sha256": "77f2c0435c03f0914049999499a40cfacf7866b00ba35f6aa1648d6f81247e47"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/source_snapshots.zip",
+    "bytes": 203341,
+    "sha256": "4846aa6d3855c4163604d128be7c0cb5d7f6a033c339efdfc8fc034461ca2ad7",
+    "archived_sha256_match": true,
+    "zip_crc_error": null,
+    "members": [
+      "r1/CMakeLists.txt",
+      "r1/src/main.cpp",
+      "r1/configs/surface_refine_v7_experiments.json",
+      "r1/src/surface_competition_v5.inc",
+      "r1/src/surface_domains_v6.inc",
+      "r1/src/surface_energy_v6.inc",
+      "r1/src/surface_equivalence_v7.inc",
+      "r1/src/surface_fit_controls_v6.inc",
+      "r1/src/surface_fitting_v6.inc",
+      "r1/src/surface_geometric_v5.inc",
+      "r1/src/surface_refinement.inc",
+      "r1/src/surface_state_sweep_v6.inc",
+      "r1/src/surface_transactions_final_v6.inc",
+      "r1/src/surface_transactions_v6.inc",
+      "r1/src/surface_types_v7.inc",
+      "r1/src/primitive_pipeline.cpp",
+      "r1/include/pcl_eval/cloud_io.hpp",
+      "r1/include/pcl_eval/cylinder_voting.hpp",
+      "r1/include/pcl_eval/geometric_features.hpp",
+      "r1/include/pcl_eval/primitive_pipeline.hpp",
+      "r1/include/pcl_eval/robust_candidates.hpp",
+      "r1/tools/run_surface_v7.py",
+      "r1/tools/evaluate_large_surfaces.py",
+      "r1/tools/evaluate.py",
+      "r2/CMakeLists.txt",
+      "r2/src/main.cpp",
+      "r2/configs/surface_refine_v7_experiments.json",
+      "r2/src/surface_competition_v5.inc",
+      "r2/src/surface_domains_v6.inc",
+      "r2/src/surface_energy_v6.inc",
+      "r2/src/surface_equivalence_v7.inc",
+      "r2/src/surface_fit_controls_v6.inc",
+      "r2/src/surface_fitting_v6.inc",
+      "r2/src/surface_geometric_v5.inc",
+      "r2/src/surface_refinement.inc",
+      "r2/src/surface_state_sweep_v6.inc",
+      "r2/src/surface_transactions_final_v6.inc",
+      "r2/src/surface_transactions_v6.inc",
+      "r2/src/surface_types_v7.inc",
+      "r2/src/primitive_pipeline.cpp",
+      "r2/include/pcl_eval/cloud_io.hpp",
+      "r2/include/pcl_eval/cylinder_voting.hpp",
+      "r2/include/pcl_eval/geometric_features.hpp",
+      "r2/include/pcl_eval/primitive_pipeline.hpp",
+      "r2/include/pcl_eval/robust_candidates.hpp",
+      "r2/tools/run_surface_v7_r2.py",
+      "r2/tools/evaluate_large_surfaces.py",
+      "r2/tools/evaluate.py",
+      "final_tools/attribute_surface_v7.py",
+      "final_tools/attribute_surface_v7_equivalence.py",
+      "final_tools/build_surface_v7_holdout.py",
+      "final_tools/package_surface_v7.py",
+      "final_tools/prepare_surface_v7_holdout.py",
+      "final_tools/python_v7.py",
+      "final_tools/python_v7_cached.py",
+      "final_tools/read_surface_v7_sources.py",
+      "final_tools/report_surface_v7.py",
+      "final_tools/report_surface_v7_synthetic.py",
+      "final_tools/run_surface_v7.py",
+      "final_tools/run_surface_v7_r2.py",
+      "final_tools/uncertainty_surface_v7.py",
+      "final_tools/write_surface_v7_report.py",
+      "final_tests/surface_v7_observability.inc",
+      "final_tests/surface_v7_stress.inc",
+      "final_tests/surface_v7_tests.inc",
+      "final_tests/test_surface_v6.cpp"
+    ]
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/synthetic_candidate_sha256.json",
+    "bytes": 2892,
+    "sha256": "9dee179fb2d3dcca1d97bb5fb28e7d8c7b6b3bb1c1ce3adc1818a20188aea924",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/synthetic_segments.json.gz",
+    "bytes": 42711,
+    "sha256": "757b6ea9c2226c8d3d2e874e8bd705668f4ef01c8ee4411ae70c288c423d1f2d",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/synthetic_summary.json.gz",
+    "bytes": 5774,
+    "sha256": "436b7488564f84c468dddf68e614090617ead1bf6ded9c8e82b6a5565747edb2",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v7/transaction_attribution.json.gz",
+    "bytes": 3058,
+    "sha256": "886f5cd426b72f77d55a83b816ca823bcff1c261aca25e9b620eb07073d0d302",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/.gitattributes",
+    "bytes": 81,
+    "sha256": "457f51524e3cbd3b735d60ef4aa9fced95fb0840197a4fdd2f3b3ff76e0c23ce",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/candidate_attribution.json.gz",
+    "bytes": 2306,
+    "sha256": "12299cb2e98280e836225706d45d306d8d724b033539d7e8105b7fa8f5e97cc4",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/checks.json",
+    "bytes": 1698,
+    "sha256": "aecadfc6f58f031c315af6a3c1bfb8a631026eaa2e48d86b73341c764b92a132",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/ctest_final.log",
+    "bytes": 1063,
+    "sha256": "9519e5e7f46a6216dfdb57d34f1db7391ac29708c2e603487c292754e479baf5",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/diagnosis_attribution.json.gz",
+    "bytes": 52684,
+    "sha256": "084a7526b5e7468d47e73e59a4fcba79374461a67a4a28aa471273d9f35ef41d",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/evaluation_drivers.zip",
+    "bytes": 21695,
+    "sha256": "1be3dfd228758467d2673cfc2f49cd7d79ed4ba5646a764106efef55f094de78",
+    "archived_sha256_match": true,
+    "zip_crc_error": null,
+    "members": [
+      "r1_regression/runtime_driver.json",
+      "r1_regression/runtime_driver_change.json",
+      "r1_regression/runtime_driver_v8.json",
+      "r1_regression/csv_reader_change.json",
+      "r1_regression/stopping_decision.json",
+      "r2_regression/runtime_driver_v8.json",
+      "r2_regression/csv_reader_change.json",
+      "r2_regression/stopping_decision.json",
+      "r2_focus/runtime_driver_v8.json",
+      "r2_focus/csv_reader_change.json",
+      "measurement_regression/runtime_driver_v8.json",
+      "independent/predictions/runtime_driver_v8.json",
+      "run_surface_v8_resume_r1_regression.py",
+      "run_surface_v8_resume_r2_focus.py",
+      "run_surface_v8_resume_r2_regression.py"
+    ]
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/final_parameter_replay.json.gz",
+    "bytes": 305,
+    "sha256": "915b534f18ad3e2924c864d30e471d86b8ac61676c9b537628595893af9b2a45",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/final_replay_checks.json.gz",
+    "bytes": 382,
+    "sha256": "05f47a03fb366f1c4be2bb8cbbcf7709835278fc609282ecb845d592183e7f18",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/fit_accuracy.json.gz",
+    "bytes": 212565,
+    "sha256": "76909bb43d1ca7c8db581ee89895f192c55a81848809878586c780bce6d1767c",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/fit_inputs.json.gz",
+    "bytes": 11244257,
+    "sha256": "93f65ac686eac16acb55a64ab8a557f3567a21fb0251a9cd4a48c23adbab8a82",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/fits_final.json.gz",
+    "bytes": 137023,
+    "sha256": "46db36bab2c111643db5696b34380bc2ed24b8f9b331159f1e5dbc28524e277d",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/fitter_run_fingerprint.json.gz",
+    "bytes": 1218,
+    "sha256": "f1dbf642d134c1844c80ef0c8e628e68ead4e0569db30e06d86111b7bda04491",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/independent_final_freeze.json.gz",
+    "bytes": 1934,
+    "sha256": "b68e1dbd3a244ee3a7ef3ffb2eba9924ceede4476abd7649d743613c5afd7246",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/independent_generation.json.gz",
+    "bytes": 152,
+    "sha256": "06993da3af2ab25749af0f314f4f8d3bfef50b4686762bf4acf2850b6ef03a4b",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/independent_input_confidence.json.gz",
+    "bytes": 10906,
+    "sha256": "3f75abde0395013258743a8eaab259d66c7170777eee30a162cf61dfbc1aeb40",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/independent_manifest.json.gz",
+    "bytes": 23609,
+    "sha256": "5ef9aea2deaef51c6f898f5dc7d848beb389bb5380f7c2399dbc8463ea22bfba",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/independent_report_faces.json.gz",
+    "bytes": 2415,
+    "sha256": "8f36bded990ec04328b6d13b12614979b921dbea3e58e62e4ed6c46e438d3b0a",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/independent_report_paired_faces.json.gz",
+    "bytes": 2208,
+    "sha256": "dc273f08cc63171e1c1025adbcea5f399cc34b27d907811b581c607e3531a5e2",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/independent_report_run_fingerprints.json.gz",
+    "bytes": 9782,
+    "sha256": "988c04be700847473208a2657c0ee4cee97643d28f04c8e67b81810b6e468fb0",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/independent_report_summary.json",
+    "bytes": 9904,
+    "sha256": "1beeeac4562c16e2fbf48052bfe72af8ca92dea026023ee41dc71a325c40e76b",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/input_sha256.json.gz",
+    "bytes": 265,
+    "sha256": "d18761d2b859086fa23ba85b5b60073de23c83458581c2f5562be523487be7ab",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/measurement_consistency.json.gz",
+    "bytes": 1869,
+    "sha256": "f8cc377a10f700bdb2a072f44acfeff1162d8d655f5c5fd1efe85363df5dd03b",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/measurement_input_confidence.json.gz",
+    "bytes": 642556,
+    "sha256": "3853339fc7516775feb7e51ce0124b52187cbdb5048f18e84bda8a0c796da820",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/measurement_report_faces.json.gz",
+    "bytes": 244887,
+    "sha256": "4534910ec693ad948f2f9af335013619a2d2667c2d37b4df5ca272791ef200d8",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/measurement_report_paired_faces.json.gz",
+    "bytes": 170520,
+    "sha256": "5af6cb46fcbf1ca408d910a94cf4eccb689033ca2a71b25ed5de709e88a4462f",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/measurement_report_run_fingerprints.json.gz",
+    "bytes": 180552,
+    "sha256": "55add91f38d1b66a46166a747bdb866cade97eaf2b4222d45b9c58cdaf5423a6",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/measurement_report_summary.json",
+    "bytes": 17835,
+    "sha256": "d9d29d727788563d6935acaa07ab159f7a41f2e941686fa491cb3b401c75be80",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/memory.json.gz",
+    "bytes": 522,
+    "sha256": "6909706bf10ca6afeca6bed02940ef9854e4a21f001d2e74e736e907b842c08d",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/nist_reference_pairs.zip",
+    "bytes": 449422,
+    "sha256": "6c32df8f2b1ea1b94e170b8afdaa9e89e4ab08734e334737dd4829209d40c55c",
+    "archived_sha256_match": true,
+    "zip_crc_error": null,
+    "members": [
+      "Line2d/",
+      "Line2d/lin2d1.ds",
+      "Line2d/lin2d2.ds",
+      "Line2d/lin2d3.ds",
+      "Line2d/lin2d4.ds",
+      "Line2d/lin2d5.ds",
+      "Line2d/lin2d6.ds",
+      "Line2d/lin2d7.ds",
+      "Line2d/lin2d8.ds",
+      "Line2d/lin2d9.ds",
+      "Line2d/lin2d10.ds",
+      "Line2d/lin2d11.ds",
+      "Line2d/lin2d12.ds",
+      "Line2d/lin2d13.ds",
+      "Line2d/lin2d14.ds",
+      "Line2d/lin2d15.ds",
+      "Line2d/lin2d16.ds",
+      "Line2d/lin2d17.ds",
+      "Line2d/lin2d18.ds",
+      "Line2d/lin2d19.ds",
+      "Line2d/lin2d20.ds",
+      "Line2d/lin2d21.ds",
+      "Line2d/lin2d22.ds",
+      "Line2d/lin2d23.ds",
+      "Line2d/lin2d24.ds",
+      "Line2d/lin2d25.ds",
+      "Line2d/lin2d26.ds",
+      "Line2d/lin2d27.ds",
+      "Line2d/lin2d28.ds",
+      "Line2d/lin2d29.ds",
+      "Line2d/lin2d30.ds",
+      "Line2d/lin2d1.fit",
+      "Line2d/lin2d2.fit",
+      "Line2d/lin2d3.fit",
+      "Line2d/lin2d4.fit",
+      "Line2d/lin2d5.fit",
+      "Line2d/lin2d6.fit",
+      "Line2d/lin2d7.fit",
+      "Line2d/lin2d8.fit",
+      "Line2d/lin2d9.fit",
+      "Line2d/lin2d10.fit",
+      "Line2d/lin2d11.fit",
+      "Line2d/lin2d12.fit",
+      "Line2d/lin2d13.fit",
+      "Line2d/lin2d14.fit",
+      "Line2d/lin2d15.fit",
+      "Line2d/lin2d16.fit",
+      "Line2d/lin2d17.fit",
+      "Line2d/lin2d18.fit",
+      "Line2d/lin2d19.fit",
+      "Line2d/lin2d20.fit",
+      "Line2d/lin2d21.fit",
+      "Line2d/lin2d22.fit",
+      "Line2d/lin2d23.fit",
+      "Line2d/lin2d24.fit",
+      "Line2d/lin2d25.fit",
+      "Line2d/lin2d26.fit",
+      "Line2d/lin2d27.fit",
+      "Line2d/lin2d28.fit",
+      "Line2d/lin2d29.fit",
+      "Line2d/lin2d30.fit",
+      "Line3d/",
+      "Line3d/lin1.ds",
+      "Line3d/lin2.ds",
+      "Line3d/lin3.ds",
+      "Line3d/lin4.ds",
+      "Line3d/lin5.ds",
+      "Line3d/lin6.ds",
+      "Line3d/lin7.ds",
+      "Line3d/lin8.ds",
+      "Line3d/lin9.ds",
+      "Line3d/lin10.ds",
+      "Line3d/lin11.ds",
+      "Line3d/lin12.ds",
+      "Line3d/lin13.ds",
+      "Line3d/lin14.ds",
+      "Line3d/lin15.ds",
+      "Line3d/lin16.ds",
+      "Line3d/lin17.ds",
+      "Line3d/lin18.ds",
+      "Line3d/lin19.ds",
+      "Line3d/lin20.ds",
+      "Line3d/lin21.ds",
+      "Line3d/lin22.ds",
+      "Line3d/lin23.ds",
+      "Line3d/lin24.ds",
+      "Line3d/lin25.ds",
+      "Line3d/lin26.ds",
+      "Line3d/lin27.ds",
+      "Line3d/lin28.ds",
+      "Line3d/lin29.ds",
+      "Line3d/lin30.ds",
+      "Line3d/lin1.fit",
+      "Line3d/lin2.fit",
+      "Line3d/lin3.fit",
+      "Line3d/lin4.fit",
+      "Line3d/lin5.fit",
+      "Line3d/lin6.fit",
+      "Line3d/lin7.fit",
+      "Line3d/lin8.fit",
+      "Line3d/lin9.fit",
+      "Line3d/lin10.fit",
+      "Line3d/lin11.fit",
+      "Line3d/lin12.fit",
+      "Line3d/lin13.fit",
+      "Line3d/lin14.fit",
+      "Line3d/lin15.fit",
+      "Line3d/lin16.fit",
+      "Line3d/lin17.fit",
+      "Line3d/lin18.fit",
+      "Line3d/lin19.fit",
+      "Line3d/lin20.fit",
+      "Line3d/lin21.fit",
+      "Line3d/lin22.fit",
+      "Line3d/lin23.fit",
+      "Line3d/lin24.fit",
+      "Line3d/lin25.fit",
+      "Line3d/lin26.fit",
+      "Line3d/lin27.fit",
+      "Line3d/lin28.fit",
+      "Line3d/lin29.fit",
+      "Line3d/lin30.fit",
+      "Cone/",
+      "Cone/con1.ds",
+      "Cone/con2.ds",
+      "Cone/con3.ds",
+      "Cone/con4.ds",
+      "Cone/con5.ds",
+      "Cone/con6.ds",
+      "Cone/con7.ds",
+      "Cone/con8.ds",
+      "Cone/con9.ds",
+      "Cone/con10.ds",
+      "Cone/con11.ds",
+      "Cone/con12.ds",
+      "Cone/con13.ds",
+      "Cone/con14.ds",
+      "Cone/con15.ds",
+      "Cone/con16.ds",
+      "Cone/con17.ds",
+      "Cone/con18.ds",
+      "Cone/con19.ds",
+      "Cone/con20.ds",
+      "Cone/con21.ds",
+      "Cone/con22.ds",
+      "Cone/con23.ds",
+      "Cone/con24.ds",
+      "Cone/con25.ds",
+      "Cone/con26.ds",
+      "Cone/con27.ds",
+      "Cone/con28.ds",
+      "Cone/con29.ds",
+      "Cone/con30.ds",
+      "Cone/con1.fit",
+      "Cone/con2.fit",
+      "Cone/con3.fit",
+      "Cone/con4.fit",
+      "Cone/con5.fit",
+      "Cone/con6.fit",
+      "Cone/con7.fit",
+      "Cone/con8.fit",
+      "Cone/con9.fit",
+      "Cone/con10.fit",
+      "Cone/con11.fit",
+      "Cone/con12.fit",
+      "Cone/con13.fit",
+      "Cone/con14.fit",
+      "Cone/con15.fit",
+      "Cone/con16.fit",
+      "Cone/con17.fit",
+      "Cone/con18.fit",
+      "Cone/con19.fit",
+      "Cone/con20.fit",
+      "Cone/con21.fit",
+      "Cone/con22.fit",
+      "Cone/con23.fit",
+      "Cone/con24.fit",
+      "Cone/con25.fit",
+      "Cone/con26.fit",
+      "Cone/con27.fit",
+      "Cone/con28.fit",
+      "Cone/con29.fit",
+      "Cone/con30.fit",
+      "Plane/",
+      "Plane/pla1.ds",
+      "Plane/pla2.ds",
+      "Plane/pla3.ds",
+      "Plane/pla4.ds",
+      "Plane/pla5.ds",
+      "Plane/pla6.ds",
+      "Plane/pla7.ds",
+      "Plane/pla8.ds",
+      "Plane/pla9.ds",
+      "Plane/pla10.ds",
+      "Plane/pla11.ds",
+      "Plane/pla12.ds",
+      "Plane/pla13.ds",
+      "Plane/pla14.ds",
+      "Plane/pla15.ds",
+      "Plane/pla16.ds",
+      "Plane/pla17.ds",
+      "Plane/pla18.ds",
+      "Plane/pla19.ds",
+      "Plane/pla20.ds",
+      "Plane/pla21.ds",
+      "Plane/pla22.ds",
+      "Plane/pla23.ds",
+      "Plane/pla24.ds",
+      "Plane/pla25.ds",
+      "Plane/pla26.ds",
+      "Plane/pla27.ds",
+      "Plane/pla28.ds",
+      "Plane/pla29.ds",
+      "Plane/pla30.ds",
+      "Plane/pla7.fit",
+      "Plane/pla1.fit",
+      "Plane/pla2.fit",
+      "Plane/pla3.fit",
+      "Plane/pla4.fit",
+      "Plane/pla5.fit",
+      "Plane/pla6.fit",
+      "Plane/pla8.fit",
+      "Plane/pla9.fit",
+      "Plane/pla10.fit",
+      "Plane/pla11.fit",
+      "Plane/pla12.fit",
+      "Plane/pla13.fit",
+      "Plane/pla14.fit",
+      "Plane/pla15.fit",
+      "Plane/pla20.fit",
+      "Plane/pla21.fit",
+      "Plane/pla22.fit",
+      "Plane/pla23.fit",
+      "Plane/pla24.fit",
+      "Plane/pla25.fit",
+      "Plane/pla26.fit",
+      "Plane/pla27.fit",
+      "Plane/pla28.fit",
+      "Plane/pla29.fit",
+      "Plane/pla30.fit",
+      "Plane/pla16.fit",
+      "Plane/pla17.fit",
+      "Plane/pla18.fit",
+      "Plane/pla19.fit",
+      "Sphere/",
+      "Sphere/sph1.ds",
+      "Sphere/sph2.ds",
+      "Sphere/sph3.ds",
+      "Sphere/sph4.ds",
+      "Sphere/sph5.ds",
+      "Sphere/sph6.ds",
+      "Sphere/sph7.ds",
+      "Sphere/sph8.ds",
+      "Sphere/sph9.ds",
+      "Sphere/sph10.ds",
+      "Sphere/sph11.ds",
+      "Sphere/sph12.ds",
+      "Sphere/sph13.ds",
+      "Sphere/sph14.ds",
+      "Sphere/sph15.ds",
+      "Sphere/sph16.ds",
+      "Sphere/sph17.ds",
+      "Sphere/sph18.ds",
+      "Sphere/sph19.ds",
+      "Sphere/sph20.ds",
+      "Sphere/sph21.ds",
+      "Sphere/sph22.ds",
+      "Sphere/sph23.ds",
+      "Sphere/sph24.ds",
+      "Sphere/sph25.ds",
+      "Sphere/sph26.ds",
+      "Sphere/sph27.ds",
+      "Sphere/sph28.ds",
+      "Sphere/sph29.ds",
+      "Sphere/sph30.ds",
+      "Sphere/sph1.fit",
+      "Sphere/sph2.fit",
+      "Sphere/sph3.fit",
+      "Sphere/sph4.fit",
+      "Sphere/sph5.fit",
+      "Sphere/sph6.fit",
+      "Sphere/sph7.fit",
+      "Sphere/sph8.fit",
+      "Sphere/sph9.fit",
+      "Sphere/sph10.fit",
+      "Sphere/sph11.fit",
+      "Sphere/sph12.fit",
+      "Sphere/sph13.fit",
+      "Sphere/sph14.fit",
+      "Sphere/sph15.fit",
+      "Sphere/sph16.fit",
+      "Sphere/sph17.fit",
+      "Sphere/sph18.fit",
+      "Sphere/sph19.fit",
+      "Sphere/sph20.fit",
+      "Sphere/sph21.fit",
+      "Sphere/sph22.fit",
+      "Sphere/sph23.fit",
+      "Sphere/sph24.fit",
+      "Sphere/sph25.fit",
+      "Sphere/sph26.fit",
+      "Sphere/sph27.fit",
+      "Sphere/sph28.fit",
+      "Sphere/sph29.fit",
+      "Sphere/sph30.fit",
+      "Circle2d/",
+      "Circle2d/cir2d4.ds",
+      "Circle2d/cir2d1.ds",
+      "Circle2d/cir2d2.ds",
+      "Circle2d/cir2d3.ds",
+      "Circle2d/cir2d5.ds",
+      "Circle2d/cir2d6.ds",
+      "Circle2d/cir2d7.ds",
+      "Circle2d/cir2d8.ds",
+      "Circle2d/cir2d9.ds",
+      "Circle2d/cir2d10.ds",
+      "Circle2d/cir2d11.ds",
+      "Circle2d/cir2d12.ds",
+      "Circle2d/cir2d13.ds",
+      "Circle2d/cir2d14.ds",
+      "Circle2d/cir2d15.ds",
+      "Circle2d/cir2d16.ds",
+      "Circle2d/cir2d17.ds",
+      "Circle2d/cir2d18.ds",
+      "Circle2d/cir2d19.ds",
+      "Circle2d/cir2d20.ds",
+      "Circle2d/cir2d21.ds",
+      "Circle2d/cir2d22.ds",
+      "Circle2d/cir2d23.ds",
+      "Circle2d/cir2d24.ds",
+      "Circle2d/cir2d25.ds",
+      "Circle2d/cir2d26.ds",
+      "Circle2d/cir2d27.ds",
+      "Circle2d/cir2d28.ds",
+      "Circle2d/cir2d29.ds",
+      "Circle2d/cir2d30.ds",
+      "Circle2d/cir2d1.fit",
+      "Circle2d/cir2d2.fit",
+      "Circle2d/cir2d3.fit",
+      "Circle2d/cir2d4.fit",
+      "Circle2d/cir2d5.fit",
+      "Circle2d/cir2d6.fit",
+      "Circle2d/cir2d7.fit",
+      "Circle2d/cir2d8.fit",
+      "Circle2d/cir2d9.fit",
+      "Circle2d/cir2d10.fit",
+      "Circle2d/cir2d11.fit",
+      "Circle2d/cir2d12.fit",
+      "Circle2d/cir2d13.fit",
+      "Circle2d/cir2d14.fit",
+      "Circle2d/cir2d15.fit",
+      "Circle2d/cir2d16.fit",
+      "Circle2d/cir2d17.fit",
+      "Circle2d/cir2d18.fit",
+      "Circle2d/cir2d19.fit",
+      "Circle2d/cir2d20.fit",
+      "Circle2d/cir2d21.fit",
+      "Circle2d/cir2d22.fit",
+      "Circle2d/cir2d23.fit",
+      "Circle2d/cir2d24.fit",
+      "Circle2d/cir2d25.fit",
+      "Circle2d/cir2d26.fit",
+      "Circle2d/cir2d27.fit",
+      "Circle2d/cir2d28.fit",
+      "Circle2d/cir2d29.fit",
+      "Circle2d/cir2d30.fit",
+      "Circle3d/",
+      "Circle3d/cir1.ds",
+      "Circle3d/cir2.ds",
+      "Circle3d/cir3.ds",
+      "Circle3d/cir4.ds",
+      "Circle3d/cir5.ds",
+      "Circle3d/cir6.ds",
+      "Circle3d/cir7.ds",
+      "Circle3d/cir8.ds",
+      "Circle3d/cir9.ds",
+      "Circle3d/cir10.ds",
+      "Circle3d/cir11.ds",
+      "Circle3d/cir12.ds",
+      "Circle3d/cir13.ds",
+      "Circle3d/cir14.ds",
+      "Circle3d/cir15.ds",
+      "Circle3d/cir16.ds",
+      "Circle3d/cir17.ds",
+      "Circle3d/cir18.ds",
+      "Circle3d/cir19.ds",
+      "Circle3d/cir20.ds",
+      "Circle3d/cir21.ds",
+      "Circle3d/cir22.ds",
+      "Circle3d/cir23.ds",
+      "Circle3d/cir24.ds",
+      "Circle3d/cir25.ds",
+      "Circle3d/cir26.ds",
+      "Circle3d/cir27.ds",
+      "Circle3d/cir28.ds",
+      "Circle3d/cir29.ds",
+      "Circle3d/cir30.ds",
+      "Circle3d/cir1.fit",
+      "Circle3d/cir2.fit",
+      "Circle3d/cir3.fit",
+      "Circle3d/cir4.fit",
+      "Circle3d/cir5.fit",
+      "Circle3d/cir6.fit",
+      "Circle3d/cir7.fit",
+      "Circle3d/cir8.fit",
+      "Circle3d/cir9.fit",
+      "Circle3d/cir10.fit",
+      "Circle3d/cir11.fit",
+      "Circle3d/cir12.fit",
+      "Circle3d/cir13.fit",
+      "Circle3d/cir14.fit",
+      "Circle3d/cir15.fit",
+      "Circle3d/cir16.fit",
+      "Circle3d/cir17.fit",
+      "Circle3d/cir18.fit",
+      "Circle3d/cir19.fit",
+      "Circle3d/cir20.fit",
+      "Circle3d/cir21.fit",
+      "Circle3d/cir22.fit",
+      "Circle3d/cir23.fit",
+      "Circle3d/cir24.fit",
+      "Circle3d/cir25.fit",
+      "Circle3d/cir26.fit",
+      "Circle3d/cir27.fit",
+      "Circle3d/cir28.fit",
+      "Circle3d/cir29.fit",
+      "Circle3d/cir30.fit",
+      "Cylinder/",
+      "Cylinder/cyl1.ds",
+      "Cylinder/cyl2.ds",
+      "Cylinder/cyl3.ds",
+      "Cylinder/cyl4.ds",
+      "Cylinder/cyl5.ds",
+      "Cylinder/cyl6.ds",
+      "Cylinder/cyl7.ds",
+      "Cylinder/cyl8.ds",
+      "Cylinder/cyl9.ds",
+      "Cylinder/cyl10.ds",
+      "Cylinder/cyl11.ds",
+      "Cylinder/cyl12.ds",
+      "Cylinder/cyl13.ds",
+      "Cylinder/cyl14.ds",
+      "Cylinder/cyl15.ds",
+      "Cylinder/cyl16.ds",
+      "Cylinder/cyl17.ds",
+      "Cylinder/cyl18.ds",
+      "Cylinder/cyl19.ds",
+      "Cylinder/cyl20.ds",
+      "Cylinder/cyl21.ds",
+      "Cylinder/cyl22.ds",
+      "Cylinder/cyl23.ds",
+      "Cylinder/cyl24.ds",
+      "Cylinder/cyl25.ds",
+      "Cylinder/cyl26.ds",
+      "Cylinder/cyl27.ds",
+      "Cylinder/cyl28.ds",
+      "Cylinder/cyl29.ds",
+      "Cylinder/cyl30.ds",
+      "Cylinder/cyl1.fit",
+      "Cylinder/cyl2.fit",
+      "Cylinder/cyl3.fit",
+      "Cylinder/cyl4.fit",
+      "Cylinder/cyl5.fit",
+      "Cylinder/cyl6.fit",
+      "Cylinder/cyl7.fit",
+      "Cylinder/cyl8.fit",
+      "Cylinder/cyl9.fit",
+      "Cylinder/cyl10.fit",
+      "Cylinder/cyl11.fit",
+      "Cylinder/cyl12.fit",
+      "Cylinder/cyl13.fit",
+      "Cylinder/cyl14.fit",
+      "Cylinder/cyl15.fit",
+      "Cylinder/cyl16.fit",
+      "Cylinder/cyl17.fit",
+      "Cylinder/cyl18.fit",
+      "Cylinder/cyl19.fit",
+      "Cylinder/cyl20.fit",
+      "Cylinder/cyl21.fit",
+      "Cylinder/cyl22.fit",
+      "Cylinder/cyl23.fit",
+      "Cylinder/cyl24.fit",
+      "Cylinder/cyl25.fit",
+      "Cylinder/cyl26.fit",
+      "Cylinder/cyl27.fit",
+      "Cylinder/cyl28.fit",
+      "Cylinder/cyl29.fit",
+      "Cylinder/cyl30.fit"
+    ]
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/r1_report_faces.json.gz",
+    "bytes": 353244,
+    "sha256": "e05f403fbc8a91041cc1c882f0ae2784e9c831efd07558da3239d94d63e95a16",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/r1_report_paired_faces.json.gz",
+    "bytes": 257971,
+    "sha256": "c2962ad0c613d586a59ebc5c3bfc40cb7f8fe1efe4653de264c84e16fb848267",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/r1_report_run_fingerprints.json.gz",
+    "bytes": 285083,
+    "sha256": "b647d34a4df19f7c98b069857cd0ba397d1d1095cb0154b58abaa8305d027995",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/r1_report_summary.json",
+    "bytes": 37785,
+    "sha256": "ab4c91b848dd144213f66616069d501cbc083c437ed012e690e3251f424f017a",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/r2_focus_report_faces.json.gz",
+    "bytes": 25260,
+    "sha256": "eb40f994653afa1b1db3cd70ad557b85762f60df56544eeb8bfaca2fd549ba42",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/r2_focus_report_paired_faces.json.gz",
+    "bytes": 25138,
+    "sha256": "be3306cf9e35d039c5c76477975723b8aec67e4243c3c12803c32bfd4fb683ee",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/r2_focus_report_run_fingerprints.json.gz",
+    "bytes": 19595,
+    "sha256": "64c601f2c6f6082e9e43498ff09b1412f8c6ab2a0772c61f10ccd22d88a290be",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/r2_focus_report_summary.json",
+    "bytes": 36143,
+    "sha256": "cc28fd06f5434a7edd626dd3901c9ba476bd662d71d213d5480f7875fe564c0f",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/r2_report_faces.json.gz",
+    "bytes": 260151,
+    "sha256": "c5827be8b7c69689fe0185d438a052998e712697e059371f17775c9c68d51683",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/r2_report_paired_faces.json.gz",
+    "bytes": 203366,
+    "sha256": "e4a59dd3735f9362c3397dfabac0636c9e6a979e0adb44b57816926f8e371833",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/r2_report_run_fingerprints.json.gz",
+    "bytes": 205663,
+    "sha256": "a6d52d322185681e3591fcdf7cfbe5e738e7cf138d360db86a36b1fe7513ae1f",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/r2_report_summary.json",
+    "bytes": 24352,
+    "sha256": "f54b7b693151042ef3d91f48dc7168858992a62a90fdfb94f42d4d6efdc2aeaf",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/README.md",
+    "bytes": 2868,
+    "sha256": "acdfdc985cbbaeaf3dd48b5f49e93a5bc1e4ebf9fda8998e39a0c171abbc3445",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/reference_sources.json",
+    "bytes": 895,
+    "sha256": "5684d60d8b43b721176caea134737f74ee3320dd92c85e8acddd35b5c8dbc6b1",
+    "archived_sha256_match": true
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/sha256.json",
+    "bytes": 4563,
+    "sha256": "6ab6185d98a758592404badab4e96b014272bddbcc486624ac0eeae78234d9c7"
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/source_snapshots.zip",
+    "bytes": 511854,
+    "sha256": "aec67b674a69211c07c6c43bc2fd91aca7b32980925b12c9d8f23389ffa21eba",
+    "archived_sha256_match": true,
+    "zip_crc_error": null,
+    "members": [
+      "r1_regression/CMakeLists.txt",
+      "r1_regression/src/main.cpp",
+      "r1_regression/configs/surface_refine_v8_experiments.json",
+      "r1_regression/src/surface_competition_v5.inc",
+      "r1_regression/src/surface_domains_v6.inc",
+      "r1_regression/src/surface_energy_v6.inc",
+      "r1_regression/src/surface_equivalence_v7.inc",
+      "r1_regression/src/surface_final_fit_v8.inc",
+      "r1_regression/src/surface_fit_controls_v6.inc",
+      "r1_regression/src/surface_fitting_v6.inc",
+      "r1_regression/src/surface_geometric_v5.inc",
+      "r1_regression/src/surface_initialization_v8.inc",
+      "r1_regression/src/surface_refinement.inc",
+      "r1_regression/src/surface_state_sweep_v6.inc",
+      "r1_regression/src/surface_transactions_final_v6.inc",
+      "r1_regression/src/surface_transactions_v6.inc",
+      "r1_regression/src/surface_types_v7.inc",
+      "r1_regression/src/primitive_pipeline.cpp",
+      "r1_regression/include/pcl_eval/cloud_io.hpp",
+      "r1_regression/include/pcl_eval/cylinder_voting.hpp",
+      "r1_regression/include/pcl_eval/geometric_features.hpp",
+      "r1_regression/include/pcl_eval/primitive_pipeline.hpp",
+      "r1_regression/include/pcl_eval/robust_candidates.hpp",
+      "r1_regression/tools/run_surface_v8.py",
+      "r1_regression/tools/evaluate_large_surfaces.py",
+      "r1_regression/tools/evaluate.py",
+      "r2_regression/CMakeLists.txt",
+      "r2_regression/src/main.cpp",
+      "r2_regression/configs/surface_refine_v8_r2_experiments.json",
+      "r2_regression/src/surface_competition_v5.inc",
+      "r2_regression/src/surface_domains_v6.inc",
+      "r2_regression/src/surface_energy_v6.inc",
+      "r2_regression/src/surface_equivalence_v7.inc",
+      "r2_regression/src/surface_faithful_v8.inc",
+      "r2_regression/src/surface_final_fit_v8.inc",
+      "r2_regression/src/surface_fit_controls_v6.inc",
+      "r2_regression/src/surface_fitting_v6.inc",
+      "r2_regression/src/surface_geometric_v5.inc",
+      "r2_regression/src/surface_initialization_v8.inc",
+      "r2_regression/src/surface_joint_v8.inc",
+      "r2_regression/src/surface_refinement.inc",
+      "r2_regression/src/surface_selection_v8.inc",
+      "r2_regression/src/surface_state_sweep_v6.inc",
+      "r2_regression/src/surface_transactions_final_v6.inc",
+      "r2_regression/src/surface_transactions_v6.inc",
+      "r2_regression/src/surface_types_v7.inc",
+      "r2_regression/src/primitive_pipeline.cpp",
+      "r2_regression/include/pcl_eval/cloud_io.hpp",
+      "r2_regression/include/pcl_eval/cylinder_voting.hpp",
+      "r2_regression/include/pcl_eval/geometric_features.hpp",
+      "r2_regression/include/pcl_eval/primitive_pipeline.hpp",
+      "r2_regression/include/pcl_eval/robust_candidates.hpp",
+      "r2_regression/tools/run_surface_v8_r2.py",
+      "r2_regression/tools/evaluate_large_surfaces.py",
+      "r2_regression/tools/evaluate.py",
+      "r2_focus/CMakeLists.txt",
+      "r2_focus/src/main.cpp",
+      "r2_focus/configs/surface_refine_v8_r2_experiments.json",
+      "r2_focus/src/surface_competition_v5.inc",
+      "r2_focus/src/surface_domains_v6.inc",
+      "r2_focus/src/surface_energy_v6.inc",
+      "r2_focus/src/surface_equivalence_v7.inc",
+      "r2_focus/src/surface_faithful_v8.inc",
+      "r2_focus/src/surface_final_fit_v8.inc",
+      "r2_focus/src/surface_fit_controls_v6.inc",
+      "r2_focus/src/surface_fitting_v6.inc",
+      "r2_focus/src/surface_geometric_v5.inc",
+      "r2_focus/src/surface_initialization_v8.inc",
+      "r2_focus/src/surface_joint_v8.inc",
+      "r2_focus/src/surface_refinement.inc",
+      "r2_focus/src/surface_selection_v8.inc",
+      "r2_focus/src/surface_state_sweep_v6.inc",
+      "r2_focus/src/surface_transactions_final_v6.inc",
+      "r2_focus/src/surface_transactions_v6.inc",
+      "r2_focus/src/surface_types_v7.inc",
+      "r2_focus/src/primitive_pipeline.cpp",
+      "r2_focus/include/pcl_eval/cloud_io.hpp",
+      "r2_focus/include/pcl_eval/cylinder_voting.hpp",
+      "r2_focus/include/pcl_eval/geometric_features.hpp",
+      "r2_focus/include/pcl_eval/primitive_pipeline.hpp",
+      "r2_focus/include/pcl_eval/robust_candidates.hpp",
+      "r2_focus/tools/run_surface_v8_r2.py",
+      "r2_focus/tools/evaluate_large_surfaces.py",
+      "r2_focus/tools/evaluate.py",
+      "measurement_regression/tools/python_v8.py",
+      "measurement_regression/CMakeLists.txt",
+      "measurement_regression/src/main.cpp",
+      "measurement_regression/configs/surface_refine_v8_measure_experiments.json",
+      "measurement_regression/src/surface_competition_v5.inc",
+      "measurement_regression/src/surface_domains_v6.inc",
+      "measurement_regression/src/surface_energy_v6.inc",
+      "measurement_regression/src/surface_equivalence_v7.inc",
+      "measurement_regression/src/surface_faithful_v8.inc",
+      "measurement_regression/src/surface_final_fit_v8.inc",
+      "measurement_regression/src/surface_fit_controls_v6.inc",
+      "measurement_regression/src/surface_fitting_v6.inc",
+      "measurement_regression/src/surface_geometric_v5.inc",
+      "measurement_regression/src/surface_initialization_v8.inc",
+      "measurement_regression/src/surface_joint_v8.inc",
+      "measurement_regression/src/surface_refinement.inc",
+      "measurement_regression/src/surface_selection_v8.inc",
+      "measurement_regression/src/surface_state_sweep_v6.inc",
+      "measurement_regression/src/surface_transactions_final_v6.inc",
+      "measurement_regression/src/surface_transactions_v6.inc",
+      "measurement_regression/src/surface_types_v7.inc",
+      "measurement_regression/src/primitive_pipeline.cpp",
+      "measurement_regression/include/pcl_eval/cloud_io.hpp",
+      "measurement_regression/include/pcl_eval/cylinder_voting.hpp",
+      "measurement_regression/include/pcl_eval/geometric_features.hpp",
+      "measurement_regression/include/pcl_eval/primitive_pipeline.hpp",
+      "measurement_regression/include/pcl_eval/robust_candidates.hpp",
+      "measurement_regression/tools/run_surface_v8_measure.py",
+      "measurement_regression/tools/evaluate_large_surfaces.py",
+      "measurement_regression/tools/evaluate.py",
+      "independent/predictions/tools/python_v8.py",
+      "independent/predictions/CMakeLists.txt",
+      "independent/predictions/src/main.cpp",
+      "independent/predictions/configs/surface_refine_v8_measure_experiments.json",
+      "independent/predictions/src/surface_competition_v5.inc",
+      "independent/predictions/src/surface_domains_v6.inc",
+      "independent/predictions/src/surface_energy_v6.inc",
+      "independent/predictions/src/surface_equivalence_v7.inc",
+      "independent/predictions/src/surface_faithful_v8.inc",
+      "independent/predictions/src/surface_final_fit_v8.inc",
+      "independent/predictions/src/surface_fit_controls_v6.inc",
+      "independent/predictions/src/surface_fitting_v6.inc",
+      "independent/predictions/src/surface_geometric_v5.inc",
+      "independent/predictions/src/surface_initialization_v8.inc",
+      "independent/predictions/src/surface_joint_v8.inc",
+      "independent/predictions/src/surface_refinement.inc",
+      "independent/predictions/src/surface_selection_v8.inc",
+      "independent/predictions/src/surface_state_sweep_v6.inc",
+      "independent/predictions/src/surface_transactions_final_v6.inc",
+      "independent/predictions/src/surface_transactions_v6.inc",
+      "independent/predictions/src/surface_types_v7.inc",
+      "independent/predictions/src/primitive_pipeline.cpp",
+      "independent/predictions/include/pcl_eval/cloud_io.hpp",
+      "independent/predictions/include/pcl_eval/cylinder_voting.hpp",
+      "independent/predictions/include/pcl_eval/geometric_features.hpp",
+      "independent/predictions/include/pcl_eval/primitive_pipeline.hpp",
+      "independent/predictions/include/pcl_eval/robust_candidates.hpp",
+      "independent/predictions/tools/run_surface_v8_measure.py",
+      "independent/predictions/tools/evaluate_large_surfaces.py",
+      "independent/predictions/tools/evaluate.py",
+      "final_tools/attribute_surface_v8_candidates.py",
+      "final_tools/attribute_surface_v8_stages.py",
+      "final_tools/build_surface_v8_holdout.py",
+      "final_tools/check_surface_v8_measurement.py",
+      "final_tools/measure_surface_v8_confidence.py",
+      "final_tools/package_surface_v8.py",
+      "final_tools/prepare_surface_v8.py",
+      "final_tools/python_v8.py",
+      "final_tools/report_surface_v8.py",
+      "final_tools/report_surface_v8_fits.py",
+      "final_tools/run_surface_v8.py",
+      "final_tools/run_surface_v8_final.py",
+      "final_tools/run_surface_v8_measure.py",
+      "final_tools/run_surface_v8_r2.py",
+      "final_tools/run_surface_v8_resume_r1_regression.py",
+      "final_tools/run_surface_v8_resume_r2_focus.py",
+      "final_tools/run_surface_v8_resume_r2_regression.py",
+      "final_tools/run_surface_v8_snapshot.py",
+      "final_tools/verify_surface_v8_final.py",
+      "final_tools/write_surface_v8_report.py",
+      "final_tests/lab_surface_faithful_v8.inc",
+      "final_tests/lab_surface_joint_v8.inc",
+      "final_tests/lab_surface_selection_v8.inc",
+      "final_tests/surface_v8_memory.inc",
+      "final_tests/surface_v8_unit.inc",
+      "final_tests/test_surface_v8.cpp"
+    ]
+  },
+  {
+    "path": "docs/artifacts/surface_refine_v8/stage_attribution.json.gz",
+    "bytes": 203873,
+    "sha256": "f1aaf324e920b46b1bb6ef9235ad0a27b605a8acd92a2b0127146e0942be02d2",
+    "archived_sha256_match": true
+  }
+]

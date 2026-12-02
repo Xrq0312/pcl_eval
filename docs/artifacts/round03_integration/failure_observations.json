@@ -1,0 +1,28 @@
+{
+  "current_primary_incomplete_occurrences": 107,
+  "distinct_current_scene_gt_faces": 20,
+  "by_experiment_profile": {
+    "A/lm": 10,
+    "A/v4": 10,
+    "B/lm": 44,
+    "B/v4": 43
+  },
+  "terminal_categories": {
+    "no_complete_same_type_support_in_recorded_exclusive_path": 88,
+    "potential_complete_support_not_realized": 9,
+    "exclusive_complete_support_lost": 10
+  },
+  "first_observed_counts": {
+    "initial": 101,
+    "surface_fitted": 6
+  },
+  "wrong_type_matched": 8,
+  "unmatched": 36,
+  "coverage_below95": 100,
+  "purity_below95": 70,
+  "fragmented": 28,
+  "high_coverage_potential_versions_ge2": 0,
+  "any_stage_high_coverage_potential_versions_ge2": 5,
+  "causal_unknown": 107,
+  "support_prior_active": false
+}

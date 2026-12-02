@@ -212,7 +212,7 @@ def history(root):
         "historical_reason_counts_nonexclusive": dict(collections.Counter(reason for r in diagnoses for reason in r["offline_reasons"])),
         "focus_run_cases": len(focuses), "focus_face_run_records": len(records) - len(diagnoses),
         "focus_distinct_scene_gt_faces": len({(r["sample"], f["gt"]) for r in focuses for f in r["stages"]["final"]["faces"]}),
-        "current_fixed_version_formal_attribution": "pending round02; no current results read",
+        "current_fixed_version_formal_attribution": "outside historical scope; use separate completed-producer formal archive",
     }
     return records, summary
 
@@ -281,11 +281,11 @@ def write_report(output, records, summary):
         before, after = (roles[role]["official_final"] for role in ["baseline", "current_fixed"])
         if roles["baseline"]["gt_points"] != roles["current_fixed"]["gt_points"]:
             raise ValueError("Comparison GT support counts differ")
-        for field in ["gt_labels_sha256", "gt_primitives_sha256"]:
+        for field in ["gt_labels_sha256", "gt_primitives_sha256", "parameter_units"]:
             a = roles["baseline"]["provenance"].get(field)
             b = roles["current_fixed"]["provenance"].get(field)
             if a is not None and b is not None and a != b:
-                raise ValueError("Comparison ground truth fingerprints differ")
+                raise ValueError("Comparison ground truth fingerprints or parameter units differ")
         pairs.append({"comparison_group": key[0], "scene": key[1], "seed": key[2], "gt": key[3], "status": "paired",
                       "primary_large_face": after.get("primary_large_face"),
                       "gained_complete": after["complete"] and not before["complete"],
@@ -322,7 +322,7 @@ def write_report(output, records, summary):
     write_csv(output / "paired_faces.csv", pairs, ["comparison_group", "scene", "seed", "gt", "status", "primary_large_face", "gained_complete", "lost_complete", "coverage_delta", "purity_delta", "fragments_delta", "parameter_error_before", "parameter_error_after"])
     historical = all(r["cohort"].startswith("historical_") for r in records)
     report = ["# 离线逐面归因报告\n\n",
-              "历史前置证据；当前修复版正式归因待第02轮。\n\n" if historical else "显式完成并封存的生产输出离线评价；源码/程序对应关系仍以生产方指纹核对。\n\n",
+              "历史前置证据；当前修复版正式结果单独接入，不与历史分母混合。\n\n" if historical else "显式完成并封存的生产输出离线评价；源码/程序对应关系仍以生产方指纹核对。\n\n",
               "首次观察到不足不等于唯一因果起点；未知保持null。潜在解释不是排他碎片，污染不是已证明的合并操作。\n\n",
               "| cohort | config | seed | 面记录 | 完整 | 不完整 |\n|---|---|---:|---:|---:|---:|\n"]
     for group in summary["by_cohort_config_seed"]:
@@ -446,7 +446,7 @@ def strategy_matrix(input_path, output, markdown):
     output.parent.mkdir(parents=True, exist_ok=True)
     write_csv(output, rows, fields)
     labels = ["策略", "主题", "已确认问题", "对应源码", "触发条件", "历史实验及负结果", "已有机制",
-              "尚未解决", "证据强度", "推荐独立实验", "控制与验收", "潜在交互", "证据文件", "待第02轮数据"]
+              "尚未解决", "证据强度", "推荐独立实验", "控制与验收", "潜在交互", "证据文件", "第02轮接入及剩余缺口"]
     parts = ["# 第03轮：A～I策略问题与证据矩阵\n",
              "静态审计基线：`0f64efe4803278e8bec1e8a68d5df2bb59ce2a21`。日期：2026-12-02。\n",
              "本轮只建立研究问题与独立实验，不修改算法，也不恢复负实验开关。证据不足的策略仍保留。\n",

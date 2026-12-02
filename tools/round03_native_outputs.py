@@ -165,6 +165,8 @@ def outputs(manifest, output):
         else:
             with np.load(run["labels_npz"], allow_pickle=False) as archive:
                 labels = integer_labels(archive["labels"], len(gt), len(models))
+                if "premerge" in archive:
+                    premerge = archive["premerge"].copy()
         counts = np.bincount(labels[labels >= 0], minlength=len(models))
         consistency_issues = []
         for index, model in enumerate(models):
@@ -220,7 +222,7 @@ def outputs(manifest, output):
             premerge = integer_labels(premerge, len(gt), len(premerge_models))
             add_state("pre_surface", "exclusive", premerge_models,
                       [np.flatnonzero(premerge == i) for i in range(len(premerge_models))],
-                      str(csv_path) + ":premerge_primitive_id + premerge_models")
+                      (str(csv_path) + ":premerge_primitive_id" if xyz is not None else run["labels_npz"] + ":premerge") + " + premerge_models")
         add_state("final", "exclusive", models, [np.flatnonzero(labels == i) for i in range(len(models))], str(prefix) + "_labels")
         for states in by_gt.values():
             states.sort(key=lambda s: state_sort(s["stage"]))

@@ -1,0 +1,241 @@
+{
+  "source": "committed round02 archives",
+  "round02_commit": "a34f06a6235c42180401578fd59cd95d486698f0",
+  "runs": 428,
+  "face_scope": "same >=10000 target records as Round02; primary>=50000",
+  "parameter_units": "mm/rad",
+  "missing_A_scene_seed": 236,
+  "admission": "Evidence accepted; complete100 detection acceptance failed; no promotion of algorithm",
+  "records": 2040,
+  "first_observed_failure_counts": {
+    "initial": 1668,
+    "None": 360,
+    "surface_fitted": 12
+  },
+  "causal_unknown_records": 2040,
+  "event_counts": {
+    "best_support_delta": 11930,
+    "recovery": 1373,
+    "failure_or_refailure": 34,
+    "potential_witness_then_exclusive_failure": 85
+  },
+  "by_cohort_config_seed": [
+    {
+      "cohort": "completed_native_outputs",
+      "config_id": "A_after_lm",
+      "seed": 1337,
+      "face_records": 92,
+      "primary_large_face_records": 37,
+      "complete": 55,
+      "incomplete": 37
+    },
+    {
+      "cohort": "completed_native_outputs",
+      "config_id": "A_after_lm",
+      "seed": 2027,
+      "face_records": 90,
+      "primary_large_face_records": 36,
+      "complete": 56,
+      "incomplete": 34
+    },
+    {
+      "cohort": "completed_native_outputs",
+      "config_id": "A_after_lm",
+      "seed": 7331,
+      "face_records": 90,
+      "primary_large_face_records": 36,
+      "complete": 53,
+      "incomplete": 37
+    },
+    {
+      "cohort": "completed_native_outputs",
+      "config_id": "A_after_v4",
+      "seed": 1337,
+      "face_records": 92,
+      "primary_large_face_records": 37,
+      "complete": 55,
+      "incomplete": 37
+    },
+    {
+      "cohort": "completed_native_outputs",
+      "config_id": "A_after_v4",
+      "seed": 2027,
+      "face_records": 90,
+      "primary_large_face_records": 36,
+      "complete": 59,
+      "incomplete": 31
+    },
+    {
+      "cohort": "completed_native_outputs",
+      "config_id": "A_after_v4",
+      "seed": 7331,
+      "face_records": 90,
+      "primary_large_face_records": 36,
+      "complete": 56,
+      "incomplete": 34
+    },
+    {
+      "cohort": "completed_native_outputs",
+      "config_id": "A_before_lm",
+      "seed": 1337,
+      "face_records": 92,
+      "primary_large_face_records": 37,
+      "complete": 55,
+      "incomplete": 37
+    },
+    {
+      "cohort": "completed_native_outputs",
+      "config_id": "A_before_lm",
+      "seed": 2027,
+      "face_records": 90,
+      "primary_large_face_records": 36,
+      "complete": 57,
+      "incomplete": 33
+    },
+    {
+      "cohort": "completed_native_outputs",
+      "config_id": "A_before_lm",
+      "seed": 7331,
+      "face_records": 90,
+      "primary_large_face_records": 36,
+      "complete": 56,
+      "incomplete": 34
+    },
+    {
+      "cohort": "completed_native_outputs",
+      "config_id": "A_before_v4",
+      "seed": 1337,
+      "face_records": 92,
+      "primary_large_face_records": 37,
+      "complete": 56,
+      "incomplete": 36
+    },
+    {
+      "cohort": "completed_native_outputs",
+      "config_id": "A_before_v4",
+      "seed": 2027,
+      "face_records": 90,
+      "primary_large_face_records": 36,
+      "complete": 57,
+      "incomplete": 33
+    },
+    {
+      "cohort": "completed_native_outputs",
+      "config_id": "A_before_v4",
+      "seed": 7331,
+      "face_records": 90,
+      "primary_large_face_records": 36,
+      "complete": 55,
+      "incomplete": 35
+    },
+    {
+      "cohort": "completed_native_outputs",
+      "config_id": "B_after_lm",
+      "seed": 1337,
+      "face_records": 74,
+      "primary_large_face_records": 35,
+      "complete": 35,
+      "incomplete": 39
+    },
+    {
+      "cohort": "completed_native_outputs",
+      "config_id": "B_after_lm",
+      "seed": 2027,
+      "face_records": 90,
+      "primary_large_face_records": 38,
+      "complete": 40,
+      "incomplete": 50
+    },
+    {
+      "cohort": "completed_native_outputs",
+      "config_id": "B_after_lm",
+      "seed": 7331,
+      "face_records": 74,
+      "primary_large_face_records": 35,
+      "complete": 36,
+      "incomplete": 38
+    },
+    {
+      "cohort": "completed_native_outputs",
+      "config_id": "B_after_v4",
+      "seed": 1337,
+      "face_records": 74,
+      "primary_large_face_records": 35,
+      "complete": 36,
+      "incomplete": 38
+    },
+    {
+      "cohort": "completed_native_outputs",
+      "config_id": "B_after_v4",
+      "seed": 2027,
+      "face_records": 90,
+      "primary_large_face_records": 38,
+      "complete": 41,
+      "incomplete": 49
+    },
+    {
+      "cohort": "completed_native_outputs",
+      "config_id": "B_after_v4",
+      "seed": 7331,
+      "face_records": 74,
+      "primary_large_face_records": 35,
+      "complete": 34,
+      "incomplete": 40
+    },
+    {
+      "cohort": "completed_native_outputs",
+      "config_id": "B_before_lm",
+      "seed": 1337,
+      "face_records": 74,
+      "primary_large_face_records": 35,
+      "complete": 36,
+      "incomplete": 38
+    },
+    {
+      "cohort": "completed_native_outputs",
+      "config_id": "B_before_lm",
+      "seed": 2027,
+      "face_records": 90,
+      "primary_large_face_records": 38,
+      "complete": 46,
+      "incomplete": 44
+    },
+    {
+      "cohort": "completed_native_outputs",
+      "config_id": "B_before_lm",
+      "seed": 7331,
+      "face_records": 74,
+      "primary_large_face_records": 35,
+      "complete": 38,
+      "incomplete": 36
+    },
+    {
+      "cohort": "completed_native_outputs",
+      "config_id": "B_before_v4",
+      "seed": 1337,
+      "face_records": 74,
+      "primary_large_face_records": 35,
+      "complete": 34,
+      "incomplete": 40
+    },
+    {
+      "cohort": "completed_native_outputs",
+      "config_id": "B_before_v4",
+      "seed": 2027,
+      "face_records": 90,
+      "primary_large_face_records": 38,
+      "complete": 43,
+      "incomplete": 47
+    },
+    {
+      "cohort": "completed_native_outputs",
+      "config_id": "B_before_v4",
+      "seed": 7331,
+      "face_records": 74,
+      "primary_large_face_records": 35,
+      "complete": 36,
+      "incomplete": 38
+    }
+  ],
+  "explicitly_paired_faces": 1020
+}

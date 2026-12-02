@@ -146,6 +146,16 @@ class NativeFixtureTests(unittest.TestCase):
         self.assertEqual(records[0]["candidate_snapshots"], [])
         self.assertIn("producer reported", records[0]["official_final"]["rmse_evidence"])
 
+    def test_npz_premerge_is_retained_without_csv(self):
+        Path(str(self.prefix) + "_labels.csv").unlink()
+        np.savez(self.run / "labels.npz", labels=np.zeros(8,dtype=np.int32),premerge=np.zeros(8,dtype=np.int32))
+        self.plan["runs"][0]["labels_npz"]="run/labels.npz"
+        self.meta["premerge_models"]=self.meta["models"]
+        self.dump(Path(str(self.prefix)+"_primitives.json"),self.meta);self.dump(self.plan_path,self.plan)
+        row=outputs(self.sealed(),self.root/"report")[0]
+        self.assertEqual([s["stage"] for s in row["stages"]],["pre_surface","final"])
+        self.assertIn(":premerge",row["stages"][0]["evidence"])
+
     def test_stage_supports_and_exact_point_transfers(self):
         stage = Path(str(self.prefix) + "_stage_initial")
         m = {**self.meta["models"][0], "points": 4}
@@ -261,6 +271,15 @@ class NativeFixtureTests(unittest.TestCase):
         with (self.root / "report/paired_faces.csv").open() as stream:
             pair = next(csv.DictReader(stream))
         self.assertEqual(pair["lost_complete"], "True")
+
+    def test_comparison_rejects_parameter_unit_mismatch(self):
+        rows=outputs(self.sealed(),self.root/"report")
+        before,after=copy.deepcopy(rows[0]),copy.deepcopy(rows[0])
+        for role,row in [("baseline",before),("current_fixed",after)]:
+            row["provenance"].update(role=role,comparison_group="lm");row["config_id"]=role
+        before["provenance"]["parameter_units"]="mm; rad"
+        with self.assertRaisesRegex(ValueError,"units"):
+            write_report(self.root/"report",[before,after],{})
 
 
 if __name__ == "__main__":

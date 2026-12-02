@@ -1,5 +1,7 @@
 # pcl_eval
 
+第02/03轮统一审核见[集成报告](docs/ROUND02_ROUND03_INTEGRATION.md)、[修复版正式失败归因](docs/ROUND03_FORMAL_FAILURE_ATTRIBUTION.md)及[A～I问题矩阵](docs/ROUND03_STRATEGY_MATRIX.md)。生产研究基线为 `0f64efe`；完整100场景冻结候选验收仍因数据缺失和已测退化未通过，历史分数不代表修复版无退化。
+
 最新代码正确性审查及单独修复见[审查报告](docs/CODE_CORRECTNESS_REVIEW_2026_12.md)，包括归属/统计同步、合法事务回退、输入法向、平面采样、Graph核查及输出一致性。历史实验分数对应各自冻结提交。
 
 项目核心是**工业高密度点云中的平面、球面、圆柱面检测与高精度几何拟合**。

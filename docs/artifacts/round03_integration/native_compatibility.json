@@ -1,0 +1,2298 @@
+{
+  "runs": 24,
+  "compared_face_records": 176,
+  "all_final_metrics_equal": true,
+  "npz_premerge_preserved": true,
+  "normals_not_recomputed": true,
+  "parameters_units_not_silently_mixed": true,
+  "rows": [
+    {
+      "key": [
+        "A",
+        "before",
+        "v4",
+        "scene_000100",
+        1337,
+        4
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "v4",
+        "scene_000100",
+        1337,
+        10
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "v4",
+        "scene_000100",
+        1337,
+        16
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "v4",
+        "scene_000100",
+        1337,
+        32
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "v4",
+        "scene_000100",
+        1337,
+        48
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "v4",
+        "scene_000100",
+        1337,
+        52
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "v4",
+        "scene_000100",
+        1337,
+        74
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "v4",
+        "scene_000100",
+        1337,
+        76
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "v4",
+        "scene_000100",
+        1337,
+        77
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "v4",
+        "scene_000100",
+        1337,
+        144
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "lm",
+        "scene_000100",
+        1337,
+        4
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "lm",
+        "scene_000100",
+        1337,
+        10
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "lm",
+        "scene_000100",
+        1337,
+        16
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "lm",
+        "scene_000100",
+        1337,
+        32
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "lm",
+        "scene_000100",
+        1337,
+        48
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "lm",
+        "scene_000100",
+        1337,
+        52
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "lm",
+        "scene_000100",
+        1337,
+        74
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "lm",
+        "scene_000100",
+        1337,
+        76
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "lm",
+        "scene_000100",
+        1337,
+        77
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "lm",
+        "scene_000100",
+        1337,
+        144
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "v4",
+        "scene_000100",
+        1337,
+        4
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "v4",
+        "scene_000100",
+        1337,
+        10
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "v4",
+        "scene_000100",
+        1337,
+        16
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "v4",
+        "scene_000100",
+        1337,
+        32
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "v4",
+        "scene_000100",
+        1337,
+        48
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "v4",
+        "scene_000100",
+        1337,
+        52
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "v4",
+        "scene_000100",
+        1337,
+        74
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "v4",
+        "scene_000100",
+        1337,
+        76
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "v4",
+        "scene_000100",
+        1337,
+        77
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "v4",
+        "scene_000100",
+        1337,
+        144
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "lm",
+        "scene_000100",
+        1337,
+        4
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "lm",
+        "scene_000100",
+        1337,
+        10
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "lm",
+        "scene_000100",
+        1337,
+        16
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "lm",
+        "scene_000100",
+        1337,
+        32
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "lm",
+        "scene_000100",
+        1337,
+        48
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "lm",
+        "scene_000100",
+        1337,
+        52
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "lm",
+        "scene_000100",
+        1337,
+        74
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "lm",
+        "scene_000100",
+        1337,
+        76
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "lm",
+        "scene_000100",
+        1337,
+        77
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "lm",
+        "scene_000100",
+        1337,
+        144
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "v4",
+        "scene_000100",
+        2027,
+        4
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "v4",
+        "scene_000100",
+        2027,
+        10
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "v4",
+        "scene_000100",
+        2027,
+        16
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "v4",
+        "scene_000100",
+        2027,
+        32
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "v4",
+        "scene_000100",
+        2027,
+        48
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "v4",
+        "scene_000100",
+        2027,
+        52
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "v4",
+        "scene_000100",
+        2027,
+        74
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "v4",
+        "scene_000100",
+        2027,
+        76
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "v4",
+        "scene_000100",
+        2027,
+        77
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "v4",
+        "scene_000100",
+        2027,
+        144
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "lm",
+        "scene_000100",
+        2027,
+        4
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "lm",
+        "scene_000100",
+        2027,
+        10
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "lm",
+        "scene_000100",
+        2027,
+        16
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "lm",
+        "scene_000100",
+        2027,
+        32
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "lm",
+        "scene_000100",
+        2027,
+        48
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "lm",
+        "scene_000100",
+        2027,
+        52
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "lm",
+        "scene_000100",
+        2027,
+        74
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "lm",
+        "scene_000100",
+        2027,
+        76
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "lm",
+        "scene_000100",
+        2027,
+        77
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "lm",
+        "scene_000100",
+        2027,
+        144
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "v4",
+        "scene_000100",
+        2027,
+        4
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "v4",
+        "scene_000100",
+        2027,
+        10
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "v4",
+        "scene_000100",
+        2027,
+        16
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "v4",
+        "scene_000100",
+        2027,
+        32
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "v4",
+        "scene_000100",
+        2027,
+        48
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "v4",
+        "scene_000100",
+        2027,
+        52
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "v4",
+        "scene_000100",
+        2027,
+        74
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "v4",
+        "scene_000100",
+        2027,
+        76
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "v4",
+        "scene_000100",
+        2027,
+        77
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "v4",
+        "scene_000100",
+        2027,
+        144
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "lm",
+        "scene_000100",
+        2027,
+        4
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "lm",
+        "scene_000100",
+        2027,
+        10
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "lm",
+        "scene_000100",
+        2027,
+        16
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "lm",
+        "scene_000100",
+        2027,
+        32
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "lm",
+        "scene_000100",
+        2027,
+        48
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "lm",
+        "scene_000100",
+        2027,
+        52
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "lm",
+        "scene_000100",
+        2027,
+        74
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "lm",
+        "scene_000100",
+        2027,
+        76
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "lm",
+        "scene_000100",
+        2027,
+        77
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "lm",
+        "scene_000100",
+        2027,
+        144
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "v4",
+        "scene_000100",
+        7331,
+        4
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "v4",
+        "scene_000100",
+        7331,
+        10
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "v4",
+        "scene_000100",
+        7331,
+        16
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "v4",
+        "scene_000100",
+        7331,
+        32
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "v4",
+        "scene_000100",
+        7331,
+        48
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "v4",
+        "scene_000100",
+        7331,
+        52
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "v4",
+        "scene_000100",
+        7331,
+        74
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "v4",
+        "scene_000100",
+        7331,
+        76
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "v4",
+        "scene_000100",
+        7331,
+        77
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "v4",
+        "scene_000100",
+        7331,
+        144
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "lm",
+        "scene_000100",
+        7331,
+        4
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "lm",
+        "scene_000100",
+        7331,
+        10
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "lm",
+        "scene_000100",
+        7331,
+        16
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "lm",
+        "scene_000100",
+        7331,
+        32
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "lm",
+        "scene_000100",
+        7331,
+        48
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "lm",
+        "scene_000100",
+        7331,
+        52
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "lm",
+        "scene_000100",
+        7331,
+        74
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "lm",
+        "scene_000100",
+        7331,
+        76
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "lm",
+        "scene_000100",
+        7331,
+        77
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "before",
+        "lm",
+        "scene_000100",
+        7331,
+        144
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "v4",
+        "scene_000100",
+        7331,
+        4
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "v4",
+        "scene_000100",
+        7331,
+        10
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "v4",
+        "scene_000100",
+        7331,
+        16
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "v4",
+        "scene_000100",
+        7331,
+        32
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "v4",
+        "scene_000100",
+        7331,
+        48
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "v4",
+        "scene_000100",
+        7331,
+        52
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "v4",
+        "scene_000100",
+        7331,
+        74
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "v4",
+        "scene_000100",
+        7331,
+        76
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "v4",
+        "scene_000100",
+        7331,
+        77
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "v4",
+        "scene_000100",
+        7331,
+        144
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "lm",
+        "scene_000100",
+        7331,
+        4
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "lm",
+        "scene_000100",
+        7331,
+        10
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "lm",
+        "scene_000100",
+        7331,
+        16
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "lm",
+        "scene_000100",
+        7331,
+        32
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "lm",
+        "scene_000100",
+        7331,
+        48
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "lm",
+        "scene_000100",
+        7331,
+        52
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "lm",
+        "scene_000100",
+        7331,
+        74
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "lm",
+        "scene_000100",
+        7331,
+        76
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "lm",
+        "scene_000100",
+        7331,
+        77
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "A",
+        "after",
+        "lm",
+        "scene_000100",
+        7331,
+        144
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "before",
+        "v4",
+        "scene_000014",
+        2027,
+        5
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "before",
+        "v4",
+        "scene_000014",
+        2027,
+        12
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "before",
+        "v4",
+        "scene_000014",
+        2027,
+        18
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "before",
+        "v4",
+        "scene_000014",
+        2027,
+        25
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "before",
+        "v4",
+        "scene_000014",
+        2027,
+        26
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "before",
+        "lm",
+        "scene_000014",
+        2027,
+        5
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "before",
+        "lm",
+        "scene_000014",
+        2027,
+        12
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "before",
+        "lm",
+        "scene_000014",
+        2027,
+        18
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "before",
+        "lm",
+        "scene_000014",
+        2027,
+        25
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "before",
+        "lm",
+        "scene_000014",
+        2027,
+        26
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "after",
+        "v4",
+        "scene_000014",
+        2027,
+        5
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "after",
+        "v4",
+        "scene_000014",
+        2027,
+        12
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "after",
+        "v4",
+        "scene_000014",
+        2027,
+        18
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "after",
+        "v4",
+        "scene_000014",
+        2027,
+        25
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "after",
+        "v4",
+        "scene_000014",
+        2027,
+        26
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "after",
+        "lm",
+        "scene_000014",
+        2027,
+        5
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "after",
+        "lm",
+        "scene_000014",
+        2027,
+        12
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "after",
+        "lm",
+        "scene_000014",
+        2027,
+        18
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "after",
+        "lm",
+        "scene_000014",
+        2027,
+        25
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "after",
+        "lm",
+        "scene_000014",
+        2027,
+        26
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "before",
+        "v4",
+        "scene_000045",
+        1337,
+        6
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "before",
+        "v4",
+        "scene_000045",
+        1337,
+        7
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "before",
+        "v4",
+        "scene_000045",
+        1337,
+        31
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "before",
+        "v4",
+        "scene_000045",
+        1337,
+        41
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "before",
+        "v4",
+        "scene_000045",
+        1337,
+        58
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "before",
+        "v4",
+        "scene_000045",
+        1337,
+        60
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "before",
+        "lm",
+        "scene_000045",
+        1337,
+        6
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "before",
+        "lm",
+        "scene_000045",
+        1337,
+        7
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "before",
+        "lm",
+        "scene_000045",
+        1337,
+        31
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "before",
+        "lm",
+        "scene_000045",
+        1337,
+        41
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "before",
+        "lm",
+        "scene_000045",
+        1337,
+        58
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "before",
+        "lm",
+        "scene_000045",
+        1337,
+        60
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "after",
+        "v4",
+        "scene_000045",
+        1337,
+        6
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "after",
+        "v4",
+        "scene_000045",
+        1337,
+        7
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "after",
+        "v4",
+        "scene_000045",
+        1337,
+        31
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "after",
+        "v4",
+        "scene_000045",
+        1337,
+        41
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "after",
+        "v4",
+        "scene_000045",
+        1337,
+        58
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "after",
+        "v4",
+        "scene_000045",
+        1337,
+        60
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "after",
+        "lm",
+        "scene_000045",
+        1337,
+        6
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "after",
+        "lm",
+        "scene_000045",
+        1337,
+        7
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "after",
+        "lm",
+        "scene_000045",
+        1337,
+        31
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "after",
+        "lm",
+        "scene_000045",
+        1337,
+        41
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "after",
+        "lm",
+        "scene_000045",
+        1337,
+        58
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "after",
+        "lm",
+        "scene_000045",
+        1337,
+        60
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "before",
+        "v4",
+        "scene_000067",
+        7331,
+        1
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "before",
+        "v4",
+        "scene_000067",
+        7331,
+        80
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "before",
+        "v4",
+        "scene_000067",
+        7331,
+        157
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "before",
+        "lm",
+        "scene_000067",
+        7331,
+        1
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "before",
+        "lm",
+        "scene_000067",
+        7331,
+        80
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "before",
+        "lm",
+        "scene_000067",
+        7331,
+        157
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "after",
+        "v4",
+        "scene_000067",
+        7331,
+        1
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "after",
+        "v4",
+        "scene_000067",
+        7331,
+        80
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "after",
+        "v4",
+        "scene_000067",
+        7331,
+        157
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "after",
+        "lm",
+        "scene_000067",
+        7331,
+        1
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "after",
+        "lm",
+        "scene_000067",
+        7331,
+        80
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    },
+    {
+      "key": [
+        "B",
+        "after",
+        "lm",
+        "scene_000067",
+        7331,
+        157
+      ],
+      "metrics_equal": true,
+      "premerge_retained": true,
+      "parameter_units": "input length units; degrees"
+    }
+  ]
+}

@@ -1,9 +1,13 @@
 """Evidence-based stage attribution for every gained/lost primary face."""
-import collections,gzip,json
+import argparse,collections,gzip,json
 from pathlib import Path
 from report_correctness_regression import BASE,ORDER,write_csv
 def load(path):return json.loads(path.read_text())
+def stale_support_evidence(prior_before,prior_after):
+    if prior_before and prior_after:return 'nonzero support prior reads stale baseline counts; synchronization can change this active cost term'
+    return 'baseline support counts are stale, but the official recommended joint_support_prior is zero: this stale-count observation does not establish an active support-prior cause'
 def main():
+    parser=argparse.ArgumentParser();parser.add_argument('--output',type=Path,default=BASE/'report');args=parser.parse_args();args.output.mkdir(parents=True,exist_ok=True)
     pairs=json.load(gzip.open(BASE/'report/paired_faces.json.gz','rt'));rows=[]
     for p in pairs:
         if not p['primary'] or not (p['gain'] or p['loss']):continue
@@ -36,7 +40,8 @@ def main():
         else:explanations.append('same accepted and selected descriptors; divergence is downstream')
         if any(c['parameters_equal'] and c['after_refit_failure'] for c in candidate_changes):explanations.append('same-parameter candidates keep the last validated support/threshold after a rejected refit; old false-success path expanded/recomputed support and scores, changing candidate ranking even where accepted IDs stayed present')
         if threshold_diffs and any(t['after_has_fallback'] for t in threshold_diffs):explanations.append('old fallback threshold adaptation differs from fixed fallback preserving the pre-update threshold')
-        if stale:explanations.append('baseline support prior reads stored support counts that differ from actual exclusive labels; fixed synchronization uses current counts')
+        prior_before=bm['config'].get('joint_support_prior');prior_after=am['config'].get('joint_support_prior')
+        if stale:explanations.append(stale_support_evidence(prior_before,prior_after))
         progression=[]
         for stage in ORDER:
             if stage not in bs or stage not in ss:continue
@@ -44,7 +49,7 @@ def main():
                 rr=[dict(audit_id=x['id'],type=x['type'],**x['faces'][str(p['gt'])]) for x in m['models'] if str(p['gt']) in x.get('faces',{})]
                 return sorted(rr,key=lambda x:-x['coverage'])[:5]
             progression.append(dict(stage=stage,ownership=ss[stage]['ownership'],before=face(bs[stage]),after=face(ss[stage])))
-        row=dict(experiment=p['experiment'],profile=p['profile'],seed=p['seed'],sample=p['sample'],gt=p['gt'],type=p['type'],gain=p['gain'],loss=p['loss'],coverage_before=p['coverage_before'],coverage_after=p['coverage_after'],purity_before=p['purity_before'],purity_after=p['purity_after'],earliest_global_label_change=earliest,minimal_sequence_equal=sample_equal,accepted_descriptors_equal=accepted_equal,accepted_ids_equal=accepted_before.keys()==accepted_after.keys(),candidate_descriptor_changes=candidate_changes,selected_descriptors_equal=selected_equal,threshold_differences=threshold_diffs,baseline_stale_support=stale,evidence=explanations,stages=progression)
+        row=dict(experiment=p['experiment'],profile=p['profile'],seed=p['seed'],sample=p['sample'],gt=p['gt'],type=p['type'],gain=p['gain'],loss=p['loss'],coverage_before=p['coverage_before'],coverage_after=p['coverage_after'],purity_before=p['purity_before'],purity_after=p['purity_after'],earliest_global_label_change=earliest,minimal_sequence_equal=sample_equal,accepted_descriptors_equal=accepted_equal,accepted_ids_equal=accepted_before.keys()==accepted_after.keys(),candidate_descriptor_changes=candidate_changes,selected_descriptors_equal=selected_equal,threshold_differences=threshold_diffs,baseline_stale_support=stale,support_prior_before=prior_before,support_prior_after=prior_after,evidence=explanations,stages=progression)
         rows.append(row)
-    (BASE/'report/failure_attribution.json').write_text(json.dumps(rows,indent=2));write_csv(BASE/'report/failure_attribution.csv',[{k:v for k,v in row.items() if k!='stages'} for row in rows]);print('Attributed',len(rows),'gained/lost primary faces')
+    (args.output/'failure_attribution.json').write_text(json.dumps(rows,indent=2));write_csv(args.output/'failure_attribution.csv',[{k:v for k,v in row.items() if k!='stages'} for row in rows]);print('Attributed',len(rows),'gained/lost primary faces')
 if __name__=='__main__':main()

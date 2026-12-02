@@ -1,0 +1,41 @@
+{
+  "round02_commit": "a34f06a6235c42180401578fd59cd95d486698f0",
+  "round03_commit": "56fafb174557c72a958ea75deb28a07857f607fa",
+  "common_base": "0f64efe4803278e8bec1e8a68d5df2bb59ce2a21",
+  "merge_commit": "58ce788db582ac979790e1fee9a971f9cb11f008",
+  "branch": "codex/integrate-round02-round03",
+  "round02_evidence_admitted": true,
+  "complete100_detection_quality_accepted": false,
+  "missing_A_scene_seed": 236,
+  "text_conflicts": 0,
+  "production_diff_empty": true,
+  "formal_runs": 428,
+  "face_records": 2040,
+  "paired_faces": 1020,
+  "current_primary_failures": 107,
+  "python_tests": {
+    "diagnostics": 28,
+    "integration": 8
+  },
+  "ctest_passed": 9,
+  "native_compat_runs": 24,
+  "native_compat_face_records": 176,
+  "strategy_matrix": {
+    "entries": 9,
+    "required_nonempty_fields": 14,
+    "complete": true
+  },
+  "causal_correction": "joint_support_prior is zero; stale counts do not establish an active support-prior cause",
+  "source_sha256": {
+    "tools/round03_diagnostics.py": "6241077cb79e4607425ba5d60ab6ad47f781649f064b2e6c5dcbacb58029b0a0",
+    "tools/round03_native_outputs.py": "835ce8f7cfe5f19d1116e643b5ec2b175cf1b6071b15547a00c6fc78c778f91a",
+    "tools/round03_round02_archive.py": "df922344006eca1186c73906033e9400fa36099283c20fa47593d87db6386baa",
+    "tools/check_round03_round02_compatibility.py": "21a173b89160fc48b2ad2e1459d65f5f9dc4d35c1c262244c5624537ffa23550",
+    "tools/summarize_round03_formal.py": "1dd8041c94a7d9240213c5faf175664e6de1c2c94e32d94eee2b8d24708204b5",
+    "tools/write_round03_integration.py": "844c5acb8d5ba3a4a758a07f0d67297f16cc2e1a536b0b7f705315ab5ea4e155",
+    "tools/package_round03_integration.py": "ac001fe3e47775d76f3c9bc59d6596e463b6af54e3449f1702ec885a5f28bf90",
+    "tools/test_round03_diagnostics.py": "1aa83fa1fdf6808f1050f0e9775fdc4da6f424b40ad50d501d8a3483fee8e157",
+    "tools/test_round03_integration.py": "76929de9cc830fe78aa1fecfea2faa774e913e7f6bea5f3dfb1fec005917e98f",
+    "tools/attribute_correctness_regression.py": "f40c75234423fcbbaee654b98089f9c7d791b83c8d35594ae52f754997c8f5f1"
+  }
+}

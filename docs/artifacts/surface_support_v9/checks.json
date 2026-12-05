@@ -1,0 +1,29 @@
+{
+  "ctest": {
+    "passed": 10,
+    "failed": 0,
+    "log": "ctest.log",
+    "source": "R10 frozen build"
+  },
+  "python": {
+    "tools/test_evaluate.py": "26 checks passed",
+    "tools/test_evaluation_scaling.py": "3 tests passed",
+    "tools/test_adapters.py": "passed"
+  },
+  "python_compile": [
+    "tools\\audit_surface_support_v9.py",
+    "tools\\audit_surface_support_v9_lifecycle.py",
+    "tools\\build_surface_support_v9_holdout.py",
+    "tools\\package_surface_support_v9_results.py",
+    "tools\\reassess_surface_support_v9_population.py",
+    "tools\\report_surface_support_v9.py",
+    "tools\\run_surface_support_v9.py",
+    "tools\\run_surface_v8_final.py"
+  ],
+  "frozen_native_and_build_sources_identical": 36,
+  "default_control_runs_identical": 18,
+  "primary_report_validation": "12 full-generation per-seed groups, each 100 scenes/167 faces; both combinations lose on every seed; all promotion gates false",
+  "purity_direction": "all 98 primary report groups: worst <= p05 <= median",
+  "scene41_validation": "both full combinations: 3/3 large faces for both tracks and all three seeds",
+  "historical_early_failures_pending": 5
+}

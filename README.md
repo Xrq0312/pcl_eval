@@ -145,6 +145,8 @@ in [`datasets/registry.json`](datasets/registry.json); missing point-level GT
 must not be silently synthesized or reported as official GT.
 The current measured results and their limitations are in
 [`docs/EXPERIMENTS.md`](docs/EXPERIMENTS.md).
+The opt-in support-domain, lineage, competition and candidate-lifecycle experiments
+are documented in [`docs/SURFACE_SUPPORT_V9.md`](docs/SURFACE_SUPPORT_V9.md).
 Verified dataset tiers, adapter commands and GT restrictions are in
 [`docs/DATASETS.md`](docs/DATASETS.md).
 

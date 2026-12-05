@@ -38,10 +38,10 @@ def baseline(case,method):
     root={'train':'train_b2_lm','test':'test_b2_lm','validation':'controlled'}[case['split']]
     return ROOT/'results/surface_refine_v5'/root/f"seed_{case['seed']}/b2_lm"/case['name']
 
-def evaluate(sample,pred,meta,method,seed):
+def evaluate(sample,pred,meta,method,seed,minimum_points=10000):
     gt,_,primitives=load_gt(str(sample));types={p['instance_id']:p['type'] for p in primitives}
     truth={p['instance_id']:p for p in primitives}
-    rows=analyze_labels(gt,pred,types,pred_type_of(meta,'final'),10000,.95,.95)
+    rows=analyze_labels(gt,pred,types,pred_type_of(meta,'final'),minimum_points,.95,.95)
     for row in rows:
         row.update(sample=sample.name,method=method,seed=seed,no_support=bool(row['coverage']<.05),missed=not row['typed_detected_iou_0_5'])
         row['contaminants']=[];row['parameter_error']={}

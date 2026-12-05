@@ -6,6 +6,7 @@ struct GeometricFitInfo {
     int steps=0;
     int observable_rank=0;
     bool observable=false;
+    std::string reason;
 };
 
 double signed_geometric_residual(const PrimitiveModel& m,const Eigen::Vector3d& p) {
@@ -22,7 +23,9 @@ double huber_value(double e,double delta) {
 bool geometric_lm(const Observations& obs,const std::vector<int>& support,
                   const std::vector<double>* confidence,double noise,bool robust,
                   PrimitiveModel& model,GeometricFitInfo& info,bool observable_subspace=false) {
-    if(support.size()<12 || !finite_coefficients(model))return false;
+    info.reason.clear();
+    if(support.size()<12){info.reason="lm_support_below_12";return false;}
+    if(!finite_coefficients(model)){info.reason="lm_nonfinite_initial_parameters";return false;}
     const int d=model.type==PrimitiveType::Cylinder?5:model.type==PrimitiveType::Sphere?4:3;
     Eigen::Vector3d pivot=Eigen::Vector3d::Zero();
     for(int i:support)pivot+=obs.points[i];pivot/=static_cast<double>(support.size());
@@ -57,11 +60,12 @@ bool geometric_lm(const Observations& obs,const std::vector<int>& support,
             h.noalias()+=w*jac*jac.transpose();g.noalias()+=w*jac*(e/scale);
         }
         Eigen::SelfAdjointEigenSolver<Eigen::MatrixXd> es(h);
-        if(es.info()!=Eigen::Success || es.eigenvalues()[d-1]<=kEps)return false;
+        if(es.info()!=Eigen::Success){info.reason="lm_hessian_eigensolver";return false;}
+        if(es.eigenvalues()[d-1]<=kEps){info.reason="lm_zero_information";return false;}
         info.condition=es.eigenvalues()[d-1]/std::max(es.eigenvalues()[0],kEps);
         info.observable=es.eigenvalues()[0]>1e-10*es.eigenvalues()[d-1];
         info.observable_rank=0;for(int k=0;k<d;++k)if(es.eigenvalues()[k]>(observable_subspace?1e-6:1e-10)*es.eigenvalues()[d-1])++info.observable_rank;
-        if(!info.observable && !observable_subspace)return false;
+        if(!info.observable && !observable_subspace){info.reason="lm_rank_deficient_hessian";return false;}
         Eigen::MatrixXd damped=h;damped.diagonal().array()+=lambda*(h.diagonal().array()+1e-9);
         Eigen::VectorXd step;
         if(observable_subspace){
@@ -70,7 +74,7 @@ bool geometric_lm(const Observations& obs,const std::vector<int>& support,
                 const auto direction=es.eigenvectors().col(k);step-=direction*(direction.dot(g)/(es.eigenvalues()[k]+lambda*es.eigenvalues()[d-1]));}
             if(step.norm()>.1)step*=.1/step.norm();
         }else step=damped.ldlt().solve(-g);
-        if(!step.allFinite())return false;
+        if(!step.allFinite()){info.reason="lm_nonfinite_step";return false;}
         auto trial=diagnostic_model(model,true);
         if(model.type==PrimitiveType::Cylinder) {
             auto direction=(axis+step[2]*frame.first+step[3]*frame.second).normalized().eval();
@@ -92,7 +96,10 @@ bool geometric_lm(const Observations& obs,const std::vector<int>& support,
             if(step.norm()<1e-9)break;
         } else {lambda*=10;if(lambda>1e12)break;}
     }
-    info.final_loss=loss;return (info.observable || (observable_subspace && info.observable_rank>0)) && std::isfinite(loss);
+    info.final_loss=loss;
+    const bool ok=(info.observable || (observable_subspace && info.observable_rank>0)) && std::isfinite(loss);
+    if(!ok)info.reason=std::isfinite(loss)?"lm_no_observable_direction":"lm_nonfinite_final_loss";
+    return ok;
 }
 
 std::vector<int> geometric_sample(const std::vector<int>& support) {
@@ -109,7 +116,8 @@ double validation_loss(const Observations& obs,const std::vector<int>& points,
 
 bool geometric_refit_validated(const Observations& obs,const std::vector<int>& support,double threshold,
                                const std::string& policy,const PrimitiveModel& algebraic,
-                               PrimitiveModel& output,const std::vector<double>* weights=nullptr) {
+                               PrimitiveModel& output,const std::vector<double>* weights=nullptr,std::string* reason=nullptr,
+                               std::map<std::string,double>* metrics=nullptr) {
     const auto sampled=geometric_sample(support);std::vector<int> train,holdout,half;
     std::vector<double> train_weights,half_weights;
     for(std::size_t j=0;j<sampled.size();++j) {
@@ -118,24 +126,31 @@ bool geometric_refit_validated(const Observations& obs,const std::vector<int>& s
             if(j%2){half.push_back(sampled[j]);half_weights.push_back(weights?(*weights)[j]:1.);}
         }
     }
-    if(train.size()<24 || holdout.size()<6 || half.size()<12)return false;
+    if(metrics){(*metrics)["train_points"]=static_cast<double>(train.size());(*metrics)["holdout_points"]=static_cast<double>(holdout.size());}
+    if(train.size()<24 || holdout.size()<6 || half.size()<12)return fit_failure(reason,"geometric_validation_support");
     auto initial=diagnostic_model(algebraic,true);
-    if(!refit_model(obs,train,initial) || !finite_coefficients(initial))return false;
+    if(!refit_model(obs,train,initial,reason) || !finite_coefficients(initial))return false;
     auto trial=initial;GeometricFitInfo info,stability;
     const double noise=.1*threshold;
     const auto* confidence=policy=="confidence"?&train_weights:nullptr;
-    if(!geometric_lm(obs,train,confidence,noise,policy!="lm",trial,info))return false;
+    const bool optimized=geometric_lm(obs,train,confidence,noise,policy!="lm",trial,info);
+    if(metrics){if(std::isfinite(info.condition))(*metrics)["hessian_condition"]=info.condition;(*metrics)["observable_rank"]=info.observable_rank;}
+    if(!optimized){if(reason)*reason=info.reason;return false;}
     const double before=validation_loss(obs,holdout,initial,noise),after=validation_loss(obs,holdout,trial,noise);
-    if(after>before+1e-5 || after>validation_loss(obs,holdout,algebraic,noise)+1e-5)return false;
+    if(metrics){(*metrics)["holdout_before"]=before;(*metrics)["holdout_after"]=after;(*metrics)["holdout_tolerance"]=1e-5;}
+    if(after>before+1e-5)return fit_failure(reason,"geometric_holdout_worse_than_initial");
+    if(after>validation_loss(obs,holdout,algebraic,noise)+1e-5)return fit_failure(reason,"geometric_holdout_worse_than_algebraic");
     // Independent subsample stability in geometric prediction, not only a train RMSE.
     auto alternate=initial;
-    if(!geometric_lm(obs,half,policy=="confidence"?&half_weights:nullptr,noise,policy!="lm",alternate,stability))return false;
+    if(!geometric_lm(obs,half,policy=="confidence"?&half_weights:nullptr,noise,policy!="lm",alternate,stability)){if(reason)*reason="geometric_subsample_"+stability.reason;return false;}
     double variation=0;for(int i:holdout)variation+=std::abs(signed_geometric_residual(trial,obs.points[i])-signed_geometric_residual(alternate,obs.points[i]));
-    if(variation/holdout.size()>noise)return false;
+    if(metrics){(*metrics)["prediction_variation"]=variation/holdout.size();(*metrics)["allowed_prediction_variation"]=noise;}
+    if(variation/holdout.size()>noise)return fit_failure(reason,"geometric_subsample_prediction_drift");
     if(trial.type!=PrimitiveType::Plane) {
         const int radius_index=trial.type==PrimitiveType::Cylinder?6:3;
+        if(metrics){(*metrics)["radius_drift"]=std::abs(trial.coefficients[radius_index]-alternate.coefficients[radius_index]);(*metrics)["allowed_radius_drift"]=std::max(3*noise,.05*trial.coefficients[radius_index]);}
         if(std::abs(trial.coefficients[radius_index]-alternate.coefficients[radius_index])>
-           std::max(3*noise,.05*trial.coefficients[radius_index]))return false;
+           std::max(3*noise,.05*trial.coefficients[radius_index]))return fit_failure(reason,"geometric_subsample_radius_drift");
     }
     output=diagnostic_model(algebraic,true);output.coefficients=std::move(trial.coefficients);
     output.proposal_source+="+validated_"+policy;return true;

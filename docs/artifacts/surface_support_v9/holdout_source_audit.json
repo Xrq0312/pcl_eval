@@ -1,0 +1,12 @@
+{
+  "admitted_sources": 12,
+  "unique_source_ids": 12,
+  "unique_step_hashes": 12,
+  "unique_geometry_fingerprints": 12,
+  "source_overlap": 0,
+  "step_hash_overlap": 0,
+  "geometry_overlap": 0,
+  "render_quality_failures_retained": 2,
+  "manifest_sha256": "6d06eca813ed6e740fe5c645db8b3a325519c7c737ee13602cf0486289d20a5f",
+  "scope": "Input catalog and admission manifests only; no detector outputs or GT labels read; replacements included"
+}

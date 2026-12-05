@@ -1,0 +1,74 @@
+[
+  {
+    "run": "seed_1337\\lm\\baseline\\scene_000014",
+    "labels_parameters_thresholds_rmse_score_identical": true
+  },
+  {
+    "run": "seed_1337\\lm\\baseline\\scene_000041",
+    "labels_parameters_thresholds_rmse_score_identical": true
+  },
+  {
+    "run": "seed_1337\\lm\\baseline\\scene_000067",
+    "labels_parameters_thresholds_rmse_score_identical": true
+  },
+  {
+    "run": "seed_1337\\recommended\\baseline\\scene_000014",
+    "labels_parameters_thresholds_rmse_score_identical": true
+  },
+  {
+    "run": "seed_1337\\recommended\\baseline\\scene_000041",
+    "labels_parameters_thresholds_rmse_score_identical": true
+  },
+  {
+    "run": "seed_1337\\recommended\\baseline\\scene_000067",
+    "labels_parameters_thresholds_rmse_score_identical": true
+  },
+  {
+    "run": "seed_2027\\lm\\baseline\\scene_000014",
+    "labels_parameters_thresholds_rmse_score_identical": true
+  },
+  {
+    "run": "seed_2027\\lm\\baseline\\scene_000041",
+    "labels_parameters_thresholds_rmse_score_identical": true
+  },
+  {
+    "run": "seed_2027\\lm\\baseline\\scene_000067",
+    "labels_parameters_thresholds_rmse_score_identical": true
+  },
+  {
+    "run": "seed_2027\\recommended\\baseline\\scene_000014",
+    "labels_parameters_thresholds_rmse_score_identical": true
+  },
+  {
+    "run": "seed_2027\\recommended\\baseline\\scene_000041",
+    "labels_parameters_thresholds_rmse_score_identical": true
+  },
+  {
+    "run": "seed_2027\\recommended\\baseline\\scene_000067",
+    "labels_parameters_thresholds_rmse_score_identical": true
+  },
+  {
+    "run": "seed_7331\\lm\\baseline\\scene_000014",
+    "labels_parameters_thresholds_rmse_score_identical": true
+  },
+  {
+    "run": "seed_7331\\lm\\baseline\\scene_000041",
+    "labels_parameters_thresholds_rmse_score_identical": true
+  },
+  {
+    "run": "seed_7331\\lm\\baseline\\scene_000067",
+    "labels_parameters_thresholds_rmse_score_identical": true
+  },
+  {
+    "run": "seed_7331\\recommended\\baseline\\scene_000014",
+    "labels_parameters_thresholds_rmse_score_identical": true
+  },
+  {
+    "run": "seed_7331\\recommended\\baseline\\scene_000041",
+    "labels_parameters_thresholds_rmse_score_identical": true
+  },
+  {
+    "run": "seed_7331\\recommended\\baseline\\scene_000067",
+    "labels_parameters_thresholds_rmse_score_identical": true
+  }
+]

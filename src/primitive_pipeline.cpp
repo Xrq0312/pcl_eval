@@ -26,6 +26,8 @@
 #include <nlohmann/json.hpp>
 #include <memory>
 #include <set>
+#include <tuple>
+#include <cstring>
 
 namespace pcl_eval {
 namespace {
@@ -57,6 +59,9 @@ int effective_min_points(const Config& config) {
 
 struct SurfaceGraph;
 struct Observations {
+    bool v9_soft_normals=false;
+    std::vector<float> normal_reliability;
+    std::vector<int> validation_order;
     int v8_fit_mode=0;
     std::shared_ptr<SurfaceGraph> transaction_graph;
     std::vector<float> input_noise;
@@ -80,6 +85,15 @@ struct Observations {
 struct Candidate {
     PrimitiveModel model;
 };
+
+bool v9_domain_contains(const PrimitiveModel& model,int i) {
+    return !model.support_domain || std::binary_search(model.support_domain->points.begin(),model.support_domain->points.end(),i);
+}
+void v9_bound_candidate(Observations&,const Config&,double,double,PrimitiveModel&,
+                        std::vector<CandidateAuditEntry>*);
+double v9_point_cost(const Observations&,const PrimitiveModel&,int,double,double);
+std::vector<std::size_t> v9_family_support(const Observations&,const std::vector<PrimitiveModel>&,
+                                          const std::vector<std::vector<int>>&,double);
 
 double seconds(Clock::time_point begin, Clock::time_point end) {
     return std::chrono::duration<double>(end - begin).count();
@@ -200,13 +214,14 @@ std::pair<Eigen::Vector3d, Eigen::Vector3d> perpendicular_frame(const Eigen::Vec
     return {x, y};
 }
 
+bool fit_failure(std::string*,const char*);
 bool model_from_sample(PrimitiveType type, const Observations& obs,
                        const std::vector<int>& sample, double max_radius,
-                       PrimitiveModel& model) {
+                       PrimitiveModel& model,std::string* reason=nullptr) {
     model = PrimitiveModel{};
     model.type = type;
     if (type == PrimitiveType::Plane) {
-        if (sample.empty()) return false;
+        if (sample.empty()) return fit_failure(reason,"plane_empty_sample");
         Eigen::Vector3d normal = obs.normal_valid[sample[0]]
             ? canonical_direction(obs.normals[sample[0]]) : Eigen::Vector3d::Zero();
         if (normal.isZero(kEps) && sample.size() >= 3) {
@@ -214,7 +229,7 @@ bool model_from_sample(PrimitiveType type, const Observations& obs,
                 (obs.points[sample[1]] - obs.points[sample[0]])
                     .cross(obs.points[sample[2]] - obs.points[sample[0]]));
         }
-        if (normal.isZero(kEps)) return false;
+        if (normal.isZero(kEps)) return fit_failure(reason,"plane_degenerate_sample_normal");
         model.coefficients = {normal.x(), normal.y(), normal.z(),
                               -normal.dot(obs.points[sample[0]])};
     } else if (type == PrimitiveType::Sphere) {
@@ -230,16 +245,18 @@ bool model_from_sample(PrimitiveType type, const Observations& obs,
             ok = sphere_from_four(obs.points[sample[0]], obs.points[sample[1]],
                                   obs.points[sample[2]], obs.points[sample[3]], center, radius);
         }
-        if (!ok || radius > max_radius) return false;
+        if (!ok) return fit_failure(reason,"sphere_degenerate_minimal_geometry");
+        if(radius>max_radius)return fit_failure(reason,"sphere_sample_radius_above_scene_limit");
         model.coefficients = {center.x(), center.y(), center.z(), radius};
     } else {
         if (sample.size() < 3 || !obs.normal_valid[sample[0]] ||
-            !obs.normal_valid[sample[1]] || !obs.normal_valid[sample[2]]) return false;
+            !obs.normal_valid[sample[1]] || !obs.normal_valid[sample[2]]) return fit_failure(reason,"cylinder_sample_normals_unavailable");
         Eigen::Matrix3d normals;
         for (int row = 0; row < 3; ++row) normals.row(row) = obs.normals[sample[row]].transpose();
         Eigen::JacobiSVD<Eigen::Matrix3d> svd(normals, Eigen::ComputeFullV);
         Eigen::Vector3d axis = canonical_direction(svd.matrixV().col(2));
-        if (axis.isZero(kEps) || svd.singularValues()[1] < 1e-3) return false;
+        if (axis.isZero(kEps))return fit_failure(reason,"cylinder_sample_zero_axis");
+        if(svd.singularValues()[1]<1e-3)return fit_failure(reason,"cylinder_sample_normal_rank");
         const auto frame = perpendicular_frame(axis);
         Eigen::Vector2d projected[3];
         for (int i = 0; i < 3; ++i) {
@@ -248,14 +265,14 @@ bool model_from_sample(PrimitiveType type, const Observations& obs,
         }
         Eigen::Vector2d center2;
         double radius = 0.0;
-        if (!circle_from_three(projected[0], projected[1], projected[2], center2, radius) ||
-            radius > max_radius) return false;
+        if (!circle_from_three(projected[0], projected[1], projected[2], center2, radius))return fit_failure(reason,"cylinder_degenerate_projected_circle");
+        if(radius>max_radius)return fit_failure(reason,"cylinder_sample_radius_above_scene_limit");
         Eigen::Vector3d origin = center2.x() * frame.first + center2.y() * frame.second;
         origin -= axis * axis.dot(origin);  // canonical closest point to world origin
         model.coefficients = {origin.x(), origin.y(), origin.z(),
                               axis.x(), axis.y(), axis.z(), radius};
     }
-    return finite_coefficients(model);
+    return finite_coefficients(model) || fit_failure(reason,"sample_nonfinite_parameters");
 }
 
 void evaluate_model(PrimitiveModel& model, const Observations& obs,
@@ -266,6 +283,7 @@ void evaluate_model(PrimitiveModel& model, const Observations& obs,
     double score = 0.0;
     double squared_error = 0.0;
     for (int index : indices) {
+        if(!v9_domain_contains(model,index))continue;
         if (model.local_scope &&
             (obs.points[index] - model.scope_center).norm() > model.scope_radius) continue;
         const double distance = residual(model, obs.points[index]);
@@ -273,7 +291,8 @@ void evaluate_model(PrimitiveModel& model, const Observations& obs,
         double alignment = 1.0;
         if (obs.normal_valid[index]) {
             alignment = normal_alignment(model, obs.points[index], obs.normals[index]);
-            if (alignment < min_normal_alignment) continue;
+            const double reliability=obs.normal_reliability.empty()?1.:obs.normal_reliability[index];
+            if ((!obs.v9_soft_normals || reliability>=.5) && alignment < min_normal_alignment) continue;
         }
         const double normalized = distance / std::max(threshold, kEps);
         score += (1.0 - normalized * normalized) * (0.5 + 0.5 * alignment);
@@ -295,12 +314,18 @@ PrimitiveModel diagnostic_model(const PrimitiveModel& model, bool compact) {
     result.local_scope=model.local_scope; result.scope_center=model.scope_center;
     result.scope_radius=model.scope_radius; result.audit_id=model.audit_id;
     result.diagnostic_support_points=model.points.empty()?model.diagnostic_support_points:model.points.size();
+    result.lineage_id=model.lineage_id;result.ancestor_ids=model.ancestor_ids;
+    result.proposal_seeds=model.proposal_seeds;result.support_domain=model.support_domain;
+    result.geometry_lineage=model.geometry_lineage;
+    result.prediction_variance=model.prediction_variance;result.curvature_identifiable=model.curvature_identifiable;
+    result.curvature_assessed=model.curvature_assessed;
     return result;
 }
 
 void audit_event(std::vector<CandidateAuditEntry>* entries, const PrimitiveModel& model,
-                 const std::string& event, const std::vector<int>& sample={},std::int64_t winning_support=-1) {
-    if(entries) entries->push_back({model.audit_id,event,diagnostic_model(model,true),sample,winning_support});
+                 const std::string& event, const std::vector<int>& sample={},std::int64_t winning_support=-1,
+                 const std::string& reason={},const std::map<std::string,double>& metrics={}) {
+    if(entries) entries->push_back({model.audit_id,event,diagnostic_model(model,true),sample,winning_support,metrics,reason});
 }
 
 void audit_assignment(std::vector<CandidateAuditEntry>* entries,const std::vector<PrimitiveModel>& models,
@@ -339,8 +364,9 @@ double joint_threshold(const Observations& obs, const Config& config,
     return std::clamp(4.0*model.rmse,threshold,3.0*threshold);
 }
 
-bool refit_plane(const Observations& obs, const std::vector<int>& indices, PrimitiveModel& model) {
-    if (indices.size() < 3) return false;
+bool fit_failure(std::string* reason,const char* condition) {if(reason)*reason=condition;return false;}
+bool refit_plane(const Observations& obs, const std::vector<int>& indices, PrimitiveModel& model,std::string* reason=nullptr) {
+    if (indices.size() < 3) return fit_failure(reason,"plane_support_below_3");
     Eigen::Vector3d centroid = Eigen::Vector3d::Zero();
     for (int i : indices) centroid += obs.points[i];
     centroid /= static_cast<double>(indices.size());
@@ -350,16 +376,16 @@ bool refit_plane(const Observations& obs, const std::vector<int>& indices, Primi
         covariance.noalias() += delta * delta.transpose();
     }
     Eigen::SelfAdjointEigenSolver<Eigen::Matrix3d> solver(covariance);
-    if (solver.info() != Eigen::Success) return false;
+    if (solver.info() != Eigen::Success) return fit_failure(reason,"plane_covariance_eigensolver");
     Eigen::Vector3d normal = canonical_direction(solver.eigenvectors().col(0));
-    if (normal.isZero(kEps)) return false;
+    if (normal.isZero(kEps)) return fit_failure(reason,"plane_zero_normal");
     model.type = PrimitiveType::Plane;
     model.coefficients = {normal.x(), normal.y(), normal.z(), -normal.dot(centroid)};
     return true;
 }
 
-bool refit_sphere(const Observations& obs, const std::vector<int>& indices, PrimitiveModel& model) {
-    if (indices.size() < 4) return false;
+bool refit_sphere(const Observations& obs, const std::vector<int>& indices, PrimitiveModel& model,std::string* reason=nullptr) {
+    if (indices.size() < 4) return fit_failure(reason,"sphere_support_below_4");
     Eigen::MatrixXd matrix(indices.size(), 4);
     Eigen::VectorXd rhs(indices.size());
     for (std::size_t row = 0; row < indices.size(); ++row) {
@@ -370,27 +396,30 @@ bool refit_sphere(const Observations& obs, const std::vector<int>& indices, Prim
     const Eigen::Vector4d solution = matrix.colPivHouseholderQr().solve(rhs);
     const Eigen::Vector3d center = solution.head<3>();
     const double radius_squared = solution[3] + center.squaredNorm();
-    if (!center.allFinite() || !(radius_squared > kEps) || !std::isfinite(radius_squared)) return false;
+    if (!center.allFinite())return fit_failure(reason,"sphere_nonfinite_center");
+    if (!(radius_squared > kEps) || !std::isfinite(radius_squared)) return fit_failure(reason,"sphere_invalid_radius_squared");
     model.type = PrimitiveType::Sphere;
     model.coefficients = {center.x(), center.y(), center.z(), std::sqrt(radius_squared)};
     return true;
 }
 
 bool refit_cylinder(const Observations& obs, const std::vector<int>& indices,
-                    PrimitiveModel& model) {
-    if (indices.size() < 6) return false;
+                    PrimitiveModel& model,std::string* reason=nullptr) {
+    if (indices.size() < 6) return fit_failure(reason,"cylinder_support_below_6");
     Eigen::Matrix3d normal_scatter = Eigen::Matrix3d::Zero();
     int valid_normals = 0;
     for (int i : indices) {
         if (!obs.normal_valid[i]) continue;
-        normal_scatter.noalias() += obs.normals[i] * obs.normals[i].transpose();
+        const double weight=obs.v9_soft_normals && !obs.normal_reliability.empty()?obs.normal_reliability[i]:1.;
+        if(weight<.5)continue;
+        normal_scatter.noalias() += weight*obs.normals[i] * obs.normals[i].transpose();
         ++valid_normals;
     }
-    if (valid_normals < 3) return false;
+    if (valid_normals < 3) return fit_failure(reason,"cylinder_valid_normals_below_3");
     Eigen::SelfAdjointEigenSolver<Eigen::Matrix3d> solver(normal_scatter);
-    if (solver.info() != Eigen::Success) return false;
+    if (solver.info() != Eigen::Success) return fit_failure(reason,"cylinder_normal_eigensolver");
     Eigen::Vector3d axis = canonical_direction(solver.eigenvectors().col(0));
-    if (axis.isZero(kEps)) return false;
+    if (axis.isZero(kEps)) return fit_failure(reason,"cylinder_zero_axis");
     const auto frame = perpendicular_frame(axis);
     Eigen::MatrixXd matrix(indices.size(), 3);
     Eigen::VectorXd rhs(indices.size());
@@ -403,31 +432,33 @@ bool refit_cylinder(const Observations& obs, const std::vector<int>& indices,
     }
     const Eigen::Vector3d solution = matrix.colPivHouseholderQr().solve(rhs);
     const double radius_squared = solution[2] + solution.head<2>().squaredNorm();
-    if (!solution.allFinite() || !(radius_squared > kEps)) return false;
+    if (!solution.allFinite())return fit_failure(reason,"cylinder_nonfinite_circle_solution");
+    if (!(radius_squared > kEps)) return fit_failure(reason,"cylinder_invalid_radius_squared");
     Eigen::Vector3d origin = solution.x() * frame.first + solution.y() * frame.second;
     origin -= axis * axis.dot(origin);
     model.type = PrimitiveType::Cylinder;
     model.coefficients = {origin.x(), origin.y(), origin.z(),
                           axis.x(), axis.y(), axis.z(), std::sqrt(radius_squared)};
-    return finite_coefficients(model);
+    return finite_coefficients(model) || fit_failure(reason,"cylinder_nonfinite_parameters");
 }
 
 #ifdef PCL_EVAL_V8_LAB
 bool v8_refit(const Observations&,const std::vector<int>&,PrimitiveModel&);
 #endif
 bool refit_model(const Observations& obs, const std::vector<int>& indices,
-                 PrimitiveModel& model) {
+                 PrimitiveModel& model,std::string* reason=nullptr) {
+    if(reason)reason->clear();
     #ifdef PCL_EVAL_V8_LAB
     if(obs.v8_fit_mode && model.type!=PrimitiveType::Plane)return v8_refit(obs,indices,model);
     #endif
-    if (model.type == PrimitiveType::Plane) return refit_plane(obs, indices, model);
-    if (model.type == PrimitiveType::Sphere) return refit_sphere(obs, indices, model);
-    return refit_cylinder(obs, indices, model);
+    if (model.type == PrimitiveType::Plane) return refit_plane(obs, indices, model,reason);
+    if (model.type == PrimitiveType::Sphere) return refit_sphere(obs, indices, model,reason);
+    return refit_cylinder(obs, indices, model,reason);
 }
 
 bool geometry_is_observable(const PrimitiveModel& model, const Observations& obs,
-                            const std::vector<int>& support, double threshold) {
-    if (support.empty()) return false;
+                            const std::vector<int>& support, double threshold,std::string* reason=nullptr) {
+    if (support.empty()) return fit_failure(reason,"empty_support");
     Eigen::AlignedBox3d bounds;
     Eigen::Matrix3d scatter = Eigen::Matrix3d::Zero();
     Eigen::Vector3d centroid = Eigen::Vector3d::Zero();
@@ -447,24 +478,27 @@ bool geometry_is_observable(const PrimitiveModel& model, const Observations& obs
         point_scatter.noalias() += delta * delta.transpose();
     }
     Eigen::SelfAdjointEigenSolver<Eigen::Matrix3d> point_solver(point_scatter);
-    if (point_solver.info() != Eigen::Success) return false;
+    if (point_solver.info() != Eigen::Success) return fit_failure(reason,"position_scatter_eigensolver");
     if (model.type == PrimitiveType::Plane) {
         const auto values = point_solver.eigenvalues();
         // Range-image rows and other nearly one-dimensional strips can have
         // zero residual yet are not observable plane instances.
-        return values[1] / std::max(values[2], kEps) >= 0.002;
+        const bool observable=values[1] / std::max(values[2], kEps) >= 0.002;
+        return observable || fit_failure(reason,"plane_footprint_rank");
     }
     const double diameter = bounds.diagonal().norm();
     const double radius = model.coefficients.back();
-    if (!(radius > threshold) || radius > std::max(6.0 * diameter, 20.0 * threshold)) return false;
-    if (valid_normals < 6) return false;
+    if (!(radius > threshold)) return fit_failure(reason,"radius_below_distance_gate");
+    if(radius>std::max(6.0*diameter,20.0*threshold))return fit_failure(reason,"radius_above_support_scale");
+    if (valid_normals < 6) return fit_failure(reason,"valid_normals_below_6");
     Eigen::SelfAdjointEigenSolver<Eigen::Matrix3d> solver(scatter);
-    if (solver.info() != Eigen::Success) return false;
+    if (solver.info() != Eigen::Success) return fit_failure(reason,"normal_scatter_eigensolver");
     const auto eigenvalues = solver.eigenvalues();
     const double largest = std::max(eigenvalues[2], kEps);
     // A plane fitted as a huge sphere/cylinder has effectively rank-one normals.
     // Requiring measurable normal variation rejects that ill-conditioned fit.
-    return eigenvalues[1] / largest >= 0.012;
+    const bool observable=eigenvalues[1] / largest >= 0.012;
+    return observable || fit_failure(reason,"normal_scatter_rank");
 }
 
 #include "surface_geometric_v5.inc"
@@ -474,22 +508,23 @@ bool geometry_is_observable(const PrimitiveModel& model, const Observations& obs
 
 enum class RefitOutcome { Fitted, Fallback, Invalid };
 bool legal_refit_point(const Observations& obs,const PrimitiveModel& model,int i,double threshold) {
-    if(!finite_coefficients(model) || !(threshold>0))return false;
+    if(!finite_coefficients(model) || !(threshold>0) || !v9_domain_contains(model,i))return false;
     const double r=residual(model,obs.points[i]);
     return std::isfinite(r) && r<=threshold && (!model.local_scope ||
         (obs.points[i]-model.scope_center).norm()<=model.scope_radius);
 }
 bool refit_transaction(const Observations& obs, const Config& config,
                        const std::vector<int>& support, double threshold, PrimitiveModel& model,
-                       RefitOutcome* outcome=nullptr) {
+                       RefitOutcome* outcome=nullptr,std::string* reason=nullptr) {
     if(outcome)*outcome=RefitOutcome::Invalid;
     const bool old_valid=finite_coefficients(model);
     auto trial=diagnostic_model(model,true);
-    bool fitted=refit_model(obs,support,trial) && finite_coefficients(trial);
+    bool fitted=refit_model(obs,support,trial,reason) && finite_coefficients(trial);
+    if(!fitted && reason && reason->empty())*reason="nonfinite_refit_parameters";
     if(fitted && config.transactional_refit && config.refit_drift_guard && old_valid) {
         const double before=sampled_residual_quantile(obs,support,model,.8);
         const double after=sampled_residual_quantile(obs,support,trial,.8);
-        if (!std::isfinite(after) || after>std::max(1.05*before,.1*threshold)) fitted=false;
+        if (!std::isfinite(after) || after>std::max(1.05*before,.1*threshold)) {fitted=false;if(reason)*reason="refit_drift_guard";}
     }
     if(!fitted){
         const double gate=model.fit_threshold>0?std::min(threshold,model.fit_threshold):threshold;
@@ -779,6 +814,8 @@ void trim_pool(std::vector<Candidate>& pool, int limit, bool deduplicate=false) 
     if (static_cast<int>(pool.size()) > limit) pool.resize(limit);
 }
 
+#include "candidate_controls_v9.inc"
+
 PrimitiveModel sphere_model(const candidates::SphereCandidate& value,
                             const std::string& source) {
     PrimitiveModel model;
@@ -889,11 +926,12 @@ std::vector<Candidate> generate_proposals(
     std::mt19937_64 rng(config.seed);
     std::vector<int> pilot = all;
     std::shuffle(pilot.begin(), pilot.end(), rng);
+    if(config.v9_pilot)obs.validation_order=pilot;
     if (static_cast<int>(pilot.size()) > config.pilot_size) pilot.resize(config.pilot_size);
     std::sort(pilot.begin(), pilot.end());
     Eigen::AlignedBox3d bounds;
     for (const auto& point : obs.points) bounds.extend(point);
-    const double max_radius = std::max(bounds.diagonal().norm() * 2.0, spacing * 10.0);
+    const double max_radius = config.v9_pilot?std::numeric_limits<double>::max():std::max(bounds.diagonal().norm() * 2.0, spacing * 10.0);
     const double minimum_alignment = std::cos(config.normal_angle_deg * kPi / 180.0);
     const int pilot_min = std::max(6, static_cast<int>(std::floor(
         config.min_points * static_cast<double>(pilot.size()) / n * 0.55)));
@@ -913,15 +951,19 @@ std::vector<Candidate> generate_proposals(
                        const std::string& origin, int local_scale = -1) {
         auto count = [&](const char* event) { ++(*counts)[origin + ":" + event]; };
         count("attempted");
-        auto sample = sample_for_model(type,obs,source,rng);
-        if (sample.empty()) { count("invalid_sample"); return; }
         PrimitiveModel model;
         const int id=audit_id++;
-        const bool valid=model_from_sample(type,obs,sample,max_radius,model);
-        model.audit_id=id;
+        model.type=type;model.audit_id=id;model.lineage_id=id;model.proposal_source=origin;
+        auto sample = sample_for_model(type,obs,source,rng);
+        if (sample.empty()) {audit_event(audit,model,"invalid_sample",{},-1,"minimal_sample_unavailable");count("invalid_sample"); return; }
+        audit_event(audit,model,"sample_attempt",sample);
+        std::string sample_reason;
+        const bool valid=model_from_sample(type,obs,sample,max_radius,model,&sample_reason);
+        model.audit_id=id;model.lineage_id=id;
         model.fit_threshold=threshold; model.proposal_source=origin;
+        model.proposal_seeds=sample;
         if (!valid) {
-            audit_event(audit,model,"invalid_model",sample);
+            audit_event(audit,model,"invalid_model",sample,-1,sample_reason);
             count("invalid_model"); return;
         }
         audit_event(audit,model,"sampled",sample);
@@ -939,21 +981,29 @@ std::vector<Candidate> generate_proposals(
             }
         }
         const auto& check_points = verify_local ? validation : pilot;
-        evaluate_model(model, obs, check_points, threshold, minimum_alignment);
+        if(config.v9_pilot) {
+            if(!v9_pilot_check(obs,config,model,source,sample,threshold,minimum_alignment,audit)){count("pilot_rejected");return;}
+        }else evaluate_model(model, obs, check_points, threshold, minimum_alignment);
         const int required = verify_local ? std::max(6, static_cast<int>(
             0.55 * std::min(config.min_points, static_cast<int>(source.size()) / 4) *
             validation.size() / source.size())) : pilot_min;
-        if (static_cast<int>(model.points.size()) < required) {
-            audit_event(audit,model,"pilot_rejected");
+        if (!config.v9_pilot && static_cast<int>(model.points.size()) < required) {
+            audit_event(audit,model,"pilot_rejected",{},-1,"pilot_support",{{"support",static_cast<double>(model.points.size())},{"required",static_cast<double>(required)}});
             count("pilot_rejected"); return;
         }
-        if (model.points.size() >= 12 &&
-            !geometry_is_observable(model, obs, model.points, threshold)) {
-            audit_event(audit,model,"pilot_observability_rejected");
+        std::string pilot_reason;
+        if (!config.v9_pilot && model.points.size() >= 12 &&
+            !geometry_is_observable(model, obs, model.points, threshold,audit?&pilot_reason:nullptr)) {
+            audit_event(audit,model,"pilot_observability_rejected",{},-1,pilot_reason);
             count("observability_rejected"); return;
         }
+        if(config.v9_pilot && model.type!=PrimitiveType::Plane && model.points.size()>=12) {
+            model.curvature_assessed=true;model.curvature_identifiable=geometry_is_observable(model,obs,model.points,threshold);
+            audit_event(audit,model,model.curvature_identifiable?"pilot_curvature_observed":"pilot_curvature_weak",{},-1,
+                        model.curvature_identifiable?"":v9_observability_reason(obs,model,model.points,threshold));
+        }
         count("pilot_passed");
-        if (verify_local) {
+        if (verify_local && !config.v9_pilot) {
             // Rank by estimated support in the global pilot, not local purity.
             model.score *= static_cast<double>(source.size()) / validation.size() * pilot.size() / n;
         }
@@ -962,7 +1012,7 @@ std::vector<Candidate> generate_proposals(
         pools[slot].push_back({std::move(model)});
         audit_event(audit,pools[slot].back().model,"pool_seen");
         if (static_cast<int>(pools[slot].size()) > 2 * pool_limit(slot))
-            trim_pool(pools[slot], pool_limit(slot),config.deduplicate_pool);
+            v9_trim_pool(pools[slot], pool_limit(slot),config,obs,audit);
     };
 
     for (int iteration = 0; iteration < config.global_iterations; ++iteration) {
@@ -1003,13 +1053,17 @@ std::vector<Candidate> generate_proposals(
             for (PrimitiveType type : {PrimitiveType::Plane, PrimitiveType::Sphere,
                                        PrimitiveType::Cylinder}) {
                 PrimitiveModel model;
-                model.type = type; model.audit_id=audit_id++;
+                model.type = type; model.audit_id=audit_id++;model.lineage_id=model.audit_id;
                 model.fit_threshold=threshold;
-                if (!refit_transaction(obs,config,region,threshold,model)) continue;
                 model.proposal_source = "smooth_region";
+                if(!region.empty())model.proposal_seeds={region.front()};
+                std::string reason;
+                audit_event(audit,model,"region_fit_attempt");
+                if (!refit_transaction(obs,config,region,threshold,model,nullptr,&reason)) {audit_event(audit,model,"region_refit_rejected",{},-1,reason);continue;}
                 evaluate_model(model, obs, region, threshold, minimum_alignment);
-                if (static_cast<int>(model.points.size()) < config.min_points) continue;
-                if (!geometry_is_observable(model, obs, model.points, threshold)) continue;
+                if (static_cast<int>(model.points.size()) < config.min_points) {audit_event(audit,model,"region_support_rejected",{},-1,"support_below_minimum");continue;}
+                std::string geometry_reason;
+                if (!(config.v9_pilot?v9_support_evidence(obs,model,model.points,threshold,audit?&geometry_reason:nullptr):geometry_is_observable(model, obs, model.points, threshold,audit?&geometry_reason:nullptr))) {audit_event(audit,model,"region_geometry_rejected",{},-1,geometry_reason);continue;}
                 region_candidates.push_back({std::move(model)});
                 audit_event(audit,region_candidates.back().model,"region_accepted");
             }
@@ -1019,7 +1073,7 @@ std::vector<Candidate> generate_proposals(
     std::vector<Candidate> result;
     for (int slot = 0; slot < 18; ++slot) {
         auto& pool = pools[slot];
-        trim_pool(pool, pool_limit(slot),config.deduplicate_pool);
+        v9_trim_pool(pool, pool_limit(slot),config,obs,audit);
         for (const auto& candidate : pool)
         {
             ++(*counts)[candidate.model.proposal_source + ":pool_retained"];
@@ -1033,18 +1087,23 @@ std::vector<Candidate> generate_proposals(
     for (auto& candidate : region_candidates) {
         evaluate_model(candidate.model, obs, all, threshold, minimum_alignment);
         candidate.model.fit_threshold = threshold;
+        if(config.v9_domains)v9_bound_candidate(obs,config,threshold,spacing,candidate.model,audit);
         if (screened != nullptr) screened->push_back(diagnostic_model(candidate.model,config.compact_memory));
         audit_event(audit,candidate.model,"screened");
         for (int pass = 0; pass < 2 &&
              static_cast<int>(candidate.model.points.size()) >= candidate_minimum; ++pass) {
-            const auto support = candidate.model.points;
+            const auto support = config.v9_domains && candidate.model.support_domain && candidate.model.support_domain->core.size()>=12?
+                candidate.model.support_domain->core:candidate.model.points;
             const auto before=candidate.model.coefficients;
-            if (!refit_transaction(obs,config,support,threshold,candidate.model)) {
+            std::string reason;
+            RefitOutcome proposal_outcome;
+            if (!refit_transaction(obs,config,support,threshold,candidate.model,&proposal_outcome,&reason)) {
                 if (refit_failed != nullptr) refit_failed->push_back(diagnostic_model(candidate.model,config.compact_memory));
-                audit_event(audit,candidate.model,"refit_failed");
+                audit_event(audit,candidate.model,"refit_failed",{},-1,reason);
                 break;
             }
-            audit_event(audit,candidate.model,before==candidate.model.coefficients?"refit_unchanged":"refit_updated");
+            audit_event(audit,candidate.model,proposal_outcome==RefitOutcome::Fallback?"refit_fallback":before==candidate.model.coefficients?"refit_unchanged":"refit_updated",{},-1,reason);
+            if(proposal_outcome==RefitOutcome::Fallback && (config.v9_lineage || config.v9_domains))break;
             candidate.model.proposal_source += "+refit";
             const bool adaptive = uses_joint_assignment(config.stage);
             const double adaptive_threshold = adaptive
@@ -1052,10 +1111,14 @@ std::vector<Candidate> generate_proposals(
                 : threshold;
             candidate.model.fit_threshold = adaptive_threshold;
             evaluate_model(candidate.model, obs, all, adaptive_threshold, minimum_alignment);
+            if(config.v9_domains)v9_bound_candidate(obs,config,threshold,spacing,candidate.model,audit);
         }
-        if (static_cast<int>(candidate.model.points.size()) >= candidate_minimum &&
-            finite_coefficients(candidate.model) &&
-            geometry_is_observable(candidate.model, obs, candidate.model.points, threshold))
+        std::string acceptance_reason;
+        const bool enough_support=static_cast<int>(candidate.model.points.size())>=candidate_minimum;
+        const bool finite=finite_coefficients(candidate.model);
+        const bool acceptable=enough_support && finite &&
+            (config.v9_pilot?v9_support_evidence(obs,candidate.model,candidate.model.points,threshold,audit?&acceptance_reason:nullptr):geometry_is_observable(candidate.model, obs, candidate.model.points, threshold,audit?&acceptance_reason:nullptr));
+        if (acceptable)
         {
             audit_event(audit,candidate.model,"accepted");
             // Full support is reproducible from input and parameters. Keep its
@@ -1064,8 +1127,8 @@ std::vector<Candidate> generate_proposals(
             result.push_back(std::move(candidate));
         }
         else {
-            audit_event(audit,candidate.model,static_cast<int>(candidate.model.points.size())<candidate_minimum?
-                "filtered_support":"filtered_observability");
+            audit_event(audit,candidate.model,!enough_support?"filtered_support":!finite?"filtered_parameters":"filtered_observability",{},-1,
+                        !enough_support?"support_below_minimum":!finite?"nonfinite_parameters":acceptance_reason);
             if (filtered != nullptr) filtered->push_back(diagnostic_model(candidate.model,config.compact_memory));
         }
     }
@@ -1171,6 +1234,7 @@ std::vector<PrimitiveModel> select_models(std::vector<Candidate> candidates,
 }
 
 #include "surface_competition_v5.inc"
+#include "surface_selection_v9.inc"
 
 std::vector<int> assign_points(const Observations& obs,
                                const std::vector<PrimitiveModel>& models,
@@ -1181,6 +1245,7 @@ std::vector<int> assign_points(const Observations& obs,
         double best_cost = config && config->unified_outlier?1.:std::numeric_limits<double>::infinity();
         int best = -1;
         for (std::size_t m = 0; m < models.size(); ++m) {
+            if(!v9_domain_contains(models[m],static_cast<int>(i)))continue;
             if (models[m].local_scope &&
                 (obs.points[i] - models[m].scope_center).norm() > models[m].scope_radius)
                 continue;
@@ -1191,11 +1256,12 @@ std::vector<int> assign_points(const Observations& obs,
             double alignment = 1.0;
             if (obs.normal_valid[i]) {
                 alignment = normal_alignment(models[m], obs.points[i], obs.normals[i]);
-                if (alignment < minimum_alignment) continue;
+                const double reliability=obs.normal_reliability.empty()?1.:obs.normal_reliability[i];
+                if (!(config && config->v9_competition) && (!obs.v9_soft_normals || reliability>=.5) && alignment < minimum_alignment) continue;
             }
             const double support_prior = std::log1p(
                 static_cast<double>(models[m].points.size()));
-            const double cost = config && config->unified_scale?v6_energy_cost(obs,models[m],static_cast<int>(i),threshold,minimum_alignment):distance / std::max(model_threshold, kEps) +
+            const double cost = config && config->v9_competition?v9_point_cost(obs,models[m],static_cast<int>(i),threshold,minimum_alignment):config && config->unified_scale?v6_energy_cost(obs,models[m],static_cast<int>(i),threshold,minimum_alignment):distance / std::max(model_threshold, kEps) +
                 0.2 * (1.0 - alignment) - support_prior_weight * support_prior;
             if (cost < best_cost) { best_cost = cost; best = static_cast<int>(m); }
         }
@@ -1222,15 +1288,16 @@ void compact_and_refit_unchecked(Observations& obs, const Config& config, double
             ? model.fit_threshold : threshold;
         audit_event(audit,model,"joint_refit_attempt");
         RefitOutcome outcome;
-        if (!refit_transaction(obs,config,support,previous_threshold,model,&outcome)) {
-            audit_event(audit,model,"joint_refit_failed");
+        std::string reason;
+        if (!refit_transaction(obs,config,support,previous_threshold,model,&outcome,&reason)) {
+            audit_event(audit,model,"joint_refit_failed",{},-1,reason);
             if(!config.transactional_refit || !finite_coefficients(models[model_id]))continue;
             model=diagnostic_model(models[model_id],true);
             support.erase(std::remove_if(support.begin(),support.end(),[&](int i){return !legal_refit_point(obs,model,i,previous_threshold);}),support.end());
             if(static_cast<int>(support.size())<minimum_points)continue;
             outcome=RefitOutcome::Fallback;
         }
-        if(outcome==RefitOutcome::Fallback)audit_event(audit,model,"joint_refit_fallback");
+        if(outcome==RefitOutcome::Fallback)audit_event(audit,model,"joint_refit_fallback",{},-1,reason);
         if(outcome==RefitOutcome::Fitted && config.geometric_refit!="algebraic" && model.type!=PrimitiveType::Plane) {
             const auto sampled=geometric_sample(support);std::vector<double> confidence;
             const double alignment=std::cos(config.normal_angle_deg*kPi/180.);
@@ -1240,14 +1307,16 @@ void compact_and_refit_unchecked(Observations& obs, const Config& config, double
                 confidence.push_back(own/total);
             }
             auto trial=diagnostic_model(model,true);
+            std::string geometric_reason;
+            std::map<std::string,double> geometric_metrics;
             if(config.controlled_sampling?
                 v6_controlled_spatial_fit(obs,support,threshold,config,model,trial):
                 (config.spatial_validation || config.adaptive_fitter || config.trust_update)?
                 v6_fit_validated(obs,support,threshold,config,models[model_id],trial):
                 geometric_refit_validated(obs,support,threshold,config.geometric_refit,model,trial,
-                config.geometric_refit=="confidence"?&confidence:nullptr)) {
+                config.geometric_refit=="confidence"?&confidence:nullptr,&geometric_reason,audit?&geometric_metrics:nullptr)) {
                 model.coefficients=std::move(trial.coefficients);audit_event(audit,model,"b2_"+config.geometric_refit+"_refit");
-            } else audit_event(audit,model,"b2_"+config.geometric_refit+"_rollback");
+            } else audit_event(audit,model,"b2_"+config.geometric_refit+"_rollback",{},-1,geometric_reason.empty()?"spatial_fit_validation":geometric_reason,geometric_metrics);
         }
         if(outcome==RefitOutcome::Fitted)audit_event(audit,model,"joint_refit_pass");
         model.points = std::move(support);
@@ -1258,15 +1327,16 @@ void compact_and_refit_unchecked(Observations& obs, const Config& config, double
         // for short cylinder arcs. Never keep a refit that no longer explains
         // the support under the tolerance that admitted it.
         if (config.max_refit_rmse_factor > 0.0 &&
-            model.rmse > config.max_refit_rmse_factor * previous_threshold) continue;
+            model.rmse > config.max_refit_rmse_factor * previous_threshold) {audit_event(audit,model,"joint_rmse_rejected",{},-1,"rmse_factor",{{"rmse",model.rmse},{"maximum",config.max_refit_rmse_factor*previous_threshold}});continue;}
         if (config.stage == PipelineStage::BalancedSelection &&
-            model.rmse > 0.45 * previous_threshold) continue;
+            model.rmse > 0.45 * previous_threshold) {audit_event(audit,model,"joint_quality_rejected",{},-1,"balanced_rmse",{{"rmse",model.rmse},{"maximum",.45*previous_threshold}});continue;}
         if(outcome==RefitOutcome::Fallback)model.fit_threshold=previous_threshold;
         else if (uses_joint_assignment(config.stage)) {
             model.fit_threshold = joint_threshold(obs,config,model,threshold);
         } else {
             model.fit_threshold = threshold;
         }
+        if(config.v9_competition)v9_prediction_evidence(obs,model,model.points,threshold);
         remap[model_id] = static_cast<int>(kept.size());
         kept.push_back(std::move(model));
     }
@@ -1457,6 +1527,17 @@ PipelineStage parse_stage(const std::string& value) {
 
 void enable_surface_experiment(Config& config,const std::string& name) {
     if(name=="baseline")return;
+    if(name=="v9_lineage"){config.v9_lineage=true;return;}
+    if(name=="v9_domains"){config.v9_domains=true;return;}
+    if(name=="v9_selection"){config.v9_selection=true;return;}
+    if(name=="v9_competition"){config.v9_competition=true;return;}
+    if(name=="v9_equivalence"){config.v9_equivalence=true;return;}
+    if(name=="v9_pool"){config.v9_pool=true;return;}
+    if(name=="v9_pilot"){config.v9_pilot=true;return;}
+    if(name=="v9_all") {
+        for(const auto* flag:{"v9_lineage","v9_domains","v9_selection","v9_competition","v9_equivalence","v9_pool","v9_pilot"})enable_surface_experiment(config,flag);
+        return;
+    }
     if(name=="v8_measurement"){config.v8_final_fit=true;config.v8_measurement=true;return;}
     if(name=="v8_final"){config.v8_final_fit=true;return;}
     if(name=="d1_normals"){config.cylinder_boundary=true;config.v7_full_normal=true;return;}
@@ -1567,6 +1648,7 @@ FitResult fit_primitives(const std::vector<Eigen::Vector3d>& points,
     obs.energy_threshold=result.distance_threshold;
     obs.linear_energy=config.linear_energy;
     if(config.local_noise)v6_estimate_noise(obs,result.distance_threshold);
+    v9_prepare_evidence(obs,config,result.distance_threshold);
     result.timing.normals = seconds(normals_begin, Clock::now());
 
     const auto proposal_begin = Clock::now();
@@ -1584,9 +1666,15 @@ FitResult fit_primitives(const std::vector<Eigen::Vector3d>& points,
     const auto selection_begin = Clock::now();
     std::vector<PrimitiveModel> reservoir;
     if(config.soft_competition)for(const auto& c:candidates)reservoir.push_back(diagnostic_model(c.model,true));
-    auto models = config.quality_selection?select_quality_models(candidates,obs,config,result.distance_threshold,config.audit_candidates?&result.candidate_audit:nullptr):
+    auto models = config.v9_selection?v9_select_models(std::move(candidates),obs,config,result.distance_threshold,config.audit_candidates?&result.candidate_audit:nullptr):
+        config.quality_selection?select_quality_models(candidates,obs,config,result.distance_threshold,config.audit_candidates?&result.candidate_audit:nullptr):
         select_models(std::move(candidates), config, static_cast<int>(points.size()),&obs,config.audit_candidates?&result.candidate_audit:nullptr);
     if(config.coaxial_refit)refine_coaxial_models(obs,config,result.distance_threshold,models,config.audit_candidates?&result.candidate_audit:nullptr);
+    if(config.v9_equivalence) {
+        if(!obs.transaction_graph)obs.transaction_graph=std::make_shared<SurfaceGraph>(surface_graph(obs,result.spacing,config));
+        v9_equivalent_instances(obs,config,*obs.transaction_graph,result.distance_threshold,models,config.audit_candidates?&result.candidate_audit:nullptr);
+    }
+    if(config.v9_competition)for(auto& model:models)v9_prediction_evidence(obs,model,model.points,result.distance_threshold);
     std::uint64_t selected_bytes=0;for(const auto& model:models)selected_bytes+=sizeof(int)*model.points.capacity();
     result.proposal_counts["memory:selected_support_capacity_bytes"]=selected_bytes;
     for(const auto& model:models) {

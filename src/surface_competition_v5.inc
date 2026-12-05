@@ -7,6 +7,38 @@ std::vector<Candidate> read_frozen_candidates(const Observations& obs,const Conf
        std::abs(saved.at("config").at("distance").get<double>()-threshold)>1e-12)
         throw std::runtime_error("frozen candidate input/seed/threshold mismatch");
     std::vector<Candidate> result;
+    std::map<std::uint64_t,std::shared_ptr<const SupportDomain>> domains;
+    std::map<std::uint64_t,std::shared_ptr<const GeometryLineage>> lineages;
+    if(saved.contains("geometry_lineages")) {
+        if(saved.value("geometry_lineage_schema",0)!=1)throw std::runtime_error("unsupported geometry lineage schema");
+        for(const auto& entry:saved.at("geometry_lineages")) {
+            auto geometry=std::make_shared<GeometryLineage>();geometry->id=entry.at("id").get<std::uint64_t>();
+            const auto type=entry.at("type").get<std::string>();
+            if(type!="plane" && type!="sphere" && type!="cylinder")throw std::runtime_error("invalid frozen geometry type");
+            geometry->type=type=="plane"?PrimitiveType::Plane:type=="sphere"?PrimitiveType::Sphere:PrimitiveType::Cylinder;
+            geometry->coefficients=entry.at("coefficients").get<std::vector<double>>();geometry->fit_threshold=entry.at("fit_threshold").get<double>();
+            if(geometry->coefficients.size()!=(geometry->type==PrimitiveType::Cylinder?7:4) || !(geometry->fit_threshold>0) ||
+               !std::all_of(geometry->coefficients.begin(),geometry->coefficients.end(),[](double x){return std::isfinite(x);}))throw std::runtime_error("invalid frozen lineage parameters");
+            if(!lineages.emplace(geometry->id,geometry).second)throw std::runtime_error("duplicate frozen geometry lineage ID");
+        }
+    }
+    if(saved.contains("support_domains")) {
+        if(saved.value("support_domain_schema",0)!=1)throw std::runtime_error("unsupported support domain schema");
+        for(const auto& entry:saved.at("support_domains")) {
+            auto domain=std::make_shared<SupportDomain>();domain->id=entry.at("id").get<std::uint64_t>();
+            auto decode=[&](const nlohmann::json& ranges,std::vector<int>& indices) {
+                for(const auto& range:ranges) {
+                    const auto first=range.at(0).get<std::int64_t>(),count=range.at(1).get<std::int64_t>();
+                    if(first<0 || count<=0 || first>=static_cast<std::int64_t>(obs.points.size()) || count>static_cast<std::int64_t>(obs.points.size())-first ||
+                       (!indices.empty() && first<=indices.back()))throw std::runtime_error("invalid frozen support range");
+                    for(std::int64_t i=first;i<first+count;++i)indices.push_back(static_cast<int>(i));
+                }
+            };
+            decode(entry.at("point_ranges"),domain->points);decode(entry.at("core_ranges"),domain->core);
+            if(!std::includes(domain->points.begin(),domain->points.end(),domain->core.begin(),domain->core.end()))throw std::runtime_error("frozen core outside support domain");
+            if(!domains.emplace(domain->id,domain).second)throw std::runtime_error("duplicate frozen support domain ID");
+        }
+    }
     for(const auto& entry:saved.at("diagnostics").at("proposals")) {
         PrimitiveModel m;auto type=entry.at("type").get<std::string>();
         m.type=type=="plane"?PrimitiveType::Plane:type=="sphere"?PrimitiveType::Sphere:PrimitiveType::Cylinder;
@@ -14,6 +46,19 @@ std::vector<Candidate> read_frozen_candidates(const Observations& obs,const Conf
         m.rmse=entry.at("rmse").get<double>();m.score=entry.at("score").get<double>();
         m.fit_threshold=entry.at("fit_threshold").get<double>();m.diagnostic_support_points=entry.at("points").get<std::size_t>();
         m.audit_id=entry.value("audit_id",-1);m.proposal_source=entry.at("proposal_source").get<std::string>();
+        m.lineage_id=entry.value("lineage_id",static_cast<std::int64_t>(m.audit_id));
+        m.ancestor_ids=entry.value("ancestor_ids",std::vector<int>{});m.proposal_seeds=entry.value("proposal_seeds",std::vector<int>{});
+        m.curvature_assessed=entry.value("curvature_assessed",entry.contains("curvature_identifiable") && entry["curvature_identifiable"].is_boolean());
+        if(entry.contains("curvature_identifiable") && entry["curvature_identifiable"].is_boolean())m.curvature_identifiable=entry["curvature_identifiable"].get<bool>();
+        m.prediction_variance=entry.value("prediction_variance",0.);
+        if(entry.contains("support_domain_id")) {
+            const auto found=domains.find(entry.at("support_domain_id").get<std::uint64_t>());
+            if(found==domains.end())throw std::runtime_error("missing frozen support domain");m.support_domain=found->second;
+        }
+        if(entry.contains("geometry_lineage_id")) {
+            const auto found=lineages.find(entry.at("geometry_lineage_id").get<std::uint64_t>());
+            if(found==lineages.end())throw std::runtime_error("missing frozen geometry lineage");m.geometry_lineage=found->second;
+        }
         if(entry.contains("local_scope_center")) {
             m.local_scope=true;auto c=entry.at("local_scope_center").get<std::vector<double>>();
             m.scope_center=Eigen::Vector3d(c[0],c[1],c[2]);m.scope_radius=entry.at("local_scope_radius").get<double>();

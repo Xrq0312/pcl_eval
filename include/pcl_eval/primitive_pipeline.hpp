@@ -4,6 +4,7 @@
 
 #include <cstdint>
 #include <map>
+#include <memory>
 #include <string>
 #include <vector>
 
@@ -91,6 +92,14 @@ struct Config {
     bool v7_local_competition = false;
     int v7_equivalence = 0; // 1: exclusive representative, 2: validated union refit
     bool v7_type_validation = false;
+    // Independent support-domain experiments; recommended remains frozen.
+    bool v9_lineage = false;
+    bool v9_domains = false;
+    bool v9_selection = false;
+    bool v9_competition = false;
+    bool v9_equivalence = false;
+    bool v9_pool = false;
+    bool v9_pilot = false;
     int v7_transaction_dependency = 0; // 0: adjacency, 1: transfers, 2: legal overlap
     std::string stage_trace_prefix;
 };
@@ -100,6 +109,21 @@ struct OrganizedGrid {
     int height = 0;
     // Row-major image cells; -1 marks an invalid depth pixel.
     std::vector<int> pixel_to_point;
+};
+
+// Immutable, shared across descriptor/compact copies. points is the finite
+// admissible domain, distinct from a model's current exclusive ownership.
+struct SupportDomain {
+    std::uint64_t id = 0;
+    std::vector<int> core;
+    std::vector<int> points;
+};
+
+struct GeometryLineage {
+    std::uint64_t id = 0;
+    PrimitiveType type = PrimitiveType::Plane;
+    std::vector<double> coefficients;
+    double fit_threshold = 0.0;
 };
 
 struct PrimitiveModel {
@@ -121,6 +145,14 @@ struct PrimitiveModel {
     double scope_radius = 0.0;
     std::size_t diagnostic_support_points = 0;
     int audit_id = -1;
+    std::int64_t lineage_id = -1;
+    std::vector<int> ancestor_ids;
+    std::vector<int> proposal_seeds;
+    std::shared_ptr<const SupportDomain> support_domain;
+    std::shared_ptr<const GeometryLineage> geometry_lineage;
+    double prediction_variance = 0.0;
+    bool curvature_identifiable = true;
+    bool curvature_assessed = false;
 };
 
 struct CandidateAuditEntry {
@@ -130,6 +162,7 @@ struct CandidateAuditEntry {
     std::vector<int> sample;
     std::int64_t winning_support = -1;
     std::map<std::string,double> metrics;
+    std::string reason;
 };
 
 struct Timing {

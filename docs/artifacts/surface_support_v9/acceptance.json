@@ -1,0 +1,677 @@
+{
+  "native_sha256": "5bdd1e8f93c1d324220e629f9b059eee1a27983068336e344cd50eea480f7d36",
+  "status": "Rejected for default promotion: both full-generation combinations lose complete faces on every seed.",
+  "recommended_changed": false,
+  "gates": [
+    {
+      "report": "primary",
+      "cohort": "all_smoke_r10",
+      "track": "lm",
+      "variant": "all",
+      "three_seed_full_generation_complete": false,
+      "primary_acceptance_population": true,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": 2
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "primary",
+      "cohort": "all_smoke_r10",
+      "track": "recommended",
+      "variant": "all",
+      "three_seed_full_generation_complete": false,
+      "primary_acceptance_population": true,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": 2
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "primary",
+      "cohort": "focus_final_r10",
+      "track": "lm",
+      "variant": "baseline",
+      "three_seed_full_generation_complete": false,
+      "primary_acceptance_population": true,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": 0,
+        "2027": 0,
+        "7331": 0
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "primary",
+      "cohort": "focus_final_r10",
+      "track": "lm",
+      "variant": "competition",
+      "three_seed_full_generation_complete": false,
+      "primary_acceptance_population": true,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": 1,
+        "2027": 1,
+        "7331": 1
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "primary",
+      "cohort": "focus_final_r10",
+      "track": "lm",
+      "variant": "domains",
+      "three_seed_full_generation_complete": false,
+      "primary_acceptance_population": true,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": 0,
+        "2027": 1,
+        "7331": 0
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "primary",
+      "cohort": "focus_final_r10",
+      "track": "lm",
+      "variant": "equivalence",
+      "three_seed_full_generation_complete": false,
+      "primary_acceptance_population": true,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": 0,
+        "2027": 0,
+        "7331": 0
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "primary",
+      "cohort": "focus_final_r10",
+      "track": "lm",
+      "variant": "lineage",
+      "three_seed_full_generation_complete": false,
+      "primary_acceptance_population": true,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": 2,
+        "2027": 2,
+        "7331": 1
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "primary",
+      "cohort": "focus_final_r10",
+      "track": "lm",
+      "variant": "pilot",
+      "three_seed_full_generation_complete": false,
+      "primary_acceptance_population": true,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": 1,
+        "2027": 2,
+        "7331": 2
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "primary",
+      "cohort": "focus_final_r10",
+      "track": "lm",
+      "variant": "pool",
+      "three_seed_full_generation_complete": false,
+      "primary_acceptance_population": true,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": 1,
+        "2027": 0,
+        "7331": 1
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "primary",
+      "cohort": "focus_final_r10",
+      "track": "lm",
+      "variant": "selection",
+      "three_seed_full_generation_complete": false,
+      "primary_acceptance_population": true,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": -3,
+        "2027": -3,
+        "7331": -3
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "primary",
+      "cohort": "focus_final_r10",
+      "track": "recommended",
+      "variant": "baseline",
+      "three_seed_full_generation_complete": false,
+      "primary_acceptance_population": true,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": 0,
+        "2027": 0,
+        "7331": 0
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "primary",
+      "cohort": "focus_final_r10",
+      "track": "recommended",
+      "variant": "competition",
+      "three_seed_full_generation_complete": false,
+      "primary_acceptance_population": true,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": 0,
+        "2027": 0,
+        "7331": 1
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "primary",
+      "cohort": "focus_final_r10",
+      "track": "recommended",
+      "variant": "domains",
+      "three_seed_full_generation_complete": false,
+      "primary_acceptance_population": true,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": 0,
+        "2027": -1,
+        "7331": 0
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "primary",
+      "cohort": "focus_final_r10",
+      "track": "recommended",
+      "variant": "equivalence",
+      "three_seed_full_generation_complete": false,
+      "primary_acceptance_population": true,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": 0,
+        "2027": 0,
+        "7331": 0
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "primary",
+      "cohort": "focus_final_r10",
+      "track": "recommended",
+      "variant": "lineage",
+      "three_seed_full_generation_complete": false,
+      "primary_acceptance_population": true,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": 1,
+        "2027": 1,
+        "7331": 1
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "primary",
+      "cohort": "focus_final_r10",
+      "track": "recommended",
+      "variant": "pilot",
+      "three_seed_full_generation_complete": false,
+      "primary_acceptance_population": true,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": 1,
+        "2027": 2,
+        "7331": 2
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "primary",
+      "cohort": "focus_final_r10",
+      "track": "recommended",
+      "variant": "pool",
+      "three_seed_full_generation_complete": false,
+      "primary_acceptance_population": true,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": 0,
+        "2027": 0,
+        "7331": 0
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "primary",
+      "cohort": "focus_final_r10",
+      "track": "recommended",
+      "variant": "selection",
+      "three_seed_full_generation_complete": false,
+      "primary_acceptance_population": true,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": -3,
+        "2027": -3,
+        "7331": -3
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "primary",
+      "cohort": "full_lce_r10",
+      "track": "lm",
+      "variant": "lineage",
+      "three_seed_full_generation_complete": true,
+      "primary_acceptance_population": true,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": -8,
+        "2027": -9,
+        "7331": -11
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "primary",
+      "cohort": "full_lce_r10",
+      "track": "recommended",
+      "variant": "lineage",
+      "three_seed_full_generation_complete": true,
+      "primary_acceptance_population": true,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": -9,
+        "2027": -10,
+        "7331": -7
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "primary",
+      "cohort": "full_lcep_r10",
+      "track": "lm",
+      "variant": "lineage",
+      "three_seed_full_generation_complete": true,
+      "primary_acceptance_population": true,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": -6,
+        "2027": -9,
+        "7331": -9
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "primary",
+      "cohort": "full_lcep_r10",
+      "track": "recommended",
+      "variant": "lineage",
+      "three_seed_full_generation_complete": true,
+      "primary_acceptance_population": true,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": -12,
+        "2027": -14,
+        "7331": -11
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "primary",
+      "cohort": "probe_lce_r10",
+      "track": "lm",
+      "variant": "lineage",
+      "three_seed_full_generation_complete": false,
+      "primary_acceptance_population": true,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": 2,
+        "2027": 1,
+        "7331": 1
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "primary",
+      "cohort": "probe_lce_r10",
+      "track": "recommended",
+      "variant": "lineage",
+      "three_seed_full_generation_complete": false,
+      "primary_acceptance_population": true,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": 1,
+        "2027": 0,
+        "7331": 3
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "primary",
+      "cohort": "probe_lcep_r10",
+      "track": "lm",
+      "variant": "lineage",
+      "three_seed_full_generation_complete": false,
+      "primary_acceptance_population": true,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": 1,
+        "2027": 2,
+        "7331": 2
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "primary",
+      "cohort": "probe_lcep_r10",
+      "track": "recommended",
+      "variant": "lineage",
+      "three_seed_full_generation_complete": false,
+      "primary_acceptance_population": true,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": 1,
+        "2027": 2,
+        "7331": 2
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "primary",
+      "cohort": "replay_final_r10",
+      "track": "lm",
+      "variant": "competition",
+      "three_seed_full_generation_complete": false,
+      "primary_acceptance_population": true,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": 1,
+        "2027": 1,
+        "7331": 1
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "primary",
+      "cohort": "replay_final_r10",
+      "track": "lm",
+      "variant": "equivalence",
+      "three_seed_full_generation_complete": false,
+      "primary_acceptance_population": true,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": 0,
+        "2027": 0,
+        "7331": 0
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "primary",
+      "cohort": "replay_final_r10",
+      "track": "lm",
+      "variant": "lineage",
+      "three_seed_full_generation_complete": false,
+      "primary_acceptance_population": true,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": 2,
+        "2027": 1,
+        "7331": 1
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "primary",
+      "cohort": "replay_final_r10",
+      "track": "lm",
+      "variant": "selection",
+      "three_seed_full_generation_complete": false,
+      "primary_acceptance_population": true,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": -3,
+        "2027": -3,
+        "7331": -3
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "primary",
+      "cohort": "replay_final_r10",
+      "track": "recommended",
+      "variant": "competition",
+      "three_seed_full_generation_complete": false,
+      "primary_acceptance_population": true,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": 0,
+        "2027": 0,
+        "7331": 1
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "primary",
+      "cohort": "replay_final_r10",
+      "track": "recommended",
+      "variant": "equivalence",
+      "three_seed_full_generation_complete": false,
+      "primary_acceptance_population": true,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": 0,
+        "2027": 0,
+        "7331": 0
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "primary",
+      "cohort": "replay_final_r10",
+      "track": "recommended",
+      "variant": "lineage",
+      "three_seed_full_generation_complete": false,
+      "primary_acceptance_population": true,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": 1,
+        "2027": 1,
+        "7331": 1
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "primary",
+      "cohort": "replay_final_r10",
+      "track": "recommended",
+      "variant": "selection",
+      "three_seed_full_generation_complete": false,
+      "primary_acceptance_population": true,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": -3,
+        "2027": -3,
+        "7331": -3
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "independent",
+      "cohort": "holdout_lcep_r10",
+      "track": "lm",
+      "variant": "lineage",
+      "three_seed_full_generation_complete": true,
+      "primary_acceptance_population": false,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": 0,
+        "2027": 0,
+        "7331": 1
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "independent",
+      "cohort": "holdout_lcep_r10",
+      "track": "recommended",
+      "variant": "lineage",
+      "three_seed_full_generation_complete": true,
+      "primary_acceptance_population": false,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": 0,
+        "2027": 1,
+        "7331": 0
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "all_visible",
+      "cohort": "full_lce_r10",
+      "track": "lm",
+      "variant": "lineage",
+      "three_seed_full_generation_complete": true,
+      "primary_acceptance_population": false,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": -77,
+        "2027": -84,
+        "7331": -86
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "all_visible",
+      "cohort": "full_lce_r10",
+      "track": "recommended",
+      "variant": "lineage",
+      "three_seed_full_generation_complete": true,
+      "primary_acceptance_population": false,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": -82,
+        "2027": -80,
+        "7331": -77
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "all_visible",
+      "cohort": "full_lcep_r10",
+      "track": "lm",
+      "variant": "lineage",
+      "three_seed_full_generation_complete": true,
+      "primary_acceptance_population": false,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": -80,
+        "2027": -85,
+        "7331": -89
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "all_visible",
+      "cohort": "full_lcep_r10",
+      "track": "recommended",
+      "variant": "lineage",
+      "three_seed_full_generation_complete": true,
+      "primary_acceptance_population": false,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": -89,
+        "2027": -87,
+        "7331": -88
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "independent_all_visible",
+      "cohort": "holdout_lcep_r10",
+      "track": "lm",
+      "variant": "lineage",
+      "three_seed_full_generation_complete": true,
+      "primary_acceptance_population": false,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": -3,
+        "2027": -3,
+        "7331": -1
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    },
+    {
+      "report": "independent_all_visible",
+      "cohort": "holdout_lcep_r10",
+      "track": "recommended",
+      "variant": "lineage",
+      "three_seed_full_generation_complete": true,
+      "primary_acceptance_population": false,
+      "complete_face_gate_passed": false,
+      "seed_deltas": {
+        "1337": -2,
+        "2027": -3,
+        "7331": -3
+      },
+      "manual_quality_review": "pending",
+      "default_promotion": false
+    }
+  ],
+  "historical_early_failures_pending": 5,
+  "manual_quality_signoff": "Not accepted; all per-face changes and parameter tails retained for review."
+}

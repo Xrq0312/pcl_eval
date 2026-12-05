@@ -1,0 +1,10 @@
+{
+  "baseline": ["scene_000014", "scene_000041", "scene_000067"],
+  "lineage": ["scene_000041", "scene_000045", "scene_000100"],
+  "domains": ["scene_000014", "scene_000021", "scene_000041"],
+  "selection": ["scene_000022", "scene_000063", "scene_000100"],
+  "competition": ["scene_000067", "scene_000069"],
+  "equivalence": ["scene_000065", "scene_000067"],
+  "pool": ["scene_000022", "scene_000063", "scene_000064"],
+  "pilot": ["scene_000048", "scene_000091", "scene_000100"]
+}

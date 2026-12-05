@@ -113,7 +113,25 @@ inline json model_json(const pcl_eval::PrimitiveModel& model, int id) {
             model.scope_center.x(), model.scope_center.y(), model.scope_center.z()};
         output["local_scope_radius"] = model.scope_radius;
     }
+    if(model.lineage_id>=0)output["lineage_id"]=model.lineage_id;
+    if(!model.ancestor_ids.empty())output["ancestor_ids"]=model.ancestor_ids;
+    if(!model.proposal_seeds.empty())output["proposal_seeds"]=model.proposal_seeds;
+    if(model.support_domain)output["support_domain_id"]=model.support_domain->id;
+    if(model.geometry_lineage)output["geometry_lineage_id"]=model.geometry_lineage->id;
+    output["curvature_identifiable"]=model.curvature_assessed?json(model.curvature_identifiable):json(nullptr);
+    output["curvature_assessed"]=model.curvature_assessed;
+    output["prediction_variance"]=model.prediction_variance;
     return output;
+}
+
+inline json support_ranges(const std::vector<int>& points) {
+    json ranges=json::array();
+    for(std::size_t j=0;j<points.size();) {
+        const int first=points[j];std::size_t end=j+1;
+        while(end<points.size() && points[end]==points[end-1]+1)++end;
+        ranges.push_back({first,end-j});j=end;
+    }
+    return ranges;
 }
 
 inline json model_array_json(const std::vector<pcl_eval::PrimitiveModel>& models) {
@@ -216,6 +234,9 @@ inline void write_outputs(const fs::path& prefix,
     metadata["config"]["repair_invalid_normals"] = config.repair_invalid_normals;
     metadata["config"]["threads"] = config.threads;
     metadata["config"]["joint_support_prior"] = config.joint_support_prior;
+    metadata["config"]["v9"]={{"lineage",config.v9_lineage},{"domains",config.v9_domains},
+        {"selection",config.v9_selection},{"competition",config.v9_competition},{"equivalence",config.v9_equivalence},
+        {"pool",config.v9_pool},{"pilot",config.v9_pilot}};
     metadata["config"]["v6"]={{"transaction",config.joint_transaction},{"exclusive",config.exclusive_parameters},
         {"scale",config.unified_scale},{"outlier",config.unified_outlier},{"local_noise",config.local_noise},
         {"complexity",config.energy_complexity},{"spatial_validation",config.spatial_validation},{"adaptive",config.adaptive_fitter},
@@ -245,8 +266,33 @@ inline void write_outputs(const fs::path& prefix,
         events.push_back({{"id",event.id},{"event",event.event},{"model",model_json(event.model,event.id)},{"sample",event.sample},
                           {"winning_support",event.winning_support}});
         if(!event.metrics.empty())events.back()["metrics"]=event.metrics;
+        if(!event.reason.empty())events.back()["reason"]=event.reason;
     }
     metadata["diagnostics"]["candidate_audit"]=std::move(events);
+    std::map<std::uint64_t,std::shared_ptr<const SupportDomain>> domains;
+    std::map<std::uint64_t,std::shared_ptr<const GeometryLineage>> lineages;
+    auto collect=[&](const PrimitiveModel& model){if(model.support_domain) {
+        const auto& d=model.support_domain;const auto found=domains.find(d->id);
+        if(found!=domains.end() && (found->second->points!=d->points || found->second->core!=d->core))throw std::runtime_error("conflicting support domain ID");
+        domains[d->id]=d;
+    }if(model.geometry_lineage) {
+        const auto& g=model.geometry_lineage;const auto found=lineages.find(g->id);
+        if(found!=lineages.end() && (found->second->type!=g->type || found->second->coefficients!=g->coefficients || found->second->fit_threshold!=g->fit_threshold))throw std::runtime_error("conflicting geometry lineage ID");
+        lineages[g->id]=g;
+    }};
+    for(const auto* models:{&result.screened_proposals,&result.refit_failed_proposals,&result.filtered_proposals,
+                           &result.proposals,&result.selected_models,&result.premerge_models,&result.models})for(const auto& model:*models)collect(model);
+    for(const auto& event:result.candidate_audit)collect(event.model);
+    if(!domains.empty()) {
+        metadata["support_domain_schema"]=1;metadata["support_domains"]=json::array();
+        for(const auto& entry:domains)metadata["support_domains"].push_back({{"id",entry.first},
+            {"point_ranges",support_ranges(entry.second->points)},{"core_ranges",support_ranges(entry.second->core)}});
+    }
+    if(!lineages.empty()) {
+        metadata["geometry_lineage_schema"]=1;metadata["geometry_lineages"]=json::array();
+        for(const auto& entry:lineages)metadata["geometry_lineages"].push_back({{"id",entry.first},
+            {"type",to_string(entry.second->type)},{"coefficients",entry.second->coefficients},{"fit_threshold",entry.second->fit_threshold}});
+    }
     metadata["config"].update(extra_config);
     std::ofstream primitives(prefix.string() + "_primitives.json");
     if(!primitives)throw std::runtime_error("cannot open primitives JSON");

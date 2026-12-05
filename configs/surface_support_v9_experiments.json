@@ -1,0 +1,19 @@
+{
+  "base_commit": "a34f06a",
+  "stage": "surface_refine",
+  "seeds": [1337, 2027, 7331],
+  "distance_ratio": 0.005,
+  "min_points": 1000,
+  "threads": 4,
+  "tracks": {"recommended": ["recommended"], "lm": ["recommended", "b2_lm"]},
+  "variants": {
+    "baseline": [], "lineage": ["v9_lineage"], "domains": ["v9_domains"],
+    "selection": ["v9_selection"], "competition": ["v9_competition"],
+    "equivalence": ["v9_equivalence"], "pool": ["v9_pool"],
+    "pilot": ["v9_pilot"],
+    "all": ["v9_all"]
+  },
+  "acceptance": "Each seed of a full 100-scene track must improve complete faces. Purity, fragmentation and parameter changes require per-face review before recommended changes. Independent sources are evaluated only after the final configuration freeze.",
+  "historical_unresolved_early_causes": 5,
+  "historical_frozen_candidates": "Missing original files remain missing; these are fresh generation experiments."
+}

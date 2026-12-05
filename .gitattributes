@@ -1,0 +1,2 @@
+# Preserve the exact bytes bound by the v10 evidence checksum manifest.
+/docs/artifacts/surface_instances_v10/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

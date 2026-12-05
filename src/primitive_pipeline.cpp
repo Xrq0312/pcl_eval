@@ -21,6 +21,8 @@
 #include <random>
 #include <stdexcept>
 #include <unordered_set>
+#include <unordered_map>
+#include <tuple>
 #include <utility>
 #include <fstream>
 #include <nlohmann/json.hpp>
@@ -56,7 +58,9 @@ int effective_min_points(const Config& config) {
 }
 
 struct SurfaceGraph;
+struct V10Input;
 struct Observations {
+    std::shared_ptr<V10Input> v10;
     int v8_fit_mode=0;
     std::shared_ptr<SurfaceGraph> transaction_graph;
     std::vector<float> input_noise;
@@ -80,6 +84,12 @@ struct Observations {
 struct Candidate {
     PrimitiveModel model;
 };
+
+void v10_prepare(Observations&,const Config&,double,double);
+void v10_bound_candidate(const Observations&,PrimitiveModel&,bool);
+bool v10_pilot(const Observations&,const Config&,PrimitiveModel&,const std::vector<int>&,
+               const std::vector<int>&,double,double);
+void v10_trim_pool(std::vector<Candidate>&,int,const Observations&);
 
 double seconds(Clock::time_point begin, Clock::time_point end) {
     return std::chrono::duration<double>(end - begin).count();
@@ -295,6 +305,7 @@ PrimitiveModel diagnostic_model(const PrimitiveModel& model, bool compact) {
     result.local_scope=model.local_scope; result.scope_center=model.scope_center;
     result.scope_radius=model.scope_radius; result.audit_id=model.audit_id;
     result.diagnostic_support_points=model.points.empty()?model.diagnostic_support_points:model.points.size();
+    result.candidate_domain=model.candidate_domain;result.curvature_identifiable=model.curvature_identifiable;
     return result;
 }
 
@@ -943,12 +954,14 @@ std::vector<Candidate> generate_proposals(
         const int required = verify_local ? std::max(6, static_cast<int>(
             0.55 * std::min(config.min_points, static_cast<int>(source.size()) / 4) *
             validation.size() / source.size())) : pilot_min;
-        if (static_cast<int>(model.points.size()) < required) {
+        const bool pilot_ok=config.v10_pilot?v10_pilot(obs,config,model,source,sample,threshold,minimum_alignment):
+            static_cast<int>(model.points.size())>=required;
+        if (!pilot_ok) {
             audit_event(audit,model,"pilot_rejected");
             count("pilot_rejected"); return;
         }
         if (model.points.size() >= 12 &&
-            !geometry_is_observable(model, obs, model.points, threshold)) {
+            !geometry_is_observable(model, obs, model.points, threshold) && !config.v10_weak_candidates) {
             audit_event(audit,model,"pilot_observability_rejected");
             count("observability_rejected"); return;
         }
@@ -961,8 +974,10 @@ std::vector<Candidate> generate_proposals(
         if (quota && local_scale >= 0) slot += 3 * (local_scale + 1);
         pools[slot].push_back({std::move(model)});
         audit_event(audit,pools[slot].back().model,"pool_seen");
-        if (static_cast<int>(pools[slot].size()) > 2 * pool_limit(slot))
-            trim_pool(pools[slot], pool_limit(slot),config.deduplicate_pool);
+        if (static_cast<int>(pools[slot].size()) > 2 * pool_limit(slot)) {
+            if(config.v10_pool)v10_trim_pool(pools[slot],pool_limit(slot),obs);
+            else trim_pool(pools[slot], pool_limit(slot),config.deduplicate_pool);
+        }
     };
 
     for (int iteration = 0; iteration < config.global_iterations; ++iteration) {
@@ -1019,7 +1034,8 @@ std::vector<Candidate> generate_proposals(
     std::vector<Candidate> result;
     for (int slot = 0; slot < 18; ++slot) {
         auto& pool = pools[slot];
-        trim_pool(pool, pool_limit(slot),config.deduplicate_pool);
+        if(config.v10_pool)v10_trim_pool(pool,pool_limit(slot),obs);
+        else trim_pool(pool, pool_limit(slot),config.deduplicate_pool);
         for (const auto& candidate : pool)
         {
             ++(*counts)[candidate.model.proposal_source + ":pool_retained"];
@@ -1029,10 +1045,11 @@ std::vector<Candidate> generate_proposals(
                                  std::make_move_iterator(pool.begin()),
                                  std::make_move_iterator(pool.end()));
     }
-    const int candidate_minimum = effective_min_points(config);
+    const int candidate_minimum = config.v10_weak_candidates?std::max(12,config.small_min_points):effective_min_points(config);
     for (auto& candidate : region_candidates) {
         evaluate_model(candidate.model, obs, all, threshold, minimum_alignment);
         candidate.model.fit_threshold = threshold;
+        if(config.v10_instances)v10_bound_candidate(obs,candidate.model,false);
         if (screened != nullptr) screened->push_back(diagnostic_model(candidate.model,config.compact_memory));
         audit_event(audit,candidate.model,"screened");
         for (int pass = 0; pass < 2 &&
@@ -1052,10 +1069,12 @@ std::vector<Candidate> generate_proposals(
                 : threshold;
             candidate.model.fit_threshold = adaptive_threshold;
             evaluate_model(candidate.model, obs, all, adaptive_threshold, minimum_alignment);
+            if(config.v10_instances)v10_bound_candidate(obs,candidate.model,true);
         }
         if (static_cast<int>(candidate.model.points.size()) >= candidate_minimum &&
             finite_coefficients(candidate.model) &&
-            geometry_is_observable(candidate.model, obs, candidate.model.points, threshold))
+            (geometry_is_observable(candidate.model, obs, candidate.model.points, threshold) ||
+             (config.v10_weak_candidates && candidate.model.points.size()>=12)))
         {
             audit_event(audit,candidate.model,"accepted");
             // Full support is reproducible from input and parameters. Keep its
@@ -1415,6 +1434,7 @@ void split_disconnected(Observations& obs, const Config& config, double threshol
 }
 
 #include "surface_refinement.inc"
+#include "surface_instances_v10.inc"
 #include "surface_transactions_v6.inc"
 #include "surface_transactions_final_v6.inc"
 
@@ -1456,6 +1476,24 @@ PipelineStage parse_stage(const std::string& value) {
 }
 
 void enable_surface_experiment(Config& config,const std::string& name) {
+    if(name.rfind("v10_",0)==0) {
+        config.v10_instances=true;
+        if(name=="v10_instances")return;
+        config.v10_regions=true;
+        if(name=="v10_regions")return;
+        config.v10_local_state=true;
+        if(name=="v10_local_state")return;
+        if(name=="v10_reservoir"){config.v10_reservoir=true;return;}
+        if(name=="v10_pool"){config.v10_pool=true;return;}
+        if(name=="v10_pilot"){config.v10_pilot=true;return;}
+        if(name=="v10_weak_candidates"){config.v10_weak_candidates=true;return;}
+        if(name=="v10_measurement"){config.v10_measurement=true;return;}
+        if(name=="v10_all"){
+            config.v10_reservoir=config.v10_pool=config.v10_pilot=true;
+            config.v10_weak_candidates=config.v10_measurement=true;return;
+        }
+        throw std::runtime_error("unknown v10 experiment: "+name);
+    }
     if(name=="baseline")return;
     if(name=="v8_measurement"){config.v8_final_fit=true;config.v8_measurement=true;return;}
     if(name=="v8_final"){config.v8_final_fit=true;return;}
@@ -1565,6 +1603,7 @@ FitResult fit_primitives(const std::vector<Eigen::Vector3d>& points,
         throw std::runtime_error("invalid inferred distance threshold");
     result.normals = obs.normals;
     obs.energy_threshold=result.distance_threshold;
+    if(config.v10_instances)v10_prepare(obs,config,result.distance_threshold,result.spacing);
     obs.linear_energy=config.linear_energy;
     if(config.local_noise)v6_estimate_noise(obs,result.distance_threshold);
     result.timing.normals = seconds(normals_begin, Clock::now());
@@ -1572,6 +1611,7 @@ FitResult fit_primitives(const std::vector<Eigen::Vector3d>& points,
     const auto proposal_begin = Clock::now();
     // The same generation path and constants feed every downstream ablation.
     auto generation_config=config;generation_config.geometric_refit="algebraic";
+    if(config.v10_instances)generation_config.compact_memory=true;
     auto candidates = config.accepted_candidates_file.empty()?generate_proposals(
         obs, generation_config, result.distance_threshold, result.spacing,
         &result.screened_proposals, &result.refit_failed_proposals,
@@ -1580,6 +1620,12 @@ FitResult fit_primitives(const std::vector<Eigen::Vector3d>& points,
     result.proposals.reserve(candidates.size());
     for (const auto& candidate : candidates) result.proposals.push_back(diagnostic_model(candidate.model,config.compact_memory));
     result.timing.proposals = seconds(proposal_begin, Clock::now());
+
+    if(config.v10_instances) {
+        v10_pipeline(obs,config,std::move(candidates),result);
+        result.timing.total=seconds(total_begin,Clock::now());
+        return result;
+    }
 
     const auto selection_begin = Clock::now();
     std::vector<PrimitiveModel> reservoir;

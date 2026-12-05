@@ -1,0 +1,26 @@
+{
+  "completed_cases_audited": 2,
+  "unresolved": 0,
+  "cases": [
+    {
+      "case": "seed_7331\\recommended\\all\\scene_000014",
+      "accepted": 291,
+      "terminal_states": {
+        "output": 48,
+        "reserve": 96,
+        "retired": 147
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_7331\\recommended\\local_state\\scene_000014",
+      "accepted": 290,
+      "terminal_states": {
+        "output": 48,
+        "reserve": 96,
+        "retired": 146
+      },
+      "unresolved": 0
+    }
+  ]
+}

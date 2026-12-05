@@ -1,0 +1,8 @@
+{
+  "dense_point_model_table": false,
+  "edges": 3996000,
+  "instances": 1,
+  "points": 1000000,
+  "regions": 15625,
+  "scope": "Actual 1M input graph, immutable evidence, quadrature regions, labels, domains and region dispatch; excludes PCL tree/proposal generation."
+}

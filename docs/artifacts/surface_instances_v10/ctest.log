@@ -1,0 +1,25 @@
+Test project C:/Users/13437/.codex/worktrees/5421/pcl_eval/build-native
+      Start  1: surface_v8_tests
+ 1/10 Test  #1: surface_v8_tests .................   Passed    1.35 sec
+      Start  2: surface_instances_v10_tests
+ 2/10 Test  #2: surface_instances_v10_tests ......   Passed    8.28 sec
+      Start  3: code_correctness_tests
+ 3/10 Test  #3: code_correctness_tests ...........   Passed    0.48 sec
+      Start  4: surface_v6_tests
+ 4/10 Test  #4: surface_v6_tests .................   Passed    4.83 sec
+      Start  5: surface_v5_tests
+ 5/10 Test  #5: surface_v5_tests .................   Passed   10.60 sec
+      Start  6: surface_invariant_tests
+ 6/10 Test  #6: surface_invariant_tests ..........   Passed    3.61 sec
+      Start  7: primitive_core_tests
+ 7/10 Test  #7: primitive_core_tests .............   Passed   11.65 sec
+      Start  8: geometric_features_tests
+ 8/10 Test  #8: geometric_features_tests .........   Passed    3.30 sec
+      Start  9: robust_candidates_tests
+ 9/10 Test  #9: robust_candidates_tests ..........   Passed    2.37 sec
+      Start 10: cylinder_voting_tests
+10/10 Test #10: cylinder_voting_tests ............   Passed    3.55 sec
+
+100% tests passed, 0 tests failed out of 10
+
+Total Test time (real) =  50.09 sec

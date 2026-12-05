@@ -1,0 +1,50 @@
+{
+  "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\results\\surface_refine_v5\\train_samples\\scene_000010": {
+    "gt_labels.csv": "75f8b16f080a0d5e6f2fbec5633f1824545881ca2ddc72938a7855c4efd3987f",
+    "gt_primitives.json": "5077fd5fd005ed770e9585cf4423815d21e58ea9a62a0b31db8554b1633ed58e"
+  },
+  "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\results\\surface_refine_v5\\train_samples\\scene_000014": {
+    "gt_labels.csv": "843697c4f6027cace5e6787550d8b6f4b4dd3e7889770384520bd74f096b5451",
+    "gt_primitives.json": "e2d2d130cd7e04d6127596055e87ad8a69c9b812a74e09bf167071e318e0b411"
+  },
+  "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\results\\surface_refine_v5\\train_samples\\scene_000021": {
+    "gt_labels.csv": "0ef58f370e74f67d7d21cec282552dd063dae1db23e9529c397bc7cf2080a1b7",
+    "gt_primitives.json": "b0ee4a387851f06ee442dd5de241eefeed713466d942786c3d9f9e4816790ed1"
+  },
+  "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\results\\surface_refine_v5\\train_samples\\scene_000022": {
+    "gt_labels.csv": "c620177a6224e6965b9acc07349f365a5ba97a09b06accfed30b0deeaf0db469",
+    "gt_primitives.json": "2399fa1d18b5f3e9a2615100bd34ebb18b59978652dc9df47508002a949cc1b1"
+  },
+  "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\results\\surface_refine_v5\\train_samples\\scene_000041": {
+    "gt_labels.csv": "1e141d83bc46705a5f3a48a5348b01ddc053071ef5825162fb3e9aa8440f80f1",
+    "gt_primitives.json": "551bb18f396903d8f3da6100c5c5161daebb40d2fc71acd05062d862fa7050f7"
+  },
+  "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\results\\surface_refine_v5\\test_samples\\scene_000045": {
+    "gt_labels.csv": "290501378d9eccf395f0603fccecde0add4859b1b69ccfc8220e086bed2f465f",
+    "gt_primitives.json": "bfe6b5d1b53812a5a2e9c2861a3b4ddcc88829d8b51ce885b6fb4dc53aceb49c"
+  },
+  "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\results\\surface_refine_v5\\train_samples\\scene_000048": {
+    "gt_labels.csv": "cf831b90f750c932600bcbd61c1ce66d90fff0b9921bc85156a04b15ba77a5f2",
+    "gt_primitives.json": "d7af5cab238603aa78ddfaf11f39c16f7b0d5878fe9770b18a5b50110405dc86"
+  },
+  "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\results\\abc_geometry_v3_algorithm\\validation_samples\\scene_000065": {
+    "gt_labels.csv": "d45ef7eda02b0f9a00f7a2a81c780b43432f0ba4a158d72838a6b4dd2126e2fa",
+    "gt_primitives.json": "a5d7a918f731a756c1f9536714004524f279399ca68660bfac4fa2004b453785"
+  },
+  "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\results\\surface_refine_v5\\test_samples\\scene_000067": {
+    "gt_labels.csv": "cff7cc81a1834f80fc09273bc2d5db1f2d6b851c294dfdc964760a6846bf2dc3",
+    "gt_primitives.json": "83f9be529d7f71e66519d1fd20bf3d84b161ebd6085e289387213c4054877990"
+  },
+  "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\results\\surface_refine_v5\\train_samples\\scene_000069": {
+    "gt_labels.csv": "a39c9f84c13df6d3e5e0b3bff3312465e768e3bd62694bb3179897c2969389f3",
+    "gt_primitives.json": "78ace5cf7856b0b1e428c1d94882db6b5c08babd0472737d37798d79a58aacba"
+  },
+  "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\results\\surface_refine_v5\\train_samples\\scene_000091": {
+    "gt_labels.csv": "0ee21096dfd7bd98df2d8a552a0d8fbc8fdea4e0b8704d7bcb4a4ae9e85a9366",
+    "gt_primitives.json": "460567d4eba6141b0a6a033d34a7b409456642e3819cbb3fecd7dfbe42ae0879"
+  },
+  "C:\\Users\\13437\\Desktop\\past\\sx\\pcl_eval\\results\\abc_geometry_v3_algorithm\\validation_samples\\scene_000100": {
+    "gt_labels.csv": "644b279a26fc4a1d2dd5cbd4942f7045a8bcca0080155a660e0aadb56c58b549",
+    "gt_primitives.json": "e4b3ce4b2a71eed93be40ecf85ee0ffde37f7aded690a9e978e184d0eb522f5d"
+  }
+}

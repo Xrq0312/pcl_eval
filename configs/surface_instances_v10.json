@@ -1,0 +1,15 @@
+{
+  "base_commit": "a34f06a6235c42180401578fd59cd95d486698f0",
+  "v9_control_commit": "33d281663ec0d275d4e5ace8b4275774b344fb90",
+  "seeds": [1337, 2027, 7331],
+  "tracks": ["recommended", "lm"],
+  "focus_scenes": [10, 14, 21, 22, 41, 45, 48, 65, 67, 69, 91, 100],
+  "distance_ratio": 0.005,
+  "min_points": 1000,
+  "threads": 4,
+  "cost": {"outlier": 1.0, "noise_multiplier": 3.0, "normal_weight": 0.2},
+  "state_weights": {"boundary": 0.2, "instance": 0.25, "geometry": 0.25, "artificial_cuts": 0.25},
+  "baseline_complete": {"recommended": [148, 149, 145], "lm": [149, 150, 151]},
+  "promotion": "All six full-generation complete-face counts must strictly exceed the paired baseline. Review every loss and small-face change before promotion. One frozen finalist only; independent sources after freeze.",
+  "historical_missing_candidates": "Remain missing. New full generation and downstream replay are reported separately."
+}

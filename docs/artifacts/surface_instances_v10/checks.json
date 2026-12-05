@@ -1,0 +1,49 @@
+{
+  "build_inputs_stable": true,
+  "ctest": {
+    "passed": 10,
+    "failed": 0,
+    "log": "ctest.log"
+  },
+  "python_audit": {
+    "passed": 4,
+    "failed": 0,
+    "command": "tools/run_python.ps1 tools/python_v7.py tools/test_surface_instances_v10.py"
+  },
+  "million_point_probe": {
+    "dense_point_model_table": false,
+    "edges": 3996000,
+    "instances": 1,
+    "points": 1000000,
+    "regions": 15625,
+    "scope": "Actual 1M input graph, immutable evidence, quadrature regions, labels, domains and region dispatch; excludes PCL tree/proposal generation."
+  },
+  "native_sha256": "9fa172c52e5fbf73d2032276ebb32c475f2724c2afbff8488e4e1606409a8d10",
+  "test_sha256": "2abd7e193968a643a560a6f1810c7e0e5f3c401676202c0a81f3c4b4a5217ced",
+  "test_source_sha256": "b54b06a6df71a71a089a8c4a6a21a5bc04a32e2e4ab3677d710956c87cb13407",
+  "default_invariance": {
+    "completed": 6,
+    "all_default_labels_identical": true,
+    "all_default_models_identical": true
+  },
+  "default_invariance_scope": "scene 14, three seeds, two tracks; labels and model fields exactly identical",
+  "formal_cohorts": {
+    "default_verified": {
+      "completed": 6,
+      "same_verified_detector": true
+    },
+    "stages_verified": {
+      "completed": 6,
+      "same_verified_detector": true,
+      "lifecycle_unresolved": 0
+    },
+    "focus_final_r7": {
+      "completed": 72,
+      "same_verified_detector": true,
+      "lifecycle_unresolved": 0
+    }
+  },
+  "promotion": "not accepted; focused engineering screening only",
+  "full100_completed": false,
+  "independent_source_scores_opened": false
+}

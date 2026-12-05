@@ -14,6 +14,7 @@
 #include <iomanip>
 #include <iostream>
 #include <sstream>
+#include <set>
 #include <stdexcept>
 #include <string>
 #include <vector>
@@ -113,6 +114,10 @@ inline json model_json(const pcl_eval::PrimitiveModel& model, int id) {
             model.scope_center.x(), model.scope_center.y(), model.scope_center.z()};
         output["local_scope_radius"] = model.scope_radius;
     }
+    if(model.candidate_domain){const auto& d=*model.candidate_domain;
+        output["candidate_domain"]={{"version",d.version},{"core",d.core},{"frontier",d.frontier},{"boundary",d.boundary},{"anchors",d.anchors}};
+        output["curvature_identifiable"]=model.curvature_identifiable;
+    }
     return output;
 }
 
@@ -142,6 +147,50 @@ inline void validate_output_state(std::size_t n,const pcl_eval::FitResult& resul
         }
     };
     validate(result.models,result.labels,false);validate(result.premerge_models,result.premerge_labels,true);
+    if(result.surface_state) {
+        const auto& state=*result.surface_state;
+        if(state.schema!=1 || state.instances.size()!=result.models.size())throw std::runtime_error("invalid surface instance schema/count");
+        std::map<std::uint64_t,const pcl_eval::GeometryHypothesis*> geometry;
+        std::map<std::uint64_t,const pcl_eval::SupportFragment*> fragments;
+        std::set<std::uint64_t> instance_ids,used;
+        for(const auto& g:state.geometries)if(!g.id || !geometry.emplace(g.id,&g).second)throw std::runtime_error("duplicate surface geometry");
+        for(const auto& f:state.fragments)if(!f.id || !fragments.emplace(f.id,&f).second)throw std::runtime_error("duplicate support fragment");
+        for(std::size_t m=0;m<state.instances.size();++m){const auto& instance=state.instances[m];
+            if(!instance.id || !instance_ids.insert(instance.id).second || !geometry.count(instance.geometry_id))throw std::runtime_error("invalid instance reference");
+            const auto& g=*geometry.at(instance.geometry_id);
+            if(g.model.coefficients!=result.models[m].coefficients || g.model.type!=result.models[m].type)throw std::runtime_error("instance geometry mismatch");
+            std::vector<int> support;
+            for(auto id:instance.fragments){if(!fragments.count(id) || !used.insert(id).second || fragments.at(id)->instance_id!=instance.id)throw std::runtime_error("invalid fragment owner");
+                const auto& p=fragments.at(id)->points;support.insert(support.end(),p.begin(),p.end());}
+            std::sort(support.begin(),support.end());
+            if(support!=result.models[m].points)throw std::runtime_error("instance fragment union mismatch");
+            for(int i:instance.domain.core)if(!std::binary_search(support.begin(),support.end(),i))throw std::runtime_error("surface core outside ownership");
+            for(const auto* ids:{&instance.domain.anchors,&instance.domain.frontier,&instance.domain.boundary})
+                for(int i:*ids)if(i<0 || i>=static_cast<int>(n))throw std::runtime_error("surface domain point out of range");
+        }
+        if(used.size()!=fragments.size())throw std::runtime_error("orphan support fragment");
+    }
+}
+
+inline json surface_ranges(std::vector<int> indices) {
+    std::sort(indices.begin(),indices.end());indices.erase(std::unique(indices.begin(),indices.end()),indices.end());
+    json ranges=json::array();for(std::size_t i=0;i<indices.size();){const int start=indices[i];std::size_t j=i+1;
+        while(j<indices.size() && indices[j]==indices[j-1]+1)++j;ranges.push_back({start,j-i});i=j;}return ranges;
+}
+
+inline json surface_state_json(const pcl_eval::SurfaceState& state) {
+    json out={{"schema",state.schema},{"geometries",json::array()},{"instances",json::array()},
+              {"fragments",json::array()},{"candidates",json::array()}};
+    for(const auto& g:state.geometries)out["geometries"].push_back({{"id",g.id},{"version",g.version},
+        {"type",pcl_eval::to_string(g.model.type)},{"coefficients",g.model.coefficients},{"fit_threshold",g.model.fit_threshold},
+        {"curvature_identifiable",g.model.curvature_identifiable},{"evidence_ranges",surface_ranges(g.evidence)}});
+    for(const auto& i:state.instances)out["instances"].push_back({{"id",i.id},{"geometry_id",i.geometry_id},{"fragments",i.fragments},
+        {"domain",{{"version",i.domain.version},{"core_ranges",surface_ranges(i.domain.core)},
+                   {"frontier_ranges",surface_ranges(i.domain.frontier)},{"boundary_ranges",surface_ranges(i.domain.boundary)},
+                   {"anchor_ranges",surface_ranges(i.domain.anchors)}}}});
+    for(const auto& f:state.fragments)out["fragments"].push_back({{"id",f.id},{"instance_id",f.instance_id},{"point_ranges",surface_ranges(f.points)}});
+    for(const auto& c:state.candidates)out["candidates"].push_back({{"audit_id",c.audit_id},{"state",c.state},{"reason",c.reason}});
+    return out;
 }
 
 inline void write_outputs(const fs::path& prefix,
@@ -248,6 +297,15 @@ inline void write_outputs(const fs::path& prefix,
     }
     metadata["diagnostics"]["candidate_audit"]=std::move(events);
     metadata["config"].update(extra_config);
+    if(result.surface_state) {
+        metadata["surface_state"]=surface_state_json(*result.surface_state);
+        metadata["config"]["v10"]={{"instances",config.v10_instances},{"regions",config.v10_regions},
+            {"local_state",config.v10_local_state},{"reservoir",config.v10_reservoir},{"pool",config.v10_pool},
+            {"pilot",config.v10_pilot},{"weak_candidates",config.v10_weak_candidates},{"measurement",config.v10_measurement}};
+        for(std::size_t m=0;m<result.surface_state->instances.size();++m){const auto& i=result.surface_state->instances[m];
+            metadata["models"][m]["instance_id"]=i.id;metadata["models"][m]["geometry_id"]=i.geometry_id;
+            metadata["models"][m]["regions"]=i.fragments.size();}
+    }
     std::ofstream primitives(prefix.string() + "_primitives.json");
     if(!primitives)throw std::runtime_error("cannot open primitives JSON");
     primitives << std::setw(2) << metadata << '\n';

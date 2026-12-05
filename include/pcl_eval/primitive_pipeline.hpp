@@ -4,6 +4,7 @@
 
 #include <cstdint>
 #include <map>
+#include <memory>
 #include <string>
 #include <vector>
 
@@ -93,6 +94,10 @@ struct Config {
     bool v7_type_validation = false;
     int v7_transaction_dependency = 0; // 0: adjacency, 1: transfers, 2: legal overlap
     std::string stage_trace_prefix;
+    // v10 is an independent instance pipeline; legacy profiles remain intact.
+    bool v10_instances = false, v10_regions = false, v10_local_state = false;
+    bool v10_reservoir = false, v10_pool = false, v10_pilot = false;
+    bool v10_weak_candidates = false, v10_measurement = false;
 };
 
 struct OrganizedGrid {
@@ -100,6 +105,13 @@ struct OrganizedGrid {
     int height = 0;
     // Row-major image cells; -1 marks an invalid depth pixel.
     std::vector<int> pixel_to_point;
+};
+
+struct DynamicSupportDomain {
+    std::uint64_t version = 1;
+    std::vector<int> core, frontier, boundary;
+    // Observed anchors survive parameter changes; frontier is regenerated.
+    std::vector<int> anchors;
 };
 
 struct PrimitiveModel {
@@ -121,6 +133,34 @@ struct PrimitiveModel {
     double scope_radius = 0.0;
     std::size_t diagnostic_support_points = 0;
     int audit_id = -1;
+    std::shared_ptr<const DynamicSupportDomain> candidate_domain;
+    bool curvature_identifiable = true;
+};
+
+struct GeometryHypothesis {
+    std::uint64_t id = 0, version = 1;
+    PrimitiveModel model; // descriptor only; support belongs to instances
+    std::vector<int> evidence;
+};
+struct SupportFragment {
+    std::uint64_t id = 0, instance_id = 0;
+    std::vector<int> points;
+};
+struct SurfaceInstance {
+    std::uint64_t id = 0, geometry_id = 0;
+    DynamicSupportDomain domain;
+    std::vector<std::uint64_t> fragments;
+};
+struct CandidateRecord {
+    int audit_id = -1;
+    std::string state, reason;
+};
+struct SurfaceState {
+    int schema = 1;
+    std::vector<GeometryHypothesis> geometries;
+    std::vector<SurfaceInstance> instances;
+    std::vector<SupportFragment> fragments;
+    std::vector<CandidateRecord> candidates;
 };
 
 struct CandidateAuditEntry {
@@ -142,6 +182,8 @@ struct Timing {
 };
 
 struct FitResult {
+    std::shared_ptr<const SurfaceState> surface_state;
+    std::vector<CandidateRecord> surface_candidates;
     std::map<std::string, std::uint64_t> proposal_counts;
     std::vector<CandidateAuditEntry> candidate_audit;
     // Proposal lifecycle snapshots for offline failure attribution. These are

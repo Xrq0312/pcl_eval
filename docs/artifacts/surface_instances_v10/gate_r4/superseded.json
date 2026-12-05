@@ -1,0 +1,6 @@
+{
+  "status": "completed_superseded",
+  "completed": 3,
+  "planned": 3,
+  "reason": "The runs completed before the attempted interruption. A later implementation prunes noncompetitive broad-domain models before graph scheduling."
+}

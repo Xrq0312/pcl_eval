@@ -19,6 +19,15 @@ std::vector<Candidate> read_frozen_candidates(const Observations& obs,const Conf
             m.scope_center=Eigen::Vector3d(c[0],c[1],c[2]);m.scope_radius=entry.at("local_scope_radius").get<double>();
         }
         if(!finite_coefficients(m))throw std::runtime_error("invalid frozen hypothesis");
+        if(config.v10_instances && entry.contains("candidate_domain")) {
+            const auto& d=entry.at("candidate_domain");auto domain=std::make_shared<DynamicSupportDomain>();
+            domain->version=d.at("version").get<std::uint64_t>();
+            domain->core=d.at("core").get<std::vector<int>>();domain->frontier=d.at("frontier").get<std::vector<int>>();
+            domain->boundary=d.at("boundary").get<std::vector<int>>();domain->anchors=d.at("anchors").get<std::vector<int>>();
+            for(const auto* ids:{&domain->core,&domain->frontier,&domain->boundary,&domain->anchors})
+                for(int i:*ids)if(i<0 || i>=static_cast<int>(obs.points.size()))throw std::runtime_error("frozen candidate domain out of range");
+            m.candidate_domain=std::move(domain);m.curvature_identifiable=entry.value("curvature_identifiable",true);
+        }
         result.push_back({std::move(m)});
     }
     return result;

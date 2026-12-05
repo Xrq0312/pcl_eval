@@ -1,0 +1,74 @@
+{
+  "status": "not_yet_decided",
+  "denominator": 167,
+  "assumption": "The unchanged, paired 100-scene / 167-large-face benchmark; completed frozen cases cannot be revised.",
+  "bound": "167 minus already observed misses, assuming every unseen face becomes complete",
+  "groups": [
+    {
+      "seed": 1337,
+      "track": "lm",
+      "observed_scenes": 12,
+      "observed_large_faces": 27,
+      "observed_complete": 16,
+      "unavoidable_misses": 11,
+      "baseline_complete": 149,
+      "best_possible_complete_100": 156,
+      "strict_improvement_possible": true
+    },
+    {
+      "seed": 1337,
+      "track": "recommended",
+      "observed_scenes": 12,
+      "observed_large_faces": 27,
+      "observed_complete": 13,
+      "unavoidable_misses": 14,
+      "baseline_complete": 148,
+      "best_possible_complete_100": 153,
+      "strict_improvement_possible": true
+    },
+    {
+      "seed": 2027,
+      "track": "lm",
+      "observed_scenes": 12,
+      "observed_large_faces": 27,
+      "observed_complete": 15,
+      "unavoidable_misses": 12,
+      "baseline_complete": 150,
+      "best_possible_complete_100": 155,
+      "strict_improvement_possible": true
+    },
+    {
+      "seed": 2027,
+      "track": "recommended",
+      "observed_scenes": 12,
+      "observed_large_faces": 27,
+      "observed_complete": 11,
+      "unavoidable_misses": 16,
+      "baseline_complete": 149,
+      "best_possible_complete_100": 151,
+      "strict_improvement_possible": true
+    },
+    {
+      "seed": 7331,
+      "track": "lm",
+      "observed_scenes": 12,
+      "observed_large_faces": 27,
+      "observed_complete": 14,
+      "unavoidable_misses": 13,
+      "baseline_complete": 151,
+      "best_possible_complete_100": 154,
+      "strict_improvement_possible": true
+    },
+    {
+      "seed": 7331,
+      "track": "recommended",
+      "observed_scenes": 12,
+      "observed_large_faces": 27,
+      "observed_complete": 12,
+      "unavoidable_misses": 15,
+      "baseline_complete": 145,
+      "best_possible_complete_100": 152,
+      "strict_improvement_possible": true
+    }
+  ]
+}

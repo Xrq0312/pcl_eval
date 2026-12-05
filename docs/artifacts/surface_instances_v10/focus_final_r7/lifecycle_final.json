@@ -1,0 +1,760 @@
+{
+  "completed_cases_audited": 72,
+  "unresolved": 0,
+  "cases": [
+    {
+      "case": "seed_1337\\lm\\all\\scene_000010",
+      "accepted": 291,
+      "terminal_states": {
+        "reserve": 96,
+        "output": 39,
+        "merged": 7,
+        "retired": 149
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_1337\\lm\\all\\scene_000014",
+      "accepted": 291,
+      "terminal_states": {
+        "output": 48,
+        "reserve": 95,
+        "merged": 1,
+        "retired": 147
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_1337\\lm\\all\\scene_000021",
+      "accepted": 289,
+      "terminal_states": {
+        "output": 43,
+        "reserve": 96,
+        "merged": 5,
+        "retired": 145
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_1337\\lm\\all\\scene_000022",
+      "accepted": 290,
+      "terminal_states": {
+        "output": 48,
+        "reserve": 96,
+        "retired": 146
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_1337\\lm\\all\\scene_000041",
+      "accepted": 291,
+      "terminal_states": {
+        "output": 34,
+        "reserve": 96,
+        "retired": 156,
+        "merged": 5
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_1337\\lm\\all\\scene_000045",
+      "accepted": 292,
+      "terminal_states": {
+        "reserve": 96,
+        "output": 33,
+        "merged": 15,
+        "retired": 148
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_1337\\lm\\all\\scene_000048",
+      "accepted": 294,
+      "terminal_states": {
+        "output": 51,
+        "reserve": 93,
+        "retired": 150
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_1337\\lm\\all\\scene_000065",
+      "accepted": 292,
+      "terminal_states": {
+        "output": 46,
+        "merged": 2,
+        "reserve": 96,
+        "retired": 148
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_1337\\lm\\all\\scene_000067",
+      "accepted": 294,
+      "terminal_states": {
+        "output": 48,
+        "reserve": 96,
+        "retired": 150
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_1337\\lm\\all\\scene_000069",
+      "accepted": 292,
+      "terminal_states": {
+        "output": 39,
+        "reserve": 96,
+        "merged": 9,
+        "retired": 148
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_1337\\lm\\all\\scene_000091",
+      "accepted": 293,
+      "terminal_states": {
+        "output": 51,
+        "reserve": 93,
+        "retired": 149
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_1337\\lm\\all\\scene_000100",
+      "accepted": 293,
+      "terminal_states": {
+        "output": 49,
+        "reserve": 95,
+        "retired": 149
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_1337\\recommended\\all\\scene_000010",
+      "accepted": 291,
+      "terminal_states": {
+        "reserve": 96,
+        "output": 47,
+        "merged": 1,
+        "retired": 147
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_1337\\recommended\\all\\scene_000014",
+      "accepted": 291,
+      "terminal_states": {
+        "output": 49,
+        "reserve": 95,
+        "retired": 147
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_1337\\recommended\\all\\scene_000021",
+      "accepted": 289,
+      "terminal_states": {
+        "output": 45,
+        "reserve": 96,
+        "merged": 3,
+        "retired": 145
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_1337\\recommended\\all\\scene_000022",
+      "accepted": 290,
+      "terminal_states": {
+        "output": 48,
+        "reserve": 96,
+        "retired": 146
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_1337\\recommended\\all\\scene_000041",
+      "accepted": 291,
+      "terminal_states": {
+        "output": 36,
+        "reserve": 96,
+        "retired": 154,
+        "merged": 5
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_1337\\recommended\\all\\scene_000045",
+      "accepted": 292,
+      "terminal_states": {
+        "reserve": 96,
+        "output": 42,
+        "merged": 6,
+        "retired": 148
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_1337\\recommended\\all\\scene_000048",
+      "accepted": 294,
+      "terminal_states": {
+        "output": 51,
+        "reserve": 93,
+        "retired": 150
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_1337\\recommended\\all\\scene_000065",
+      "accepted": 292,
+      "terminal_states": {
+        "output": 49,
+        "reserve": 95,
+        "retired": 148
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_1337\\recommended\\all\\scene_000067",
+      "accepted": 294,
+      "terminal_states": {
+        "output": 48,
+        "reserve": 96,
+        "retired": 150
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_1337\\recommended\\all\\scene_000069",
+      "accepted": 292,
+      "terminal_states": {
+        "output": 48,
+        "reserve": 96,
+        "retired": 148
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_1337\\recommended\\all\\scene_000091",
+      "accepted": 293,
+      "terminal_states": {
+        "output": 51,
+        "reserve": 93,
+        "retired": 149
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_1337\\recommended\\all\\scene_000100",
+      "accepted": 293,
+      "terminal_states": {
+        "output": 49,
+        "reserve": 95,
+        "retired": 149
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_2027\\lm\\all\\scene_000010",
+      "accepted": 291,
+      "terminal_states": {
+        "reserve": 96,
+        "output": 46,
+        "retired": 147,
+        "merged": 2
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_2027\\lm\\all\\scene_000014",
+      "accepted": 291,
+      "terminal_states": {
+        "output": 49,
+        "reserve": 95,
+        "retired": 147
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_2027\\lm\\all\\scene_000021",
+      "accepted": 289,
+      "terminal_states": {
+        "output": 48,
+        "reserve": 96,
+        "retired": 145
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_2027\\lm\\all\\scene_000022",
+      "accepted": 290,
+      "terminal_states": {
+        "output": 48,
+        "reserve": 96,
+        "retired": 146
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_2027\\lm\\all\\scene_000041",
+      "accepted": 291,
+      "terminal_states": {
+        "output": 34,
+        "reserve": 96,
+        "retired": 153,
+        "merged": 8
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_2027\\lm\\all\\scene_000045",
+      "accepted": 292,
+      "terminal_states": {
+        "reserve": 96,
+        "output": 35,
+        "merged": 13,
+        "retired": 148
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_2027\\lm\\all\\scene_000048",
+      "accepted": 294,
+      "terminal_states": {
+        "output": 47,
+        "reserve": 96,
+        "merged": 1,
+        "retired": 150
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_2027\\lm\\all\\scene_000065",
+      "accepted": 292,
+      "terminal_states": {
+        "output": 46,
+        "reserve": 95,
+        "merged": 3,
+        "retired": 148
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_2027\\lm\\all\\scene_000067",
+      "accepted": 294,
+      "terminal_states": {
+        "output": 48,
+        "reserve": 96,
+        "retired": 150
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_2027\\lm\\all\\scene_000069",
+      "accepted": 292,
+      "terminal_states": {
+        "reserve": 96,
+        "output": 34,
+        "merged": 14,
+        "retired": 148
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_2027\\lm\\all\\scene_000091",
+      "accepted": 293,
+      "terminal_states": {
+        "output": 51,
+        "reserve": 93,
+        "retired": 149
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_2027\\lm\\all\\scene_000100",
+      "accepted": 293,
+      "terminal_states": {
+        "output": 45,
+        "reserve": 96,
+        "merged": 3,
+        "retired": 149
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_2027\\recommended\\all\\scene_000010",
+      "accepted": 291,
+      "terminal_states": {
+        "reserve": 96,
+        "output": 48,
+        "retired": 147
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_2027\\recommended\\all\\scene_000014",
+      "accepted": 291,
+      "terminal_states": {
+        "output": 49,
+        "reserve": 95,
+        "retired": 147
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_2027\\recommended\\all\\scene_000021",
+      "accepted": 289,
+      "terminal_states": {
+        "output": 49,
+        "reserve": 95,
+        "retired": 145
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_2027\\recommended\\all\\scene_000022",
+      "accepted": 290,
+      "terminal_states": {
+        "output": 48,
+        "reserve": 96,
+        "retired": 146
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_2027\\recommended\\all\\scene_000041",
+      "accepted": 291,
+      "terminal_states": {
+        "output": 41,
+        "reserve": 96,
+        "merged": 5,
+        "retired": 149
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_2027\\recommended\\all\\scene_000045",
+      "accepted": 292,
+      "terminal_states": {
+        "reserve": 96,
+        "output": 43,
+        "merged": 5,
+        "retired": 148
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_2027\\recommended\\all\\scene_000048",
+      "accepted": 294,
+      "terminal_states": {
+        "output": 48,
+        "reserve": 96,
+        "retired": 150
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_2027\\recommended\\all\\scene_000065",
+      "accepted": 292,
+      "terminal_states": {
+        "output": 49,
+        "reserve": 95,
+        "retired": 148
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_2027\\recommended\\all\\scene_000067",
+      "accepted": 294,
+      "terminal_states": {
+        "output": 48,
+        "reserve": 96,
+        "retired": 150
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_2027\\recommended\\all\\scene_000069",
+      "accepted": 292,
+      "terminal_states": {
+        "reserve": 96,
+        "output": 47,
+        "merged": 1,
+        "retired": 148
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_2027\\recommended\\all\\scene_000091",
+      "accepted": 293,
+      "terminal_states": {
+        "output": 51,
+        "reserve": 93,
+        "retired": 149
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_2027\\recommended\\all\\scene_000100",
+      "accepted": 293,
+      "terminal_states": {
+        "output": 45,
+        "reserve": 96,
+        "merged": 3,
+        "retired": 149
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_7331\\lm\\all\\scene_000010",
+      "accepted": 291,
+      "terminal_states": {
+        "reserve": 96,
+        "output": 46,
+        "retired": 148,
+        "merged": 1
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_7331\\lm\\all\\scene_000014",
+      "accepted": 291,
+      "terminal_states": {
+        "output": 48,
+        "reserve": 96,
+        "retired": 147
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_7331\\lm\\all\\scene_000021",
+      "accepted": 289,
+      "terminal_states": {
+        "output": 46,
+        "reserve": 96,
+        "merged": 2,
+        "retired": 145
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_7331\\lm\\all\\scene_000022",
+      "accepted": 290,
+      "terminal_states": {
+        "output": 48,
+        "reserve": 96,
+        "retired": 146
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_7331\\lm\\all\\scene_000041",
+      "accepted": 291,
+      "terminal_states": {
+        "retired": 156,
+        "output": 32,
+        "reserve": 96,
+        "merged": 7
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_7331\\lm\\all\\scene_000045",
+      "accepted": 292,
+      "terminal_states": {
+        "reserve": 96,
+        "output": 36,
+        "merged": 12,
+        "retired": 148
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_7331\\lm\\all\\scene_000048",
+      "accepted": 294,
+      "terminal_states": {
+        "output": 48,
+        "reserve": 96,
+        "retired": 150
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_7331\\lm\\all\\scene_000065",
+      "accepted": 292,
+      "terminal_states": {
+        "output": 45,
+        "merged": 3,
+        "reserve": 96,
+        "retired": 148
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_7331\\lm\\all\\scene_000067",
+      "accepted": 294,
+      "terminal_states": {
+        "output": 48,
+        "reserve": 96,
+        "retired": 150
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_7331\\lm\\all\\scene_000069",
+      "accepted": 292,
+      "terminal_states": {
+        "output": 38,
+        "reserve": 95,
+        "merged": 11,
+        "retired": 148
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_7331\\lm\\all\\scene_000091",
+      "accepted": 293,
+      "terminal_states": {
+        "output": 52,
+        "reserve": 92,
+        "retired": 149
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_7331\\lm\\all\\scene_000100",
+      "accepted": 293,
+      "terminal_states": {
+        "output": 48,
+        "reserve": 95,
+        "merged": 1,
+        "retired": 149
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_7331\\recommended\\all\\scene_000010",
+      "accepted": 291,
+      "terminal_states": {
+        "reserve": 96,
+        "output": 48,
+        "retired": 147
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_7331\\recommended\\all\\scene_000014",
+      "accepted": 291,
+      "terminal_states": {
+        "output": 48,
+        "reserve": 96,
+        "retired": 147
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_7331\\recommended\\all\\scene_000021",
+      "accepted": 289,
+      "terminal_states": {
+        "output": 48,
+        "reserve": 96,
+        "retired": 145
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_7331\\recommended\\all\\scene_000022",
+      "accepted": 290,
+      "terminal_states": {
+        "output": 48,
+        "reserve": 96,
+        "retired": 146
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_7331\\recommended\\all\\scene_000041",
+      "accepted": 291,
+      "terminal_states": {
+        "output": 36,
+        "merged": 7,
+        "reserve": 96,
+        "retired": 152
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_7331\\recommended\\all\\scene_000045",
+      "accepted": 292,
+      "terminal_states": {
+        "reserve": 96,
+        "output": 41,
+        "merged": 7,
+        "retired": 148
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_7331\\recommended\\all\\scene_000048",
+      "accepted": 294,
+      "terminal_states": {
+        "output": 48,
+        "reserve": 96,
+        "retired": 150
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_7331\\recommended\\all\\scene_000065",
+      "accepted": 292,
+      "terminal_states": {
+        "output": 47,
+        "reserve": 96,
+        "merged": 1,
+        "retired": 148
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_7331\\recommended\\all\\scene_000067",
+      "accepted": 294,
+      "terminal_states": {
+        "output": 48,
+        "reserve": 96,
+        "retired": 150
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_7331\\recommended\\all\\scene_000069",
+      "accepted": 292,
+      "terminal_states": {
+        "output": 47,
+        "reserve": 96,
+        "merged": 1,
+        "retired": 148
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_7331\\recommended\\all\\scene_000091",
+      "accepted": 293,
+      "terminal_states": {
+        "output": 51,
+        "reserve": 93,
+        "retired": 149
+      },
+      "unresolved": 0
+    },
+    {
+      "case": "seed_7331\\recommended\\all\\scene_000100",
+      "accepted": 293,
+      "terminal_states": {
+        "output": 48,
+        "reserve": 95,
+        "merged": 1,
+        "retired": 149
+      },
+      "unresolved": 0
+    }
+  ]
+}
